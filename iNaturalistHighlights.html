@@ -552,6 +552,34 @@
     padding: 8px 16px; font-size: 0.85rem; max-width: calc(100vw - 24px); text-align: center; }
   .api-wait[hidden] { display: none; }
 
+  /* ---- Clickable stats, Life List, Places Visited ---- */
+  button.stat-card { font: inherit; color: inherit; border: 1px solid transparent; cursor: pointer; width: 100%; min-height: 0; }
+  button.stat-card:hover, button.stat-card:focus-visible { border-color: var(--accent); }
+  .stat-card .more { font-size: 0.72rem; color: var(--accent); margin-top: 2px; }
+  .usage-bar a { color: inherit; text-decoration: none; }
+  .usage-bar a:hover { color: var(--accent); text-decoration: underline; }
+  .sp-all a.ev-link { font-weight: 600; }
+  .tab-intro { color: var(--muted); font-size: 0.88rem; margin: 0 0 10px; }
+  .place-list { display: flex; flex-direction: column; gap: 8px; }
+  .place-row { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; }
+  .place-row[open] { border-color: var(--accent); }
+  .place-row > summary { cursor: pointer; padding: 10px 12px; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; list-style: none; }
+  .place-row > summary::-webkit-details-marker { display: none; }
+  .place-row > summary::before { content: "▸"; color: var(--muted); transition: transform .15s; display: inline-block; }
+  .place-row[open] > summary::before { transform: rotate(90deg); }
+  .pr-name { font-weight: 600; flex: 1 1 200px; min-width: 0; overflow-wrap: anywhere; }
+  .pr-name small { font-weight: 400; color: var(--muted); }
+  .pr-stats { color: var(--muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+  .pr-body { padding: 0 12px 12px; }
+  .pr-links { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.88rem; margin: 2px 0 10px; }
+  .sp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 6px; }
+  .sp-row { display: flex; gap: 8px; align-items: center; padding: 5px 6px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel); text-decoration: none; color: inherit; font-size: 0.86rem; min-width: 0; }
+  .sp-row:hover { border-color: var(--accent); }
+  .sp-row img, .sp-row .ph { width: 34px; height: 34px; border-radius: 6px; object-fit: cover; background: var(--border); flex: none; }
+  .sp-row .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sp-row .nm i { color: var(--muted); font-size: 0.8rem; }
+  .sp-row .ct { color: var(--muted); font-variant-numeric: tabular-nums; }
+
   /* ---- One layout for every screen size: the same tabs, cards and controls, just reflowed ---- */
   input[type="text"], input[type="number"], select, textarea { font-size: 1rem; }
   button, a.secondary { min-height: 40px; touch-action: manipulation; }
@@ -682,6 +710,8 @@
       <div class="panel">
         <div class="tabs">
           <button class="tab-btn active" data-tab="overview">Overview</button>
+          <button class="tab-btn" data-tab="lifelist">Life List</button>
+          <button class="tab-btn" data-tab="places">Places Visited</button>
           <button class="tab-btn" data-tab="lifers">New Species</button>
           <button class="tab-btn" data-tab="country">Country Firsts</button>
           <button class="tab-btn" data-tab="state">State Firsts</button>
@@ -696,6 +726,8 @@
         </div>
 
         <div class="tab-panel active" id="tab-overview"></div>
+        <div class="tab-panel" id="tab-lifelist"></div>
+        <div class="tab-panel" id="tab-places"></div>
         <div class="tab-panel" id="tab-lifers"></div>
         <div class="tab-panel" id="tab-country"></div>
         <div class="tab-panel" id="tab-state"></div>
@@ -2892,6 +2924,7 @@
     const place = obs.place_guess || '';
     const date = obs.observed_on || 'Unknown date';
     const allBadges = [...(badges || [])];
+    if (state.currentUsername) extraHtml = (extraHtml || '') + speciesAllLinkHtml(t);
     if (verifyKeyAttr) {
       const v = verdictBadge(verifyKeyAttr);
       allBadges.push({ text: v.text, cls: v.cls, verify: true });
@@ -2935,13 +2968,15 @@
     const obs = state.observations;
     return [
       { label: 'Observations', num: obs.length },
-      { label: 'Species Observed', num: new Set(obs.filter((o) => isSpeciesRank(o.taxon)).map((o) => o.taxon.id)).size },
+      { label: 'Species Observed', num: new Set(obs.filter((o) => isSpeciesRank(o.taxon)).map((o) => o.taxon.id)).size, tab: 'lifelist' },
       // Every species' first sighting is a lifer, so the all-time count would just repeat Species
       // Observed; the last 12 months shows how fast the life list is still growing.
       { label: 'New Species, Last 12 Months', num: recentLifers().length },
-      { label: 'Countries Visited', num: distinctPlacesVisited(obs, state.placeCache, 'country') },
-      { label: 'States / Provinces', num: distinctPlacesVisited(obs, state.placeCache, 'state') },
-      { label: 'Counties / Parishes', num: distinctPlacesVisited(obs, state.placeCache, 'county') },
+      { label: 'Countries Visited', num: distinctPlacesVisited(obs, state.placeCache, 'country'), places: 'country' },
+      { label: 'States / Provinces', num: distinctPlacesVisited(obs, state.placeCache, 'state'), places: 'state' },
+      { label: 'Counties / Parishes', num: distinctPlacesVisited(obs, state.placeCache, 'county'), places: 'county' },
+      { label: 'Research Grade', num: `${pct(obs.filter((o) => o.quality_grade === 'research').length, obs.length)}`, sub: `${obs.filter((o) => o.quality_grade === 'research').length.toLocaleString()} obs` },
+      { label: 'Field Days', num: new Set(obs.map((o) => o.observed_on).filter(Boolean)).size },
       { label: 'Confirmed First Records', num: state.verifyProgress.confirmed },
       { label: 'Notable Finds', num: userNotableList().length },
     ];
@@ -2949,7 +2984,13 @@
 
   function renderStats() {
     const stats = userStatsList();
-    el('statGrid').innerHTML = stats.map((s) => `<div class="stat-card"><div class="num">${s.num}</div><div class="label">${s.label}</div></div>`).join('');
+    el('statGrid').innerHTML = stats.map((s) => {
+      const num = typeof s.num === 'number' ? s.num.toLocaleString() : s.num;
+      const inner = `<div class="num">${num}</div><div class="label">${s.label}</div>`;
+      if (s.places) return `<button type="button" class="stat-card" data-stat-places="${s.places}" title="See each place and what you observed there">${inner}<div class="more">View list ›</div></button>`;
+      if (s.tab) return `<button type="button" class="stat-card" data-stat-tab="${s.tab}" title="Open your life list">${inner}<div class="more">View life list ›</div></button>`;
+      return `<div class="stat-card">${inner}${s.sub ? `<div class="label" style="text-transform:none;">${s.sub}</div>` : ''}</div>`;
+    }).join('');
   }
 
   function setVerifyStatusLine(text) {
@@ -3301,7 +3342,7 @@
   function usageBarsHtml(items, max = 12) {
     const top = items.slice(0, max);
     const peak = Math.max(1, ...top.map((x) => x.n));
-    return `<div class="usage-bars">${top.map((x) => `<div class="usage-bar"><span>${escapeHtml(String(x.label))}</span><span class="track"><span class="fill" style="width:${Math.max(2, Math.round((x.n / peak) * 100))}%"></span></span><span class="n">${x.n.toLocaleString()}</span></div>`).join('')}</div>`;
+    return `<div class="usage-bars">${top.map((x) => `<div class="usage-bar"><span>${x.href ? `<a href="${escapeHtml(x.href)}" target="_blank" rel="noopener" title="Open on iNaturalist">${escapeHtml(String(x.label))}</a>` : escapeHtml(String(x.label))}</span><span class="track"><span class="fill" style="width:${Math.max(2, Math.round((x.n / peak) * 100))}%"></span></span><span class="n">${x.n.toLocaleString()}</span></div>`).join('')}</div>`;
   }
 
   function renderUsage() {
@@ -3366,8 +3407,11 @@
   });
 
   function renderAll() {
+    userIndexCache = null;
     renderStats();
     renderOverview();
+    renderLifeList();
+    renderPlacesVisited();
     renderLifers();
     renderPlaceFirsts('country');
     renderPlaceFirsts('state');
@@ -4166,11 +4210,13 @@
       btn.classList.add('active');
       el(`tab-${btn.dataset.tab}`).classList.add('active');
       el('userFilterRow').style.display = ['overview', 'usage'].includes(btn.dataset.tab) ? 'none' : '';
+      el('filterInput').placeholder = btn.dataset.tab === 'places' ? 'Filter by place or species name...' : 'Filter by species name...';
     });
   });
 
   function rerenderTab(tab) {
-    if (tab === 'lifers') renderLifers();
+    if (tab === 'lifelist') renderLifeList();
+    else if (tab === 'lifers') renderLifers();
     else if (tab === 'notable') renderNotable();
     else if (tab === 'usage') renderUsage();
     else renderPlaceFirsts(tab);
@@ -4178,6 +4224,8 @@
 
   el('filterInput').addEventListener('input', () => {
     for (const tab of Object.keys(state.listControls)) state.listControls[tab].page = 1;
+    renderLifeList();
+    renderPlacesVisited();
     renderLifers();
     renderPlaceFirsts('country');
     renderPlaceFirsts('state');
@@ -4599,7 +4647,7 @@
     const span = first && last ? Math.max(1, Math.round((new Date(last) - new Date(first)) / (365.25 * 864e5) * 10) / 10) : 0;
     const counties = new Map();
     for (const o of obs) { const c = getObsPlaceOfLevel(o, state.placeCache, 'county'); if (c) counties.set(c.name, (counties.get(c.name) || 0) + 1); }
-    const yearItems = [...years.entries()].sort((a, b) => b[0].localeCompare(a[0])).map(([label, n]) => ({ label, n }));
+    const yearItems = [...years.entries()].sort((a, b) => b[0].localeCompare(a[0])).map(([label, n]) => ({ label, n, href: userObsUrl({ year: label }) }));
     const topSpecies = [...perSpecies.values()].sort((a, b) => b.n - a.n).slice(0, 10);
     const groups = groupCounts([...perSpecies.values()].map((r) => r.taxon));
     const unknownGroups = groups.find((g) => g.label === groupLabel(null));
@@ -4622,11 +4670,299 @@
       </dl>
       <p class="muted-note"><a href="https://www.inaturalist.org/observations/identify?user_id=${u}&quality_grade=needs_id" target="_blank" rel="noopener">Help identify this user's Needs ID observations ↗</a></p></section>
       <section><h3>Species by group</h3>${usageBarsHtml(groups, 14)}${unknownGroups ? '<p class="muted-note">Use Refresh to fill in groups for observations cached before this was tracked.</p>' : ''}</section>
-      <section><h3>Most-observed species</h3>${usageBarsHtml(topSpecies.map((r) => ({ label: taxonName(r.taxon), n: r.n })), 10)}</section>
+      <section><h3>Most-observed species</h3>${usageBarsHtml(topSpecies.map((r) => ({ label: taxonName(r.taxon), n: r.n, href: speciesObsUrl(r.taxon.id) })), 10)}<p class="muted-note">Click a species to see all your observations of it on iNaturalist. <a href="#" data-stat-tab="lifelist">Full life list ›</a></p></section>
       <section><h3>Observations by year</h3>${usageBarsHtml(yearItems, 30)}</section>
       <section><h3>Observations by month (all years)</h3>${usageBarsHtml(MONTHS.map((label, i) => ({ label, n: months[i] })), 12)}</section>
-      ${counties.size ? `<section><h3>Top counties / parishes</h3>${usageBarsHtml([...counties.entries()].map(([label, n]) => ({ label, n })).sort((a, b) => b.n - a.n), 10)}</section>` : ''}
+      ${counties.size ? `<section><h3>Top counties / parishes</h3>${usageBarsHtml([...userIndex().places.county.values()].map((r) => ({ label: r.place.name, n: r.n, href: placeObsUrl(r.place.id) })).sort((a, b) => b.n - a.n), 10)}<p class="muted-note"><a href="#" data-stat-places="county">See all counties / parishes and their species ›</a></p></section>` : ''}
+      ${overviewExtrasHtml()}
     </div>`;
+  }
+
+  // ---------- Life List, Places Visited and per-species links (user mode) ----------
+
+  const INAT_OBS = 'https://www.inaturalist.org/observations';
+  const PLACE_LEVELS = ['country', 'state', 'county'];
+  const PLACE_LEVEL_LABELS = { country: 'Countries', state: 'States / Provinces', county: 'Counties / Parishes' };
+  const PLACE_PARENT_LEVEL = { state: 'country', county: 'state' };
+  function userObsUrl(params) {
+    const q = new URLSearchParams({ user_id: state.currentUsername, ...params });
+    return `${INAT_OBS}?${q.toString()}`;
+  }
+  const speciesObsUrl = (taxonId) => userObsUrl({ taxon_id: taxonId });
+  const placeObsUrl = (placeId, extra) => userObsUrl({ place_id: placeId, ...(extra || {}) });
+
+  // One pass over the user's observations, reused by the stats, Overview, Life List and Places tabs.
+  // renderAll() clears it whenever observations or places change.
+  let userIndexCache = null;
+  function userIndex() {
+    if (userIndexCache && userIndexCache.obs === state.observations && userIndexCache.len === state.observations.length) return userIndexCache;
+    const species = new Map(); // taxonId -> { taxon, n, first, last, places: { country:Set, state:Set, county:Set } }
+    const places = { country: new Map(), state: new Map(), county: new Map() };
+    const minMax = (r, d) => { if (!d) return; if (!r.first || d < r.first) r.first = d; if (!r.last || d > r.last) r.last = d; };
+    for (const o of state.observations) {
+      const isSp = isSpeciesRank(o.taxon);
+      let sp = null;
+      if (isSp) {
+        sp = species.get(o.taxon.id);
+        if (!sp) { sp = { taxon: o.taxon, n: 0, first: null, last: null, places: { country: new Set(), state: new Set(), county: new Set() } }; species.set(o.taxon.id, sp); }
+        sp.n++; minMax(sp, o.observed_on);
+      }
+      const found = {};
+      for (const level of PLACE_LEVELS) found[level] = getObsPlaceOfLevel(o, state.placeCache, level);
+      for (const level of PLACE_LEVELS) {
+        const p = found[level];
+        if (!p) continue;
+        let r = places[level].get(p.id);
+        if (!r) {
+          const parent = PLACE_PARENT_LEVEL[level] ? found[PLACE_PARENT_LEVEL[level]] : null;
+          r = { place: p, parent: parent ? parent.name : '', n: 0, rg: 0, first: null, last: null, species: new Map() };
+          places[level].set(p.id, r);
+        }
+        r.n++; if (o.quality_grade === 'research') r.rg++; minMax(r, o.observed_on);
+        if (sp) {
+          sp.places[level].add(p.id);
+          const s = r.species.get(o.taxon.id) || { taxon: o.taxon, n: 0, first: null, last: null };
+          s.n++; minMax(s, o.observed_on);
+          r.species.set(o.taxon.id, s);
+        }
+      }
+    }
+    userIndexCache = { obs: state.observations, len: state.observations.length, species, places };
+    return userIndexCache;
+  }
+
+  function speciesAllLinkHtml(taxon) {
+    const rec = userIndex().species.get(taxon.id);
+    const n = rec ? rec.n : 0;
+    const label = n > 1 ? `See all ${n.toLocaleString()} of your observations of this species` : 'See your observations of this species';
+    return `<div class="evidence sp-all"><a class="ev-link" href="${escapeHtml(speciesObsUrl(taxon.id))}" target="_blank" rel="noopener">${label} ↗</a></div>`;
+  }
+
+  // ----- Life List -----
+  const LIFELIST_SORT_OPTIONS = [
+    { value: 'count_desc', label: 'Observations (most first)' },
+    { value: 'count_asc', label: 'Observations (fewest first)' },
+    { value: 'name_asc', label: 'Name (A–Z)' },
+    { value: 'name_desc', label: 'Name (Z–A)' },
+    { value: 'date_desc', label: 'Last seen (newest first)' },
+    { value: 'first_desc', label: 'First seen (newest first)' },
+    { value: 'first_asc', label: 'First seen (oldest first)' },
+  ];
+  SORT_COMPARATORS.first_desc = (a) => (x, y) => (a.firstFn(y) || '').localeCompare(a.firstFn(x) || '');
+  SORT_COMPARATORS.first_asc = (a) => (x, y) => (a.firstFn(x) || '\uffff').localeCompare(a.firstFn(y) || '\uffff');
+  state.listControls.lifelist = { sort: 'count_desc', page: 1, pageSize: DEFAULT_PAGE_SIZE };
+
+  function lifeListCardHtml(r) {
+    const t = r.taxon;
+    const img = photoUrl(t);
+    const common = taxonName(t);
+    const showSci = common !== t.name;
+    const pc = r.places;
+    const where = [pc.country.size > 1 ? `${pc.country.size} countries` : '', pc.state.size ? `${pc.state.size} state${pc.state.size === 1 ? '' : 's'}` : '', pc.county.size ? `${pc.county.size} count${pc.county.size === 1 ? 'y' : 'ies'}/parish${pc.county.size === 1 ? '' : 'es'}` : ''].filter(Boolean).join(', ');
+    const badges = [{ text: `${r.n.toLocaleString()} observation${r.n === 1 ? '' : 's'}` }, { text: groupLabel(iconicOf(t)) }];
+    return `<a class="obs-card" href="${escapeHtml(speciesObsUrl(t.id))}" target="_blank" rel="noopener" title="Open all your observations of ${escapeHtml(common)} on iNaturalist">
+        ${img ? `<img class="obs-thumb" src="${img}" alt="" loading="lazy">` : `<div class="obs-thumb"></div>`}
+        <div class="obs-info">
+          <div class="obs-name">${escapeHtml(common)}${showSci ? ` <span class="obs-sci">${escapeHtml(t.name)}</span>` : ''}</div>
+          <div class="obs-meta">First seen ${escapeHtml(fmtDate(r.first))} &middot; last seen ${escapeHtml(fmtDate(r.last))}${where ? ` &middot; ${escapeHtml(where)}` : ''}</div>
+          <div class="badge-row">${badges.map((b) => `<span class="badge">${escapeHtml(b.text)}</span>`).join('')}<span class="badge confirmed">View on iNaturalist ↗</span></div>
+        </div>
+      </a>`;
+  }
+
+  function renderLifeList() {
+    const box = el('tab-lifelist');
+    if (!box) return;
+    const filterText = el('filterInput').value;
+    const controls = state.listControls.lifelist;
+    const all = [...userIndex().species.values()];
+    const filtered = all.filter((r) => matchesFilter(r.taxon, filterText));
+    const { pageItems, totalPages, totalCount } = paginateAndSort(filtered, controls, {
+      countFn: (r) => r.n,
+      nameFn: (r) => taxonName(r.taxon).toLowerCase(),
+      dateFn: (r) => r.last,
+      firstFn: (r) => r.first,
+    });
+    const intro = `<p class="tab-intro">Every species you've observed (${all.length.toLocaleString()}). Click a species to see all of your observations of it on iNaturalist. <a href="${escapeHtml(userObsUrl({ view: 'species' }))}" target="_blank" rel="noopener">Open your full species list on iNaturalist ↗</a></p>`;
+    const controlsHtml = listControlsHtml('user', 'lifelist', LIFELIST_SORT_OPTIONS, controls);
+    if (!totalCount) { box.innerHTML = intro + controlsHtml + '<div class="empty-msg">No species match.</div>'; return; }
+    box.innerHTML = intro + controlsHtml +
+      `<div class="card-list">${pageItems.map(lifeListCardHtml).join('')}</div>` +
+      paginationHtml('user', 'lifelist', totalPages, totalCount, controls);
+  }
+
+  // ----- Places Visited -----
+  state.placesLevel = 'county';
+  state.placesSort = 'n_desc';
+  state.openPlaces = new Set();
+  const PLACES_SORTS = {
+    n_desc: { label: 'Observations (most first)', fn: (a, b) => b.n - a.n },
+    sp_desc: { label: 'Species (most first)', fn: (a, b) => b.species.size - a.species.size },
+    name_asc: { label: 'Name (A–Z)', fn: (a, b) => a.place.name.localeCompare(b.place.name) },
+    last_desc: { label: 'Most recently visited', fn: (a, b) => (b.last || '').localeCompare(a.last || '') },
+    first_asc: { label: 'First visited (oldest first)', fn: (a, b) => (a.first || '\uffff').localeCompare(b.first || '\uffff') },
+  };
+
+  function placeMatches(r, f) {
+    if (!f) return { show: true, speciesFilter: '' };
+    const lc = f.toLowerCase();
+    if ((r.place.name + ' ' + r.parent).toLowerCase().includes(lc)) return { show: true, speciesFilter: '' };
+    for (const s of r.species.values()) if (matchesFilter(s.taxon, f)) return { show: true, speciesFilter: f };
+    return { show: false };
+  }
+
+  function placeBodyHtml(r, speciesFilter) {
+    const id = r.place.id;
+    const list = [...r.species.values()].filter((s) => matchesFilter(s.taxon, speciesFilter)).sort((a, b) => b.n - a.n || taxonName(a.taxon).localeCompare(taxonName(b.taxon)));
+    const links = `<div class="pr-links">
+        <a href="${escapeHtml(placeObsUrl(id))}" target="_blank" rel="noopener">All ${r.n.toLocaleString()} observations here ↗</a>
+        <a href="${escapeHtml(placeObsUrl(id, { view: 'species' }))}" target="_blank" rel="noopener">Species list on iNaturalist ↗</a>
+        <a href="${escapeHtml(placeObsUrl(id, { view: 'map' }))}" target="_blank" rel="noopener">Map ↗</a>
+        <a href="https://www.inaturalist.org/places/${id}" target="_blank" rel="noopener">About this place ↗</a>
+      </div>`;
+    if (!list.length) return links + '<div class="muted-note">No species-level observations here yet.</div>';
+    return links + (speciesFilter ? `<p class="muted-note" style="margin:0 0 6px;">Showing species matching “${escapeHtml(speciesFilter)}”.</p>` : '') +
+      `<div class="sp-grid">${list.map((s) => {
+        const img = photoUrl(s.taxon);
+        const common = taxonName(s.taxon);
+        return `<a class="sp-row" href="${escapeHtml(placeObsUrl(id, { taxon_id: s.taxon.id }))}" target="_blank" rel="noopener" title="${escapeHtml(common)}: ${s.n} observation${s.n === 1 ? '' : 's'} here, last ${escapeHtml(fmtDate(s.last))}">
+          ${img ? `<img src="${img}" alt="" loading="lazy">` : '<span class="ph"></span>'}
+          <span class="nm">${escapeHtml(common)}${common !== s.taxon.name ? ` <i>${escapeHtml(s.taxon.name)}</i>` : ''}</span>
+          <span class="ct">${s.n.toLocaleString()}</span></a>`;
+      }).join('')}</div>`;
+  }
+
+  function renderPlacesVisited() {
+    const box = el('tab-places');
+    if (!box) return;
+    const idx = userIndex();
+    const level = state.placesLevel;
+    const f = el('filterInput').value.trim();
+    const rows = [...idx.places[level].values()].sort(PLACES_SORTS[state.placesSort].fn);
+    const chips = PLACE_LEVELS.map((l) => `<button class="chip${l === level ? ' active' : ''}" data-places-chip="${l}">${PLACE_LEVEL_LABELS[l]} (${idx.places[l].size.toLocaleString()})</button>`).join('');
+    const sortHtml = `<div class="list-controls"><label>Sort by <select data-places-sort>${Object.entries(PLACES_SORTS).map(([k, v]) => `<option value="${k}"${k === state.placesSort ? ' selected' : ''}>${v.label}</option>`).join('')}</select></label></div>`;
+    const intro = `<p class="tab-intro">Expand a place to see every species you observed there. Each species, and the links at the top, open those observations on iNaturalist. The filter box matches place names or species (to find where you saw something).</p>`;
+    let shown = 0;
+    const items = rows.map((r) => {
+      const m = placeMatches(r, f);
+      if (!m.show) return '';
+      shown++;
+      const open = state.openPlaces.has(r.place.id) || (m.speciesFilter && shown <= 25);
+      const dates = r.first ? (r.first === r.last ? fmtDate(r.first) : `${fmtDate(r.first)} – ${fmtDate(r.last)}`) : '';
+      return `<details class="place-row" data-place-row="${r.place.id}" data-level="${level}"${open ? ' open' : ''}${m.speciesFilter ? ` data-sp-filter="${escapeHtml(m.speciesFilter)}"` : ''}>
+        <summary><span class="pr-name">${escapeHtml(r.place.name)}${r.parent ? ` <small>${escapeHtml(r.parent)}</small>` : ''}</span>
+          <span class="pr-stats">${r.n.toLocaleString()} obs &middot; ${r.species.size.toLocaleString()} species${dates ? ` &middot; ${dates}` : ''}</span></summary>
+        <div class="pr-body">${open ? placeBodyHtml(r, m.speciesFilter) : ''}</div>
+      </details>`;
+    }).join('');
+    box.innerHTML = intro + `<div class="chip-row" style="margin-top:0;">${chips}</div>` + sortHtml +
+      (shown ? `<div class="place-list">${items}</div><div class="pagination"><span class="page-summary">${shown.toLocaleString()} place${shown === 1 ? '' : 's'}</span></div>`
+        : `<div class="empty-msg">${rows.length ? 'No places match the filter.' : `No ${PLACE_LEVEL_LABELS[level].toLowerCase()} found. Places are filled in after observations load (use Refresh if this stays empty).`}</div>`);
+  }
+
+  function showPlacesTab(level) {
+    if (level) { state.placesLevel = level; }
+    const btn = document.querySelector('.tab-btn[data-tab="places"]');
+    if (btn) btn.click();
+    renderPlacesVisited();
+    btn && btn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  // <details> toggle doesn't bubble, so listen in the capture phase; bodies render lazily on first open.
+  document.addEventListener('toggle', (e) => {
+    const d = e.target;
+    if (!(d instanceof HTMLElement) || !d.matches('details[data-place-row]')) return;
+    const id = Number(d.dataset.placeRow);
+    if (d.open) {
+      if (!d.dataset.spFilter) state.openPlaces.add(id);
+      const body = d.querySelector('.pr-body');
+      if (body && !body.innerHTML.trim()) {
+        const r = userIndex().places[d.dataset.level].get(id);
+        if (r) body.innerHTML = placeBodyHtml(r, d.dataset.spFilter || '');
+      }
+    } else state.openPlaces.delete(id);
+  }, true);
+
+  document.addEventListener('click', (e) => {
+    const chip = e.target.closest('[data-places-chip]');
+    if (chip) { state.placesLevel = chip.dataset.placesChip; renderPlacesVisited(); return; }
+    const stat = e.target.closest('[data-stat-places]');
+    if (stat) { e.preventDefault(); showPlacesTab(stat.dataset.statPlaces); return; }
+    const statTab = e.target.closest('[data-stat-tab]');
+    if (statTab) { e.preventDefault(); const b = document.querySelector(`.tab-btn[data-tab="${statTab.dataset.statTab}"]`); if (b) { b.click(); b.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } }
+  });
+  document.addEventListener('change', (e) => {
+    const s = e.target.closest('[data-places-sort]');
+    if (s) { state.placesSort = s.value; renderPlacesVisited(); }
+  });
+
+  // Extra Overview facts: streaks, best days/years, weekdays, new species per year.
+  function overviewExtrasHtml() {
+    const obs = state.observations;
+    const idx = userIndex();
+    const dayCounts = new Map(), daySpecies = new Map(), yearSpecies = new Map(), monthSpecies = new Map();
+    const weekdays = new Array(7).fill(0);
+    for (const o of obs) {
+      const d = o.observed_on;
+      if (!d) continue;
+      dayCounts.set(d, (dayCounts.get(d) || 0) + 1);
+      const wd = new Date(d + 'T12:00:00').getDay();
+      if (!isNaN(wd)) weekdays[wd]++;
+      if (isSpeciesRank(o.taxon)) {
+        const y = d.slice(0, 4), ym = d.slice(0, 7);
+        if (!yearSpecies.has(y)) yearSpecies.set(y, new Set());
+        yearSpecies.get(y).add(o.taxon.id);
+        if (!monthSpecies.has(ym)) monthSpecies.set(ym, new Set());
+        monthSpecies.get(ym).add(o.taxon.id);
+      }
+    }
+    // Longest run of consecutive days with at least one observation.
+    const days = [...dayCounts.keys()].sort();
+    let best = { len: 0, start: null, end: null }, runStart = null, prev = null, len = 0;
+    for (const d of days) {
+      const t = new Date(d + 'T12:00:00').getTime();
+      if (prev != null && Math.round((t - prev) / 864e5) === 1) len++;
+      else { len = 1; runStart = d; }
+      if (len > best.len) best = { len, start: runStart, end: d };
+      prev = t;
+    }
+    let busiest = null;
+    for (const [d, n] of dayCounts) if (!busiest || n > busiest.n) busiest = { d, n };
+    let bestYear = null;
+    for (const [y, s] of yearSpecies) if (!bestYear || s.size > bestYear.n) bestYear = { y, n: s.size };
+    let bestMonth = null;
+    for (const [ym, s] of monthSpecies) if (!bestMonth || s.size > bestMonth.n) bestMonth = { ym, n: s.size };
+    const newPerYear = new Map();
+    for (const r of idx.species.values()) if (r.first) { const y = r.first.slice(0, 4); newPerYear.set(y, (newPerYear.get(y) || 0) + 1); }
+    const thisYear = String(new Date().getFullYear());
+    const speciesThisYear = yearSpecies.has(thisYear) ? yearSpecies.get(thisYear).size : 0;
+    const newThisYear = newPerYear.get(thisYear) || 0;
+    const ymLabel = (ym) => { const [y, m] = ym.split('-'); return `${MONTHS[parseInt(m, 10) - 1]} ${y}`; };
+    const placeBars = (level) => [...idx.places[level].values()].sort((a, b) => b.species.size - a.species.size)
+      .map((r) => ({ label: r.place.name, n: r.species.size, href: placeObsUrl(r.place.id, { view: 'species' }) }));
+    const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    const yearBars = [...newPerYear.entries()].sort((a, b) => b[0].localeCompare(a[0])).map(([y, n]) => ({ label: y, n, href: userObsUrl({ year: y, view: 'species' }) }));
+    const a = (href, text) => `<a href="${escapeHtml(href)}" target="_blank" rel="noopener">${text}</a>`;
+    return `
+      <section><h3>Records &amp; streaks</h3><dl class="facts">
+        <dt>Longest daily streak</dt><dd>${best.len ? `${best.len.toLocaleString()} day${best.len === 1 ? '' : 's'}${best.len > 1 ? ` (${fmtDate(best.start)} – ${fmtDate(best.end)})` : ''}` : '—'}</dd>
+        <dt>Most observations in a day</dt><dd>${busiest ? `${busiest.n.toLocaleString()} on ${a(userObsUrl({ on: busiest.d }), fmtDate(busiest.d))}` : '—'}</dd>
+        <dt>Best year</dt><dd>${bestYear ? `${bestYear.n.toLocaleString()} species in ${a(userObsUrl({ year: bestYear.y, view: 'species' }), bestYear.y)}` : '—'}</dd>
+        <dt>Best month</dt><dd>${bestMonth ? `${bestMonth.n.toLocaleString()} species in ${a(userObsUrl({ year: bestMonth.ym.slice(0, 4), month: String(parseInt(bestMonth.ym.slice(5, 7), 10)), view: 'species' }), ymLabel(bestMonth.ym))}` : '—'}</dd>
+        <dt>Species in ${thisYear}</dt><dd>${a(userObsUrl({ year: thisYear, view: 'species' }), speciesThisYear.toLocaleString())} (${newThisYear.toLocaleString()} new to your list)</dd>
+        <dt>Avg. species per field day</dt><dd>${daySpeciesAvg(obs)}</dd>
+      </dl></section>
+      <section><h3>New species added per year</h3>${usageBarsHtml(yearBars, 30)}</section>
+      <section><h3>Observations by weekday</h3>${usageBarsHtml(WD.map((label, i) => ({ label, n: weekdays[i] })), 7)}</section>
+      ${idx.places.country.size > 1 ? `<section><h3>Species by country</h3>${usageBarsHtml(placeBars('country'), 10)}<p class="muted-note"><a href="#" data-stat-places="country">See all countries ›</a></p></section>` : ''}
+      ${idx.places.state.size ? `<section><h3>Species by state / province</h3>${usageBarsHtml(placeBars('state'), 10)}<p class="muted-note"><a href="#" data-stat-places="state">See all states ›</a></p></section>` : ''}`;
+  }
+  function daySpeciesAvg(obs) {
+    const m = new Map();
+    for (const o of obs) if (o.observed_on && isSpeciesRank(o.taxon)) { if (!m.has(o.observed_on)) m.set(o.observed_on, new Set()); m.get(o.observed_on).add(o.taxon.id); }
+    if (!m.size) return '—';
+    let t = 0; for (const s of m.values()) t += s.size;
+    return (Math.round((t / m.size) * 10) / 10).toLocaleString();
   }
 
   function renderPlaceGroups() {

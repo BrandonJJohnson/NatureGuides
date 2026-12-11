@@ -4,11 +4,17 @@ Run from the repo root after editing anything in shared/ or adding a guide:
 
     python tools/sync_shared.py
 
+The shared CSS/JS is linked as separate files (shared/*.css, shared/*.js) rather than pasted
+into every page, so browsers download it once and reuse it across all the guides. Each link
+carries ?v=<content hash>: after editing a shared file, re-run this script so visitors get the
+new version right away instead of a cached copy (GitHub Pages caches files for ~10 minutes).
+
 Everything injected is wrapped in <!--nd:begin NAME--> ... <!--nd:end NAME--> markers,
 so the script is safe to run repeatedly: old blocks are replaced, never duplicated.
 To add a guide, add it to shared/site.json (label, href, iNaturalist ancestor taxon id,
 sound-button label) and re-run.
 """
+import hashlib
 import html
 import json
 import re
@@ -37,12 +43,18 @@ SHARED = ROOT / "shared"
 SITE = json.loads((SHARED / "site.json").read_text(encoding="utf-8"))
 
 
-def read(name):
-    return (SHARED / name).read_text(encoding="utf-8")
+def asset(name):
+    """Relative URL for a shared file, versioned by its content so caches refresh on change."""
+    digest = hashlib.sha1((SHARED / name).read_bytes()).hexdigest()[:10]
+    return f"shared/{name}?v={digest}"
 
 
-NAV_CSS, NAV_JS = read("nav.css"), read("nav.js")
-GUIDE_CSS, GUIDE_JS = read("guide.css"), read("guide.js")
+def css_link(name):
+    return f'<link rel="stylesheet" href="{asset(name)}">'
+
+
+def js_tag(name):
+    return f'<script src="{asset(name)}"></script>'
 
 
 def block(name, content):
@@ -206,8 +218,8 @@ def patch_guide(text, item):
         text = text[:i] + "\n" + block("guide-markup", extras) + text[i:]
 
     cfg = {"id": Path(item["href"]).stem, "ancestor": item["ancestor"], "placeId": 27, "soundLabel": item["sound"]}
-    head = block("head", f"<style>\n{NAV_CSS}\n{GUIDE_CSS}</style>")
-    script = block("script", f"<script>\nwindow.ND_GUIDE = {json.dumps(cfg)};\n{GUIDE_JS}</script>\n<script>\n{NAV_JS}</script>")
+    head = block("head", css_link("nav.css") + css_link("guide.css"))
+    script = block("script", f"<script>window.ND_GUIDE = {json.dumps(cfg)};</script>\n{js_tag('guide.js')}\n{js_tag('nav.js')}")
     text = insert_before_head_end(text, head)
     text = insert_after_body(text, block("nav", nav_html(item["href"])))
     end = text.rfind("</script>") + len("</script>")
@@ -215,10 +227,10 @@ def patch_guide(text, item):
 
 
 def patch_plain(text, current):
-    head = block("head", f"<style>\n{NAV_CSS}</style>")
+    head = block("head", css_link("nav.css"))
     text = insert_before_head_end(text, head)
     text = insert_after_body(text, block("nav", nav_html(current)))
-    script = block("script", f"<script>\n{NAV_JS}</script>")
+    script = block("script", js_tag("nav.js"))
     i = text.rfind("</body>")
     return (text[:i] + "\n" + script + text[i:]) if i >= 0 else text + "\n" + script
 

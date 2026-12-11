@@ -575,6 +575,9 @@
   .sp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 6px; }
   .sp-row { display: flex; gap: 8px; align-items: center; padding: 5px 6px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel); text-decoration: none; color: inherit; font-size: 0.86rem; min-width: 0; }
   .sp-row:hover { border-color: var(--accent); }
+  .sp-row .sp-main { display: flex; gap: 8px; align-items: center; flex: 1; min-width: 0; color: inherit; text-decoration: none; }
+  .sp-row .sp-ext { font-size: 0.72rem; white-space: nowrap; padding: 2px 4px; }
+  .ev-card .evidence a { position: relative; z-index: 2; }
   .sp-row img, .sp-row .ph { width: 34px; height: 34px; border-radius: 6px; object-fit: cover; background: var(--border); flex: none; }
   .sp-row .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .sp-row .nm i { color: var(--muted); font-size: 0.8rem; }
@@ -628,43 +631,7 @@
   }
 </style>
 
-<!--nd:begin head--><style>
-/* Site navigation — identical on every page. Self-contained colors/fonts so it
-   looks the same on the field guides, the homepage and the iNaturalist reports. */
-.nd-nav{--nd-bg:#0D1A0B;--nd-bg2:#162914;--nd-text:#D8CCAA;--nd-muted:#8A9E80;--nd-gold:#9A7C24;--nd-line:#2a3d26;
-  background:var(--nd-bg);border-bottom:1px solid #000;position:sticky;top:0;z-index:400;
-  font-family:'Trebuchet MS','Arial Narrow',Arial,sans-serif;font-size:14px;line-height:1.4;color:var(--nd-text);
-  color-scheme:dark}
-.nd-nav *,.nd-nav *::before,.nd-nav *::after{box-sizing:border-box;margin:0;padding:0}
-.nd-nav-inner{max-width:1100px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;gap:1rem;min-height:44px}
-.nd-brand{font-family:'Palatino Linotype','Palatino','Book Antiqua',Georgia,serif;font-size:1rem;color:var(--nd-text);text-decoration:none;white-space:nowrap;letter-spacing:.01em}
-.nd-brand:hover{color:#fff}
-.nd-toggle{display:none;margin-left:auto;background:none;border:1px solid var(--nd-line);color:var(--nd-text);font:inherit;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:.4rem .7rem;border-radius:3px;cursor:pointer}
-.nd-menu{list-style:none;display:flex;align-items:stretch;gap:.15rem;margin-left:auto}
-.nd-menu>li{position:relative;display:flex}
-.nd-menu>li>a,.nd-drop>summary{display:flex;align-items:center;gap:.35em;padding:.75rem .7rem;color:var(--nd-muted);text-decoration:none;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;list-style:none;border-bottom:2px solid transparent;white-space:nowrap;user-select:none}
-.nd-drop>summary::-webkit-details-marker{display:none}
-.nd-drop>summary::after{content:'';width:.4em;height:.4em;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-.15em) rotate(45deg);opacity:.7}
-.nd-menu>li>a:hover,.nd-drop>summary:hover,.nd-drop[open]>summary{color:var(--nd-text)}
-.nd-menu>li>a.nd-current,.nd-drop.nd-current>summary{color:var(--nd-text);border-bottom-color:var(--nd-gold)}
-.nd-panel{position:absolute;top:100%;right:0;min-width:230px;background:var(--nd-bg2);border:1px solid #000;border-top:2px solid var(--nd-gold);box-shadow:0 10px 30px rgba(0,0,0,.45);padding:.35rem 0;z-index:401}
-.nd-panel a{display:block;padding:.5rem 1rem;color:var(--nd-text);text-decoration:none;font-size:.85rem;letter-spacing:.02em}
-.nd-panel a:hover{background:rgba(255,255,255,.06);color:#fff}
-.nd-panel a.nd-current{color:#fff;box-shadow:inset 3px 0 0 var(--nd-gold)}
-.nd-panel small{display:block;color:var(--nd-muted);font-size:.72rem;letter-spacing:0;margin-top:.1rem}
-.nd-inat>summary{color:#9fd39a}
-@media (max-width:760px){
-  .nd-toggle{display:block}
-  .nd-menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--nd-bg2);border-bottom:2px solid var(--nd-gold);padding:.25rem 0;margin:0;max-height:calc(100vh - 44px);overflow-y:auto}
-  .nd-nav.nd-open .nd-menu{display:flex}
-  .nd-menu>li{display:block}
-  .nd-menu>li>a,.nd-drop>summary{padding:.7rem 1.5rem;border-bottom:none}
-  .nd-drop>summary{justify-content:space-between}
-  .nd-panel{position:static;box-shadow:none;border:none;background:transparent;padding:0 0 .4rem}
-  .nd-panel a{padding:.45rem 2.25rem}
-}
-@media print{.nd-nav{display:none!important}}
-</style><!--nd:end head--></head>
+<!--nd:begin head--><link rel="stylesheet" href="shared/nav.css?v=4d8f2b67fb"><!--nd:end head--></head>
 <body>
 <!--nd:begin nav--><nav class="nd-nav" aria-label="Field guides"><div class="nd-nav-inner"><a class="nd-brand" href="index.html">Louisiana Field Guides</a><button class="nd-toggle" type="button" aria-expanded="false" aria-controls="nd-menu">Menu</button><ul class="nd-menu" id="nd-menu"><li><a href="index.html">Home</a></li><li><details class="nd-drop"><summary>Amphibians &amp; Reptiles</summary><div class="nd-panel"><a href="LouisianaFrogIdentificationKey.html">Frogs &amp; Toads</a><a href="LouisianaSalamandersIdentificationKey.html">Salamanders</a><a href="LouisianaLizardsIdentificationKey.html">Lizards &amp; Skinks</a><a href="LouisianaSnakeIdentificationKey.html">Snakes</a><a href="LouisianaTurtleIdentificationKey.html">Turtles</a></div></details></li><li><details class="nd-drop"><summary>Birds</summary><div class="nd-panel"><a href="LouisianaPasserinesIdentificationKey.html">Passerines (Songbirds)</a><a href="LouisianaRaptorsIdentificationKey.html">Raptors</a><a href="LouisianaWaterfowlIdentificationKey.html">Waterfowl</a><a href="LouisianaShorebirdsWadersIdentificationKey.html">Shorebirds &amp; Waders</a><a href="LouisianaSeabirdsIdentificationKey.html">Seabirds</a><a href="LouisianaGameBirdsIdentificationKey.html">Game Birds</a></div></details></li><li><a href="LouisianaMammalIdentificationKey.html">Mammals</a></li><li><details class="nd-drop"><summary>Insects</summary><div class="nd-panel"><a href="LouisianaButterflyIdentificationKey.html">Butterflies</a><a href="LouisianaUnderwingMothIdentificationKey.html">Underwing Moths</a><a href="LouisianaVelvetAntIdentificationKey.html">Velvet Ants</a></div></details></li><li><details class="nd-drop nd-inat nd-current"><summary>iNaturalist Reports</summary><div class="nd-panel"><a href="iNaturalistHighlights.html" class="nd-current" aria-current="page">iNaturalist Highlights<small>Lifers, firsts and notable finds by user or place</small></a></div></details></li></ul></div></nav><!--nd:end nav-->
 
@@ -887,6 +854,15 @@
 <script>
 (() => {
   const API_BASE = 'https://api.inaturalist.org/v1';
+  // API v2 returns only the fields asked for. The same 200 observations are ~130 KB from v2
+  // versus ~35 MB from v1 (which carries every identification, photo and comment), and a
+  // place lookup skips the boundary geometry, so first loads and checks are far lighter.
+  const API_V2 = 'https://api.inaturalist.org/v2';
+  const v2Fields = (f) => `fields=${encodeURIComponent(f)}`;
+  const OBS_FIELDS = v2Fields('(id:!t,observed_on:!t,place_guess:!t,place_ids:!t,quality_grade:!t,geoprivacy:!t,taxon_geoprivacy:!t,taxon:(id:!t,name:!t,preferred_common_name:!t,rank:!t,rank_level:!t,iconic_taxon_name:!t,threatened:!t,default_photo:(square_url:!t),conservation_status:(status_name:!t)))');
+  const PLACE_FIELDS = v2Fields('(id:!t,name:!t,display_name:!t,admin_level:!t)');
+  const EARLIEST_FIELDS = v2Fields('(id:!t,observed_on:!t,user:(login:!t))');
+  const TAXON_FIELDS = v2Fields('(id:!t,name:!t,iconic_taxon_name:!t,rank_level:!t,observations_count:!t,conservation_statuses:(authority:!t,status:!t,iucn:!t,place_id:!t,place:(name:!t)))');
   const MIN_INTERVAL_MS = 1100;
   const PAGE_SIZE = 200;
   const DEFAULT_PAGE_SIZE = 25;
@@ -1922,7 +1898,7 @@
     let expected = 0; // total_results shrinks as id_above advances, so remember the first page's total
     while (true) {
       if (myGen !== currentGeneration) break;
-      const url = `${API_BASE}/observations?user_login=${encodeURIComponent(username)}&per_page=${PAGE_SIZE}&order=asc&order_by=id&id_above=${idAbove}${extraQuery}`;
+      const url = `${API_V2}/observations?user_login=${encodeURIComponent(username)}&per_page=${PAGE_SIZE}&order=asc&order_by=id&id_above=${idAbove}${extraQuery}&${OBS_FIELDS}`;
       const data = await throttledFetch(url, userGenCheck(myGen));
       if (!data.results || data.results.length === 0) break;
       const trimmed = data.results.map(trimObservation);
@@ -1949,25 +1925,32 @@
     return syncObservationPages(username, myGen, db, `&updated_since=${encodeURIComponent(sinceIso)}`, onProgress);
   }
 
-  async function fetchPlaces(placeIds, myGen, onProgress) {
+  async function loadCachedPlaces() {
     const db = await dbPromise;
-    const existing = await idbGetAll(db, 'places');
     const cache = {};
-    for (const p of existing) cache[p.id] = p;
+    for (const p of await idbGetAll(db, 'places')) cache[p.id] = p;
+    return cache;
+  }
+  async function fetchPlaces(placeIds, myGen, onProgress, cache) {
+    const db = await dbPromise;
+    if (!cache) cache = await loadCachedPlaces();
     const missing = placeIds.filter((id) => !cache[id]);
-    const chunkSize = 100;
+    const chunkSize = 200; // v2 returns at most 200 places per request
     let done = 0;
     const fresh = [];
     for (let i = 0; i < missing.length; i += chunkSize) {
       if (myGen !== currentGeneration) break;
       const chunk = missing.slice(i, i + chunkSize);
-      const url = `${API_BASE}/places/${chunk.join(',')}`;
+      const url = `${API_V2}/places/${chunk.join(',')}?per_page=${chunkSize}&${PLACE_FIELDS}`;
       const data = await throttledFetch(url, userGenCheck(myGen));
       for (const p of (data.results || [])) {
         const rec = { id: p.id, name: p.name, display_name: p.display_name, admin_level: p.admin_level };
         cache[p.id] = rec;
         fresh.push(rec);
       }
+      // Deleted places still appear in old observations' place_ids; remember them so every
+      // later load doesn't ask for them again. classifyPlace() ignores these stubs.
+      for (const id of chunk) if (!cache[id]) { const stub = { id, name: '', display_name: '', admin_level: null, gone: true }; cache[id] = stub; fresh.push(stub); }
       done += chunk.length;
       onProgress(done, missing.length);
     }
@@ -2501,6 +2484,26 @@
     return loadEbirdCodes().then((m) => m.get(String(sciName || '').toLowerCase()) || null, () => null);
   }
   const ebirdCodeCache = new Map();
+  // eBird species codes already worked out are kept in this browser, so species links don't need
+  // eBird's 5 MB taxonomy again on later visits. '' marks "not in eBird's taxonomy".
+  const EBIRD_CODES_KEY = 'inat_ebird_codes';
+  try { for (const [k, v] of Object.entries(JSON.parse(localStorage.getItem(EBIRD_CODES_KEY) || '{}'))) ebirdCodeCache.set(Number(k), v); } catch (e) { /* ignore */ }
+  const ebirdPending = new Map(); // taxonId -> scientific name
+  let ebirdLinkTimer = null, ebirdLinkFailed = false;
+  function queueEbirdCode(taxon) {
+    if (ebirdLinkFailed || ebirdCodeCache.has(taxon.id)) return;
+    ebirdPending.set(taxon.id, taxon.name);
+    if (!ebirdLinkTimer) ebirdLinkTimer = setTimeout(resolveEbirdCodes, 400);
+  }
+  async function resolveEbirdCodes() {
+    ebirdLinkTimer = null;
+    let codes;
+    try { codes = await loadEbirdCodes(); } catch (e) { ebirdLinkFailed = true; ebirdPending.clear(); return; }
+    for (const [id, name] of ebirdPending) ebirdCodeCache.set(id, codes.get(String(name || '').toLowerCase()) || '');
+    ebirdPending.clear();
+    try { localStorage.setItem(EBIRD_CODES_KEY, JSON.stringify(Object.fromEntries([...ebirdCodeCache].filter(([, v]) => v != null)))); } catch (e) { /* storage full: codes are just looked up again */ }
+    updateExtLinksInDom();
+  }
   function ebirdStateList(region) {
     if (!ebirdLists.has(region)) {
       ebirdLists.set(region, fetch(`https://api.ebird.org/v2/product/spplist/${region}`, { headers: { 'X-eBirdApiToken': ebirdKey } })
@@ -2581,6 +2584,7 @@
     }
     try { localStorage.setItem(BUGGUIDE_KEY, JSON.stringify(Object.fromEntries(bugguideNodes))); } catch (e) { /* storage full or blocked: lookups just repeat next visit */ }
     bugguideRunning = false;
+    updateExtLinksInDom();
     if (found) { scheduleNotableRerender('user'); if (placeState.currentPlace) scheduleNotableRerender('place'); }
     if (bugguidePending.size) bugguideTimer = setTimeout(lookupBugguideNodes, 300);
   }
@@ -2794,7 +2798,7 @@
       if (isCancelled()) { prog.running = false; return; }
       const chunk = missing.slice(i, i + TAXA_PER_REQUEST);
       try {
-        const data = await throttledFetch(`${API_BASE}/taxa/${chunk.join(',')}`, isCancelled);
+        const data = await throttledFetch(`${API_V2}/taxa/${chunk.join(',')}?${TAXON_FIELDS}`, isCancelled);
         const recs = (data.results || []).map(taxonInfoFromApi).map(keepGbifFields);
         for (const r of recs) taxonInfo.set(r.id, r);
         await idbPutMany(db, 'taxa', recs);
@@ -2850,15 +2854,6 @@
         <p>With a free personal eBird API key, birds are also checked against eBird's list for the state they were seen in; a bird eBird has never recorded there is flagged as a possible state record. Get a key at <a href="https://ebird.org/api/keygen" target="_blank" rel="noopener">ebird.org/api/keygen</a> (needs an eBird login). It's kept only in this browser.</p>
         <label>eBird API key <input type="text" data-ebird-key value="${escapeHtml(ebirdKey)}" placeholder="e.g. a1b2c3d4e5f6" autocomplete="off" spellcheck="false" style="width:14em;"></label>
       </details>`;
-  }
-
-  function distinctPlacesVisited(observations, placeCache, level) {
-    const set = new Set();
-    for (const obs of observations) {
-      const p = getObsPlaceOfLevel(obs, placeCache, level);
-      if (p) set.add(p.id);
-    }
-    return set.size;
   }
 
   // Includes taxonId so a re-identified observation (e.g. re-IDed to a different species during
@@ -2924,7 +2919,7 @@
     const place = obs.place_guess || '';
     const date = obs.observed_on || 'Unknown date';
     const allBadges = [...(badges || [])];
-    if (state.currentUsername) extraHtml = (extraHtml || '') + speciesAllLinkHtml(t);
+    if (state.currentUsername) extraHtml = (extraHtml || '') + speciesAllLinkHtml(t, !extraHtml);
     if (verifyKeyAttr) {
       const v = verdictBadge(verifyKeyAttr);
       allBadges.push({ text: v.text, cls: v.cls, verify: true });
@@ -2965,18 +2960,21 @@
   }
 
   function userStatsList() {
+    // Stats re-render every few verification results, so they read from the one-pass index
+    // rather than rescanning every observation (and its place ids) each time.
     const obs = state.observations;
+    const idx = userIndex();
     return [
       { label: 'Observations', num: obs.length },
-      { label: 'Species Observed', num: new Set(obs.filter((o) => isSpeciesRank(o.taxon)).map((o) => o.taxon.id)).size, tab: 'lifelist' },
+      { label: 'Species Observed', num: idx.species.size, tab: 'lifelist' },
       // Every species' first sighting is a lifer, so the all-time count would just repeat Species
       // Observed; the last 12 months shows how fast the life list is still growing.
       { label: 'New Species, Last 12 Months', num: recentLifers().length },
-      { label: 'Countries Visited', num: distinctPlacesVisited(obs, state.placeCache, 'country'), places: 'country' },
-      { label: 'States / Provinces', num: distinctPlacesVisited(obs, state.placeCache, 'state'), places: 'state' },
-      { label: 'Counties / Parishes', num: distinctPlacesVisited(obs, state.placeCache, 'county'), places: 'county' },
-      { label: 'Research Grade', num: `${pct(obs.filter((o) => o.quality_grade === 'research').length, obs.length)}`, sub: `${obs.filter((o) => o.quality_grade === 'research').length.toLocaleString()} obs` },
-      { label: 'Field Days', num: new Set(obs.map((o) => o.observed_on).filter(Boolean)).size },
+      { label: 'Countries Visited', num: idx.places.country.size, places: 'country' },
+      { label: 'States / Provinces', num: idx.places.state.size, places: 'state' },
+      { label: 'Counties / Parishes', num: idx.places.county.size, places: 'county' },
+      { label: 'Research Grade', num: pct(idx.researchGrade, obs.length), sub: `${idx.researchGrade.toLocaleString()} obs` },
+      { label: 'Field Days', num: idx.fieldDays },
       { label: 'Confirmed First Records', num: state.verifyProgress.confirmed },
       { label: 'Notable Finds', num: userNotableList().length },
     ];
@@ -3070,6 +3068,7 @@
   ];
 
   function renderLifers() {
+    if (deferUserTab('lifers')) return;
     const filterText = el('filterInput').value;
     const controls = state.listControls.lifers;
     const filtered = state.lifers.filter((o) => matchesFilter(o.taxon, filterText));
@@ -3119,6 +3118,7 @@
     }
     const tabBtn = document.querySelector(`.tab-btn[data-tab="${level}"]`);
     if (tabBtn) tabBtn.textContent = `${PLACE_FIRST_TAB_LABELS[level]} (${confirmed.length}${pending ? '+' : ''})`;
+    if (deferUserTab(level)) return;
 
     const filtered = confirmed.filter((e) => matchesFilter(e.obs.taxon, filterText));
     const { pageItems, totalPages, totalCount } = paginateAndSort(filtered, controls, {
@@ -3171,6 +3171,7 @@
   }
 
   function renderNotable() {
+    if (deferUserTab('notable')) return;
     const filterText = el('filterInput').value;
     const controls = state.listControls.notable;
     const filtered = userNotableList().filter((n) => matchesFilter(n.obs.taxon, filterText));
@@ -3406,6 +3407,16 @@
     if (tab) loadUsage(false);
   });
 
+  // Hidden tabs aren't built until they're opened: a big account's lists (and the repeated
+  // re-renders while firsts are verified and species looked up) only cost time for the tab on screen.
+  const deferredUserTabs = new Set();
+  function deferUserTab(tab) {
+    const panel = el(`tab-${tab}`);
+    if (panel && !panel.classList.contains('active')) { deferredUserTabs.add(tab); return true; }
+    deferredUserTabs.delete(tab);
+    return false;
+  }
+
   function renderAll() {
     userIndexCache = null;
     renderStats();
@@ -3594,7 +3605,7 @@
       if (isCancelled()) return;
       let record;
       try {
-        const url = `${API_BASE}/observations?place_id=${placeId}&taxon_id=${entry.taxonId}&order_by=observed_on&order=asc&per_page=1&verifiable=true`;
+        const url = `${API_V2}/observations?place_id=${placeId}&taxon_id=${entry.taxonId}&order_by=observed_on&order=asc&per_page=1&verifiable=true&${EARLIEST_FIELDS}`;
         const data = await throttledFetch(url, isCancelled);
         const earliest = data.results && data.results[0];
         record = earliest
@@ -3812,7 +3823,7 @@
         if (c.retried) { await pauseBeforeRetries(singles.length - i); if (stale()) return; }
         let record;
         try {
-          const url = `${API_BASE}/observations?${c.level === 'world' ? '' : `place_id=${c.place.id}&`}taxon_id=${c.obs.taxon.id}&order_by=observed_on&order=asc&per_page=1&verifiable=true`;
+          const url = `${API_V2}/observations?${c.level === 'world' ? '' : `place_id=${c.place.id}&`}taxon_id=${c.obs.taxon.id}&order_by=observed_on&order=asc&per_page=1&verifiable=true&${EARLIEST_FIELDS}`;
           const data = await throttledFetch(url, isCancelled);
           const earliest = data.results && data.results[0];
           record = earliest && earliest.id === c.obs.id
@@ -4209,13 +4220,16 @@
       el('results').querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
       btn.classList.add('active');
       el(`tab-${btn.dataset.tab}`).classList.add('active');
+      if (deferredUserTabs.has(btn.dataset.tab)) rerenderTab(btn.dataset.tab);
       el('userFilterRow').style.display = ['overview', 'usage'].includes(btn.dataset.tab) ? 'none' : '';
       el('filterInput').placeholder = btn.dataset.tab === 'places' ? 'Filter by place or species name...' : 'Filter by species name...';
     });
   });
 
   function rerenderTab(tab) {
-    if (tab === 'lifelist') renderLifeList();
+    if (tab === 'overview') renderOverview();
+    else if (tab === 'places') renderPlacesVisited();
+    else if (tab === 'lifelist') renderLifeList();
     else if (tab === 'lifers') renderLifers();
     else if (tab === 'notable') renderNotable();
     else if (tab === 'usage') renderUsage();
@@ -4613,7 +4627,7 @@
 
   function renderOverview() {
     const box = el('tab-overview');
-    if (!box) return;
+    if (!box || deferUserTab('overview')) return;
     const obs = state.observations;
     if (!obs.length) { box.innerHTML = '<div class="empty-msg">No observations loaded.</div>'; return; }
     const dates = obs.map((o) => o.observed_on).filter(Boolean).sort();
@@ -4698,8 +4712,12 @@
     if (userIndexCache && userIndexCache.obs === state.observations && userIndexCache.len === state.observations.length) return userIndexCache;
     const species = new Map(); // taxonId -> { taxon, n, first, last, places: { country:Set, state:Set, county:Set } }
     const places = { country: new Map(), state: new Map(), county: new Map() };
+    const fieldDays = new Set();
+    let researchGrade = 0;
     const minMax = (r, d) => { if (!d) return; if (!r.first || d < r.first) r.first = d; if (!r.last || d > r.last) r.last = d; };
     for (const o of state.observations) {
+      if (o.observed_on) fieldDays.add(o.observed_on);
+      if (o.quality_grade === 'research') researchGrade++;
       const isSp = isSpeciesRank(o.taxon);
       let sp = null;
       if (isSp) {
@@ -4727,15 +4745,49 @@
         }
       }
     }
-    userIndexCache = { obs: state.observations, len: state.observations.length, species, places };
+    userIndexCache = { obs: state.observations, len: state.observations.length, species, places, fieldDays: fieldDays.size, researchGrade };
     return userIndexCache;
   }
 
-  function speciesAllLinkHtml(taxon) {
+  function speciesAllLinkHtml(taxon, withExt) {
     const rec = userIndex().species.get(taxon.id);
     const n = rec ? rec.n : 0;
     const label = n > 1 ? `See all ${n.toLocaleString()} of your observations of this species` : 'See your observations of this species';
-    return `<div class="evidence sp-all"><a class="ev-link" href="${escapeHtml(speciesObsUrl(taxon.id))}" target="_blank" rel="noopener">${label} ↗</a></div>`;
+    const ext = withExt ? extLinksHtml(taxon) : '';
+    return `<div class="evidence sp-all"><a class="ev-link" href="${escapeHtml(speciesObsUrl(taxon.id))}" target="_blank" rel="noopener">${label} ↗</a>${ext ? ` ${ext}` : ''}</div>`;
+  }
+
+
+  // eBird (birds) and BugGuide (insects, spiders and kin) links for a species. Each starts as a
+  // search link and becomes a direct species-page link once its code/node has been looked up.
+  function ebirdHref(t) {
+    const code = ebirdCodeCache.get(t.id);
+    return code ? `https://ebird.org/species/${code}` : `https://ebird.org/explore?q=${encodeURIComponent(t.preferred_common_name || t.name)}`;
+  }
+  function bugguideHref(t, lookup) {
+    const node = lookup ? bugguideNode(t.id) : bugguideNodes.get(String(t.id));
+    return node ? `https://bugguide.net/node/view/${node}` : `https://bugguide.net/index.php?q=search&keys=${encodeURIComponent(t.name)}`;
+  }
+  function speciesExtLinks(t) {
+    if (!t || !isSpeciesRank(t)) return [];
+    const g = iconicOf(t);
+    if (g === 'Aves') { queueEbirdCode(t); return [{ label: 'eBird', href: ebirdHref(t), attr: `data-ext-ebird="${t.id}"` }]; }
+    if (g === 'Insecta' || g === 'Arachnida') return [{ label: 'BugGuide', href: bugguideHref(t, true), attr: `data-ext-bugguide="${t.id}"` }];
+    return [];
+  }
+  function extLinksHtml(t, cls) {
+    return speciesExtLinks(t).map((l) => `<a class="${cls || 'ev-link'}" ${l.attr} href="${escapeHtml(l.href)}" target="_blank" rel="noopener" title="${escapeHtml(t.preferred_common_name || t.name)} on ${l.label}">${l.label} ↗</a>`).join(' ');
+  }
+  // Swap search links for direct species pages in place, without re-rendering the lists.
+  function updateExtLinksInDom() {
+    document.querySelectorAll('a[data-ext-ebird]').forEach((a) => {
+      const code = ebirdCodeCache.get(Number(a.dataset.extEbird));
+      if (code) a.href = `https://ebird.org/species/${code}`;
+    });
+    document.querySelectorAll('a[data-ext-bugguide]').forEach((a) => {
+      const node = bugguideNodes.get(a.dataset.extBugguide);
+      if (node) a.href = `https://bugguide.net/node/view/${node}`;
+    });
   }
 
   // ----- Life List -----
@@ -4760,19 +4812,21 @@
     const pc = r.places;
     const where = [pc.country.size > 1 ? `${pc.country.size} countries` : '', pc.state.size ? `${pc.state.size} state${pc.state.size === 1 ? '' : 's'}` : '', pc.county.size ? `${pc.county.size} count${pc.county.size === 1 ? 'y' : 'ies'}/parish${pc.county.size === 1 ? '' : 'es'}` : ''].filter(Boolean).join(', ');
     const badges = [{ text: `${r.n.toLocaleString()} observation${r.n === 1 ? '' : 's'}` }, { text: groupLabel(iconicOf(t)) }];
-    return `<a class="obs-card" href="${escapeHtml(speciesObsUrl(t.id))}" target="_blank" rel="noopener" title="Open all your observations of ${escapeHtml(common)} on iNaturalist">
+    const ext = extLinksHtml(t);
+    return `<div class="obs-card ev-card"><a class="card-cover" href="${escapeHtml(speciesObsUrl(t.id))}" target="_blank" rel="noopener" title="Open all your observations of ${escapeHtml(common)} on iNaturalist" aria-label="Open all your observations of ${escapeHtml(common)} on iNaturalist"></a>
         ${img ? `<img class="obs-thumb" src="${img}" alt="" loading="lazy">` : `<div class="obs-thumb"></div>`}
         <div class="obs-info">
           <div class="obs-name">${escapeHtml(common)}${showSci ? ` <span class="obs-sci">${escapeHtml(t.name)}</span>` : ''}</div>
           <div class="obs-meta">First seen ${escapeHtml(fmtDate(r.first))} &middot; last seen ${escapeHtml(fmtDate(r.last))}${where ? ` &middot; ${escapeHtml(where)}` : ''}</div>
           <div class="badge-row">${badges.map((b) => `<span class="badge">${escapeHtml(b.text)}</span>`).join('')}<span class="badge confirmed">View on iNaturalist ↗</span></div>
+          ${ext ? `<div class="evidence">Also on: ${ext}</div>` : ''}
         </div>
-      </a>`;
+      </div>`;
   }
 
   function renderLifeList() {
     const box = el('tab-lifelist');
-    if (!box) return;
+    if (!box || deferUserTab('lifelist')) return;
     const filterText = el('filterInput').value;
     const controls = state.listControls.lifelist;
     const all = [...userIndex().species.values()];
@@ -4825,16 +4879,17 @@
       `<div class="sp-grid">${list.map((s) => {
         const img = photoUrl(s.taxon);
         const common = taxonName(s.taxon);
-        return `<a class="sp-row" href="${escapeHtml(placeObsUrl(id, { taxon_id: s.taxon.id }))}" target="_blank" rel="noopener" title="${escapeHtml(common)}: ${s.n} observation${s.n === 1 ? '' : 's'} here, last ${escapeHtml(fmtDate(s.last))}">
+        const ext = extLinksHtml(s.taxon, 'sp-ext');
+        return `<div class="sp-row"><a class="sp-main" href="${escapeHtml(placeObsUrl(id, { taxon_id: s.taxon.id }))}" target="_blank" rel="noopener" title="${escapeHtml(common)}: ${s.n} observation${s.n === 1 ? '' : 's'} here, last ${escapeHtml(fmtDate(s.last))}">
           ${img ? `<img src="${img}" alt="" loading="lazy">` : '<span class="ph"></span>'}
           <span class="nm">${escapeHtml(common)}${common !== s.taxon.name ? ` <i>${escapeHtml(s.taxon.name)}</i>` : ''}</span>
-          <span class="ct">${s.n.toLocaleString()}</span></a>`;
+          <span class="ct">${s.n.toLocaleString()}</span></a>${ext}</div>`;
       }).join('')}</div>`;
   }
 
   function renderPlacesVisited() {
     const box = el('tab-places');
-    if (!box) return;
+    if (!box || deferUserTab('places')) return;
     const idx = userIndex();
     const level = state.placesLevel;
     const f = el('filterInput').value.trim();
@@ -5305,26 +5360,36 @@
       const placeIds = new Set();
       for (const obs of observations) for (const pid of (obs.place_ids || [])) placeIds.add(pid);
 
-      setStatus('Resolving place names (country/state/county)...');
-      const placeCache = await fetchPlaces(Array.from(placeIds), myGen, (done, total) => {
-        if (total) setStatus(`Resolving places: ${done}/${total}...`);
-      });
-
+      // Show everything that's already known straight away; place names that aren't cached yet
+      // are fetched afterwards and the page fills in, instead of waiting behind a blank screen.
+      let placeCache = await loadCachedPlaces();
+      const missingPlaces = Array.from(placeIds).filter((id) => !placeCache[id]);
       if (myGen !== currentGeneration) return;
-
-      setProgress(null);
       state.currentUsername = username;
       state.observations = observations;
-      state.placeCache = placeCache;
       state.lifers = buildLifers(observations);
-      state.placeFirsts = buildPersonalPlaceFirsts(observations, placeCache);
       state.notable = identifyNotable(observations);
+      const applyPlaces = (cache) => {
+        state.placeCache = cache;
+        state.placeFirsts = buildPersonalPlaceFirsts(observations, cache);
+      };
+      applyPlaces(placeCache);
       await loadTaxonInfoCache();
       if (myGen !== currentGeneration) return;
-
-      setStatus(syncSummary || `Done. Loaded ${observations.length} observations for ${username}.`);
       el('results').style.display = '';
       renderAll();
+
+      if (missingPlaces.length) {
+        setStatus(`Showing what's cached; resolving ${missingPlaces.length.toLocaleString()} place name${missingPlaces.length === 1 ? '' : 's'} (country/state/county)...`);
+        placeCache = await fetchPlaces(missingPlaces, myGen, (done, total) => {
+          if (total) { setStatus(`Resolving places: ${done}/${total}...`); setProgress(done / total); }
+        }, placeCache);
+        if (myGen !== currentGeneration) return;
+        applyPlaces(placeCache);
+        renderAll();
+      }
+      setProgress(null);
+      setStatus(syncSummary || `Done. Loaded ${observations.length} observations for ${username}.`);
 
       // Both background jobs share the throttled request queue, so they interleave politely.
       startAutoVerification(myGen);
@@ -6358,29 +6423,5 @@
 })();
 </script>
 
-<!--nd:begin script--><script>
-/* Site navigation behaviour: mobile toggle, one dropdown open at a time. */
-(function () {
-  var nav = document.querySelector('.nd-nav');
-  if (!nav) return;
-  var toggle = nav.querySelector('.nd-toggle');
-  var drops = nav.querySelectorAll('.nd-drop');
-  if (toggle) toggle.addEventListener('click', function () {
-    var open = nav.classList.toggle('nd-open');
-    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  drops.forEach(function (d) {
-    d.addEventListener('toggle', function () {
-      if (d.open) drops.forEach(function (o) { if (o !== d) o.open = false; });
-    });
-  });
-  function closeAll() {
-    drops.forEach(function (d) { d.open = false; });
-    nav.classList.remove('nd-open');
-    if (toggle) toggle.setAttribute('aria-expanded', 'false');
-  }
-  document.addEventListener('click', function (e) { if (!nav.contains(e.target)) closeAll(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(); });
-})();
-</script><!--nd:end script--></body>
+<!--nd:begin script--><script src="shared/nav.js?v=620e9c31c4"></script><!--nd:end script--></body>
 </html>

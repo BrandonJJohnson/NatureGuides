@@ -221,6 +221,12 @@ def patch_guide(text, item):
     head = block("head", css_link("nav.css") + css_link("guide.css"))
     script = block("script", f"<script>window.ND_GUIDE = {json.dumps(cfg)};</script>\n{js_tag('guide.js')}\n{js_tag('nav.js')}")
     text = insert_before_head_end(text, head)
+    # guide-base.css holds the rules every guide shares. It must load *before* the guide's own
+    # <style> (which keeps only its theme and extras), matching where those rules used to sit.
+    i = text.find("<style")
+    if i < 0:
+        raise ValueError("guide has no <style> block")
+    text = text[:i] + "\n" + block("base-css", css_link("guide-base.css")) + text[i:]  # strip_blocks removes exactly "\n"+block
     text = insert_after_body(text, block("nav", nav_html(item["href"])))
     end = text.rfind("</script>") + len("</script>")
     return text[:end] + "\n" + script + text[end:]

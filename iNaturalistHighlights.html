@@ -1942,7 +1942,11 @@
       if (myGen !== currentGeneration) break;
       const chunk = missing.slice(i, i + chunkSize);
       const url = `${API_V2}/places/${chunk.join(',')}?per_page=${chunkSize}&${PLACE_FIELDS}`;
-      const data = await throttledFetch(url, userGenCheck(myGen));
+      // v2 answers 404 (with an empty list) when *none* of the ids still exist, e.g. a batch made
+      // up only of deleted places. That isn't an error here: they're all recorded as gone below.
+      let data;
+      try { data = await throttledFetch(url, userGenCheck(myGen)); }
+      catch (err) { if (err.message !== 'Not found.') throw err; data = { results: [] }; }
       for (const p of (data.results || [])) {
         const rec = { id: p.id, name: p.name, display_name: p.display_name, admin_level: p.admin_level };
         cache[p.id] = rec;
@@ -2798,7 +2802,9 @@
       if (isCancelled()) { prog.running = false; return; }
       const chunk = missing.slice(i, i + TAXA_PER_REQUEST);
       try {
-        const data = await throttledFetch(`${API_V2}/taxa/${chunk.join(',')}?${TAXON_FIELDS}`, isCancelled);
+        // v2 answers 404 when none of the ids exist any more (taxa deleted or merged): nothing to store.
+        const data = await throttledFetch(`${API_V2}/taxa/${chunk.join(',')}?${TAXON_FIELDS}`, isCancelled)
+          .catch((err) => { if (err.message === 'Not found.') return { results: [] }; throw err; });
         const recs = (data.results || []).map(taxonInfoFromApi).map(keepGbifFields);
         for (const r of recs) taxonInfo.set(r.id, r);
         await idbPutMany(db, 'taxa', recs);

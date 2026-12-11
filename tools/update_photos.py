@@ -2,14 +2,15 @@
 
     python tools/update_photos.py                 # all guides, keep earlier picks
     python tools/update_photos.py --refresh       # re-pick everything not pinned
-    python tools/update_photos.py --only Frog     # guides whose file name contains "Frog"
+    python tools/update_photos.py --only Frog     # guides whose id contains "Frog"
 
 Where the photos live (the same for every guide, so a guide's HTML needs no photo code):
-    photos/<guide file name without .html>/<species key>.jpg
-    photos/<guide file name without .html>/photos.js   (generated: credits + PHOTOS lookup)
-tools/sync_shared.py links photos.js into the guide, which gets PHOTOS[key] (the image URL)
-and PHOTO_META[key] (photographer, license, source page) from it. Add a species to a guide's
-SPECIES and run this tool: its photo is picked, saved and listed in photos.js automatically.
+    photos/<guide id>/<species key>.jpg
+    photos/<guide id>/photos.js   (generated: credits + PHOTOS lookup)
+The species come from data/<guide id>.js. tools/sync_shared.py links photos.js into the guide,
+which gets PHOTOS[key] (the image URL) and PHOTO_META[key] (photographer, license, source page)
+from it. Add a species to a dataset and run this tool, then tools/sync_shared.py: its photo is
+picked, saved and listed in photos.js automatically.
 
 Where the photos come from, best first:
   1. iNaturalist taxon photos: the photos iNaturalist's curators chose to represent the
@@ -41,10 +42,13 @@ without "download" to photo_sources.json, e.g.
 The file is then kept as it is and credited from that entry.
 Downloads are cached in the system temp folder.
 """
-import argparse, base64, glob, hashlib, io, json, os, re, subprocess, sys, tempfile, time
+import argparse, hashlib, io, json, os, re, sys, tempfile, time
 import urllib.parse, urllib.request
 
 from PIL import Image, ImageOps
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import guide_data  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = os.path.join(ROOT, 'tools', 'photo_sources.json')
@@ -83,45 +87,6 @@ def get(url, binary=False, polite=True, tries=5):
             pass
         time.sleep(3 * 2 ** attempt)
     raise RuntimeError('gave up on ' + url)
-
-
-# ───────────────────────── guide parsing ─────────────────────────
-def obj_span(text, name):
-    """(start, end) of the object literal assigned by `const NAME = {...}`."""
-    i = text.find('const ' + name)
-    if i < 0:
-        return None
-    j = text.find('{', i)
-    depth, k, quote, esc = 0, j, None, False
-    while k < len(text):
-        c = text[k]
-        if quote:
-            if esc: esc = False
-            elif c == '\\': esc = True
-            elif c == quote: quote = None
-        elif c in '"\'`':
-            quote = c
-        elif c == '{':
-            depth += 1
-        elif c == '}':
-            depth -= 1
-            if depth == 0:
-                return j, k + 1
-        k += 1
-    raise ValueError('unbalanced ' + name)
-
-
-def js_object(src):
-    """Evaluate a JS object literal (the guides' SPECIES aren't all strict JSON) with Node."""
-    out = subprocess.run(['node', '-e', 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>'
-                          'process.stdout.write(JSON.stringify(eval("("+s+")"))))'],
-                         input=src.encode('utf-8'), capture_output=True, check=True)
-    return json.loads(out.stdout.decode('utf-8'))
-
-
-def guide_config(text):
-    m = re.search(r'window\.ND_GUIDE = (\{[^}]*\})', text)
-    return json.loads(m.group(1)) if m else {}
 
 
 # ───────────────────────── choosing ─────────────────────────
@@ -337,40 +302,6 @@ def read_photos_js(gid):
     return json.loads(m.group(1)) if m else {}
 
 
-def move_embedded_photos(path, text, gid):
-    """Older guides carried their photos inline as base64 (`const PHOTOS = {...}` and
-    `const PHOTO_META = {...}`). Save them as files and drop both from the page."""
-    span = obj_span(text, 'PHOTOS')
-    if not span:
-        return text, {}
-    ps, pe = span
-    photos = json.loads(text[ps:pe])
-    meta = {}
-    ms = obj_span(text, 'PHOTO_META')
-    if ms:
-        meta = json.loads(text[ms[0]:ms[1]])
-    for k, uri in photos.items():
-        if not re.fullmatch(r'[\w-]+', k):
-            raise SystemExit(f'{gid}: species key {k!r} is not usable as a file name')
-        m = re.match(r'data:image/[\w+.-]+;base64,(.*)', uri or '', re.S)
-        if m:
-            write_if_changed(os.path.join(photo_dir(gid), k + '.jpg'), base64.b64decode(m.group(1)))
-    # Remove the declarations (and the line each sat on).
-    for name in ('PHOTO_META', 'PHOTOS'):
-        span = obj_span(text, name)
-        if not span:
-            continue
-        start = text.rfind('\n', 0, text.find('const ' + name)) + 1
-        end = span[1] + (1 if text[span[1]:span[1] + 1] == ';' else 0)
-        if text[end:end + 1] == '\n':
-            end += 1
-        text = text[:start] + text[end:]
-    with open(path, 'w', encoding='utf-8', newline='') as f:
-        f.write(text)
-    print(f'    moved {len(photos)} embedded photos to photos/{gid}/')
-    return text, meta
-
-
 # ───────────────────────── main ─────────────────────────
 def pick_for(species, ancestor, keep):
     """species: {key: {sci,...}} needing a pick. Returns {key: pick}."""
@@ -436,13 +367,11 @@ def pin_photo(sp, entry, photo_id, ancestor):
     return hit
 
 
-def process(path, manifest, refresh, only_species=None, pins=None):
-    text = open(path, encoding='utf-8').read()
-    cfg = guide_config(text)
-    gid = os.path.splitext(os.path.basename(path))[0]
-    text, embedded_meta = move_embedded_photos(path, text, gid)
-    old_meta = {**embedded_meta, **read_photos_js(gid)}
-    species = js_object(text[slice(*obj_span(text, 'SPECIES'))])
+def process(gid, manifest, refresh, only_species=None, pins=None):
+    data = guide_data.load(gid)
+    cfg = data.get('inaturalist') or {}
+    old_meta = read_photos_js(gid)
+    species = data['species']
     bad_keys = [k for k in species if not re.fullmatch(r'[\w-]+', k)]
     if bad_keys:
         raise SystemExit(f'{gid}: species keys must be letters, digits, _ or - (they name the photo files): {bad_keys}')
@@ -486,21 +415,22 @@ def process(path, manifest, refresh, only_species=None, pins=None):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--refresh', action='store_true', help='re-pick photos that are not pinned')
-    ap.add_argument('--only', help='only guides whose file name contains this text')
+    ap.add_argument('--only', help='only guides whose id contains this text')
     ap.add_argument('--species', help='re-pick only these species keys (comma-separated)')
     ap.add_argument('--pin', action='append', default=[], metavar='KEY=PHOTO_ID',
                     help='use this iNaturalist photo for a species and keep it (with --only)')
     args = ap.parse_args()
     manifest = json.load(open(MANIFEST, encoding='utf-8')) if os.path.exists(MANIFEST) else {}
-    guides = sorted(glob.glob(os.path.join(ROOT, 'Louisiana*IdentificationKey.html')))
+    guides = guide_data.all_ids()
     if args.only:
-        guides = [g for g in guides if args.only.lower() in os.path.basename(g).lower()]
+        guides = [g for g in guides if args.only.lower() in g.lower()]
     for g in guides:
         pins = dict((k, int(v)) for k, v in (x.split('=') for x in args.pin))
         process(g, manifest, args.refresh, set(args.species.split(',')) if args.species else None, pins)
         with open(MANIFEST, 'w', encoding='utf-8', newline='\n') as f:   # saved after each guide
             json.dump(manifest, f, indent=1, ensure_ascii=False, sort_keys=True)
             f.write('\n')
+    print('Next: python tools/sync_shared.py (so the pages load the new photos.js)')
 
 
 if __name__ == '__main__':

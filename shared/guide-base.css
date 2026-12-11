@@ -162,3 +162,93 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
 .photo-sort-select:focus{outline:none;border-color:var(--gold)}
 .photo-controls{display:inline-flex;align-items:center;gap:.5rem;background:var(--aged);padding:.25rem .6rem .25rem .15rem;border-radius:2px}
 .photo-controls-label{font-family:var(--f-ui);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:#5A6A50;padding-left:.4rem;white-space:nowrap}
+
+/* ════════ Guide theme ════════
+   Colours, header, result card and gallery styles of every guide (each guide used to carry
+   these in its own <style>). */
+:root{
+  --swamp:#0D1A0B;--cypress:#162914;--ink:#1A2A16;
+  --parchment:#EDE4CE;--card:#F4EDD8;--aged:#DDD0B0;--border:#BEA87C;
+  --muted:#8A9E80;--inv:#7A4E9A;--inv-tint:#F0EAF8;--danger:#B82A18;--danger-tint:#F8E8E4;
+  --safe:#3A6830;--safe-tint:#E4F0E0;--gold:#9A7C24;--text-pale:#D8CCAA;
+  --f-disp:'Palatino Linotype','Palatino','Book Antiqua',Georgia,serif;
+  --f-body:Georgia,'Times New Roman',serif;
+  --f-ui:'Trebuchet MS','Arial Narrow',Arial,sans-serif;
+}
+
+/* ── Header ── */
+.guide-header::after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60'%3E%3Cpath d='M0,30 Q15,10 30,30 Q45,50 60,30 Q75,10 90,30 Q105,50 120,30' stroke='%23ffffff05' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") repeat;pointer-events:none}
+
+/* ── Key ── */
+.trail-item.current{color:var(--ink);font-weight:bold}
+.key-nav{display:flex;gap:.75rem;margin-top:1rem}
+
+/* ── Result ── */
+.result-photo{width:220px;height:165px;object-fit:cover;border-radius:2px;display:block;cursor:zoom-in}
+.result-badge{display:inline-flex;align-self:flex-start;font-family:var(--f-ui);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;font-weight:bold;padding:.2em .6em;border-radius:2px;margin-bottom:.75rem}
+.result-badge.native{background:var(--safe-tint);color:var(--safe)}
+.result-badge.inv{background:var(--inv-tint);color:var(--inv)}
+.season-badge{font-family:var(--f-ui);font-size:.6rem;letter-spacing:.06em;text-transform:uppercase;padding:.15em .55em;border-radius:2px;background:var(--aged);color:#6a5418;display:inline-block;margin-left:.5rem;vertical-align:middle}
+.play-call-btn{font-family:var(--f-ui);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;background:var(--safe);color:#fff;border:none;padding:.55rem 1.25rem;border-radius:2px;cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;transition:background .12s}
+.play-call-btn:hover{background:#2d5225}
+.play-call-btn svg{width:12px;height:12px;fill:currentColor}
+.sp-audio-btn{display:flex;align-items:center;gap:.3rem;margin-top:.55rem;padding:.3rem .6rem;background:rgba(58,104,48,.1);border:1px solid rgba(58,104,48,.28);color:var(--safe);font-family:var(--f-ui);font-size:.6rem;letter-spacing:.07em;text-transform:uppercase;cursor:pointer;border-radius:2px;width:100%;transition:background .12s}
+.sp-audio-btn:hover{background:rgba(58,104,48,.2)}
+.sp-audio-btn svg{width:10px;height:10px;fill:currentColor;flex-shrink:0}
+#audio-bar{position:fixed;bottom:0;left:0;right:0;background:var(--swamp);color:var(--text-pale);padding:.5rem 1rem;z-index:200;display:none;align-items:center;gap:.7rem;border-top:2px solid var(--gold)}
+#audio-bar audio{flex:1;min-width:0;height:32px}
+#audio-label{font-family:var(--f-ui);font-size:.68rem;letter-spacing:.06em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:280px;color:var(--muted)}
+#audio-close{background:none;border:none;color:var(--muted);font-size:1.1rem;cursor:pointer;padding:0 .3rem;line-height:1;flex-shrink:0}
+#audio-close:hover{color:var(--text-pale)}
+.result-note{width:100%;font-size:.82rem;background:#FDF4E0;border-left:2px solid var(--gold);padding:.5rem .75rem;border-radius:0 2px 2px 0;color:#5A4010;margin-top:.25rem}
+.result-note.inv-note{background:var(--inv-tint);border-color:var(--inv);color:#4A2070}
+.result-actions{display:flex;gap:.75rem;padding:1rem 1.5rem;border-top:1px solid var(--border)}
+#fc-visual{overflow-x:auto;padding:.5rem 0;background:var(--parchment)}
+@media print{.guide-header,.tabs,.guide-footer,#audio-bar{display:none!important}#key,#gallery{display:none!important}#flowchart{display:block!important}.fc-subtabs,.fc-print-btn,.fc-hint{display:none!important}#fc-visual{overflow:visible}#fc-visual svg{max-width:100%;height:auto}.fc-coup{background:#fff!important;border-color:#ccc;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* ── Gallery ── */
+.gallery-header h2{font-family:var(--f-disp);font-size:1.6rem;font-weight:normal;margin-bottom:.4rem}
+.gallery-header p{font-size:.88rem;color:#5A6A50}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.refresh-btn{font-family:var(--f-ui);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;padding:.45rem 1rem;border:1px solid var(--gold);background:none;border-radius:2px;cursor:pointer;color:var(--gold);transition:all .12s;margin-left:auto}
+.refresh-btn:hover:not(:disabled){background:var(--gold);color:#fff}
+.refresh-btn:disabled{opacity:.55;cursor:default}
+.sp-card{background:var(--card);border:1px solid var(--border);border-radius:3px;overflow:hidden;cursor:pointer;transition:box-shadow .12s}
+.sp-card.native{border-left:3px solid var(--safe)}
+.sp-card.inv{border-left:3px solid var(--inv)}
+.sp-name{font-family:var(--f-disp);font-size:1.05rem;font-weight:normal;line-height:1.2;margin-bottom:.4rem}
+.sp-badge{display:inline-flex;font-family:var(--f-ui);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;font-weight:bold;padding:.15em .45em;border-radius:2px}
+.sp-badge.native{background:var(--safe-tint);color:var(--safe)}
+.sp-badge.inv{background:var(--inv-tint);color:var(--inv)}
+.modal-box{background:var(--card);border-radius:3px;max-width:680px;width:100%;max-height:90vh;overflow-y:auto;border:1px solid var(--border)}
+.modal-header{position:relative;padding:1.25rem 1.5rem .75rem}
+
+/* Header patterns: a guide picks one with "headerPattern" in its dataset (default: waves). */
+.nd-pattern-circles .guide-header::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Ccircle cx='60' cy='60' r='40' stroke='%23ffffff06' stroke-width='2' fill='none'/%3E%3Ccircle cx='60' cy='60' r='20' stroke='%23ffffff04' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") repeat}
+.nd-pattern-snake .guide-header::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='80'%3E%3Cpath d='M0,40 Q40,10 80,40 Q120,70 160,40' stroke='%23ffffff06' stroke-width='2.5' fill='none'/%3E%3C/svg%3E") repeat}
+
+/* Species marked "venomous": true / false (e.g. snakes) get red / green badges instead of native / introduced. */
+.result-badge.v{background:var(--danger-tint);color:var(--danger)}
+.result-badge.nv{background:var(--safe-tint);color:var(--safe)}
+.sp-badge.v{background:var(--danger-tint);color:var(--danger)}
+.sp-badge.nv{background:var(--safe-tint);color:var(--safe)}
+.sp-card.v{border-left:3px solid var(--danger)}
+.sp-card.nv{border-left:3px solid var(--safe)}
+.result-note.v-note{background:var(--danger-tint);border-color:var(--danger);color:#7A2018}
+.result-note.safe-note{background:#EDF5E8;border-color:var(--safe);color:#2A5020}
+.result-aka{font-size:.78rem;color:var(--muted);margin-top:.15rem}
+.key-intro-note{font-size:.8rem;color:#7A8C70;text-align:center;line-height:1.7}
+
+@media(max-width:640px){
+  .result-top{grid-template-columns:1fr}
+  .result-photo,.result-photo-missing{width:100%;height:200px}
+  .choices{grid-template-columns:1fr}
+  .choice-photo{height:180px}
+  .gallery-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ── Photo Picker ── */
+.result-photo-wrap:hover .photo-pick-btn,.sp-photo-wrap:hover .photo-pick-btn{opacity:1}
+.sp-photo-wrap{position:relative;overflow:hidden}
+.picker-no-photo{height:130px;display:flex;align-items:center;justify-content:center;background:var(--aged);color:var(--muted);font-size:.65rem;font-family:var(--f-ui);text-align:center;padding:.5rem}

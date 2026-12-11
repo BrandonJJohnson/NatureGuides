@@ -1,0 +1,1176 @@
+/* Dragonflies of Louisiana: the dataset LouisianaDragonfliesIdentificationKey.html is built from.
+   Edit this file to change the guide (fields: GUIDES.md), then run
+   python tools/sync_shared.py, which checks it and rebuilds the pages. It must stay
+   valid JSON. */
+window.GUIDE_DATA = {
+  "id": "LouisianaDragonfliesIdentificationKey",
+  "pageTitle": "Louisiana Dragonflies Identification Key",
+  "description": "Interactive identification key and photo field guide to 60 species of Louisiana dragonflies, with iNaturalist data.",
+  "title": "Dragonflies of Louisiana",
+  "subtitle": "Interactive dichotomous key — answer questions step by step to identify any dragonfly you encounter",
+  "tabLabel": "Key Out a Dragonfly",
+  "introTitle": "Identify Your Dragonfly",
+  "intro": "This key guides you through a series of choices — each question narrows down the possibilities until you reach a species identification. It covers the 60 dragonflies most often recorded in Louisiana, from backyard pondhawks and dashers to rare bog and stream specialists.",
+  "introNote": "Damselflies (slender, wings held closed over the back at rest) have their own guide: <a href=\"LouisianaDamselfliesIdentificationKey.html\">Damselflies of Louisiana</a>. Mature males are easiest to identify; females and young are often duller.",
+  "galleryNote": "click any card for full details · CC-licensed photos via iNaturalist",
+  "filters": [
+    {"label": "Skimmers & Pennants", "group": "skimmer"},
+    {"label": "Darners", "group": "darner"},
+    {"label": "Clubtails", "group": "clubtail"},
+    {"label": "Cruisers & Baskettails", "group": "cruiser"},
+    {"label": "Spiketails & Petaltail", "group": "spiketail"},
+    {"label": "Most Common", "group": "common"},
+    {"label": "Rare / Specialty", "group": "rare"}
+  ],
+  "againLabel": "Key Another Dragonfly",
+  "footer": "Photos: iNaturalist contributors (Creative Commons licenses; photographer and license shown on each species) · Record counts: research-grade iNaturalist observations in Louisiana",
+  "headerPattern": "waves",
+  "soundLabel": "Play Sound",
+  "inaturalist": {"ancestor": 47927, "placeId": 27},
+  "card": {
+    "title": "Dragonflies",
+    "description": "Identify 60 species of Louisiana dragonflies with a step-by-step key, photo gallery, and iNaturalist records.",
+    "cover": "eastern_pondhawk"
+  },
+  "species": {
+    "eastern_pondhawk": {
+      "name": "Eastern Pondhawk",
+      "sci": "Erythemis simplicicollis",
+      "family": "Libellulidae",
+      "length": "1.5–1.8 in",
+      "features": [
+        "Male powder-blue with a green face and white tip appendages",
+        "Female and young bright green with black-ringed abdomen",
+        "Perches on the ground or low leaves"
+      ],
+      "habitats": ["Ponds", "Marshes", "Lawns near water"],
+      "note": "Louisiana’s most-recorded dragonfly. A fierce predator of other dragonflies.",
+      "groups": ["skimmer", "common"],
+      "introduced": false,
+      "season": "Mar–Nov",
+      "records": 4940
+    },
+    "blue_dasher": {
+      "name": "Blue Dasher",
+      "sci": "Pachydiplax longipennis",
+      "family": "Libellulidae",
+      "length": "1.0–1.7 in",
+      "features": [
+        "White face and metallic green eyes",
+        "Male abdomen blue with a black tip",
+        "Thorax with yellow and brown stripes"
+      ],
+      "habitats": ["Ponds", "Ditches", "Marshes"],
+      "note": "Perches on stem tips, often raising its abdomen high (obelisking) in heat.",
+      "groups": ["skimmer", "common"],
+      "introduced": false,
+      "season": "Mar–Nov",
+      "records": 4285
+    },
+    "great_blue_skimmer": {
+      "name": "Great Blue Skimmer",
+      "sci": "Libellula vibrans",
+      "family": "Libellulidae",
+      "length": "2.0–2.4 in",
+      "features": [
+        "Large; male entirely powder blue with a white face and blue eyes",
+        "Female brown with a yellow stripe down the abdomen",
+        "Dark wing tips in females and young"
+      ],
+      "habitats": ["Wooded ponds", "Swamps"],
+      "note": "The largest skimmer in Louisiana; prefers shaded, wooded water.",
+      "groups": ["skimmer", "common"],
+      "introduced": false,
+      "season": "Apr–Oct",
+      "records": 1889
+    },
+    "common_whitetail": {
+      "name": "Common Whitetail",
+      "sci": "Plathemis lydia",
+      "family": "Libellulidae",
+      "length": "1.6–1.9 in",
+      "features": [
+        "Male chalky-white abdomen and a broad dark band across each wing",
+        "Female brown with three dark spots on each wing"
+      ],
+      "habitats": ["Ponds", "Ditches", "Lawns"],
+      "note": "Often perches flat on the ground or on logs.",
+      "groups": ["skimmer", "common"],
+      "introduced": false,
+      "season": "Feb–Oct",
+      "records": 1066
+    },
+    "common_green_darner": {
+      "name": "Common Green Darner",
+      "sci": "Anax junius",
+      "family": "Aeshnidae",
+      "length": "2.7–3.1 in",
+      "features": [
+        "Bright green thorax with no stripes",
+        "Male abdomen blue; female and young reddish-brown or purplish",
+        "A dark \"bullseye\" spot on top of the face"
+      ],
+      "habitats": ["Ponds", "Marshes", "Fields"],
+      "note": "Migratory: large swarms move south along the coast in fall. Rarely perches.",
+      "groups": ["darner", "common"],
+      "introduced": false,
+      "season": "Year-round; most Feb–Nov",
+      "records": 996
+    },
+    "eastern_amberwing": {
+      "name": "Eastern Amberwing",
+      "sci": "Perithemis tenera",
+      "family": "Libellulidae",
+      "length": "0.8–1.0 in",
+      "features": ["Tiny; male wings entirely amber-orange", "Female wings clear with dark spots", "Banded abdomen"],
+      "habitats": ["Ponds", "Lakes"],
+      "note": "Wags its wings and abdomen and is thought to mimic a wasp.",
+      "groups": ["skimmer", "common"],
+      "introduced": false,
+      "season": "Apr–Oct",
+      "records": 891
+    },
+    "needham_s_skimmer": {
+      "name": "Needham's Skimmer",
+      "sci": "Libellula needhami",
+      "family": "Libellulidae",
+      "length": "1.9–2.2 in",
+      "features": [
+        "Orange-red body; leading edge of wings golden",
+        "Legs brown with a pale stripe",
+        "Female duller yellow-brown"
+      ],
+      "habitats": ["Coastal marshes", "Ponds"],
+      "note": "Very similar to Golden-winged Skimmer; most common near the coast.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Mar–Nov",
+      "records": 648
+    },
+    "four_spotted_pennant": {
+      "name": "Four-spotted Pennant",
+      "sci": "Brachymesia gravida",
+      "family": "Libellulidae",
+      "length": "1.5–1.8 in",
+      "features": [
+        "Black (male) with a white wing spot (stigma)",
+        "Small dark spot in the middle of each wing",
+        "Perches on the very tip of a stem"
+      ],
+      "habitats": ["Ponds", "Ditches", "Coastal marshes"],
+      "note": "Often seen fluttering atop tall stems like a flag in the wind.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Nov",
+      "records": 644
+    },
+    "roseate_skimmer": {
+      "name": "Roseate Skimmer",
+      "sci": "Orthemis ferruginea",
+      "family": "Libellulidae",
+      "length": "1.8–2.0 in",
+      "features": ["Male abdomen bright pink-magenta", "Thorax purplish", "Wings clear with small amber bases"],
+      "habitats": ["Ponds", "Ditches", "Lakes"],
+      "note": "A tropical species that has spread north; common in urban ponds.",
+      "groups": ["skimmer", "common"],
+      "introduced": false,
+      "season": "Mar–Dec",
+      "records": 566
+    },
+    "slaty_skimmer": {
+      "name": "Slaty Skimmer",
+      "sci": "Libellula incesta",
+      "family": "Libellulidae",
+      "length": "1.9–2.2 in",
+      "features": [
+        "Male entirely dark slate-blue",
+        "Black face and dark eyes",
+        "Female brown with a yellow stripe and a black abdomen top"
+      ],
+      "habitats": ["Wooded ponds", "Swamps"],
+      "note": "Perches on twigs over shaded ponds.",
+      "groups": ["skimmer", "common"],
+      "introduced": false,
+      "season": "Apr–Oct",
+      "records": 560
+    },
+    "halloween_pennant": {
+      "name": "Halloween Pennant",
+      "sci": "Celithemis eponina",
+      "family": "Libellulidae",
+      "length": "1.2–1.6 in",
+      "features": ["Orange wings with dark brown bands", "Flutters like a butterfly", "Perches on stem tips"],
+      "habitats": ["Marshy ponds", "Lakes", "Fields"],
+      "note": "Its orange-and-black wings explain the name.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Oct",
+      "records": 420
+    },
+    "blue_corporal": {
+      "name": "Blue Corporal",
+      "sci": "Ladona deplanata",
+      "family": "Libellulidae",
+      "length": "1.4–1.7 in",
+      "features": [
+        "Male powder-blue with dark streaks at the wing bases",
+        "Female brown with two pale \"corporal\" stripes on the thorax"
+      ],
+      "habitats": ["Ponds", "Lakes"],
+      "note": "An early-spring species; perches on the ground or logs.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Feb–May",
+      "records": 270
+    },
+    "wandering_glider": {
+      "name": "Wandering Glider",
+      "sci": "Pantala flavescens",
+      "family": "Libellulidae",
+      "length": "1.8–2.0 in",
+      "features": ["Golden-yellow body", "Broad hindwings; flies almost constantly", "Wings clear"],
+      "habitats": ["Open fields", "Ponds", "Coast"],
+      "note": "The world’s most widespread dragonfly; flies across oceans.",
+      "groups": ["skimmer", "common"],
+      "introduced": false,
+      "season": "Apr–Nov",
+      "records": 264
+    },
+    "golden_winged_skimmer": {
+      "name": "Golden-winged Skimmer",
+      "sci": "Libellula auripennis",
+      "family": "Libellulidae",
+      "length": "1.9–2.2 in",
+      "features": ["Orange-red body; leading edge of wings bright gold", "Legs black", "Female duller orange-brown"],
+      "habitats": ["Ponds", "Lakes"],
+      "note": "Look-alike of Needham’s Skimmer; separated by leg colour.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Oct",
+      "records": 234
+    },
+    "swamp_darner": {
+      "name": "Swamp Darner",
+      "sci": "Epiaeschna heros",
+      "family": "Aeshnidae",
+      "length": "3.3–3.6 in",
+      "features": [
+        "Very large; brown thorax with two broad green side stripes",
+        "Abdomen brown with thin green rings",
+        "Blue eyes in mature adults"
+      ],
+      "habitats": ["Wooded swamps", "Forest ponds"],
+      "note": "One of the largest dragonflies in North America. Often flies into houses and garages.",
+      "groups": ["darner"],
+      "introduced": false,
+      "season": "Mar–Jul",
+      "records": 233
+    },
+    "black_saddlebags": {
+      "name": "Black Saddlebags",
+      "sci": "Tramea lacerata",
+      "family": "Libellulidae",
+      "length": "2.0–2.2 in",
+      "features": ["Black body", "Large black patch at the base of each hindwing"],
+      "habitats": ["Ponds", "Fields", "Coast"],
+      "note": "The black patches look like saddlebags in flight. Migratory.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Mar–Nov",
+      "records": 221
+    },
+    "variegated_meadowhawk": {
+      "name": "Variegated Meadowhawk",
+      "sci": "Sympetrum corruptum",
+      "family": "Libellulidae",
+      "length": "1.5–1.7 in",
+      "features": [
+        "Red to orange-brown abdomen with pale yellow-white side spots",
+        "Two pale spots on each side of the thorax"
+      ],
+      "habitats": ["Ponds", "Fields"],
+      "note": "A migrant that arrives in fall and stays through the winter in Louisiana.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Sep–May",
+      "records": 206
+    },
+    "seaside_dragonlet": {
+      "name": "Seaside Dragonlet",
+      "sci": "Erythrodiplax berenice",
+      "family": "Libellulidae",
+      "length": "1.1–1.4 in",
+      "features": ["Male black with a bluish tint", "Female variable: striped yellow-and-black or male-like", "Small"],
+      "habitats": ["Salt marshes", "Coastal ponds"],
+      "note": "The only North American dragonfly that breeds in salt water.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Mar–Nov",
+      "records": 176
+    },
+    "banded_pennant": {
+      "name": "Banded Pennant",
+      "sci": "Celithemis fasciata",
+      "family": "Libellulidae",
+      "length": "1.2–1.6 in",
+      "features": ["Black body", "Wings clear with dark bands across them"],
+      "habitats": ["Marshy ponds", "Lakes"],
+      "note": "Perches on stem tips over water.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Oct",
+      "records": 174
+    },
+    "little_blue_dragonlet": {
+      "name": "Little Blue Dragonlet",
+      "sci": "Erythrodiplax minuscula",
+      "family": "Libellulidae",
+      "length": "0.8–1.0 in",
+      "features": ["Tiny; male powder-blue", "Dark face", "Female yellow with black stripes"],
+      "habitats": ["Ponds", "Grassy marshes"],
+      "note": "Perches low on grass stems.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Mar–Nov",
+      "records": 170
+    },
+    "two_striped_forceptail": {
+      "name": "Two-striped Forceptail",
+      "sci": "Aphylla williamsoni",
+      "family": "Gomphidae",
+      "length": "2.4–2.6 in",
+      "features": [
+        "Two narrow dark stripes on each side of the thorax",
+        "Abdomen ends in long curved claspers, no club",
+        "Tip of the abdomen reddish-brown"
+      ],
+      "habitats": ["Ponds", "Lakes", "Slow rivers"],
+      "note": "Perches on twigs over water with the abdomen raised.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "May–Sep",
+      "records": 145
+    },
+    "red_saddlebags": {
+      "name": "Red Saddlebags",
+      "sci": "Tramea onusta",
+      "family": "Libellulidae",
+      "length": "1.7–1.9 in",
+      "features": ["Red body", "Narrow red-brown band at the base of each hindwing"],
+      "habitats": ["Ponds", "Fields"],
+      "note": "A western and southern species; often glides with other saddlebags.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Oct",
+      "records": 121
+    },
+    "calico_pennant": {
+      "name": "Calico Pennant",
+      "sci": "Celithemis elisa",
+      "family": "Libellulidae",
+      "length": "1.1–1.3 in",
+      "features": ["Small; red heart-shaped marks along the abdomen top", "Dark spots at the wing bases and red veins"],
+      "habitats": ["Marshy ponds"],
+      "note": "Perches on stem tips; females have yellow markings instead of red.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Sep",
+      "records": 116
+    },
+    "yellow_sided_skimmer": {
+      "name": "Yellow-sided Skimmer",
+      "sci": "Libellula flavida",
+      "family": "Libellulidae",
+      "length": "1.8–2.0 in",
+      "features": [
+        "Male pale blue with yellow sides to the thorax",
+        "Female brown with a bright yellow side stripe",
+        "Pale stigma"
+      ],
+      "habitats": ["Seeps", "Bogs", "Ponds"],
+      "note": "A southeastern skimmer of boggy places.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Sep",
+      "records": 105
+    },
+    "ashy_clubtail": {
+      "name": "Ashy Clubtail",
+      "sci": "Phanogomphus lividus",
+      "family": "Gomphidae",
+      "length": "1.9–2.1 in",
+      "features": [
+        "Dull grayish-brown overall with few markings",
+        "Small club at the abdomen tip",
+        "Eyes widely separated"
+      ],
+      "habitats": ["Streams", "Lakes with sandy shores"],
+      "note": "An early-spring clubtail; perches on the ground or leaves.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "Mar–May",
+      "records": 100
+    },
+    "carolina_saddlebags": {
+      "name": "Carolina Saddlebags",
+      "sci": "Tramea carolina",
+      "family": "Libellulidae",
+      "length": "1.9–2.1 in",
+      "features": ["Red body", "Large dark red-brown patch at the base of each hindwing"],
+      "habitats": ["Ponds", "Lakes"],
+      "note": "Differs from Red Saddlebags by the larger, darker wing patch.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Oct",
+      "records": 99
+    },
+    "common_sanddragon": {
+      "name": "Common Sanddragon",
+      "sci": "Progomphus obscurus",
+      "family": "Gomphidae",
+      "length": "2.1–2.5 in",
+      "features": ["Brown and yellow with a long, slender abdomen", "Very small club", "Rests flat on sand or low twigs"],
+      "habitats": ["Sandy streams", "Sandy lakeshores"],
+      "note": "Larvae burrow in sand; adults are usually found right on sandy banks.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "Apr–Sep",
+      "records": 95
+    },
+    "lancet_clubtail": {
+      "name": "Lancet Clubtail",
+      "sci": "Phanogomphus exilis",
+      "family": "Gomphidae",
+      "length": "1.6–1.8 in",
+      "features": ["Small; black and yellow", "Yellow stripe along the top of the abdomen", "Narrow club"],
+      "habitats": ["Ponds", "Lakes", "Slow streams"],
+      "note": "One of the most widespread small clubtails; perches on the ground near water.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "Mar–Jun",
+      "records": 92
+    },
+    "regal_darner": {
+      "name": "Regal Darner",
+      "sci": "Coryphaeschna ingens",
+      "family": "Aeshnidae",
+      "length": "3.4–3.8 in",
+      "features": [
+        "Very long, slender abdomen, dark with small pale green spots",
+        "Brown thorax with thin green stripes",
+        "Green-blue eyes"
+      ],
+      "habitats": ["Lakes", "Large ponds", "Swamps"],
+      "note": "A southern species of lakes with emergent vegetation; flies high and fast.",
+      "groups": ["darner"],
+      "introduced": false,
+      "season": "Apr–Oct",
+      "records": 88
+    },
+    "prince_baskettail": {
+      "name": "Prince Baskettail",
+      "sci": "Epitheca princeps",
+      "family": "Corduliidae",
+      "length": "2.6–3.1 in",
+      "features": [
+        "Three dark spots on each wing: base, middle and tip",
+        "Brown, hairy thorax; green eyes",
+        "Long, slender brown abdomen"
+      ],
+      "habitats": ["Lakes", "Large ponds", "Rivers"],
+      "note": "Flies continuously high over open water, often for hours.",
+      "groups": ["cruiser"],
+      "introduced": false,
+      "season": "Apr–Sep",
+      "records": 85
+    },
+    "widow_skimmer": {
+      "name": "Widow Skimmer",
+      "sci": "Libellula luctuosa",
+      "family": "Libellulidae",
+      "length": "1.7–2.0 in",
+      "features": [
+        "Dark brown on the inner half of each wing",
+        "Mature male has a white band beyond the dark",
+        "Abdomen whitish-blue in males"
+      ],
+      "habitats": ["Ponds", "Ditches"],
+      "note": "Perches on twigs and weed tops around ponds.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "May–Sep",
+      "records": 83
+    },
+    "gray_petaltail": {
+      "name": "Gray Petaltail",
+      "sci": "Tachopteryx thoreyi",
+      "family": "Petaluridae",
+      "length": "2.8–3.2 in",
+      "features": ["Gray and black body", "Eyes widely separated", "Clear wings with long dark stigma"],
+      "habitats": ["Forest seeps", "Wooded hillsides"],
+      "note": "An ancient lineage. Often lands on tree trunks — and on people.",
+      "groups": ["spiketail", "rare"],
+      "introduced": false,
+      "season": "Apr–Jul",
+      "records": 83
+    },
+    "painted_skimmer": {
+      "name": "Painted Skimmer",
+      "sci": "Libellula semifasciata",
+      "family": "Libellulidae",
+      "length": "1.6–1.8 in",
+      "features": ["Yellow-orange body", "Wings with dark spots along the leading edge and amber patches"],
+      "habitats": ["Marshy ponds", "Ditches"],
+      "note": "An early-summer species of weedy ponds.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Aug",
+      "records": 79
+    },
+    "sarracenia_spiketail": {
+      "name": "Sarracenia Spiketail",
+      "sci": "Zoraena sarracenia",
+      "family": "Cordulegastridae",
+      "length": "2.4–2.6 in",
+      "features": [
+        "Black with yellow side spots running down the abdomen",
+        "Green eyes that just touch on top",
+        "Female has a spike-like ovipositor"
+      ],
+      "habitats": ["Pitcher-plant bogs", "Seepage streams"],
+      "note": "A rare Gulf Coast specialty of pitcher-plant (Sarracenia) bogs. Only described in 2000.",
+      "groups": ["spiketail", "rare"],
+      "introduced": false,
+      "season": "Mar–May",
+      "records": 77
+    },
+    "spot_winged_glider": {
+      "name": "Spot-winged Glider",
+      "sci": "Pantala hymenaea",
+      "family": "Libellulidae",
+      "length": "1.8–2.0 in",
+      "features": ["Brownish-gold body", "Small round dark spot at the base of each hindwing"],
+      "habitats": ["Open fields", "Ponds"],
+      "note": "A strong flier and migrant like Wandering Glider.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Nov",
+      "records": 75
+    },
+    "cyrano_darner": {
+      "name": "Cyrano Darner",
+      "sci": "Nasiaeschna pentacantha",
+      "family": "Aeshnidae",
+      "length": "2.8–3.1 in",
+      "features": [
+        "Forehead juts forward like a nose in side view",
+        "Brown thorax with green stripes",
+        "Abdomen with blue-green spots"
+      ],
+      "habitats": ["Wooded ponds", "Slow streams", "Swamps"],
+      "note": "Named for Cyrano de Bergerac’s nose. Patrols shaded shorelines.",
+      "groups": ["darner"],
+      "introduced": false,
+      "season": "Apr–Aug",
+      "records": 67
+    },
+    "marl_pennant": {
+      "name": "Marl Pennant",
+      "sci": "Macrodiplax balteata",
+      "family": "Libellulidae",
+      "length": "1.5–1.7 in",
+      "features": ["Male black with a dark brown band across the hindwing base", "Female dark with yellow markings"],
+      "habitats": ["Coastal marshes", "Brackish ponds"],
+      "note": "A coastal species that perches on stems over brackish water.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Oct",
+      "records": 63
+    },
+    "hyacinth_glider": {
+      "name": "Hyacinth Glider",
+      "sci": "Miathyria marcella",
+      "family": "Libellulidae",
+      "length": "1.4–1.6 in",
+      "features": ["Reddish body; violet-blue face in males", "Amber patch at the base of each hindwing"],
+      "habitats": ["Ponds with floating plants"],
+      "note": "Breeds among water hyacinth and other floating plants.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Nov",
+      "records": 58
+    },
+    "broad_striped_forceptail": {
+      "name": "Broad-striped Forceptail",
+      "sci": "Aphylla angustifolia",
+      "family": "Gomphidae",
+      "length": "2.4–2.6 in",
+      "features": [
+        "One broad dark stripe on each side of the thorax",
+        "Long curved claspers, no club",
+        "Abdomen tip reddish"
+      ],
+      "habitats": ["Lakes", "Slow rivers"],
+      "note": "Very similar to Two-striped Forceptail: count the stripes on the thorax side.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "May–Sep",
+      "records": 55
+    },
+    "oklahoma_clubtail": {
+      "name": "Oklahoma Clubtail",
+      "sci": "Phanogomphus oklahomensis",
+      "family": "Gomphidae",
+      "length": "1.7–1.9 in",
+      "features": ["Small; black and yellow", "Abdomen mostly black with little yellow on top", "Narrow club"],
+      "habitats": ["Forest streams", "Small rivers"],
+      "note": "Look-alike of Lancet Clubtail, but darker and found along streams.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "Mar–May",
+      "records": 55
+    },
+    "arrowhead_spiketail": {
+      "name": "Arrowhead Spiketail",
+      "sci": "Zoraena obliqua",
+      "family": "Cordulegastridae",
+      "length": "2.6–3.1 in",
+      "features": [
+        "Black with yellow arrowhead-shaped marks along the top of the abdomen",
+        "Green eyes that just touch on top"
+      ],
+      "habitats": ["Small forest streams", "Seeps"],
+      "note": "Patrols tiny trickling forest streams low over the water.",
+      "groups": ["spiketail", "rare"],
+      "introduced": false,
+      "season": "May–Jul",
+      "records": 53
+    },
+    "red_tailed_pennant": {
+      "name": "Red-tailed Pennant",
+      "sci": "Brachymesia furcata",
+      "family": "Libellulidae",
+      "length": "1.4–1.7 in",
+      "features": ["Red abdomen tip with a darker thorax", "Small brown spot at the hindwing base"],
+      "habitats": ["Coastal ponds", "Lakes"],
+      "note": "A southern species found mainly near the coast.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "May–Oct",
+      "records": 52
+    },
+    "black_shouldered_spinyleg": {
+      "name": "Black-shouldered Spinyleg",
+      "sci": "Dromogomphus spinosus",
+      "family": "Gomphidae",
+      "length": "2.3–2.6 in",
+      "features": [
+        "Very long hind legs with long spines",
+        "Black stripe on the \"shoulder\" of the thorax",
+        "Club with yellow sides"
+      ],
+      "habitats": ["Rivers", "Large streams", "Lakes"],
+      "note": "Perches on rocks, logs and the ground near water.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "May–Sep",
+      "records": 52
+    },
+    "blue_faced_meadowhawk": {
+      "name": "Blue-faced Meadowhawk",
+      "sci": "Sympetrum ambiguum",
+      "family": "Libellulidae",
+      "length": "1.2–1.4 in",
+      "features": ["Bright blue face", "Red abdomen (male); brown in females"],
+      "habitats": ["Wooded ponds", "Swamps"],
+      "note": "Perches in shade at the edges of wooded ponds.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Jun–Nov",
+      "records": 48
+    },
+    "spangled_skimmer": {
+      "name": "Spangled Skimmer",
+      "sci": "Libellula cyanea",
+      "family": "Libellulidae",
+      "length": "1.4–1.7 in",
+      "features": [
+        "Wing spot (stigma) half black, half white",
+        "Male powder-blue with a dark face",
+        "Female brown with yellow stripes"
+      ],
+      "habitats": ["Ponds", "Lakes"],
+      "note": "The black-and-white stigma is unique among Louisiana skimmers.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Aug",
+      "records": 47
+    },
+    "swift_river_cruiser": {
+      "name": "Swift River Cruiser",
+      "sci": "Macromia illinoiensis",
+      "family": "Macromiidae",
+      "length": "2.7–3.0 in",
+      "features": [
+        "Black with one yellow stripe on each side of the thorax",
+        "Yellow ring around the middle of the abdomen",
+        "Bright green eyes"
+      ],
+      "habitats": ["Rivers", "Lakes"],
+      "note": "Patrols long beats over open water without perching.",
+      "groups": ["cruiser"],
+      "introduced": false,
+      "season": "May–Aug",
+      "records": 46
+    },
+    "stream_cruiser": {
+      "name": "Stream Cruiser",
+      "sci": "Macromia transversa",
+      "family": "Macromiidae",
+      "length": "2.2–2.6 in",
+      "features": ["Brown thorax with a yellow side stripe", "Small yellow spots along the abdomen", "Green eyes"],
+      "habitats": ["Forest streams"],
+      "note": "A smaller cruiser of small forest streams.",
+      "groups": ["cruiser"],
+      "introduced": false,
+      "season": "Apr–Jun",
+      "records": 46
+    },
+    "dragonhunter": {
+      "name": "Dragonhunter",
+      "sci": "Hagenius brevistylus",
+      "family": "Gomphidae",
+      "length": "3.1–3.6 in",
+      "features": [
+        "Very large; black with yellow stripes and spots",
+        "Small head for its size, eyes widely separated",
+        "Long legs"
+      ],
+      "habitats": ["Rivers", "Large streams"],
+      "note": "Catches and eats other large dragonflies, even swallowtail butterflies.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "May–Sep",
+      "records": 44
+    },
+    "russet_tipped_clubtail": {
+      "name": "Russet-tipped Clubtail",
+      "sci": "Stylurus plagiatus",
+      "family": "Gomphidae",
+      "length": "2.3–2.6 in",
+      "features": ["Greenish thorax with brown stripes", "Rusty-orange tip to the abdomen", "Green eyes"],
+      "habitats": ["Rivers", "Large lakes"],
+      "note": "A late-summer clubtail that hangs from leaves of trees near rivers.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "Jul–Oct",
+      "records": 44
+    },
+    "jade_clubtail": {
+      "name": "Jade Clubtail",
+      "sci": "Arigomphus submedianus",
+      "family": "Gomphidae",
+      "length": "2.2–2.4 in",
+      "features": ["Pale jade-green thorax with few dark stripes", "Blue-green eyes", "Club with yellow-orange sides"],
+      "habitats": ["Ponds", "Lakes"],
+      "note": "A pond clubtail; perches on the ground or floating vegetation.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "Apr–Jul",
+      "records": 43
+    },
+    "cocoa_clubtail": {
+      "name": "Cocoa Clubtail",
+      "sci": "Gomphurus hybridus",
+      "family": "Gomphidae",
+      "length": "2.2–2.5 in",
+      "features": ["Brown thorax with yellow stripes", "Wide club with bright yellow side spots", "Gray-green eyes"],
+      "habitats": ["Rivers", "Large streams"],
+      "note": "Perches on leaves and sand along rivers.",
+      "groups": ["clubtail"],
+      "introduced": false,
+      "season": "Apr–Jun",
+      "records": 43
+    },
+    "fawn_darner": {
+      "name": "Fawn Darner",
+      "sci": "Boyeria vinosa",
+      "family": "Aeshnidae",
+      "length": "2.4–2.8 in",
+      "features": [
+        "Overall fawn-brown with paired pale yellow spots on the thorax",
+        "Abdomen brown with small pale spots",
+        "Wings slightly smoky"
+      ],
+      "habitats": ["Shaded streams", "Rivers"],
+      "note": "Flies low along stream banks, mostly at dawn and dusk; hangs in shade during the day.",
+      "groups": ["darner"],
+      "introduced": false,
+      "season": "May–Oct",
+      "records": 42
+    },
+    "bar_winged_skimmer": {
+      "name": "Bar-winged Skimmer",
+      "sci": "Libellula axilena",
+      "family": "Libellulidae",
+      "length": "1.8–2.1 in",
+      "features": ["Dark bar along the leading edge of each wing", "Male powder-blue with a white face"],
+      "habitats": ["Wooded ponds", "Swamps"],
+      "note": "Similar to Great Blue Skimmer but smaller, with dark wing bars.",
+      "groups": ["skimmer"],
+      "introduced": false,
+      "season": "Apr–Sep",
+      "records": 38
+    },
+    "royal_river_cruiser": {
+      "name": "Royal River Cruiser",
+      "sci": "Macromia taeniolata",
+      "family": "Macromiidae",
+      "length": "3.3–3.5 in",
+      "features": [
+        "Very large; dark with one yellow thorax stripe",
+        "Faint yellow ring on the abdomen",
+        "Bright green eyes"
+      ],
+      "habitats": ["Large rivers", "Lakes"],
+      "note": "The largest cruiser; hangs from high branches when it rests.",
+      "groups": ["cruiser"],
+      "introduced": false,
+      "season": "May–Aug",
+      "records": 38
+    },
+    "bayou_clubtail": {
+      "name": "Bayou Clubtail",
+      "sci": "Arigomphus maxwelli",
+      "family": "Gomphidae",
+      "length": "2.2–2.4 in",
+      "features": ["Very pale, washed-out greenish-gray thorax", "Pale blue-gray eyes", "Abdomen gray-brown"],
+      "habitats": ["Muddy ponds", "Bayous"],
+      "note": "A Gulf Coast plain species of muddy, turbid ponds.",
+      "groups": ["clubtail", "rare"],
+      "introduced": false,
+      "season": "Apr–Jun",
+      "records": 36
+    },
+    "southern_snaketail": {
+      "name": "Southern Snaketail",
+      "sci": "Ophiogomphus australis",
+      "family": "Gomphidae",
+      "length": "1.8–2.0 in",
+      "features": ["Bright green thorax with thin brown stripes", "Black and yellow abdomen with a small club"],
+      "habitats": ["Sandy streams"],
+      "note": "A rare snaketail of clean, sandy Gulf Coast streams.",
+      "groups": ["clubtail", "rare"],
+      "introduced": false,
+      "season": "Apr–Jun",
+      "records": 34
+    },
+    "amanda_s_pennant": {
+      "name": "Amanda's Pennant",
+      "sci": "Celithemis amanda",
+      "family": "Libellulidae",
+      "length": "1.0–1.2 in",
+      "features": ["Small; male red", "Amber patches at the wing bases"],
+      "habitats": ["Sandy ponds", "Lakes"],
+      "note": "A southeastern coastal-plain species of clear ponds.",
+      "groups": ["skimmer", "rare"],
+      "introduced": false,
+      "season": "May–Aug",
+      "records": 30
+    },
+    "banner_clubtail": {
+      "name": "Banner Clubtail",
+      "sci": "Hylogomphus apomyius",
+      "family": "Gomphidae",
+      "length": "1.6–1.7 in",
+      "features": ["Small; black and yellow", "Bright yellow \"banner\" spots on the sides of the club"],
+      "habitats": ["Sandy forest streams"],
+      "note": "Perches on leaves in sunny spots along small streams.",
+      "groups": ["clubtail", "rare"],
+      "introduced": false,
+      "season": "Apr–Jun",
+      "records": 30
+    },
+    "common_baskettail": {
+      "name": "Common Baskettail",
+      "sci": "Epitheca cynosura",
+      "family": "Corduliidae",
+      "length": "1.6–1.9 in",
+      "features": [
+        "Brown, hairy thorax; green eyes",
+        "Dark patch at the hindwing base (size varies)",
+        "Abdomen dark with yellowish side spots"
+      ],
+      "habitats": ["Ponds", "Lakes", "Slow streams"],
+      "note": "An early-spring species; often feeds in swarms along woodland edges.",
+      "groups": ["cruiser"],
+      "introduced": false,
+      "season": "Feb–May",
+      "records": 27
+    },
+    "laura_s_clubtail": {
+      "name": "Laura's Clubtail",
+      "sci": "Stylurus laurae",
+      "family": "Gomphidae",
+      "length": "2.3–2.5 in",
+      "features": ["Green thorax with brown stripes", "Black abdomen with a slim club edged in yellow", "Blue-green eyes"],
+      "habitats": ["Shaded forest streams"],
+      "note": "A secretive species that hangs in the forest canopy near streams.",
+      "groups": ["clubtail", "rare"],
+      "introduced": false,
+      "season": "Jun–Sep",
+      "records": 26
+    }
+  },
+  "key": {
+    "root": {
+      "q": "Do the eyes meet on top of the head?",
+      "tip": "Look at the head from above or in a sharp photo. Clubtails and petaltails have a clear gap between the eyes.",
+      "choices": [
+        {"text": "Eyes clearly separated by a gap", "next": "separate", "photo": "common_sanddragon"},
+        {"text": "Eyes touch or meet along a seam", "next": "touch", "photo": "blue_dasher"}
+      ]
+    },
+    "separate": {
+      "q": "How large is it, and where does it rest?",
+      "tip": "Petaltails are big and gray; clubtails are smaller and usually striped yellow-and-black or green.",
+      "choices": [
+        {"text": "Large, gray and black; often lands on tree trunks in forests", "species": "gray_petaltail"},
+        {"text": "Usually yellow/green and black, often with a widened \"club\" at the abdomen tip", "next": "clubtail", "photo": "lancet_clubtail"}
+      ]
+    },
+    "clubtail": {
+      "q": "Which best describes it?",
+      "tip": "Clubtails perch on the ground, rocks or leaves, with the abdomen horizontal.",
+      "choices": [
+        {"text": "Huge (over 3 in), black with yellow, small head", "species": "dragonhunter"},
+        {"text": "Abdomen ends in long curved claspers with no club; tip reddish", "next": "forceptail", "photo": "two_striped_forceptail"},
+        {"text": "Very long, spiny hind legs and a black \"shoulder\" stripe", "species": "black_shouldered_spinyleg"},
+        {"text": "Thorax mostly green", "next": "green_clubtail", "photo": "jade_clubtail"},
+        {"text": "Thorax brown, gray or yellow with dark stripes", "next": "brown_clubtail", "photo": "lancet_clubtail"}
+      ]
+    },
+    "forceptail": {
+      "q": "Look at the side of the thorax.",
+      "tip": "Count the dark stripes between the wings and legs.",
+      "choices": [
+        {"text": "Two narrow dark stripes", "species": "two_striped_forceptail"},
+        {"text": "One broad dark stripe", "species": "broad_striped_forceptail"}
+      ]
+    },
+    "green_clubtail": {
+      "q": "What else do you see?",
+      "tip": "Note the eye colour and the abdomen tip.",
+      "choices": [
+        {"text": "Pale green thorax with few stripes; blue-green or blue-gray eyes; ponds", "next": "pond_clubtail", "photo": "jade_clubtail"},
+        {"text": "Rusty-orange abdomen tip; rivers, late summer", "species": "russet_tipped_clubtail"},
+        {"text": "Bright green thorax, black-and-yellow abdomen; sandy streams", "species": "southern_snaketail"},
+        {"text": "Slim club edged in yellow; shaded forest streams", "species": "laura_s_clubtail"}
+      ]
+    },
+    "pond_clubtail": {
+      "q": "How bright is it?",
+      "tip": "Both perch at ponds; Bayou Clubtail is much paler overall.",
+      "choices": [
+        {"text": "Jade-green thorax; club with yellow-orange sides", "species": "jade_clubtail"},
+        {"text": "Washed-out greenish-gray; muddy bayous and ponds", "species": "bayou_clubtail"}
+      ]
+    },
+    "brown_clubtail": {
+      "q": "Which best describes it?",
+      "tip": "Size: small is under 2 inches.",
+      "choices": [
+        {"text": "Wide club with bright yellow side spots; brown thorax; rivers", "species": "cocoa_clubtail"},
+        {"text": "Long slender body with tiny club; rests flat on sand", "species": "common_sanddragon"},
+        {"text": "Small, dull gray-brown with few markings; early spring", "species": "ashy_clubtail"},
+        {"text": "Small, black and yellow; club with bright yellow \"banner\" spots on its sides", "species": "banner_clubtail"},
+        {"text": "Small, black and yellow; narrow club without bold side spots", "next": "small_clubtail", "photo": "lancet_clubtail"}
+      ]
+    },
+    "small_clubtail": {
+      "q": "Look at the top of the abdomen.",
+      "tip": "",
+      "choices": [
+        {"text": "Yellow stripe along most of the top; ponds and lakes", "species": "lancet_clubtail"},
+        {"text": "Mostly black on top; forest streams", "species": "oklahoma_clubtail"}
+      ]
+    },
+    "touch": {
+      "q": "How does it rest, and what is its build?",
+      "tip": "Watch where it lands: hanging from a twig, or perched on a stem tip or the ground.",
+      "choices": [
+        {"text": "Large and long-bodied; eyes meet in a long seam; hangs vertically from twigs", "next": "darner", "photo": "common_green_darner"},
+        {"text": "Black with yellow spots or rings; eyes just touch at one point; forest streams", "next": "spiketail", "photo": "arrowhead_spiketail"},
+        {"text": "Bright emerald-green eyes; patrols long beats over water", "next": "cruiser", "photo": "swift_river_cruiser"},
+        {"text": "Perches on stem tips, twigs or the ground, abdomen level or raised", "next": "skimmer", "photo": "eastern_pondhawk"}
+      ]
+    },
+    "darner": {
+      "q": "Which best describes it?",
+      "tip": "Darners rarely perch; a photo of a hanging individual helps.",
+      "choices": [
+        {"text": "Bright green thorax with no stripes", "species": "common_green_darner"},
+        {"text": "Forehead juts forward like a nose; abdomen with blue-green spots", "species": "cyrano_darner"},
+        {"text": "Fawn-brown with pale paired spots; shaded streams at dusk", "species": "fawn_darner"},
+        {"text": "Very large; brown thorax with green side stripes", "next": "big_darner", "photo": "swamp_darner"}
+      ]
+    },
+    "big_darner": {
+      "q": "Look at the abdomen.",
+      "tip": "",
+      "choices": [
+        {"text": "Thick, brown with thin green rings; wooded swamps", "species": "swamp_darner"},
+        {"text": "Very long and slender, dark with small pale spots; open lakes", "species": "regal_darner"}
+      ]
+    },
+    "spiketail": {
+      "q": "Look at the yellow markings.",
+      "tip": "",
+      "choices": [
+        {"text": "Arrowhead-shaped marks along the top of the abdomen", "species": "arrowhead_spiketail"},
+        {"text": "Spots along the sides; pitcher-plant bogs in spring", "species": "sarracenia_spiketail"}
+      ]
+    },
+    "cruiser": {
+      "q": "Which best describes it?",
+      "tip": "Cruisers are black with a yellow thorax stripe; baskettails are brown and hairy.",
+      "choices": [
+        {"text": "Brown, hairy thorax; dark spots on the wings", "next": "baskettail", "photo": "prince_baskettail"},
+        {"text": "Very large (over 3.2 in); faint abdomen ring; big rivers and lakes", "species": "royal_river_cruiser"},
+        {"text": "Bold yellow ring around the middle of the abdomen; rivers", "species": "swift_river_cruiser"},
+        {"text": "Smaller; small yellow spots along the abdomen; forest streams", "species": "stream_cruiser"}
+      ]
+    },
+    "baskettail": {
+      "q": "Count the dark spots on each wing.",
+      "tip": "",
+      "choices": [
+        {"text": "Three: at the base, middle and tip", "species": "prince_baskettail"},
+        {"text": "Only a patch at the hindwing base", "species": "common_baskettail"}
+      ]
+    },
+    "skimmer": {
+      "q": "What colour is the body?",
+      "tip": "Use an adult male when you can; females and young are usually brown or yellow and harder to name.",
+      "choices": [
+        {"text": "Blue, powder-blue or chalky white", "next": "blue", "photo": "blue_dasher"},
+        {"text": "Red, pink or orange", "next": "red", "photo": "roseate_skimmer"},
+        {"text": "Black, brown or golden-yellow", "next": "dark", "photo": "black_saddlebags"},
+        {"text": "Bright green with black rings on the abdomen", "species": "eastern_pondhawk"}
+      ]
+    },
+    "blue": {
+      "q": "Look at the wings.",
+      "tip": "",
+      "choices": [
+        {"text": "Dark bands, patches or bars on the wings", "next": "blue_wings", "photo": "common_whitetail"},
+        {"text": "Wings clear", "next": "blue_clear", "photo": "great_blue_skimmer"}
+      ]
+    },
+    "blue_wings": {
+      "q": "Which wing pattern?",
+      "tip": "",
+      "choices": [
+        {"text": "One broad dark band across the middle of each wing; abdomen chalky white", "species": "common_whitetail"},
+        {"text": "Inner half of each wing dark brown", "species": "widow_skimmer"},
+        {"text": "Short dark streaks at the wing bases; early spring", "species": "blue_corporal"},
+        {"text": "Dark bar along the leading edge of each wing", "species": "bar_winged_skimmer"}
+      ]
+    },
+    "blue_clear": {
+      "q": "How big is it?",
+      "tip": "Large is about 2 inches or more.",
+      "choices": [
+        {"text": "Large", "next": "blue_large", "photo": "great_blue_skimmer"},
+        {"text": "Medium to tiny", "next": "blue_small", "photo": "blue_dasher"}
+      ]
+    },
+    "blue_large": {
+      "q": "Which best describes it?",
+      "tip": "",
+      "choices": [
+        {"text": "White face and blue eyes", "species": "great_blue_skimmer"},
+        {"text": "Dark slate-blue all over, black face", "species": "slaty_skimmer"},
+        {"text": "Wing spot (stigma) half black, half white", "species": "spangled_skimmer"},
+        {"text": "Yellow on the sides of the thorax; boggy places", "species": "yellow_sided_skimmer"}
+      ]
+    },
+    "blue_small": {
+      "q": "Which best describes it?",
+      "tip": "",
+      "choices": [
+        {"text": "Green face, white tip appendages; perches on the ground", "species": "eastern_pondhawk"},
+        {"text": "White face, metallic green eyes, black abdomen tip", "species": "blue_dasher"},
+        {"text": "Tiny (under 1 in); perches low on grass", "species": "little_blue_dragonlet"},
+        {"text": "Blue-black; salt marshes", "species": "seaside_dragonlet"}
+      ]
+    },
+    "red": {
+      "q": "Look at the wings.",
+      "tip": "",
+      "choices": [
+        {"text": "Large dark or amber patch at the hindwing base", "next": "red_saddle", "photo": "carolina_saddlebags"},
+        {"text": "Bands, spots or amber over much of the wing", "next": "red_pattern", "photo": "halloween_pennant"},
+        {"text": "Mostly clear (maybe gold along the leading edge)", "next": "red_clear", "photo": "roseate_skimmer"}
+      ]
+    },
+    "red_saddle": {
+      "q": "Which best describes it?",
+      "tip": "",
+      "choices": [
+        {"text": "Large dark red-brown patch", "species": "carolina_saddlebags"},
+        {"text": "Narrow red-brown band", "species": "red_saddlebags"},
+        {"text": "Smaller amber patch; violet-blue face", "species": "hyacinth_glider"}
+      ]
+    },
+    "red_pattern": {
+      "q": "Which wing pattern?",
+      "tip": "",
+      "choices": [
+        {"text": "Orange wings with dark brown bands", "species": "halloween_pennant"},
+        {"text": "Tiny; wings entirely amber-orange", "species": "eastern_amberwing"},
+        {"text": "Dark spots along the leading edge, yellow-orange body", "species": "painted_skimmer"},
+        {"text": "Small dark spots at wing bases; red heart marks on the abdomen", "species": "calico_pennant"},
+        {"text": "Small; amber patches at wing bases", "species": "amanda_s_pennant"}
+      ]
+    },
+    "red_clear": {
+      "q": "Which best describes it?",
+      "tip": "",
+      "choices": [
+        {"text": "Pink-magenta abdomen", "species": "roseate_skimmer"},
+        {"text": "Gold along the leading edge of the wings", "next": "golden", "photo": "golden_winged_skimmer"},
+        {"text": "Pale spots along the abdomen sides", "species": "variegated_meadowhawk"},
+        {"text": "Bright blue face", "species": "blue_faced_meadowhawk"},
+        {"text": "Red tip of the abdomen, small brown spot at hindwing base", "species": "red_tailed_pennant"}
+      ]
+    },
+    "golden": {
+      "q": "Look at the legs.",
+      "tip": "These two are very alike; check a close photo.",
+      "choices": [
+        {"text": "Legs black; freshwater ponds", "species": "golden_winged_skimmer"},
+        {"text": "Legs brown with a pale stripe; common near the coast", "species": "needham_s_skimmer"}
+      ]
+    },
+    "dark": {
+      "q": "Which best describes it?",
+      "tip": "",
+      "choices": [
+        {"text": "Golden-yellow or brown; broad hindwings; flies almost constantly", "next": "glider", "photo": "wandering_glider"},
+        {"text": "Large black patch at each hindwing base", "species": "black_saddlebags"},
+        {"text": "Dark bands across the wings", "species": "banded_pennant"},
+        {"text": "White stigma and a dark spot mid-wing; perches on stem tips", "species": "four_spotted_pennant"},
+        {"text": "Brown band across the hindwing base; coastal marshes", "species": "marl_pennant"}
+      ]
+    },
+    "glider": {
+      "q": "Look at the hindwing base.",
+      "tip": "",
+      "choices": [
+        {"text": "No dark spot", "species": "wandering_glider"},
+        {"text": "Small round dark spot", "species": "spot_winged_glider"}
+      ]
+    }
+  }
+};

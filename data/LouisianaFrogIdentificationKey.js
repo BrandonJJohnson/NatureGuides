@@ -1,0 +1,737 @@
+/* Frogs & Toads of Louisiana: the dataset LouisianaFrogIdentificationKey.html is built from.
+   Edit this file to change the guide (fields: GUIDES.md), then run
+   python tools/sync_shared.py, which checks it and rebuilds the pages. It must stay
+   valid JSON. */
+window.GUIDE_DATA = {
+  "id": "LouisianaFrogIdentificationKey",
+  "pageTitle": "Louisiana Frog & Toad Identification Key",
+  "description": "Interactive dichotomous key and photo field guide to 31 species of Louisiana frogs and toads, with frog calls via iNaturalist.",
+  "title": "Frogs & Toads of Louisiana",
+  "subtitle": "Interactive dichotomous key — answer questions step by step to identify any frog or toad you encounter · includes frog calls",
+  "tabLabel": "Key Out a Frog",
+  "introTitle": "Identify Your Frog or Toad",
+  "intro": "This key guides you through a series of choices — each question narrows down the possibilities until you reach a species identification. 31 species covered: true frogs, treefrogs, toads, spadefoots, and narrowmouth toads.",
+  "galleryNote": "click any card for full details · CC-licensed photos & calls via iNaturalist",
+  "filters": [
+    {"label": "True Frogs", "group": "Ranidae"},
+    {"label": "Treefrogs", "group": "Hylidae"},
+    {"label": "Toads", "group": "Bufonidae"},
+    {"label": "Spadefoots", "group": "Scaphiopodidae"},
+    {"label": "Narrowmouth", "group": "Microhylidae"}
+  ],
+  "againLabel": "Key Another Frog",
+  "footer": "Photos & audio: iNaturalist contributors (Creative Commons licenses; photographer and license shown on each species) &nbsp;·&nbsp; Key covers all regularly occurring Louisiana species &nbsp;·&nbsp; Juveniles may differ from adult descriptions",
+  "headerPattern": "circles",
+  "soundLabel": "Play Call",
+  "inaturalist": {"ancestor": 20979, "placeId": 27},
+  "card": {
+    "title": "Frogs & Toads",
+    "description": "Identify 31 species of Louisiana frogs and toads with a step-by-step key, photo gallery, and calls via iNaturalist.",
+    "cover": "green_treefrog"
+  },
+  "species": {
+    "bullfrog": {
+      "name": "American Bullfrog",
+      "sci": "Lithobates catesbeianus",
+      "family": "Ranidae",
+      "length": "3.5–6 in",
+      "features": [
+        "Habitat: Lakes, ponds, slow rivers, swamps",
+        "Louisiana range: Statewide",
+        "Call: Deep resonant 'jug-o-rum' or 'br-wum'",
+        "Diet: Invertebrates, crayfish, fish, frogs, small vertebrates"
+      ],
+      "habitats": [],
+      "note": "Louisiana's largest native frog. Males have tympanum distinctly larger than the eye; females equal. No dorsolateral ridges. Very abundant in ponds and lakes.",
+      "groups": ["Ranidae"],
+      "records": 2547
+    },
+    "green_frog": {
+      "name": "Green Frog",
+      "sci": "Lithobates clamitans",
+      "family": "Ranidae",
+      "length": "2–4 in",
+      "features": [
+        "Habitat: Stream and pond margins, springs",
+        "Louisiana range: North and central Louisiana",
+        "Call: Banjo-like single twang: 'gung!'",
+        "Diet: Invertebrates, small vertebrates"
+      ],
+      "habitats": [],
+      "note": "Prominent dorsolateral folds. A distinct ridge runs from the tympanum to the shoulder. Male tympanum larger than eye; female equal to eye.",
+      "groups": ["Ranidae"],
+      "records": 447
+    },
+    "pig_frog": {
+      "name": "Pig Frog",
+      "sci": "Lithobates grylio",
+      "family": "Ranidae",
+      "length": "3–5 in",
+      "features": [
+        "Habitat: Deep open water, marshes, cypress swamps",
+        "Louisiana range: South Louisiana coastal marshes",
+        "Call: Deep pig-like grunt or snore; often heard in chorus at night",
+        "Diet: Crayfish, large insects, fish"
+      ],
+      "habitats": [],
+      "note": "Very large tympanum (distinctly larger than eye). Prominent dorsolateral folds. Hindlegs fully webbed. Lives in deep water. An important game species in Louisiana.",
+      "groups": ["Ranidae"],
+      "records": 812
+    },
+    "river_frog": {
+      "name": "River Frog",
+      "sci": "Lithobates heckscheri",
+      "family": "Ranidae",
+      "length": "3–5 in",
+      "features": [
+        "Habitat: Large rivers, permanent swamps, backwaters",
+        "Louisiana range: South and southeast Louisiana",
+        "Call: Loud snoring roar; low-pitched",
+        "Diet: Invertebrates, crayfish, small vertebrates"
+      ],
+      "habitats": [],
+      "note": "Dark brownish-black above; cream belly with dark marbling. No dorsolateral folds. Rough, granular skin. White spots on lip. Found in large permanent water bodies.",
+      "groups": ["Ranidae"],
+      "records": 88
+    },
+    "pickerel_frog": {
+      "name": "Pickerel Frog",
+      "sci": "Lithobates palustris",
+      "family": "Ranidae",
+      "length": "1.75–3 in",
+      "features": [
+        "Habitat: Cool springs, seeps, upland streams",
+        "Louisiana range: North Louisiana uplands",
+        "Call: Low guttural snore lasting 1–2 seconds",
+        "Diet: Insects, spiders, small invertebrates"
+      ],
+      "habitats": [],
+      "note": "Two rows of square or rectangular dark spots on back — the only Louisiana frog with this pattern. Bright yellow or yellow-green on hidden surfaces of groin and thighs. Skin secretions mildly toxic.",
+      "groups": ["Ranidae"],
+      "records": 118
+    },
+    "leopard_frog": {
+      "name": "Southern Leopard Frog",
+      "sci": "Lithobates sphenocephalus",
+      "family": "Ranidae",
+      "length": "2–3.5 in",
+      "features": [
+        "Habitat: Moist fields, pond/ditch margins, swamps, wet woods",
+        "Louisiana range: Statewide; very abundant",
+        "Call: Stuttering croaks and clucking sounds",
+        "Diet: Insects, worms, small invertebrates"
+      ],
+      "habitats": [],
+      "note": "Louisiana's most abundant true frog. Numerous round brown spots on tan or greenish background. Distinct white stripe along upper lip. Pointed snout. Dorsolateral folds present.",
+      "groups": ["Ranidae"],
+      "records": 3621
+    },
+    "crawfish_frog": {
+      "name": "Crawfish Frog",
+      "sci": "Lithobates areolatus",
+      "family": "Ranidae",
+      "length": "2.5–4 in",
+      "features": [
+        "Habitat: Prairie, pasture, agricultural fields; crayfish burrows",
+        "Louisiana range: North and central Louisiana",
+        "Call: Deep, loud, rattling snore",
+        "Diet: Insects, crayfish, small vertebrates"
+      ],
+      "habitats": [],
+      "note": "Heavy-bodied. Very large tympanum. Dorsal spots ringed by a light border. Strongly associated with crayfish burrows where it shelters year-round.",
+      "groups": ["Ranidae"],
+      "records": 72
+    },
+    "gopher_frog": {
+      "name": "Gopher Frog",
+      "sci": "Lithobates capito",
+      "family": "Ranidae",
+      "length": "2.5–4.5 in",
+      "features": [
+        "Habitat: Longleaf pine uplands; gopher tortoise burrows",
+        "Louisiana range: Southeast Louisiana; rare",
+        "Call: Deep hoarse snoring roar",
+        "Diet: Invertebrates, small vertebrates"
+      ],
+      "habitats": [],
+      "note": "Heavy-bodied with rough, warty skin. Bold dark spots on whitish or buff ground. Associated with gopher tortoise burrows. State-listed species of conservation concern.",
+      "groups": ["Ranidae"],
+      "records": 23
+    },
+    "green_treefrog": {
+      "name": "Green Treefrog",
+      "sci": "Hyla cinerea",
+      "family": "Hylidae",
+      "length": "1.5–2.5 in",
+      "features": [
+        "Habitat: Wetland vegetation, pond margins, swamps",
+        "Louisiana range: Statewide; common",
+        "Call: Loud nasal 'queenk' repeated rapidly",
+        "Diet: Insects and small invertebrates"
+      ],
+      "habitats": [],
+      "note": "Bright green with a sharp white or cream stripe from lip along side to groin. One of Louisiana's most recognizable treefrogs. Commonly found on vegetation at night.",
+      "groups": ["Hylidae"],
+      "records": 4312
+    },
+    "barking_treefrog": {
+      "name": "Barking Treefrog",
+      "sci": "Hyla gratiosa",
+      "family": "Hylidae",
+      "length": "2–2.75 in",
+      "features": [
+        "Habitat: Forest ponds, large tree cavities, oak uplands",
+        "Louisiana range: North and central Louisiana",
+        "Call: Loud single 'toonk' or barking 'took-took-took' from treetops",
+        "Diet: Large insects"
+      ],
+      "habitats": [],
+      "note": "Louisiana's largest treefrog. Bright green with round yellow-edged spots. Heavily granular skin. Can change color from green to gray-brown. Often calls from high in trees.",
+      "groups": ["Hylidae"],
+      "records": 176
+    },
+    "gray_treefrog": {
+      "name": "Gray Treefrog",
+      "sci": "Hyla versicolor",
+      "family": "Hylidae",
+      "length": "1.5–2.5 in",
+      "features": [
+        "Habitat: Woodland ponds, tree cavities near water",
+        "Louisiana range: Statewide",
+        "Call: Slow, musical, melodic trill lasting 1–3 seconds",
+        "Diet: Insects and invertebrates"
+      ],
+      "habitats": [],
+      "note": "Gray or brownish with lichen-like mottling. Bright orange-yellow on hidden thigh surfaces. Visually identical to Cope's Gray Treefrog — call is the most reliable field character. Tetraploid (4N).",
+      "groups": ["Hylidae"],
+      "records": 318
+    },
+    "copes_gray": {
+      "name": "Cope's Gray Treefrog",
+      "sci": "Hyla chrysoscelis",
+      "family": "Hylidae",
+      "length": "1.25–2.25 in",
+      "features": [
+        "Habitat: Woodland ponds, forest edges",
+        "Louisiana range: Statewide; more common in uplands",
+        "Call: Fast, short, harsh trill — noticeably faster than Gray Treefrog",
+        "Diet: Insects and invertebrates"
+      ],
+      "habitats": [],
+      "note": "Diploid counterpart to Gray Treefrog. Virtually identical in appearance; separated by call rate. Orange-yellow on hidden thighs. Lichen-like gray dorsal pattern.",
+      "groups": ["Hylidae"],
+      "records": 274
+    },
+    "squirrel_treefrog": {
+      "name": "Squirrel Treefrog",
+      "sci": "Hyla squirella",
+      "family": "Hylidae",
+      "length": "1–1.75 in",
+      "features": [
+        "Habitat: Suburban gardens, woods, shrubs near water",
+        "Louisiana range: South and coastal Louisiana",
+        "Call: Rapid raspy 'ennk-ennk-ennk'",
+        "Diet: Small insects and invertebrates"
+      ],
+      "habitats": [],
+      "note": "Highly variable color — green, brown, spotted, or plain. No bold stripe or spots. One of the most adaptable treefrogs; very common in suburban areas.",
+      "groups": ["Hylidae"],
+      "records": 942
+    },
+    "birdvoiced_treefrog": {
+      "name": "Bird-voiced Treefrog",
+      "sci": "Hyla avivoca",
+      "family": "Hylidae",
+      "length": "1.25–2.1 in",
+      "features": [
+        "Habitat: Flooded bottomland forest, swamps, tupelo/cypress wetlands",
+        "Louisiana range: North and central Louisiana floodplains",
+        "Call: Rapid bird-like whistling; series of musical whistles",
+        "Diet: Insects and invertebrates"
+      ],
+      "habitats": [],
+      "note": "Green with white spots below the eye and sometimes on dorsum. Inner thigh surface whitish-green (not bright orange). Found in permanently flooded swamps.",
+      "groups": ["Hylidae"],
+      "records": 92
+    },
+    "pinewoods_treefrog": {
+      "name": "Pine Woods Treefrog",
+      "sci": "Hyla femoralis",
+      "family": "Hylidae",
+      "length": "1–1.75 in",
+      "features": [
+        "Habitat: Pine flatwoods, pitcher plant bogs",
+        "Louisiana range: Southeast Louisiana",
+        "Call: Rapid 'dit-dit-dit-dit' resembling Morse code",
+        "Diet: Small insects"
+      ],
+      "habitats": [],
+      "note": "Brown with small white spot below eye. Hidden thigh surfaces orange or reddish with dark spots. Restricted to SE Louisiana's longleaf pine ecosystem.",
+      "groups": ["Hylidae"],
+      "records": 31
+    },
+    "spring_peeper": {
+      "name": "Spring Peeper",
+      "sci": "Pseudacris crucifer",
+      "family": "Hylidae",
+      "length": "0.75–1.5 in",
+      "features": [
+        "Habitat: Wooded ponds, swamps, flooded fields",
+        "Louisiana range: Statewide; common",
+        "Call: High-pitched clear whistle 'peep!'; early spring choruses are very loud",
+        "Diet: Small insects and invertebrates"
+      ],
+      "habitats": [],
+      "note": "The bold X or cross mark on the back is diagnostic. Dark stripe through the eye. Brown to tan overall. One of the first frogs to call in late winter/early spring.",
+      "groups": ["Hylidae"],
+      "records": 276
+    },
+    "upland_chorus": {
+      "name": "Upland Chorus Frog",
+      "sci": "Pseudacris feriarum",
+      "family": "Hylidae",
+      "length": "0.75–1.5 in",
+      "features": [
+        "Habitat: Grassy uplands, flooded ditches, temporary pools",
+        "Louisiana range: North Louisiana uplands",
+        "Call: Rising 'creeee' like running a thumb along the teeth of a comb",
+        "Diet: Small insects and invertebrates"
+      ],
+      "habitats": [],
+      "note": "Three dark stripes on back, usually continuous. Belly white with few spots. 5th toe approximately equal to 4th. Found in upland grassland and agricultural areas.",
+      "groups": ["Hylidae"],
+      "records": 108
+    },
+    "southern_chorus": {
+      "name": "Southern Chorus Frog",
+      "sci": "Pseudacris nigrita",
+      "family": "Hylidae",
+      "length": "0.75–1.25 in",
+      "features": [
+        "Habitat: Coastal flatwoods, pine bogs, wet savannas",
+        "Louisiana range: South Louisiana; coastal",
+        "Call: Fast 'creek-creek-creek' repeated rapidly",
+        "Diet: Small insects"
+      ],
+      "habitats": [],
+      "note": "Three dark stripes often broken into irregular spots. Belly mottled or spotted. Associated with wet pine flatwoods and pitcher plant savannas.",
+      "groups": ["Hylidae"],
+      "records": 57
+    },
+    "cajun_chorus": {
+      "name": "Cajun Chorus Frog",
+      "sci": "Pseudacris fouquettei",
+      "family": "Hylidae",
+      "length": "0.75–1.4 in",
+      "features": [
+        "Habitat: Flooded fields, ditches, grassy wetlands",
+        "Louisiana range: Central and east Louisiana",
+        "Call: Rising 'creeee'; very similar to Upland Chorus Frog",
+        "Diet: Small insects"
+      ],
+      "habitats": [],
+      "note": "Formerly lumped with Upland Chorus Frog. Key character: 5th toe noticeably longer than 4th toe. Most common chorus frog in central and eastern Louisiana. Breeds in winter and early spring.",
+      "groups": ["Hylidae"],
+      "records": 648
+    },
+    "ornate_chorus": {
+      "name": "Ornate Chorus Frog",
+      "sci": "Pseudacris ornata",
+      "family": "Hylidae",
+      "length": "0.9–1.5 in",
+      "features": [
+        "Habitat: Wet pine flatwoods, longleaf pine savannas",
+        "Louisiana range: Southeast Louisiana",
+        "Call: Rapid metallic peeping; choruses in flooded areas",
+        "Diet: Small insects"
+      ],
+      "habitats": [],
+      "note": "Bold dark spots (not stripes) on back. Strong dark face mask through the eye. Pinkish-red or salmon coloring on sides. One of the most distinctively patterned chorus frogs.",
+      "groups": ["Hylidae"],
+      "records": 42
+    },
+    "little_grass": {
+      "name": "Little Grass Frog",
+      "sci": "Pseudacris ocularis",
+      "family": "Hylidae",
+      "length": "0.5–0.75 in",
+      "features": [
+        "Habitat: Grassy wetland edges, pitcher plant bogs",
+        "Louisiana range: Southeast Louisiana; local",
+        "Call: Very high-pitched thin peeping; often mistaken for insects",
+        "Diet: Tiny insects and springtails"
+      ],
+      "habitats": [],
+      "note": "North America's smallest frog. Reddish-brown to greenish with a dark side stripe. Found in sedge meadows and bog edges. Easily overlooked due to tiny size.",
+      "groups": ["Hylidae"],
+      "records": 14
+    },
+    "n_cricket": {
+      "name": "Northern Cricket Frog",
+      "sci": "Acris crepitans",
+      "family": "Hylidae",
+      "length": "0.6–1.5 in",
+      "features": [
+        "Habitat: Open stream and pond edges, emergent vegetation",
+        "Louisiana range: Statewide; very abundant",
+        "Call: Rapid clicking 'gick-gick-gick' like pebbles struck together",
+        "Diet: Small insects and invertebrates"
+      ],
+      "habitats": [],
+      "note": "Skin notably rough/bumpy for a treefrog. Dark triangle between the eyes. Back stripe varies: green, red, or gray. Toe pads small. One of Louisiana's most abundant frogs.",
+      "groups": ["Hylidae"],
+      "records": 3814
+    },
+    "s_cricket": {
+      "name": "Southern Cricket Frog",
+      "sci": "Acris gryllus",
+      "family": "Hylidae",
+      "length": "0.6–1.25 in",
+      "features": [
+        "Habitat: Coastal marsh edges, pine flatwood ponds",
+        "Louisiana range: South Louisiana; coastal",
+        "Call: Clicking similar to Northern Cricket Frog",
+        "Diet: Small insects"
+      ],
+      "habitats": [],
+      "note": "Very similar to Northern Cricket Frog. Slightly smoother skin. Back stripe often reddish or orange. More coastal and southern distribution.",
+      "groups": ["Hylidae"],
+      "records": 218
+    },
+    "american_toad": {
+      "name": "American Toad",
+      "sci": "Anaxyrus americanus",
+      "family": "Bufonidae",
+      "length": "2–4 in",
+      "features": [
+        "Habitat: Moist woodlands, gardens, fields near breeding ponds",
+        "Louisiana range: North Louisiana; uncommon",
+        "Call: Long sustained high-pitched musical trill up to 30 seconds",
+        "Diet: Insects, worms, slugs"
+      ],
+      "habitats": [],
+      "note": "Subspecies charlesmithi in Louisiana. Parotoid glands large and oval, clearly separated from the cranial crests. 1–2 warts per dark spot. Belly lightly spotted.",
+      "groups": ["Bufonidae"],
+      "records": 43
+    },
+    "fowlers_toad": {
+      "name": "Fowler's Toad",
+      "sci": "Anaxyrus fowleri",
+      "family": "Bufonidae",
+      "length": "1.5–3.5 in",
+      "features": [
+        "Habitat: Sandy areas, floodplains, urban yards",
+        "Louisiana range: Statewide; common",
+        "Call: Nasal 'waaaah' like a bleating sheep; lasts 1–4 seconds",
+        "Diet: Insects, worms, invertebrates"
+      ],
+      "habitats": [],
+      "note": "The most common toad statewide. 3 or more warts per dark spot. Parotoid glands elongate, connected to cranial crests by a spur. Belly heavily spotted.",
+      "groups": ["Bufonidae"],
+      "records": 374
+    },
+    "gulf_toad": {
+      "name": "Gulf Coast Toad",
+      "sci": "Incilius nebulifer",
+      "family": "Bufonidae",
+      "length": "2–4 in",
+      "features": [
+        "Habitat: Urban/suburban areas, gardens; coastal",
+        "Louisiana range: South and coastal Louisiana; very common",
+        "Call: Short low trill lasting 3–8 seconds",
+        "Diet: Insects, snails, small invertebrates"
+      ],
+      "habitats": [],
+      "note": "No cranial crests (or extremely faint). Very large kidney-shaped parotoid glands with a deep groove. Dark stripe along each side. Extremely common in urban coastal Louisiana.",
+      "groups": ["Bufonidae"],
+      "records": 1512
+    },
+    "oak_toad": {
+      "name": "Oak Toad",
+      "sci": "Anaxyrus quercicus",
+      "family": "Bufonidae",
+      "length": "0.75–1.3 in",
+      "features": [
+        "Habitat: Sandy longleaf pine flatwoods",
+        "Louisiana range: Southeast Louisiana; pine regions",
+        "Call: High-pitched birdlike 'peep-peep-peep'; large choruses sound like birds",
+        "Diet: Small insects"
+      ],
+      "habitats": [],
+      "note": "North America's smallest toad. Usually has a pale or yellowish dorsal stripe. Small parotoid glands. Found only in sandy longleaf pine areas in SE Louisiana.",
+      "groups": ["Bufonidae"],
+      "records": 52
+    },
+    "southern_toad": {
+      "name": "Southern Toad",
+      "sci": "Anaxyrus terrestris",
+      "family": "Bufonidae",
+      "length": "1.5–3.5 in",
+      "features": [
+        "Habitat: Sandy soils, pine woodlands, gardens",
+        "Louisiana range: Statewide; common",
+        "Call: High-pitched sustained trill lasting 4–8 seconds",
+        "Diet: Insects, worms, invertebrates"
+      ],
+      "habitats": [],
+      "note": "Knobby, prominently raised cranial crests that touch and often fuse directly to the parotoid glands. This fusion with the crests is the key field mark distinguishing it from Fowler's Toad.",
+      "groups": ["Bufonidae"],
+      "records": 416
+    },
+    "e_spadefoot": {
+      "name": "Eastern Spadefoot",
+      "sci": "Scaphiopus holbrookii",
+      "family": "Scaphiopodidae",
+      "length": "1.5–2.5 in",
+      "features": [
+        "Habitat: Sandy or loamy upland soils, pine woods",
+        "Louisiana range: North and central Louisiana",
+        "Call: Loud explosive 'waaank' or 'orrrk'; huge choruses after heavy rain",
+        "Diet: Insects, worms, small invertebrates"
+      ],
+      "habitats": [],
+      "note": "Hard dark sickle-shaped spade on inner hind foot. Raised boss between the eyes. Vertical slit pupil. Fossorial — spends most time underground. Breeds explosively after heavy rains.",
+      "groups": ["Scaphiopodidae"],
+      "records": 174
+    },
+    "hurterii_spadefoot": {
+      "name": "Hurter's Spadefoot",
+      "sci": "Scaphiopus hurterii",
+      "family": "Scaphiopodidae",
+      "length": "1.75–3 in",
+      "features": [
+        "Habitat: Sandy or loamy soils, floodplains, river bottoms",
+        "Louisiana range: West and central Louisiana",
+        "Call: Similar to Eastern Spadefoot; loud 'waaank'",
+        "Diet: Insects, worms"
+      ],
+      "habitats": [],
+      "note": "Similar to Eastern Spadefoot but no boss between eyes; slightly larger and more robust. Tan to brown with irregular dark blotches. Sickle-shaped spade on inner hind foot.",
+      "groups": ["Scaphiopodidae"],
+      "records": 71
+    },
+    "narrowmouth": {
+      "name": "Eastern Narrowmouth Toad",
+      "sci": "Gastrophryne carolinensis",
+      "family": "Microhylidae",
+      "length": "1–1.5 in",
+      "features": [
+        "Habitat: Moist debris, leaf litter, under logs near ponds",
+        "Louisiana range: Statewide; common",
+        "Call: High-pitched nasal buzzing bleat like an angry bee; lasts 1–4 seconds",
+        "Diet: Ants, termites, small insects"
+      ],
+      "habitats": [],
+      "note": "The narrow, sharply pointed head and conspicuous fold of skin across the back of the head are diagnostic. Smooth gray to brown skin. Secretive; usually found under cover.",
+      "groups": ["Microhylidae"],
+      "records": 644
+    }
+  },
+  "key": {
+    "root": {
+      "q": "Overall body form and skin texture",
+      "tip": "Look at the overall shape. Is it very chunky/warty (toad-like), or more streamlined with smoother skin?",
+      "choices": [
+        {"text": "Body very stocky and robust; skin heavily warty and bumpy; no visible disc-like adhesive toe pads", "next": "n2", "photo": "southern_toad"},
+        {"text": "Body not strongly toad-like; skin smooth to slightly rough, OR distinct disc-like toe pads clearly visible at toe tips", "next": "n5", "photo": "leopard_frog"}
+      ]
+    },
+    "n2": {
+      "q": "Inner hind foot — hard digging spade?",
+      "tip": "Look at the underside of the first (innermost) hind toe for a single hard, dark, sickle-shaped digging spade.",
+      "choices": [
+        {"text": "Single hard, dark, sickle-shaped spade on inner hind foot; pupil a vertical slit in bright light", "next": "n3", "photo": "e_spadefoot"},
+        {"text": "No distinct spade; pupil horizontal oval", "next": "n4", "photo": "fowlers_toad"}
+      ]
+    },
+    "n3": {
+      "q": "Spadefoot — raised boss between the eyes?",
+      "tip": "A 'boss' is a raised, firm, rounded bump on the top of the head between the eyes.",
+      "choices": [
+        {"text": "Raised boss (hard bump) between the eyes; back brown with two vague yellowish lines; 1.5–2.5 in", "species": "e_spadefoot", "photo": "e_spadefoot"},
+        {"text": "No boss between eyes; tan to brown with irregular dark blotches; stockier build; 1.75–3 in", "species": "hurterii_spadefoot", "photo": "hurterii_spadefoot"}
+      ]
+    },
+    "n4": {
+      "q": "Toad size — adult snout-to-vent length",
+      "tip": "Estimate the adult body length. A U.S. quarter is about 1 inch diameter.",
+      "choices": [
+        {"text": "Very small adult (≤ 1.3 in); usually a pale yellow, orange, or cream stripe down the back", "species": "oak_toad", "photo": "oak_toad"},
+        {"text": "Medium to large adult (> 1.3 in); no distinctive yellow dorsal stripe", "next": "n4b", "photo": "gulf_toad"}
+      ]
+    },
+    "n4b": {
+      "q": "Cranial crests — bony ridges on top of head?",
+      "tip": "Cranial crests are raised, firm, bony ridges running along the top of the head. Look just behind the nostrils.",
+      "choices": [
+        {"text": "NO cranial crests; parotoid glands huge and kidney-shaped with a groove between them; dark stripe down belly; 2–4 in", "species": "gulf_toad", "photo": "gulf_toad"},
+        {"text": "Cranial crests clearly present", "next": "n4c", "photo": "southern_toad"}
+      ]
+    },
+    "n4c": {
+      "q": "Do the cranial crests touch or fuse with the parotoid glands?",
+      "tip": "The parotoid glands are the large oval swellings behind each eye. Follow the crest toward the gland — do they meet?",
+      "choices": [
+        {"text": "Cranial crests prominent and knobby; crests touching or directly fused to the parotoid glands; 1.5–3.5 in", "species": "southern_toad", "photo": "southern_toad"},
+        {"text": "Cranial crests present but clearly separated from parotoid glands", "next": "n4d", "photo": "fowlers_toad"}
+      ]
+    },
+    "n4d": {
+      "q": "American vs Fowler's Toad — warts per spot and belly pattern",
+      "tip": "Count the warts inside each dark dorsal spot. Flip the toad and look at the belly.",
+      "choices": [
+        {"text": "1–2 warts per dark spot; parotoid glands oval, well-separated from crests; belly whitish with few spots; 2–4 in", "species": "american_toad", "photo": "american_toad"},
+        {"text": "3 or more warts per dark spot; parotoid glands elongate, connected to crests by a spur; belly heavily blotched; 1.5–3.5 in", "species": "fowlers_toad", "photo": "fowlers_toad"}
+      ]
+    },
+    "n5": {
+      "q": "Head shape — very narrow and pointed with neck fold?",
+      "tip": "Look at the head from above. Is it sharply triangular? Is there a fold of skin stretching across the back of the head?",
+      "choices": [
+        {"text": "Head very narrow and sharply pointed; prominent fold of skin across back of head; tiny (1–1.5 in); no toe disc pads", "species": "narrowmouth", "photo": "narrowmouth"},
+        {"text": "Head normal shape; no fold across back of head", "next": "n6", "photo": "green_treefrog"}
+      ]
+    },
+    "n6": {
+      "q": "Adhesive toe disc pads present?",
+      "tip": "Disc pads are flattened, sticky structures at the toe tips used for climbing. Treefrogs have obvious ones; true frogs do not.",
+      "choices": [
+        {"text": "Distinct enlarged disc-like pads at toe tips; frog often found in vegetation above ground", "next": "n7", "photo": "green_treefrog"},
+        {"text": "No enlarged toe disc pads; toes taper to points; mostly aquatic or ground-dwelling", "next": "n10", "photo": "bullfrog"}
+      ]
+    },
+    "n7": {
+      "q": "Treefrog adult size",
+      "tip": "Estimate the adult snout-to-vent length.",
+      "choices": [
+        {"text": "Adult small (under 1.5 in); often on low grasses, sedges, or shrubs near water", "next": "n8", "photo": "spring_peeper"},
+        {"text": "Adult medium to large (1.5 in or longer); often in trees or shrubs", "next": "n9", "photo": "green_treefrog"}
+      ]
+    },
+    "n8": {
+      "q": "Small treefrog — back pattern",
+      "tip": "Look carefully at the dorsal pattern.",
+      "choices": [
+        {"text": "Bold X or cross-shaped marking on back; dark stripe through the eye; 0.75–1.5 in", "species": "spring_peeper", "photo": "spring_peeper"},
+        {"text": "No X mark on back", "next": "n8b", "photo": "n_cricket"}
+      ]
+    },
+    "n8b": {
+      "q": "Size and skin texture",
+      "tip": "Compare to a dime (0.7 in). Is the skin bumpy or smooth?",
+      "choices": [
+        {"text": "Extremely tiny (adult ≤ 0.75 in, smaller than a dime); greenish or reddish-brown; thin dark side stripe", "species": "little_grass", "photo": "little_grass"},
+        {"text": "Skin notably rough/bumpy; dark triangle between eyes; toe pads present but very small; 0.6–1.5 in", "next": "n8d", "photo": "n_cricket"},
+        {"text": "Skin relatively smooth; toe pads moderate; usually striped or spotted; no triangle between eyes", "next": "n8e", "photo": "cajun_chorus"}
+      ]
+    },
+    "n8d": {
+      "q": "Cricket Frog — back stripe color and range",
+      "tip": "Look at the dorsal stripe color. Range is often the best clue as these two are very similar.",
+      "choices": [
+        {"text": "Back stripe (if present) usually green or tan; statewide, especially north/central Louisiana", "species": "n_cricket", "photo": "n_cricket"},
+        {"text": "Back stripe (if present) often reddish or orange; south/coastal Louisiana", "species": "s_cricket", "photo": "s_cricket"}
+      ]
+    },
+    "n8e": {
+      "q": "Chorus Frog — dorsal pattern",
+      "tip": "Look at the pattern of markings on the back.",
+      "choices": [
+        {"text": "Bold dark SPOTS (not stripes) on back; strong dark mask through eye; pinkish sides; 0.9–1.5 in; SE Louisiana", "species": "ornate_chorus", "photo": "ornate_chorus"},
+        {"text": "3 dark stripes on back (may be broken or interrupted)", "next": "n8f", "photo": "cajun_chorus"}
+      ]
+    },
+    "n8f": {
+      "q": "5th toe length vs 4th toe",
+      "tip": "Look at the outermost (5th) toe on the hind foot. Is it noticeably longer than the 4th toe?",
+      "choices": [
+        {"text": "5th toe noticeably longer than 4th toe; 3 distinct stripes; central and eastern Louisiana", "species": "cajun_chorus", "photo": "cajun_chorus"},
+        {"text": "5th toe about equal to or shorter than 4th toe; stripes may be broken", "next": "n8g", "photo": "upland_chorus"}
+      ]
+    },
+    "n8g": {
+      "q": "Belly pattern and Louisiana range",
+      "tip": "Check the belly and note where the frog was found.",
+      "choices": [
+        {"text": "3 stripes usually continuous; belly white with few spots; upland or northern Louisiana", "species": "upland_chorus", "photo": "upland_chorus"},
+        {"text": "Stripes often broken into spots; belly mottled; southern or coastal Louisiana", "species": "southern_chorus", "photo": "southern_chorus"}
+      ]
+    },
+    "n9": {
+      "q": "Large Treefrog — main dorsal color",
+      "tip": "Look at the color of the frog's back. Many treefrogs can change color with temperature and stress.",
+      "choices": [
+        {"text": "Predominantly bright, vivid green", "next": "n9a", "photo": "green_treefrog"},
+        {"text": "Gray, brownish-gray, or brown; often mottled with lichen-like pattern", "next": "n9c", "photo": "gray_treefrog"}
+      ]
+    },
+    "n9a": {
+      "q": "Green Treefrog — stripe and spots",
+      "tip": "Look for a bold white stripe along the lip/side and large round spots.",
+      "choices": [
+        {"text": "Sharp white or cream stripe along upper lip, continuing along the side of the body to the groin; 1.5–2.5 in", "species": "green_treefrog", "photo": "green_treefrog"},
+        {"text": "Very large (2–2.75 in); bright green with round yellow-edged spots on back; loud barking call", "species": "barking_treefrog", "photo": "barking_treefrog"},
+        {"text": "Green to brown, highly variable; no bold stripe or yellow-edged spots; squarish build; 1–1.75 in", "species": "squirrel_treefrog", "photo": "squirrel_treefrog"},
+        {"text": "Green; small white spots on face and sometimes dorsum; orange on hidden thigh surface; bird-whistle call", "species": "birdvoiced_treefrog", "photo": "birdvoiced_treefrog"}
+      ]
+    },
+    "n9c": {
+      "q": "Gray/Brown Treefrog — hidden thigh color",
+      "tip": "Lift the hind leg and look at the inner thigh surface (the part hidden when at rest).",
+      "choices": [
+        {"text": "Hidden thigh surface bright yellow or orange; gray mottled lichen-like dorsal pattern; 1.5–2.5 in; call a trill", "next": "n9d", "photo": "gray_treefrog"},
+        {"text": "Hidden thigh surface orange-red with dark spots; small white spot below eye; brown; pine flatwoods; 1–1.75 in", "species": "pinewoods_treefrog", "photo": "pinewoods_treefrog"}
+      ]
+    },
+    "n9d": {
+      "q": "Gray vs Cope's Gray Treefrog — call rate",
+      "tip": "These two species are visually nearly identical. The call is the most reliable field character.",
+      "choices": [
+        {"text": "Call a slow, musical, melodic trill (1–3 seconds per call); statewide in woodland ponds", "species": "gray_treefrog", "photo": "gray_treefrog"},
+        {"text": "Call a fast, short, harsh trill with rapid pulsing (noticeably faster); more common in upland areas", "species": "copes_gray", "photo": "copes_gray"}
+      ]
+    },
+    "n10": {
+      "q": "True Frog (Ranidae) — dorsolateral folds present?",
+      "tip": "Dorsolateral folds are raised ridges of skin running from behind the eye along each side of the back.",
+      "choices": [
+        {"text": "NO dorsolateral folds; back smooth-sided without ridges; large frogs", "next": "n11", "photo": "bullfrog"},
+        {"text": "Dorsolateral folds present (raised ridges running along sides of back)", "next": "n12", "photo": "leopard_frog"}
+      ]
+    },
+    "n11": {
+      "q": "No-fold large frog — color and skin",
+      "tip": "Compare overall color, belly, and skin texture.",
+      "choices": [
+        {"text": "Green to olive-brown; tympanum larger than eye (in males); smooth skin; 3.5–6 in; statewide in ponds and lakes", "species": "bullfrog", "photo": "bullfrog"},
+        {"text": "Dark brownish-black; cream belly marbled with dark spots; rough granular skin; loud snoring call; 3–5 in", "species": "river_frog", "photo": "river_frog"}
+      ]
+    },
+    "n12": {
+      "q": "Dorsolateral fold frog — tympanum size",
+      "tip": "Compare the diameter of the round tympanum (disc behind eye) to the eye diameter.",
+      "choices": [
+        {"text": "Tympanum MUCH larger than eye (1.5× or more); pig-like grunt call; deep marsh water; 3–5 in", "species": "pig_frog", "photo": "pig_frog"},
+        {"text": "Tympanum similar to or only moderately larger than eye", "next": "n12b", "photo": "leopard_frog"}
+      ]
+    },
+    "n12b": {
+      "q": "Dorsal spot shape",
+      "tip": "Look at the shape and arrangement of dark spots on the back.",
+      "choices": [
+        {"text": "Two rows of square-ish or rectangular dark spots; bright yellow or yellow-green in groin and on thighs; 1.75–3 in", "species": "pickerel_frog", "photo": "pickerel_frog"},
+        {"text": "Round or oval dark spots; no bright yellow in groin", "next": "n12c", "photo": "leopard_frog"}
+      ]
+    },
+    "n12c": {
+      "q": "Build, skin texture, and habitat",
+      "tip": "Look at body build, skin roughness, and note the habitat.",
+      "choices": [
+        {"text": "Distinct fold/ridge runs from behind tympanum to shoulder; medium build; banjo-twang call; stream margins; 2–4 in", "species": "green_frog", "photo": "green_frog"},
+        {"text": "Very large tympanum; stocky; dark-ringed dorsal spots; associated with crayfish burrows; 2.5–4 in", "species": "crawfish_frog", "photo": "crawfish_frog"},
+        {"text": "Rough granular skin; heavy-bodied; bold dark spots on whitish ground; sandy upland habitats; 2.5–4.5 in", "species": "gopher_frog", "photo": "gopher_frog"},
+        {"text": "Slender; numerous round brown spots; white upper lip stripe; very abundant statewide; 2–3.5 in", "species": "leopard_frog", "photo": "leopard_frog"}
+      ]
+    }
+  }
+};

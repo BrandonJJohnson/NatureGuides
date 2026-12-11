@@ -1014,6 +1014,930 @@
    "taxon_id": 83086
   }
  },
+ "LouisianaDamselfliesIdentificationKey": {
+  "american_rubyspot": {
+   "by": "Steve Abbott",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/396171364/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/396171364",
+   "photo_id": 396171364,
+   "sci": "Hetaerina americana",
+   "src": "inat-taxon",
+   "taxon_id": 51761
+  },
+  "atlantic_bluet": {
+   "by": "Benjamin Schwartz",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/81008052/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/81008052",
+   "photo_id": 81008052,
+   "sci": "Enallagma doubledayi",
+   "src": "inat-taxon",
+   "taxon_id": 99906
+  },
+  "attenuated_bluet": {
+   "by": "Laura Gaudette",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/12136790/large.jpg",
+   "license": "cc-by",
+   "page": "https://www.inaturalist.org/photos/12136790",
+   "photo_id": 12136790,
+   "sci": "Enallagma daeckii",
+   "src": "inat-taxon",
+   "taxon_id": 99902
+  },
+  "big_bluet": {
+   "by": "Dave Govoni",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/1055497/large.jpg",
+   "license": "cc-by-nc-sa",
+   "page": "https://www.inaturalist.org/photos/1055497",
+   "photo_id": 1055497,
+   "sci": "Enallagma durum",
+   "src": "inat-taxon",
+   "taxon_id": 99908
+  },
+  "blue_fronted_dancer": {
+   "by": "Jim Lemon",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/22879856/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/22879856",
+   "photo_id": 22879856,
+   "sci": "Argia apicalis",
+   "src": "inat-taxon",
+   "taxon_id": 47975
+  },
+  "blue_ringed_dancer": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/274333/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/274333",
+   "photo_id": 274333,
+   "sci": "Argia sedula",
+   "src": "inat-taxon",
+   "taxon_id": 94571
+  },
+  "blue_tipped_dancer": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/274334/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/274334",
+   "photo_id": 274334,
+   "sci": "Argia tibialis",
+   "src": "inat-taxon",
+   "taxon_id": 94575
+  },
+  "burgundy_bluet": {
+   "by": "Laura Gaudette",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/12737930/large.jpg",
+   "license": "cc-by",
+   "page": "https://www.inaturalist.org/photos/12737930",
+   "photo_id": 12737930,
+   "sci": "Enallagma dubium",
+   "src": "inat-taxon",
+   "taxon_id": 99907
+  },
+  "citrine_forktail": {
+   "by": "Erland Refling Nielsen",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/5043235/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/5043235",
+   "photo_id": 5043235,
+   "sci": "Ischnura hastata",
+   "src": "inat-taxon",
+   "taxon_id": 103494
+  },
+  "double_striped_bluet": {
+   "by": "Benjamin Schwartz",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/2550223/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/2550223",
+   "photo_id": 2550223,
+   "sci": "Enallagma basidens",
+   "src": "inat-taxon",
+   "taxon_id": 99892
+  },
+  "duckweed_firetail": {
+   "by": "Diana-Terry Hibbitts",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/2182966/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/2182966",
+   "photo_id": 2182966,
+   "sci": "Telebasis byersi",
+   "src": "inat-taxon",
+   "taxon_id": 113832
+  },
+  "ebony_jewelwing": {
+   "by": "rmoreau",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/88640310/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/88640310",
+   "photo_id": 88640310,
+   "sci": "Calopteryx maculata",
+   "src": "inat-taxon",
+   "taxon_id": 84481
+  },
+  "familiar_bluet": {
+   "by": "ronthill",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/186320603/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/186320603",
+   "photo_id": 186320603,
+   "sci": "Enallagma civile",
+   "src": "inat-taxon",
+   "taxon_id": 99897
+  },
+  "fragile_forktail": {
+   "by": "Denis Doucet",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/285035461/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/285035461",
+   "photo_id": 285035461,
+   "sci": "Ischnura posita",
+   "src": "inat-taxon",
+   "taxon_id": 103498
+  },
+  "furtive_forktail": {
+   "by": "Benjamin Schwartz",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/447306714/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/447306714",
+   "photo_id": 447306714,
+   "sci": "Ischnura prognata",
+   "src": "inat-taxon",
+   "taxon_id": 103499
+  },
+  "lilypad_forktail": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/266005/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/266005",
+   "photo_id": 266005,
+   "sci": "Ischnura kellicotti",
+   "src": "inat-taxon",
+   "taxon_id": 103495
+  },
+  "orange_bluet": {
+   "by": "Judy Gallagher",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/4788857/large.jpg",
+   "license": "cc-by-sa",
+   "page": "https://www.inaturalist.org/photos/4788857",
+   "photo_id": 4788857,
+   "sci": "Enallagma signatum",
+   "src": "inat-taxon",
+   "taxon_id": 99924
+  },
+  "powdered_dancer": {
+   "by": "Cameron Eckert",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/314222760/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/314222760",
+   "photo_id": 314222760,
+   "sci": "Argia moesta",
+   "src": "inat-taxon",
+   "taxon_id": 94557
+  },
+  "rainpool_spreadwing": {
+   "by": "Cameron Eckert",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/185466023/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/185466023",
+   "photo_id": 185466023,
+   "sci": "Lestes forficula",
+   "src": "inat-taxon",
+   "taxon_id": 104432
+  },
+  "rambur_s_forktail": {
+   "by": "Wayne Fidler",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/23034652/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/23034652",
+   "photo_id": 23034652,
+   "sci": "Ischnura ramburii",
+   "src": "inat-taxon",
+   "taxon_id": 70191
+  },
+  "seepage_dancer": {
+   "by": "Jim Lemon",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/10115334/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/10115334",
+   "photo_id": 10115334,
+   "sci": "Argia bipunctulata",
+   "src": "inat-taxon",
+   "taxon_id": 94538
+  },
+  "skimming_bluet": {
+   "by": "Jim Lemon",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/23619433/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/23619433",
+   "photo_id": 23619433,
+   "sci": "Enallagma geminatum",
+   "src": "inat-taxon",
+   "taxon_id": 99912
+  },
+  "smoky_rubyspot": {
+   "by": "Cameron Eckert",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/172950755/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/172950755",
+   "photo_id": 172950755,
+   "sci": "Hetaerina titia",
+   "src": "inat-taxon",
+   "taxon_id": 102672
+  },
+  "southern_spreadwing": {
+   "by": "Anthony Zukoff",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/86851/large.jpg",
+   "license": "cc-by-nc-sa",
+   "page": "https://www.inaturalist.org/photos/86851",
+   "photo_id": 86851,
+   "sci": "Lestes australis",
+   "src": "inat-taxon",
+   "taxon_id": 104419
+  },
+  "southern_sprite": {
+   "by": "Benjamin Schwartz",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/198090146/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/198090146",
+   "photo_id": 198090146,
+   "sci": "Nehalennia integricollis",
+   "src": "inat-taxon",
+   "taxon_id": 106652
+  },
+  "sparkling_jewelwing": {
+   "by": "Benjamin Schwartz",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/199361683/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/199361683",
+   "photo_id": 199361683,
+   "sci": "Calopteryx dimidiata",
+   "src": "inat-taxon",
+   "taxon_id": 96485
+  },
+  "sphagnum_sprite": {
+   "by": "Gilles Belliveau",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/6310457/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/6310457",
+   "photo_id": 6310457,
+   "sci": "Nehalennia gracilis",
+   "src": "inat-taxon",
+   "taxon_id": 106651
+  },
+  "stream_bluet": {
+   "by": "Lisa Brown",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/127430/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/127430",
+   "photo_id": 127430,
+   "sci": "Enallagma exsulans",
+   "src": "inat-taxon",
+   "taxon_id": 99911
+  },
+  "swamp_spreadwing": {
+   "by": "Denis Doucet",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/3111232/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/3111232",
+   "photo_id": 3111232,
+   "sci": "Lestes vigilax",
+   "src": "inat-taxon",
+   "taxon_id": 104464
+  },
+  "turquoise_bluet": {
+   "by": "Soheil Zendeh",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/85470193/large.jpg",
+   "license": "cc-by-nc-sa",
+   "page": "https://www.inaturalist.org/observations/53730644",
+   "photo_id": 85470193,
+   "sci": "Enallagma divagans",
+   "src": "inat-observation",
+   "taxon_id": 99905
+  },
+  "variable_dancer": {
+   "by": "Susan Elliott",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/9512537/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/9512537",
+   "photo_id": 9512537,
+   "sci": "Argia fumipennis",
+   "src": "inat-taxon",
+   "taxon_id": 94545
+  },
+  "vesper_bluet": {
+   "by": "Jim Lemon",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/27228055/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/27228055",
+   "photo_id": 27228055,
+   "sci": "Enallagma vesperum",
+   "src": "inat-taxon",
+   "taxon_id": 50176
+  }
+ },
+ "LouisianaDragonfliesIdentificationKey": {
+  "amanda_s_pennant": {
+   "by": "Diana-Terry Hibbitts",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/2180241/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/2180241",
+   "photo_id": 2180241,
+   "sci": "Celithemis amanda",
+   "src": "inat-taxon",
+   "taxon_id": 96905
+  },
+  "arrowhead_spiketail": {
+   "by": "D Kaposi",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/8711892/large.jpg",
+   "license": "cc-by-nc-sa",
+   "page": "https://www.inaturalist.org/photos/8711892",
+   "photo_id": 8711892,
+   "sci": "Zoraena obliqua",
+   "src": "inat-taxon",
+   "taxon_id": 1578650
+  },
+  "ashy_clubtail": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/249155/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/249155",
+   "photo_id": 249155,
+   "sci": "Phanogomphus lividus",
+   "src": "inat-taxon",
+   "taxon_id": 520951
+  },
+  "banded_pennant": {
+   "by": "Diana-Terry Hibbitts",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/2180250/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/2180250",
+   "photo_id": 2180250,
+   "sci": "Celithemis fasciata",
+   "src": "inat-taxon",
+   "taxon_id": 96907
+  },
+  "banner_clubtail": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/270872/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/270872",
+   "photo_id": 270872,
+   "sci": "Hylogomphus apomyius",
+   "src": "inat-taxon",
+   "taxon_id": 520985
+  },
+  "bar_winged_skimmer": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/264266/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/264266",
+   "photo_id": 264266,
+   "sci": "Libellula axilena",
+   "src": "inat-taxon",
+   "taxon_id": 81943
+  },
+  "bayou_clubtail": {
+   "by": "Diana-Terry Hibbitts",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/1595044/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/1595044",
+   "photo_id": 1595044,
+   "sci": "Arigomphus maxwelli",
+   "src": "inat-taxon",
+   "taxon_id": 94622
+  },
+  "black_saddlebags": {
+   "by": "Cameron Eckert",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/90576628/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/90576628",
+   "photo_id": 90576628,
+   "sci": "Tramea lacerata",
+   "src": "inat-taxon",
+   "taxon_id": 52865
+  },
+  "black_shouldered_spinyleg": {
+   "by": "Dave McShaffrey",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/23007416/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/23007416",
+   "photo_id": 23007416,
+   "sci": "Dromogomphus spinosus",
+   "src": "inat-taxon",
+   "taxon_id": 99609
+  },
+  "blue_corporal": {
+   "by": "Andrew Block",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/170662861/large.jpeg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/170662861",
+   "photo_id": 170662861,
+   "sci": "Ladona deplanata",
+   "src": "inat-taxon",
+   "taxon_id": 103927
+  },
+  "blue_dasher": {
+   "by": "Cameron Eckert",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/28379940/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/28379940",
+   "photo_id": 28379940,
+   "sci": "Pachydiplax longipennis",
+   "src": "inat-taxon",
+   "taxon_id": 59774
+  },
+  "blue_faced_meadowhawk": {
+   "by": "karenrscott",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/25378618/large.jpeg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/25378618",
+   "photo_id": 25378618,
+   "sci": "Sympetrum ambiguum",
+   "src": "inat-taxon",
+   "taxon_id": 113498
+  },
+  "broad_striped_forceptail": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/271167/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/271167",
+   "photo_id": 271167,
+   "sci": "Aphylla angustifolia",
+   "src": "inat-taxon",
+   "taxon_id": 94273
+  },
+  "calico_pennant": {
+   "by": "Denis Doucet",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/2301163/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/2301163",
+   "photo_id": 2301163,
+   "sci": "Celithemis elisa",
+   "src": "inat-taxon",
+   "taxon_id": 63160
+  },
+  "carolina_saddlebags": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/264578/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/264578",
+   "photo_id": 264578,
+   "sci": "Tramea carolina",
+   "src": "inat-taxon",
+   "taxon_id": 68229
+  },
+  "cocoa_clubtail": {
+   "by": "Benjamin Schwartz",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/481634547/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/481634547",
+   "photo_id": 481634547,
+   "sci": "Gomphurus hybridus",
+   "src": "inat-taxon",
+   "taxon_id": 520975
+  },
+  "common_baskettail": {
+   "by": "Anthony Zukoff",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/127439/large.jpg",
+   "license": "cc-by-nc-sa",
+   "page": "https://www.inaturalist.org/photos/127439",
+   "photo_id": 127439,
+   "sci": "Epitheca cynosura",
+   "src": "inat-taxon",
+   "taxon_id": 100212
+  },
+  "common_green_darner": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/10604112/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/10604112",
+   "photo_id": 10604112,
+   "sci": "Anax junius",
+   "src": "inat-taxon",
+   "taxon_id": 67731
+  },
+  "common_sanddragon": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/2128284/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/2128284",
+   "photo_id": 2128284,
+   "sci": "Progomphus obscurus",
+   "src": "inat-taxon",
+   "taxon_id": 110625
+  },
+  "common_whitetail": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/2014652/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/2014652",
+   "photo_id": 2014652,
+   "sci": "Plathemis lydia",
+   "src": "inat-taxon",
+   "taxon_id": 84549
+  },
+  "cyrano_darner": {
+   "by": "Ruthanne Thomas",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/14875517/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/14875517",
+   "photo_id": 14875517,
+   "sci": "Nasiaeschna pentacantha",
+   "src": "inat-taxon",
+   "taxon_id": 106623
+  },
+  "dragonhunter": {
+   "by": "lenoreatwood",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/4333173/large.jpeg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/4333173",
+   "photo_id": 4333173,
+   "sci": "Hagenius brevistylus",
+   "src": "inat-taxon",
+   "taxon_id": 102006
+  },
+  "eastern_amberwing": {
+   "by": "Cameron Eckert",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/185467404/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/185467404",
+   "photo_id": 185467404,
+   "sci": "Perithemis tenera",
+   "src": "inat-taxon",
+   "taxon_id": 59776
+  },
+  "eastern_pondhawk": {
+   "by": "Thomas Shahan",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/88792209/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/88792209",
+   "photo_id": 88792209,
+   "sci": "Erythemis simplicicollis",
+   "src": "inat-taxon",
+   "taxon_id": 61495
+  },
+  "fawn_darner": {
+   "by": "Stephen Durrenberger",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/91575/large.jpg",
+   "license": "cc-by-nc-sa",
+   "page": "https://www.inaturalist.org/photos/91575",
+   "photo_id": 91575,
+   "sci": "Boyeria vinosa",
+   "src": "inat-taxon",
+   "taxon_id": 95958
+  },
+  "four_spotted_pennant": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/273175/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/273175",
+   "photo_id": 273175,
+   "sci": "Brachymesia gravida",
+   "src": "inat-taxon",
+   "taxon_id": 68230
+  },
+  "golden_winged_skimmer": {
+   "by": "Mike Ostrowski",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/102595/large.jpg",
+   "license": "cc-by-sa",
+   "page": "https://www.inaturalist.org/photos/102595",
+   "photo_id": 102595,
+   "sci": "Libellula auripennis",
+   "src": "inat-taxon",
+   "taxon_id": 104571
+  },
+  "gray_petaltail": {
+   "by": "Eric Haley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/60737/large.jpg",
+   "license": "cc-by",
+   "page": "https://www.inaturalist.org/photos/60737",
+   "photo_id": 60737,
+   "sci": "Tachopteryx thoreyi",
+   "src": "inat-taxon",
+   "taxon_id": 113722
+  },
+  "great_blue_skimmer": {
+   "by": "Seth Wollney",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/4054868/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/4054868",
+   "photo_id": 4054868,
+   "sci": "Libellula vibrans",
+   "src": "inat-taxon",
+   "taxon_id": 104586
+  },
+  "halloween_pennant": {
+   "by": "geosesarma",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/211579648/large.jpeg",
+   "license": "cc-by",
+   "page": "https://www.inaturalist.org/photos/211579648",
+   "photo_id": 211579648,
+   "sci": "Celithemis eponina",
+   "src": "inat-taxon",
+   "taxon_id": 50147
+  },
+  "hyacinth_glider": {
+   "by": "Eric Isley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/533972/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/533972",
+   "photo_id": 533972,
+   "sci": "Miathyria marcella",
+   "src": "inat-taxon",
+   "taxon_id": 105699
+  },
+  "jade_clubtail": {
+   "by": "Mark Kluge",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/22886718/large.jpeg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/22886718",
+   "photo_id": 22886718,
+   "sci": "Arigomphus submedianus",
+   "src": "inat-taxon",
+   "taxon_id": 94624
+  },
+  "lancet_clubtail": {
+   "by": "Jim Lemon",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/27398228/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/27398228",
+   "photo_id": 27398228,
+   "sci": "Phanogomphus exilis",
+   "src": "inat-taxon",
+   "taxon_id": 520958
+  },
+  "laura_s_clubtail": {
+   "by": "Patrick Hanly",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/90923523/large.jpg",
+   "license": "cc-by",
+   "page": "https://www.inaturalist.org/photos/90923523",
+   "photo_id": 90923523,
+   "sci": "Stylurus laurae",
+   "src": "inat-taxon",
+   "taxon_id": 113402
+  },
+  "little_blue_dragonlet": {
+   "by": "Dan Irizarry",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/127396/large.jpg",
+   "license": "cc-by-nc-sa",
+   "page": "https://www.inaturalist.org/photos/127396",
+   "photo_id": 127396,
+   "sci": "Erythrodiplax minuscula",
+   "src": "inat-taxon",
+   "taxon_id": 100403
+  },
+  "marl_pennant": {
+   "by": "Jerry Oldenettel",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/127402/large.jpg",
+   "license": "cc-by-nc-sa",
+   "page": "https://www.inaturalist.org/photos/127402",
+   "photo_id": 127402,
+   "sci": "Macrodiplax balteata",
+   "src": "inat-taxon",
+   "taxon_id": 104993
+  },
+  "needham_s_skimmer": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/1981555/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/1981555",
+   "photo_id": 1981555,
+   "sci": "Libellula needhami",
+   "src": "inat-taxon",
+   "taxon_id": 68911
+  },
+  "oklahoma_clubtail": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/3291690/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/3291690",
+   "photo_id": 3291690,
+   "sci": "Phanogomphus oklahomensis",
+   "src": "inat-taxon",
+   "taxon_id": 520993
+  },
+  "painted_skimmer": {
+   "by": "Alain Mochon",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/116407097/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/116407097",
+   "photo_id": 116407097,
+   "sci": "Libellula semifasciata",
+   "src": "inat-taxon",
+   "taxon_id": 104585
+  },
+  "prince_baskettail": {
+   "by": "Thomas Schultz",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/23761804/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/23761804",
+   "photo_id": 23761804,
+   "sci": "Epitheca princeps",
+   "src": "inat-taxon",
+   "taxon_id": 100215
+  },
+  "red_saddlebags": {
+   "by": "Doug Backlund",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/614865282/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/614865282",
+   "photo_id": 614865282,
+   "sci": "Tramea onusta",
+   "src": "inat-taxon",
+   "taxon_id": 114314
+  },
+  "red_tailed_pennant": {
+   "by": "Cameron Eckert",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/194593451/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/194593451",
+   "photo_id": 194593451,
+   "sci": "Brachymesia furcata",
+   "src": "inat-taxon",
+   "taxon_id": 95982
+  },
+  "regal_darner": {
+   "by": "Jennifer Linde",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/18254865/large.jpeg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/18254865",
+   "photo_id": 18254865,
+   "sci": "Coryphaeschna ingens",
+   "src": "inat-taxon",
+   "taxon_id": 98538
+  },
+  "roseate_skimmer": {
+   "by": "Cory  Campora",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/25056/large.jpg",
+   "license": "cc-by-sa",
+   "page": "https://www.inaturalist.org/photos/25056",
+   "photo_id": 25056,
+   "sci": "Orthemis ferruginea",
+   "src": "inat-taxon",
+   "taxon_id": 68233
+  },
+  "royal_river_cruiser": {
+   "by": "pondhawk",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/127434/large.jpg",
+   "license": "cc-by",
+   "page": "https://www.inaturalist.org/photos/127434",
+   "photo_id": 127434,
+   "sci": "Macromia taeniolata",
+   "src": "inat-taxon",
+   "taxon_id": 105049
+  },
+  "russet_tipped_clubtail": {
+   "by": "Micah Shively",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/427997290/large.jpeg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/427997290",
+   "photo_id": 427997290,
+   "sci": "Stylurus plagiatus",
+   "src": "inat-taxon",
+   "taxon_id": 113407
+  },
+  "sarracenia_spiketail": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/3090539/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/3090539",
+   "photo_id": 3090539,
+   "sci": "Zoraena sarracenia",
+   "src": "inat-taxon",
+   "taxon_id": 1578652
+  },
+  "seaside_dragonlet": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/262390/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/262390",
+   "photo_id": 262390,
+   "sci": "Erythrodiplax berenice",
+   "src": "inat-taxon",
+   "taxon_id": 100391
+  },
+  "slaty_skimmer": {
+   "by": "Linda Gail Price",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/1010516/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/1010516",
+   "photo_id": 1010516,
+   "sci": "Libellula incesta",
+   "src": "inat-taxon",
+   "taxon_id": 104580
+  },
+  "southern_snaketail": {
+   "by": "Diana-Terry Hibbitts",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/4095420/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/observations/3516486",
+   "photo_id": 4095420,
+   "sci": "Ophiogomphus australis",
+   "src": "inat-observation",
+   "taxon_id": 107652
+  },
+  "spangled_skimmer": {
+   "by": "John Rosford",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/285190559/large.jpg",
+   "license": "cc-by",
+   "page": "https://www.inaturalist.org/photos/285190559",
+   "photo_id": 285190559,
+   "sci": "Libellula cyanea",
+   "src": "inat-taxon",
+   "taxon_id": 104575
+  },
+  "spot_winged_glider": {
+   "by": "Ad Konings",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/153357061/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/153357061",
+   "photo_id": 153357061,
+   "sci": "Pantala hymenaea",
+   "src": "inat-taxon",
+   "taxon_id": 52584
+  },
+  "stream_cruiser": {
+   "by": "Drew Marold",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/127437/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/127437",
+   "photo_id": 127437,
+   "sci": "Macromia transversa",
+   "src": "inat-taxon",
+   "taxon_id": 1618798
+  },
+  "swamp_darner": {
+   "by": "Royal Tyler",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/129688798/large.jpg",
+   "license": "cc-by-nc-sa",
+   "page": "https://www.inaturalist.org/photos/129688798",
+   "photo_id": 129688798,
+   "sci": "Epiaeschna heros",
+   "src": "inat-taxon",
+   "taxon_id": 100034
+  },
+  "swift_river_cruiser": {
+   "by": "Eric Isley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/4933486/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/4933486",
+   "photo_id": 4933486,
+   "sci": "Macromia illinoiensis",
+   "src": "inat-taxon",
+   "taxon_id": 105034
+  },
+  "two_striped_forceptail": {
+   "by": "Greg Lasley",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/207245/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/207245",
+   "photo_id": 207245,
+   "sci": "Aphylla williamsoni",
+   "src": "inat-taxon",
+   "taxon_id": 94282
+  },
+  "variegated_meadowhawk": {
+   "by": "jj1228",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/551093205/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/551093205",
+   "photo_id": 551093205,
+   "sci": "Sympetrum corruptum",
+   "src": "inat-taxon",
+   "taxon_id": 68138
+  },
+  "wandering_glider": {
+   "by": "Mariano Fernández Kloster",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/180989775/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/180989775",
+   "photo_id": 180989775,
+   "sci": "Pantala flavescens",
+   "src": "inat-taxon",
+   "taxon_id": 108344
+  },
+  "widow_skimmer": {
+   "by": "Kevin Dodds",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/141019251/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/141019251",
+   "photo_id": 141019251,
+   "sci": "Libellula luctuosa",
+   "src": "inat-taxon",
+   "taxon_id": 47934
+  },
+  "yellow_sided_skimmer": {
+   "by": "Jim Lemon",
+   "download": "https://inaturalist-open-data.s3.amazonaws.com/photos/46666335/large.jpg",
+   "license": "cc-by-nc",
+   "page": "https://www.inaturalist.org/photos/46666335",
+   "photo_id": 46666335,
+   "sci": "Libellula flavida",
+   "src": "inat-taxon",
+   "taxon_id": 104576
+  }
+ },
  "LouisianaFrogIdentificationKey": {
   "american_toad": {
    "by": "Alex Shure",

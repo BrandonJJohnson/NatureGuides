@@ -59,7 +59,7 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
 
 <!--nd:begin head--><link rel="stylesheet" href="shared/nav.css?v=4d8f2b67fb"><!--nd:end head--></head>
 <body>
-<!--nd:begin nav--><nav class="nd-nav" aria-label="Field guides"><div class="nd-nav-inner"><a class="nd-brand" href="index.html">Louisiana Field Guides</a><button class="nd-toggle" type="button" aria-expanded="false" aria-controls="nd-menu">Menu</button><ul class="nd-menu" id="nd-menu"><li><a href="index.html" class="nd-current">Home</a></li><li><details class="nd-drop"><summary>Amphibians &amp; Reptiles</summary><div class="nd-panel"><a href="LouisianaFrogIdentificationKey.html">Frogs &amp; Toads</a><a href="LouisianaSalamandersIdentificationKey.html">Salamanders</a><a href="LouisianaLizardsIdentificationKey.html">Lizards &amp; Skinks</a><a href="LouisianaSnakeIdentificationKey.html">Snakes</a><a href="LouisianaTurtleIdentificationKey.html">Turtles</a></div></details></li><li><details class="nd-drop"><summary>Birds</summary><div class="nd-panel"><a href="LouisianaPasserinesIdentificationKey.html">Passerines (Songbirds)</a><a href="LouisianaRaptorsIdentificationKey.html">Raptors</a><a href="LouisianaWaterfowlIdentificationKey.html">Waterfowl</a><a href="LouisianaShorebirdsWadersIdentificationKey.html">Shorebirds &amp; Waders</a><a href="LouisianaSeabirdsIdentificationKey.html">Seabirds</a><a href="LouisianaGameBirdsIdentificationKey.html">Game Birds</a></div></details></li><li><a href="LouisianaMammalIdentificationKey.html">Mammals</a></li><li><details class="nd-drop"><summary>Insects</summary><div class="nd-panel"><a href="LouisianaButterflyIdentificationKey.html">Butterflies</a><a href="LouisianaUnderwingMothIdentificationKey.html">Underwing Moths</a><a href="LouisianaVelvetAntIdentificationKey.html">Velvet Ants</a></div></details></li><li><details class="nd-drop nd-inat"><summary>iNaturalist Reports</summary><div class="nd-panel"><a href="iNaturalistHighlights.html">iNaturalist Highlights<small>Lifers, firsts and notable finds by user or place</small></a></div></details></li></ul></div></nav><!--nd:end nav-->
+<!--nd:begin nav--><nav class="nd-nav" aria-label="Field guides"><div class="nd-nav-inner"><a class="nd-brand" href="index.html">Louisiana Field Guides</a><button class="nd-toggle" type="button" aria-expanded="false" aria-controls="nd-menu">Menu</button><ul class="nd-menu" id="nd-menu"><li><a href="index.html" class="nd-current">Home</a></li><li><details class="nd-drop"><summary>Amphibians &amp; Reptiles</summary><div class="nd-panel"><a href="LouisianaFrogIdentificationKey.html">Frogs &amp; Toads</a><a href="LouisianaSalamandersIdentificationKey.html">Salamanders</a><a href="LouisianaLizardsIdentificationKey.html">Lizards &amp; Skinks</a><a href="LouisianaSnakeIdentificationKey.html">Snakes</a><a href="LouisianaTurtleIdentificationKey.html">Turtles</a></div></details></li><li><details class="nd-drop"><summary>Birds</summary><div class="nd-panel"><a href="LouisianaPasserinesIdentificationKey.html">Passerines (Songbirds)</a><a href="LouisianaRaptorsIdentificationKey.html">Raptors</a><a href="LouisianaWaterfowlIdentificationKey.html">Waterfowl</a><a href="LouisianaShorebirdsWadersIdentificationKey.html">Shorebirds &amp; Waders</a><a href="LouisianaSeabirdsIdentificationKey.html">Seabirds</a><a href="LouisianaGameBirdsIdentificationKey.html">Game Birds</a></div></details></li><li><a href="LouisianaMammalIdentificationKey.html">Mammals</a></li><li><details class="nd-drop"><summary>Insects</summary><div class="nd-panel"><a href="LouisianaButterflyIdentificationKey.html">Butterflies</a><a href="LouisianaUnderwingMothIdentificationKey.html">Underwing Moths</a><a href="LouisianaVelvetAntIdentificationKey.html">Velvet Ants</a><a href="LouisianaDragonfliesIdentificationKey.html">Dragonflies</a><a href="LouisianaDamselfliesIdentificationKey.html">Damselflies</a></div></details></li><li><details class="nd-drop nd-inat"><summary>iNaturalist Reports</summary><div class="nd-panel"><a href="iNaturalistHighlights.html">iNaturalist Highlights<small>Lifers, firsts and notable finds by user or place</small></a></div></details></li></ul></div></nav><!--nd:end nav-->
 
 <header class="guide-header">
   <div class="header-inner">
@@ -70,12 +70,9 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
 </header>
 
 <main class="main-inner">
-  <div class="guide-grid">
-
+  <div class="guide-grid"><!--nd:begin keep-guide-cards-->
     <a class="guide-card" href="LouisianaFrogIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaFrogIdentificationKey/green_treefrog.jpg" alt="Green Treefrog" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaFrogIdentificationKey/green_treefrog.jpg" alt="Green Treefrog" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 31 Species</div>
         <h2 class="card-name">Frogs &amp; Toads</h2>
@@ -84,10 +81,18 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
       </div>
     </a>
 
-    <a class="guide-card" href="LouisianaLizardsIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaLizardsIdentificationKey/green_anole.jpg" alt="Green Anole" loading="lazy">
+    <a class="guide-card" href="LouisianaSalamandersIdentificationKey.html">
+      <div class="card-glyph"><img src="photos/LouisianaSalamandersIdentificationKey/spotted_sal.jpg" alt="Spotted Salamander" loading="lazy"></div>
+      <div class="card-body">
+        <div class="card-eyebrow">Field Key · 24 Species</div>
+        <h2 class="card-name">Salamanders</h2>
+        <p class="card-desc">Browse and identify the 24 salamander species of Louisiana with habitat, feature, and iNaturalist data.</p>
+        <span class="card-cta">Open the key</span>
       </div>
+    </a>
+
+    <a class="guide-card" href="LouisianaLizardsIdentificationKey.html">
+      <div class="card-glyph"><img src="photos/LouisianaLizardsIdentificationKey/green_anole.jpg" alt="Green Anole" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 14 Species</div>
         <h2 class="card-name">Lizards &amp; Skinks</h2>
@@ -97,33 +102,17 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaSnakeIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaSnakeIdentificationKey/corn_snake.jpg" alt="Corn Snake" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaSnakeIdentificationKey/corn_snake.jpg" alt="Corn Snake" loading="lazy"></div>
       <div class="card-body">
-        <div class="card-eyebrow">Field Key · 35 Species</div>
+        <div class="card-eyebrow">Field Key · 41 Species</div>
         <h2 class="card-name">Snakes</h2>
         <p class="card-desc">Distinguish venomous species and look-alikes among the 38 snake species recorded in Louisiana, with habitat notes.</p>
         <span class="card-cta">Open the key</span>
       </div>
     </a>
 
-    <a class="guide-card" href="LouisianaSalamandersIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaSalamandersIdentificationKey/spotted_sal.jpg" alt="Spotted Salamander" loading="lazy">
-      </div>
-      <div class="card-body">
-        <div class="card-eyebrow">Field Key · 24 Species</div>
-        <h2 class="card-name">Salamanders</h2>
-        <p class="card-desc">Browse and identify the 24 salamander species of Louisiana with habitat, feature, and iNaturalist data.</p>
-        <span class="card-cta">Open the key</span>
-      </div>
-    </a>
-
     <a class="guide-card" href="LouisianaTurtleIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaTurtleIdentificationKey/slider.jpg" alt="Red-eared Slider" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaTurtleIdentificationKey/slider.jpg" alt="Pond Slider" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 18 Species</div>
         <h2 class="card-name">Turtles</h2>
@@ -133,9 +122,7 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaPasserinesIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaPasserinesIdentificationKey/northern_cardinal.jpg" alt="Northern Cardinal" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaPasserinesIdentificationKey/northern_cardinal.jpg" alt="Northern Cardinal" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 134 Species</div>
         <h2 class="card-name">Passerines (Songbirds)</h2>
@@ -145,9 +132,7 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaRaptorsIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaRaptorsIdentificationKey/red_tailed_hawk.jpg" alt="Red-tailed Hawk" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaRaptorsIdentificationKey/red_tailed_hawk.jpg" alt="Red-tailed Hawk" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 22 Species</div>
         <h2 class="card-name">Raptors (Birds of Prey)</h2>
@@ -157,9 +142,7 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaWaterfowlIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaWaterfowlIdentificationKey/wood_duck.jpg" alt="Wood Duck" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaWaterfowlIdentificationKey/wood_duck.jpg" alt="Wood Duck" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 23 Species</div>
         <h2 class="card-name">Waterfowl</h2>
@@ -169,9 +152,7 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaShorebirdsWadersIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaShorebirdsWadersIdentificationKey/roseate_spoonbill.jpg" alt="Roseate Spoonbill" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaShorebirdsWadersIdentificationKey/roseate_spoonbill.jpg" alt="Roseate Spoonbill" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 52 Species</div>
         <h2 class="card-name">Shorebirds &amp; Waders</h2>
@@ -181,9 +162,7 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaSeabirdsIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaSeabirdsIdentificationKey/brown_pelican.jpg" alt="Brown Pelican" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaSeabirdsIdentificationKey/brown_pelican.jpg" alt="Brown Pelican" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 23 Species</div>
         <h2 class="card-name">Seabirds</h2>
@@ -193,9 +172,7 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaGameBirdsIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaGameBirdsIdentificationKey/wild_turkey.jpg" alt="Wild Turkey" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaGameBirdsIdentificationKey/wild_turkey.jpg" alt="Wild Turkey" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 7 Species</div>
         <h2 class="card-name">Game Birds</h2>
@@ -205,9 +182,7 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaMammalIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaMammalIdentificationKey/louisiana_black_bear.jpg" alt="Louisiana Black Bear" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaMammalIdentificationKey/louisiana_black_bear.jpg" alt="Louisiana Black Bear" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 50 Species</div>
         <h2 class="card-name">Mammals</h2>
@@ -217,9 +192,7 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaButterflyIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaButterflyIdentificationKey/eastern_tiger_swallowtail.jpg" alt="Eastern Tiger Swallowtail" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaButterflyIdentificationKey/eastern_tiger_swallowtail.jpg" alt="Eastern Tiger Swallowtail" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 101 Species</div>
         <h2 class="card-name">Butterflies</h2>
@@ -229,9 +202,7 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaUnderwingMothIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaUnderwingMothIdentificationKey/catocala_amatrix.jpg" alt="Underwing moth" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaUnderwingMothIdentificationKey/catocala_amatrix.jpg" alt="Sweetheart Underwing" loading="lazy"></div>
       <div class="card-body">
         <div class="card-eyebrow">Field Key · 54 Species</div>
         <h2 class="card-name">Underwing Moths</h2>
@@ -241,17 +212,35 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
     </a>
 
     <a class="guide-card" href="LouisianaVelvetAntIdentificationKey.html">
-      <div class="card-glyph">
-        <img src="photos/LouisianaVelvetAntIdentificationKey/occidentalis.jpg" alt="Velvet ant" loading="lazy">
-      </div>
+      <div class="card-glyph"><img src="photos/LouisianaVelvetAntIdentificationKey/occidentalis.jpg" alt="Eastern Velvet Ant" loading="lazy"></div>
       <div class="card-body">
-        <div class="card-eyebrow">Field Key &middot; 13 Species</div>
+        <div class="card-eyebrow">Field Key · 13 Species</div>
         <h2 class="card-name">Velvet Ants</h2>
         <p class="card-desc">From the large, unmistakable Eastern Velvet Ant (&lsquo;cow killer&rsquo;) to several easily-confused look-alikes, identify 13 of Louisiana&rsquo;s velvet ants (Mutillidae) &mdash; wasps, not true ants.</p>
         <span class="card-cta">Open the key</span>
       </div>
     </a>
 
+    <a class="guide-card" href="LouisianaDragonfliesIdentificationKey.html">
+      <div class="card-glyph"><img src="photos/LouisianaDragonfliesIdentificationKey/eastern_pondhawk.jpg" alt="Eastern Pondhawk" loading="lazy"></div>
+      <div class="card-body">
+        <div class="card-eyebrow">Field Key · 60 Species</div>
+        <h2 class="card-name">Dragonflies</h2>
+        <p class="card-desc">Identify 60 species of Louisiana dragonflies with a step-by-step key, photo gallery, and iNaturalist records.</p>
+        <span class="card-cta">Open the key</span>
+      </div>
+    </a>
+
+    <a class="guide-card" href="LouisianaDamselfliesIdentificationKey.html">
+      <div class="card-glyph"><img src="photos/LouisianaDamselfliesIdentificationKey/ebony_jewelwing.jpg" alt="Ebony Jewelwing" loading="lazy"></div>
+      <div class="card-body">
+        <div class="card-eyebrow">Field Key · 32 Species</div>
+        <h2 class="card-name">Damselflies</h2>
+        <p class="card-desc">Identify 32 species of Louisiana damselflies with a step-by-step key, photo gallery, and iNaturalist records.</p>
+        <span class="card-cta">Open the key</span>
+      </div>
+    </a>
+  <!--nd:end keep-guide-cards-->
   </div>
 
   <h2 class="section-title" id="inaturalist">iNaturalist Reports</h2>

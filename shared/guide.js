@@ -833,13 +833,13 @@
       common: function (a, b) { return byCommon(a, b) || nameOf(a).localeCompare(nameOf(b)); },
       rare: function (a, b) { return (OBS[a] || 0) - (OBS[b] || 0) || nameOf(a).localeCompare(nameOf(b)); },
       sci: function (a, b) { return String(sciOf(a)).localeCompare(String(sciOf(b))); },
-      family: function (a, b) { return String(SPECIES[a].fam || '').localeCompare(String(SPECIES[b].fam || '')) || nameOf(a).localeCompare(nameOf(b)); },
+      family: function (a, b) { return String(SPECIES[a].family || '').localeCompare(String(SPECIES[b].family || '')) || nameOf(a).localeCompare(nameOf(b)); },
     }[gal.sort] || null;
     if (cmp) cards.slice().sort(function (x, y) { return cmp(cardKey(x), cardKey(y)); }).forEach(function (c) { grid.appendChild(c); });
     var shown = 0;
     cards.forEach(function (c) {
       var k = cardKey(c), sp = SPECIES[k] || {};
-      var hay = (nameOf(k) + ' ' + sciOf(k) + ' ' + (sp.fam || '')).toLowerCase();
+      var hay = (nameOf(k) + ' ' + sciOf(k) + ' ' + (sp.family || '')).toLowerCase();
       c.classList.toggle('nd-hide', !!q && hay.indexOf(q) < 0);
       if (!c.classList.contains('hidden') && !c.classList.contains('nd-hide')) shown++;
     });

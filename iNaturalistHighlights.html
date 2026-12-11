@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>iNaturalist Highlights</title>
-<link rel="stylesheet" href="assets/highlights.css?v=11167f2579">
+<link rel="stylesheet" href="assets/highlights.css?v=c82250ad9f">
 
 <!--nd:begin head--><link rel="stylesheet" href="shared/nav.css?v=4d8f2b67fb"><!--nd:end head--></head>
 <body>
@@ -21,6 +21,15 @@
       <button class="mode-btn active" data-mode="user">Search by User</button>
       <button class="mode-btn" data-mode="place">Search by Place</button>
     </div>
+  </div>
+
+  <div class="panel starter-panel" id="starterPanel" style="display:none;">
+    <div class="search-row">
+      <span id="starterText" class="starter-text"></span>
+      <button id="starterLoadBtn" class="secondary" title="Load the starter data shipped with this site into this browser's cache (merges with what's already here)">Load starter data</button>
+    </div>
+    <div class="status-line" id="starterNote"></div>
+    <div class="status-line" id="starterStatus"></div>
   </div>
 
   <div id="userSearchPanel">
@@ -226,7 +235,8 @@
   iCloud, Box and any other service work through their synced folders or the phone share sheet.
 </footer>
 
-<script src="assets/highlights.js?v=6b11045380"></script>
+<script src="assets/highlights-starter-info.js?v=6ede6063ea"></script>
+<script src="assets/highlights.js?v=5509c2f43e"></script>
 
 <!--nd:begin script--><script src="shared/nav.js?v=620e9c31c4"></script><!--nd:end script--></body>
 </html>

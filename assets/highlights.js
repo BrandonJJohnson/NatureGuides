@@ -4589,7 +4589,11 @@
       const db = await dbPromise;
       const placeId = place.id;
       const syncStartedAt = new Date().toISOString();
-      const meta = mode === 'full' ? undefined : await idbGet(db, 'place_search_meta', placeId);
+      let meta = mode === 'full' ? undefined : await idbGet(db, 'place_search_meta', placeId);
+      if (mode === 'load' && await ensureStarterPlace(placeId, meta, setPlaceStatus)) {
+        if (myGen !== currentPlaceGeneration) return;
+        meta = await idbGet(db, 'place_search_meta', placeId);
+      }
       let speciesList = null;
       let syncSummary = null;
 
@@ -5561,15 +5565,152 @@
     setBackupStatus(name ? `Unlinked ${name}. The file itself was left as-is.` : '');
   }));
 
+  // ---------- Starter dataset shipped with the site (written by tools/make_starter.py) ----------
+  //
+  // assets/highlights-starter-info.js (loaded with the page) lists the starter's parts: one per
+  // place (assets/starter/<placeId>.js) plus, optionally, one with users. Each part is a zipped,
+  // base64-encoded backup in a .js file, so it also loads from a copy of the site opened straight
+  // from disk, and is only fetched when used:
+  //   - "auto" parts load into an empty browser on the first visit (or with the panel's button);
+  //   - every place part, auto or not, loads when someone searches that place and this browser
+  //     doesn't have it yet (see loadPlace), so big neighbouring states cost nothing until asked for.
+  // Parts go through the same merge as "Import from file": anything newer already here is kept.
+  const STARTER = window.ND_HIGHLIGHTS_STARTER && Array.isArray(window.ND_HIGHLIGHTS_STARTER.parts) ? window.ND_HIGHLIGHTS_STARTER : null;
+  const starterParts = STARTER ? STARTER.parts : [];
+  const autoParts = starterParts.filter((p) => p.auto);
+  let starterApplied = null; // { partKey: version } of parts merged into this browser
+  let starterChain = Promise.resolve(); // one part at a time
+
+  async function starterAppliedMap() {
+    if (!starterApplied) {
+      try { starterApplied = (await settingsGet('starterParts')) || {}; } catch { starterApplied = {}; }
+    }
+    return starterApplied;
+  }
+  function starterPlacePart(placeId) { return starterParts.find((p) => p.kind === 'place' && p.placeId === placeId) || null; }
+  function setStarterStatus(text) { const s = el('starterStatus'); if (s) s.textContent = text; }
+  const mb = (bytes) => `${(bytes / 1e6).toFixed(1)} MB`;
+
+  function loadPartScript(part) {
+    const have = window.ND_HIGHLIGHTS_STARTER_PARTS && window.ND_HIGHLIGHTS_STARTER_PARTS[part.key];
+    if (have) return Promise.resolve(have);
+    return new Promise((resolve, reject) => {
+      const s = document.createElement('script');
+      s.src = new URL(`${part.file}?v=${encodeURIComponent(part.version)}`, location.href).href;
+      s.onload = () => {
+        const b64 = window.ND_HIGHLIGHTS_STARTER_PARTS && window.ND_HIGHLIGHTS_STARTER_PARTS[part.key];
+        s.remove();
+        b64 ? resolve(b64) : reject(new Error('the starter file is empty'));
+      };
+      s.onerror = () => { s.remove(); reject(new Error('the starter data could not be downloaded')); };
+      document.head.appendChild(s);
+    });
+  }
+
+  // Downloads and merges one part. Returns mergeImportStores' result.
+  function applyStarterPart(part, onProgress) {
+    const run = starterChain.then(async () => {
+      const applied = await starterAppliedMap();
+      if (applied[part.key] === part.version) return { written: 0, skipped: 0 };
+      const b64 = await loadPartScript(part);
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const { stores } = decodeBackup(JSON.parse(await readZipJsonText(bytes)));
+      const res = await mergeImportStores(stores, onProgress);
+      delete window.ND_HIGHLIGHTS_STARTER_PARTS[part.key]; // free the memory; it is in the cache now
+      applied[part.key] = part.version;
+      await settingsSet('starterParts', { ...applied });
+      return res;
+    });
+    starterChain = run.catch(() => {});
+    return run;
+  }
+
+  // Called by loadPlace before it looks at the cache: if the starter has this place and this
+  // browser has no copy (or an older one), merge the starter's copy in first.
+  async function ensureStarterPlace(placeId, meta, say) {
+    const part = starterPlacePart(placeId);
+    if (!part) return false;
+    const applied = await starterAppliedMap();
+    if (applied[part.key] === part.version) return false;
+    if (meta && meta.lastSyncAt && part.lastSyncAt && meta.lastSyncAt >= part.lastSyncAt) return false;
+    say(`Loading ${part.name} from the site's starter data (${mb(part.bytes)}) instead of downloading it all from iNaturalist...`);
+    try {
+      await applyStarterPart(part, (done, total) => say(`Loading ${part.name} from the starter data: ${done.toLocaleString()} / ${total.toLocaleString()} records...`));
+      return true;
+    } catch (err) {
+      say(`Could not load the starter data (${err.message}); fetching from iNaturalist instead...`);
+      return false;
+    }
+  }
+
+  async function applyAutoParts(auto) {
+    const applied = await starterAppliedMap();
+    const todo = autoParts.filter((p) => applied[p.key] !== p.version);
+    if (!todo.length) return;
+    el('starterLoadBtn').disabled = true;
+    const say = (t) => { setStarterStatus(t); setBackupStatus(t); };
+    const total = todo.reduce((n, p) => n + p.bytes, 0);
+    let written = 0, skipped = 0;
+    try {
+      say(`${auto ? 'First visit: loading' : 'Loading'} the starter data (${mb(total)}), so you don't have to download it all from iNaturalist...`);
+      await withBackupButtonsDisabled(async () => {
+        for (const part of todo) {
+          const label = part.kind === 'place' ? part.name : 'observers';
+          const res = await applyStarterPart(part, (done, n) => say(`Loading the starter data (${label}): ${done.toLocaleString()} / ${n.toLocaleString()} records...`));
+          written += res.written; skipped += res.skipped;
+        }
+      });
+      const asOf = STARTER.exportedAt ? new Date(STARTER.exportedAt).toLocaleDateString() : '';
+      say(`Starter data loaded${asOf ? ` (as of ${asOf})` : ''}: ${written.toLocaleString()} records` +
+        (skipped ? `, ${skipped.toLocaleString()} skipped because this browser already had the same or newer data` : '') +
+        '. Load a user or place: only what changed since then is fetched from iNaturalist.');
+      el('starterLoadBtn').style.display = 'none';
+    } catch (err) {
+      say(`Could not load the starter data: ${err.message}. You can still search; everything is fetched from iNaturalist instead.`);
+      el('starterLoadBtn').disabled = false;
+    }
+  }
+
+  function starterSummaryText() {
+    const n = (x) => x.toLocaleString();
+    const placeList = (ps) => ps.map((p) => `${p.name} (${n(p.species)} species)`).join(', ');
+    const autoPlaces = autoParts.filter((p) => p.kind === 'place');
+    const lazyPlaces = starterParts.filter((p) => p.kind === 'place' && !p.auto);
+    const users = autoParts.filter((p) => p.kind === 'users').flatMap((p) => p.users.map((u) => u.username));
+    const parts = [];
+    if (autoPlaces.length) parts.push(`${placeList(autoPlaces)}`);
+    if (users.length) parts.push(`${users.length} observer${users.length === 1 ? '' : 's'}: ${users.join(', ')}`);
+    if (lazyPlaces.length) parts.push(`and, when you search them, ${placeList(lazyPlaces)}`);
+    return parts.join('; ');
+  }
+
   (async () => {
     if (canLinkFile) {
       try { linkedFileHandle = (await settingsGet('linkedFileHandle')) || null; } catch { linkedFileHandle = null; }
     }
     await updateBackupUI();
     const db = await dbPromise;
-    const meta = await idbGetAll(db, 'user_meta');
-    const placeMeta = await idbGetAll(db, 'place_search_meta');
-    if (db && !meta.length && !placeMeta.length) {
+    const meta = db ? await idbGetAll(db, 'user_meta') : [];
+    const placeMeta = db ? await idbGetAll(db, 'place_search_meta') : [];
+    const empty = db && !meta.length && !placeMeta.length;
+    if (STARTER && db && starterParts.length) {
+      const asOf = STARTER.exportedAt ? new Date(STARTER.exportedAt).toLocaleDateString() : '';
+      el('starterText').textContent = `Starter data${asOf ? `, as of ${asOf}` : ''}${STARTER.sharedBy ? `, shared by ${STARTER.sharedBy}` : ''}: ${starterSummaryText()}.`;
+      el('starterNote').textContent = STARTER.note || '';
+      el('starterLoadBtn').addEventListener('click', () => applyAutoParts(false));
+      const applied = await starterAppliedMap();
+      const pending = autoParts.filter((p) => applied[p.key] !== p.version);
+      if (!pending.length) return;
+      el('starterPanel').style.display = '';
+      if (empty) { applyAutoParts(true); return; }
+      setStarterStatus(pending.some((p) => applied[p.key])
+        ? 'An updated starter dataset is available. Loading it keeps anything newer you already have.'
+        : 'Load it to skip downloading these from iNaturalist. Anything newer you already have is kept.');
+      return;
+    }
+    if (empty) {
       setBackupStatus('The local cache is empty. If you have a backup file from before, click "Import from file" to restore it.');
     }
   })();

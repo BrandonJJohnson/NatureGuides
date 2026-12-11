@@ -623,3 +623,7 @@
     .usage-bar { grid-template-columns: minmax(0, 38%) minmax(30px, 1fr) max-content; font-size: 0.82rem; }
     .share-options { grid-template-columns: 1fr; }
   }
+
+/* Starter dataset offer (see tools/make_starter.py) */
+.starter-panel .starter-text { flex: 1 1 320px; font-size: 0.9em; line-height: 1.45; }
+.starter-panel #starterStatus:empty, .starter-panel #starterNote:empty { display: none; }

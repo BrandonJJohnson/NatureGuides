@@ -167,3 +167,35 @@ their browser.
 - Search, sorting, live counts, sounds, keyboard shortcuts, interactive chart: `shared/guide.js`
 
 Then run `python tools/sync_shared.py`, so browsers pick up the new files instead of cached ones.
+
+## iNaturalist Highlights starter data
+
+`iNaturalistHighlights.html` ships with a starter dataset, so visitors don't have to download
+whole places from iNaturalist the first time. It is one file per place in `assets/starter/`:
+
+- **Automatic** places (currently the four Louisiana ones) load into an empty browser on the
+  first visit, in a few seconds. A browser that already has data gets a "Load starter data"
+  button instead.
+- **On-demand** places (currently Mississippi, Alabama, Arkansas and Texas) load only when
+  someone searches that place, so big states don't slow down everyone's first visit.
+
+Either way it is merged like "Import from file": anything newer in the browser is kept, and
+afterwards the page fetches only what changed on iNaturalist.
+
+To update it, search the places you want in the page, export a backup ("Export to file", or
+use your linked auto-save file), then:
+
+```
+python tools/make_starter.py path/to/inat-highlights-backup.zip --no-users --on-demand 37,18,19,36
+python tools/sync_shared.py
+```
+
+Options:
+- `--places 27,2208` keeps only some places.
+- `--on-demand 37,18` lists the place ids that load only when searched; every other place loads automatically.
+- `--no-users` leaves out people. Without it, users in the backup are included, and `--users a,b` picks which ones.
+- `--note "…"` and `--shared-by "…"` add text that visitors see.
+- `--remove` stops offering a starter.
+
+Place ids: Louisiana 27, Mississippi 37, Alabama 19, Arkansas 36, Texas 18, East Baton Rouge
+2208. Cloud backup settings in the backup are always removed.

@@ -11,8 +11,20 @@ new version right away instead of a cached copy (GitHub Pages caches files for ~
 
 Everything injected is wrapped in <!--nd:begin NAME--> ... <!--nd:end NAME--> markers,
 so the script is safe to run repeatedly: old blocks are replaced, never duplicated.
-To add a guide, add it to shared/site.json (label, href, iNaturalist ancestor taxon id,
-sound-button label) and re-run.
+Links to a page's own files (e.g. assets/highlights.css) get a ?v=<content hash> too.
+
+What a guide page loads, in order:
+    shared/guide-base.css, then the guide's own <style> (theme colours and extras)
+    photos/<guide>/photos.js   PHOTOS + PHOTO_META, written by tools/update_photos.py
+    shared/guide-app.js        the key, gallery, flow chart, picker... shared by every guide
+    the guide's own <script>   its data (SPECIES, KEY, KEY_PHOTOS, OBS) and any function it
+                               does differently (it replaces the shared one of that name)
+    shared/guide.js            site-wide features layered on top
+
+To add a guide: create the page (copy an existing guide and change its data), add it to
+shared/site.json (label, href, iNaturalist ancestor taxon id, sound-button label), then run
+    python tools/update_photos.py --only <name>   # picks and saves a photo per species
+    python tools/sync_shared.py
 """
 import hashlib
 import html
@@ -43,10 +55,15 @@ SHARED = ROOT / "shared"
 SITE = json.loads((SHARED / "site.json").read_text(encoding="utf-8"))
 
 
+def versioned(path):
+    """URL for a site file (path relative to the site root), versioned by its content so
+    caches refresh when it changes."""
+    digest = hashlib.sha1((ROOT / path).read_bytes()).hexdigest()[:10]
+    return f"{path}?v={digest}"
+
+
 def asset(name):
-    """Relative URL for a shared file, versioned by its content so caches refresh on change."""
-    digest = hashlib.sha1((SHARED / name).read_bytes()).hexdigest()[:10]
-    return f"shared/{name}?v={digest}"
+    return versioned(f"shared/{name}")
 
 
 def css_link(name):
@@ -55,6 +72,26 @@ def css_link(name):
 
 def js_tag(name):
     return f'<script src="{asset(name)}"></script>'
+
+
+LOCAL_ASSET = re.compile(r'(\s(?:src|href)=")((?!https?:|//|data:)[^"?#]+\.(?:css|js))(?:\?v=[0-9a-f]+)?(")')
+
+
+def stamp_versions(text):
+    """Give every link to a local .css/.js file (e.g. a page's own assets/*.css) a ?v=hash."""
+    def sub(m):
+        if not (ROOT / m.group(2)).is_file():
+            return m.group(0)
+        return m.group(1) + versioned(m.group(2)) + m.group(3)
+    return LOCAL_ASSET.sub(sub, text)
+
+
+def main_script_start(text):
+    """Offset of the <script> tag holding the guide's own data and code (the one with SPECIES)."""
+    for m in re.finditer(r"<script>(.*?)</script>", text, flags=re.S):
+        if "const SPECIES" in m.group(1):
+            return m.start()
+    raise ValueError("guide script (const SPECIES) not found")
 
 
 def block(name, content):
@@ -228,6 +265,12 @@ def patch_guide(text, item):
         raise ValueError("guide has no <style> block")
     text = text[:i] + "\n" + block("base-css", css_link("guide-base.css")) + text[i:]  # strip_blocks removes exactly "\n"+block
     text = insert_after_body(text, block("nav", nav_html(item["href"])))
+    # Before the guide's own script: its photos (PHOTOS / PHOTO_META, see tools/update_photos.py)
+    # and the shared key code, which the guide's script builds on and may override.
+    photos_js = f"photos/{cfg['id']}/photos.js"
+    app = (f'<script src="{versioned(photos_js)}"></script>' if (ROOT / photos_js).is_file() else "") + js_tag("guide-app.js")
+    i = main_script_start(text)
+    text = text[:i] + "\n" + block("app", app) + text[i:]   # strip_blocks removes exactly "\n"+block
     end = text.rfind("</script>") + len("</script>")
     return text[:end] + "\n" + script + text[end:]
 
@@ -249,7 +292,7 @@ def main():
         if not p.exists():
             print("skip (missing)", p.name); continue
         src = p.read_text(encoding="utf-8")
-        out = patch_guide(strip_blocks(src), item)
+        out = stamp_versions(patch_guide(strip_blocks(src), item))
         if out != src:
             save(p, out)
         print("guide ", p.name)
@@ -258,7 +301,7 @@ def main():
         if not p.exists():
             print("skip (missing)", href); continue
         src = p.read_text(encoding="utf-8")
-        out = patch_plain(strip_blocks(src), href)
+        out = stamp_versions(patch_plain(strip_blocks(src), href))
         if out != src:
             save(p, out)
         print("page  ", p.name)

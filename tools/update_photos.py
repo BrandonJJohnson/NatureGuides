@@ -1,8 +1,15 @@
-"""Pick the best freely licensed photo for every species in every guide and embed it.
+"""Pick the best freely licensed photo for every species in every guide and save it.
 
     python tools/update_photos.py                 # all guides, keep earlier picks
     python tools/update_photos.py --refresh       # re-pick everything not pinned
     python tools/update_photos.py --only Frog     # guides whose file name contains "Frog"
+
+Where the photos live (the same for every guide, so a guide's HTML needs no photo code):
+    photos/<guide file name without .html>/<species key>.jpg
+    photos/<guide file name without .html>/photos.js   (generated: credits + PHOTOS lookup)
+tools/sync_shared.py links photos.js into the guide, which gets PHOTOS[key] (the image URL)
+and PHOTO_META[key] (photographer, license, source page) from it. Add a species to a guide's
+SPECIES and run this tool: its photo is picked, saved and listed in photos.js automatically.
 
 Where the photos come from, best first:
   1. iNaturalist taxon photos: the photos iNaturalist's curators chose to represent the
@@ -14,9 +21,10 @@ Where the photos come from, best first:
 Only reusable licenses are used: CC0, CC BY, CC BY-SA, CC BY-NC and CC BY-NC-SA (no
 "no derivatives", no all-rights-reserved).
 
-Each photo is resized (longest side 720 px), re-encoded as a compact JPEG and embedded in
-the guide's PHOTOS, so the guides keep working offline. Who took it, its license and a link
-to its source go in PHOTO_META next to PHOTOS; shared/guide.js shows them as the credit.
+Each photo is resized (longest side 720 px) and re-encoded as a compact JPEG, so the guides
+load quickly and keep working offline from a local copy of the site. Who took it, its license
+and a link to its source go in PHOTO_META; shared/guide.js shows them as the credit. Each
+image URL carries ?v=<content hash>, so browsers fetch a photo again only when it changes.
 
 Curated photos of observations that observers annotated as not adult (egg, larva, pupa,
 juvenile...) or as dead are skipped, and in insect guides ones annotated "Adult" are preferred.
@@ -27,6 +35,10 @@ that species:  python tools/update_photos.py --only Butterfly --species silver_s
 To choose a photo yourself, find its id (the number in an iNaturalist photo's URL) and pin it:
     python tools/update_photos.py --only Frog --pin cajun_chorus=650603160
 A pinned entry ("pinned": true) is never replaced, even with --refresh.
+To use a photo from somewhere else, save it as photos/<guide>/<key>.jpg and add a pinned entry
+without "download" to photo_sources.json, e.g.
+    "my_species": {"pinned": true, "by": "Jane Doe", "license": "cc-by", "page": "https://..."}
+The file is then kept as it is and credited from that entry.
 Downloads are cached in the system temp folder.
 """
 import argparse, base64, glob, hashlib, io, json, os, re, subprocess, sys, tempfile, time
@@ -36,6 +48,7 @@ from PIL import Image, ImageOps
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = os.path.join(ROOT, 'tools', 'photo_sources.json')
+PHOTO_ROOT = os.path.join(ROOT, 'photos')
 CACHE = os.path.join(tempfile.gettempdir(), 'nd-photo-cache')
 API = 'https://api.inaturalist.org/v2'
 UA = 'NatureGuides-photo-tool/1.0 (static field guides)'
@@ -262,13 +275,100 @@ def fetch_image(url):
         return f.read()
 
 
-def to_data_uri(raw):
+def to_jpeg(raw):
     im = ImageOps.exif_transpose(Image.open(io.BytesIO(raw)))
     im = im.convert('RGB')
     im.thumbnail((MAX_SIDE, MAX_SIDE), Image.LANCZOS)
     buf = io.BytesIO()
     im.save(buf, 'JPEG', quality=QUALITY, optimize=True, progressive=True)
-    return 'data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode('ascii')
+    return buf.getvalue()
+
+
+def write_if_changed(path, data):
+    """Write bytes unless the file already holds them; True if it was written."""
+    if os.path.exists(path):
+        with open(path, 'rb') as f:
+            if f.read() == data:
+                return False
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'wb') as f:
+        f.write(data)
+    return True
+
+
+def photo_dir(gid):
+    return os.path.join(PHOTO_ROOT, gid)
+
+
+def write_photos_js(gid, meta):
+    """photos/<gid>/photos.js: credits for every photo in the folder plus the PHOTOS lookup the
+    guide uses. The lookup is built from the folder's own path, so the guide's HTML never
+    lists photos itself."""
+    d = photo_dir(gid)
+    keys = sorted(f[:-4] for f in os.listdir(d) if f.endswith('.jpg')) if os.path.isdir(d) else []
+    lines = []
+    for k in keys:
+        with open(os.path.join(d, k + '.jpg'), 'rb') as f:
+            v = hashlib.sha1(f.read()).hexdigest()[:8]
+        m = {'v': v}
+        m.update({x: meta[k][x] for x in ('by', 'license', 'license_label', 'page', 'src') if (meta.get(k) or {}).get(x)})
+        lines.append(json.dumps(k) + ':' + json.dumps(m, separators=(',', ':'), ensure_ascii=False))
+    js = ('/* Photos for ' + gid + '.html, written by tools/update_photos.py. Do not edit by hand:\n'
+          '   change tools/photo_sources.json or the .jpg files and re-run the tool.\n'
+          '   PHOTO_META[key]: v (content hash), by, license, page (source), src.\n'
+          '   PHOTOS[key]: the image URL, photos/' + gid + '/<key>.jpg?v=<v>. */\n'
+          'var PHOTO_META = {\n' + ',\n'.join(lines) + '\n};\n'
+          'var PHOTOS = (function (dir, meta) {\n'
+          '  var p = {};\n'
+          "  for (var k in meta) p[k] = dir + k + '.jpg?v=' + meta[k].v;\n"
+          '  return p;\n'
+          '})(' + json.dumps('photos/' + gid + '/') + ', PHOTO_META);\n')
+    write_if_changed(os.path.join(d, 'photos.js'), js.encode('utf-8'))
+    return keys
+
+
+def read_photos_js(gid):
+    """PHOTO_META as last written (credits for photos kept without a manifest entry)."""
+    p = os.path.join(photo_dir(gid), 'photos.js')
+    if not os.path.exists(p):
+        return {}
+    text = open(p, encoding='utf-8').read()
+    m = re.search(r'var PHOTO_META = (\{.*?\n\});', text, re.S)
+    return json.loads(m.group(1)) if m else {}
+
+
+def move_embedded_photos(path, text, gid):
+    """Older guides carried their photos inline as base64 (`const PHOTOS = {...}` and
+    `const PHOTO_META = {...}`). Save them as files and drop both from the page."""
+    span = obj_span(text, 'PHOTOS')
+    if not span:
+        return text, {}
+    ps, pe = span
+    photos = json.loads(text[ps:pe])
+    meta = {}
+    ms = obj_span(text, 'PHOTO_META')
+    if ms:
+        meta = json.loads(text[ms[0]:ms[1]])
+    for k, uri in photos.items():
+        if not re.fullmatch(r'[\w-]+', k):
+            raise SystemExit(f'{gid}: species key {k!r} is not usable as a file name')
+        m = re.match(r'data:image/[\w+.-]+;base64,(.*)', uri or '', re.S)
+        if m:
+            write_if_changed(os.path.join(photo_dir(gid), k + '.jpg'), base64.b64decode(m.group(1)))
+    # Remove the declarations (and the line each sat on).
+    for name in ('PHOTO_META', 'PHOTOS'):
+        span = obj_span(text, name)
+        if not span:
+            continue
+        start = text.rfind('\n', 0, text.find('const ' + name)) + 1
+        end = span[1] + (1 if text[span[1]:span[1] + 1] == ';' else 0)
+        if text[end:end + 1] == '\n':
+            end += 1
+        text = text[:start] + text[end:]
+    with open(path, 'w', encoding='utf-8', newline='') as f:
+        f.write(text)
+    print(f'    moved {len(photos)} embedded photos to photos/{gid}/')
+    return text, meta
 
 
 # ───────────────────────── main ─────────────────────────
@@ -277,6 +377,8 @@ def pick_for(species, ancestor, keep):
     # Insects' eggs, caterpillars and pupae look nothing like the adults the keys describe, so
     # for insect guides a curated photo known to show an adult is preferred. (For vertebrates
     # that preference only pulls in weaker photos, e.g. a habitat shot from an adult record.)
+    if not species:
+        return {}
     insects = bool(ancestor) and INSECTA in (get(f'{API}/taxa/{ancestor}?fields=(ancestor_ids:!t)')
                                               .get('results') or [{}])[0].get('ancestor_ids', [])
     ids = {}
@@ -337,10 +439,13 @@ def pin_photo(sp, entry, photo_id, ancestor):
 def process(path, manifest, refresh, only_species=None, pins=None):
     text = open(path, encoding='utf-8').read()
     cfg = guide_config(text)
-    gid = cfg.get('id') or os.path.splitext(os.path.basename(path))[0]
+    gid = os.path.splitext(os.path.basename(path))[0]
+    text, embedded_meta = move_embedded_photos(path, text, gid)
+    old_meta = {**embedded_meta, **read_photos_js(gid)}
     species = js_object(text[slice(*obj_span(text, 'SPECIES'))])
-    ps, pe = obj_span(text, 'PHOTOS')
-    photos = json.loads(text[ps:pe])
+    bad_keys = [k for k in species if not re.fullmatch(r'[\w-]+', k)]
+    if bad_keys:
+        raise SystemExit(f'{gid}: species keys must be letters, digits, _ or - (they name the photo files): {bad_keys}')
     entries = manifest.setdefault(gid, {})
 
     need = {k: sp for k, sp in species.items()
@@ -352,33 +457,30 @@ def process(path, manifest, refresh, only_species=None, pins=None):
         need.pop(k, None)
     entries.update(pick_for(need, cfg.get('ancestor'), entries))
 
-    meta, changed = {}, 0
+    # Photos already in the folder without an entry (extra key-illustration photos, or files
+    # added by hand) are kept with whatever credit they had.
+    meta, changed = dict(old_meta), 0
     for k in species:
         e = entries.get(k)
         if not e:
             continue
-        raw = fetch_image(e['download'])
-        if not raw:
-            print(f'    ! could not download {e["download"]}')
+        dest = os.path.join(photo_dir(gid), k + '.jpg')
+        if e.get('download'):
+            raw = fetch_image(e['download'])
+            if not raw:
+                print(f'    ! could not download {e["download"]}')
+                continue
+            changed += write_if_changed(dest, to_jpeg(raw))
+        elif not os.path.exists(dest):
+            print(f'    ! {k}: entry has no "download" and photos/{gid}/{k}.jpg does not exist')
             continue
-        uri = to_data_uri(raw)
-        if photos.get(k) != uri:
-            changed += 1
-        photos[k] = uri
         meta[k] = {x: e[x] for x in ('by', 'license', 'license_label', 'page', 'src') if e.get(x)}
 
-    missing = [k for k in species if not photos.get(k)]
+    have = set(write_photos_js(gid, meta))
+    missing = [k for k in species if k not in have]
     if missing:
         print('    ! still without a photo:', ', '.join(missing))
-    new_photos = json.dumps(photos, separators=(',', ':'))
-    new_meta = 'const PHOTO_META = ' + json.dumps(meta, separators=(',', ':'), ensure_ascii=False) + ';'
-    end = pe + 1 if text[pe:pe + 1] == ';' else pe
-    head, tail = text[:ps] + new_photos + ';', text[end:]
-    tail = re.sub(r'^\nconst PHOTO_META = \{.*?\};', '', tail, count=1, flags=re.S)
-    text = head + '\n' + new_meta + tail
-    with open(path, 'w', encoding='utf-8', newline='') as f:
-        f.write(text)
-    print(f'    {changed} photos changed; page is now {len(text.encode("utf-8")) / 1e6:.1f} MB')
+    print(f'    {changed} photos changed; {len(have)} photos in photos/{gid}/')
 
 
 def main():

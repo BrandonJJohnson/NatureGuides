@@ -2,7 +2,7 @@
    tools/sync_shared.py and replaces/extends the per-guide functions so every
    guide behaves the same:
      - live Louisiana iNaturalist counts (auto, cached) drive the key's likelihoods
-     - safe photo loading: broken remote photos fall back to the embedded photo
+     - safe photo loading: broken remote photos fall back to the guide's own photo file (photos/<guide>/)
      - safe audio: one player, cancelled/failed loads never throw or leave junk
      - polite iNaturalist requests: limited concurrency, retries on 429/5xx
    Config comes from window.ND_GUIDE = {id, ancestor, placeId, soundLabel}. */
@@ -127,14 +127,32 @@
     for (var k in PHOTOS) if (PHOTOS[k] === url) return k;
     return null;
   }
-  // Any remote species photo that fails to load falls back to the embedded one.
+  // Any remote species photo that fails to load falls back to the guide's own photo file
+  // (photos/<guide>/<key>.jpg). If that file is missing, the species is treated as having no
+  // photo, so one is fetched from iNaturalist like for any other species without one.
+  var refillTimer = null, retried = {};
   document.addEventListener('error', function (e) {
     var img = e.target;
     if (!img || img.tagName !== 'IMG') return;
     var src = img.getAttribute('src') || '';
     if (!src || src.indexOf('data:') === 0) return;
     var k = img.getAttribute('data-species-photo') || keyForUrl(src);
-    if (!k || !ORIGINAL[k] || ORIGINAL[k] === src) return;
+    if (!k || !ORIGINAL[k]) return;
+    if (ORIGINAL[k] === src) {
+      if (/^(https?:)?\/\//i.test(src) || !SPECIES[k]) return;
+      var shown = PHOTOS[k] === src;
+      if (!retried[k]) {            // likely a dropped connection: ask once more, with a fresh URL
+        retried[k] = true;
+        ORIGINAL[k] = src + (src.indexOf('?') < 0 ? '?' : '&') + 'retry=1';
+        if (shown) { PHOTOS[k] = ORIGINAL[k]; paint(k); }
+        return;
+      }
+      delete ORIGINAL[k];
+      if (shown) delete PHOTOS[k];
+      clearTimeout(refillTimer);
+      refillTimer = setTimeout(autoFillMissingPhotos, 50);
+      return;
+    }
     if (PHOTOS[k] === src) { PHOTOS[k] = ORIGINAL[k]; fellBack[k] = src; }   // saved choices stay
     img.src = ORIGINAL[k];
   }, true);

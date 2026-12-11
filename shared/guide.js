@@ -85,23 +85,42 @@
   var ORIGINAL = {};
   Object.keys(PHOTOS).forEach(function (k) { ORIGINAL[k] = PHOTOS[k]; });
   var refreshedKey = function (k) { return NS + 'photo:' + k; };
+  var autoKey = function (k) { return NS + 'autophoto:' + k; };
+  // Who took each built-in photo, its license and source page (written by tools/update_photos.py).
+  var META = (typeof PHOTO_META !== 'undefined' && PHOTO_META) || {};
 
   function chosenPhoto(k) {                    // photo picked by the user
     var p = store.get('pp:' + k);
     return p && p.url ? p : null;
   }
-  function effectivePhoto(k) {
-    return chosenPhoto(k) || store.get(refreshedKey(k)) || null;
+  // A photo fetched automatically for a species the page has no photo of. Only used while
+  // that's still true, so a photo added to the page later takes over.
+  function autoPhoto(k) {
+    var p = ORIGINAL[k] ? null : store.get(autoKey(k));
+    return p && p.url ? p : null;
   }
+  function effectivePhoto(k) {
+    return chosenPhoto(k) || store.get(refreshedKey(k)) || autoPhoto(k) || null;
+  }
+  // Credit for the photo actually shown: { by, license, page, src }.
+  function photoInfo(k) {
+    var p = effectivePhoto(k);
+    if (p && PHOTOS[k] === p.url) return { by: p.by, license: p.license, page: p.page || (p.obs_id ? 'https://www.inaturalist.org/observations/' + p.obs_id : ''), src: p.src || 'inat' };
+    if (PHOTOS[k] && PHOTOS[k] === ORIGINAL[k] && META[k]) return META[k];
+    return null;
+  }
+  function syncBy(k) { var i = photoInfo(k); if (i && i.by && SPECIES[k]) SPECIES[k].by = i.by; }
   // Apply saved choices/refreshes so every later render uses them.
   Object.keys(SPECIES).forEach(function (k) {
     var p = effectivePhoto(k);
-    if (p) { PHOTOS[k] = p.url; if (p.by) SPECIES[k].by = p.by; }
+    if (p) PHOTOS[k] = p.url;
+    syncBy(k);
   });
   // Older Frog-guide cache keys are superseded by the shared cache.
   Object.keys(SPECIES).forEach(function (k) { if (store.raw('frog_photo:' + k)) store.del('frog_photo:' + k); });
 
   function paint(k) {
+    syncBy(k);
     $$('[data-species-photo="' + k + '"]').forEach(function (img) { if (img.getAttribute('src') !== PHOTOS[k]) img.src = PHOTOS[k]; });
   }
   function keyForUrl(url) {
@@ -141,9 +160,8 @@
   if (typeof window.applyPickerChoice === 'function') {
     var origApply = window.applyPickerChoice;
     window.applyPickerChoice = function (key, photo, div) {
-      store.set('pp:' + key, { url: photo.url, by: photo.by, license: photo.license });
+      store.set('pp:' + key, { url: photo.url, by: photo.by, license: photo.license, page: photoPage(photo) });
       PHOTOS[key] = photo.url;
-      if (photo.by) SPECIES[key].by = photo.by;
       try { origApply(key, photo, div); } catch (e) {}
       paint(key);
     };
@@ -152,9 +170,8 @@
     var k = (typeof pickerKey !== 'undefined') ? pickerKey : null;
     if (!k) return;
     store.del('pp:' + k);
-    var r = store.get(refreshedKey(k));
+    var r = effectivePhoto(k);
     PHOTOS[k] = r ? r.url : ORIGINAL[k];
-    if (r && r.by) SPECIES[k].by = r.by;
     paint(k);
     if (typeof closePhotoPicker === 'function') closePhotoPicker();
   };
@@ -216,7 +233,7 @@
               if (ph) {
                 var url = ph.url.replace(/\/(square|small|thumb|large|original)\./, '/medium.');
                 var by = res[i].user ? res[i].user.login : '';
-                store.set(refreshedKey(k), { url: url, by: by, license: ph.license_code });
+                store.set(refreshedKey(k), { url: url, by: by, license: ph.license_code, page: 'https://www.inaturalist.org/observations/' + res[i].id });
                 if (!chosenPhoto(k)) { PHOTOS[k] = url; SPECIES[k].by = by; }
                 updated++; return;
               }
@@ -729,9 +746,14 @@
 
   /* ════════════════ SPECIES DETAILS ════════════════ */
   var LICENSE_LABEL = { 'cc0': 'CC0', 'cc-by': 'CC BY', 'cc-by-sa': 'CC BY-SA', 'cc-by-nc': 'CC BY-NC', 'cc-by-nc-sa': 'CC BY-NC-SA' };
-  function photoLicense(k) {
-    var p = chosenPhoto(k) || store.get(refreshedKey(k));
-    return p && p.license && PHOTOS[k] === p.url ? (LICENSE_LABEL[p.license] || p.license.toUpperCase()) : null;
+  // "Photo: <name> · iNaturalist · CC BY-NC", linked to the photo's source page.
+  function creditHTML(k) {
+    var i = photoInfo(k);
+    if (!i) return null;
+    var lic = i.license_label || LICENSE_LABEL[i.license] || String(i.license || '').toUpperCase();
+    var who = esc(i.by || 'unknown');
+    if (i.page) who = '<a href="' + esc(i.page) + '" target="_blank" rel="noopener">' + who + '</a>';
+    return 'Photo: ' + who + ' · ' + (i.src === 'commons' ? 'Wikimedia Commons' : 'iNaturalist') + (lic ? ' · ' + esc(lic) : '');
   }
   function lookalikes(k) {
     var leaf = (LEAVES[k] || [])[0], out = [], cur = leaf && leaf.node, guard = 0;
@@ -764,8 +786,11 @@
     var resultWithControls = window.buildResultHTML;
     window.buildResultHTML = function (k) {
       var html = resultWithControls.apply(this, arguments);
-      var lic = photoLicense(k);
-      if (lic) html = html.replace(/(class="result-credit">[^<]*?)CC BY-NC(-SA)?/, '$1' + lic);
+      html = html.replace('<div class="result-photo-missing">No photo available</div>',
+        '<div class="result-photo-missing nd-no-photo">No freely licensed photo of this species exists yet.' +
+        '<a href="https://www.inaturalist.org/taxa/search?q=' + encodeURIComponent(sciOf(k)) + '" target="_blank" rel="noopener">Look it up on iNaturalist ↗</a></div>');
+      var credit = PHOTOS[k] ? creditHTML(k) : '';
+      if (credit != null) html = html.replace(/(<div class="result-credit">)[^<]*(<\/div>)/, function (m, a, b) { return a + credit + b; });
       if (html.indexOf('nd-similar') < 0 && html.indexOf('nd-sp-links') < 0)
         html = html.replace('<div class="result-actions">', speciesExtrasHTML(k) + '<div class="result-actions">');
       return html;
@@ -857,13 +882,45 @@
   var FEATURED = '__featured';
   var idCache = store.get(NS + 'taxonIds') || {};
   function medium(url) { return String(url || '').replace(/\/(square|small|thumb|large|original)\./, '/medium.'); }
+  function photoPage(p) {
+    if (p.page) return p.page;
+    if (p.obs_id) return 'https://www.inaturalist.org/observations/' + p.obs_id;
+    return p.photo_id ? 'https://www.inaturalist.org/photos/' + p.photo_id : '';
+  }
+  // The best default among curator-ordered photos: curators' order first, but a portrait or
+  // low-resolution photo gives way to a later landscape one, because the key's photo cards are
+  // wide and short. (tools/update_photos.py makes the same choice for the built-in photos.)
+  function photoScore(p, rank) {
+    var w = p.w || 0, h = p.h || 0, s = rank;
+    if (w && h && h > w * 1.05) s += 2.5;
+    if (Math.max(w, h) && Math.max(w, h) < 800) s += 2;
+    return s;
+  }
+  function bestOf(list) {
+    var best = null, bestScore = Infinity;
+    (list || []).slice(0, 6).forEach(function (p, i) { var sc = photoScore(p, i); if (sc < bestScore) { best = p; bestScore = sc; } });
+    return best || (list || [])[0] || null;
+  }
   function resolveTaxonIds(keys) {
     var need = keys.filter(function (k) { return !idCache[k] && sciOf(k); });
     return Promise.all(need.map(function (k) {
       return inat('taxa?q=' + encodeURIComponent(sciOf(k)) + '&per_page=10').then(function (d) {
         var sci = String(sciOf(k)).toLowerCase(), res = d.results || [];
+        var parts = sci.split(' ');
         var hit = res.filter(function (t) { return String(t.name).toLowerCase() === sci; })[0] ||
-          res.filter(function (t) { return String(t.matched_term || '').toLowerCase() === sci; })[0];
+          res.filter(function (t) { return String(t.matched_term || '').toLowerCase() === sci; })[0] ||
+          // an old name matched through a synonym ("Hyla cinerea" -> "Hyla cinerea cinerea")
+          res.filter(function (t) { return t.rank === 'species' && String(t.matched_term || '').toLowerCase().indexOf(sci + ' ') === 0; })[0] ||
+          // a species since demoted to a subspecies ("Catocala charlottae" -> "Catocala praeclara charlottae")
+          res.filter(function (t) {
+            var n = String(t.name).toLowerCase().split(' ');
+            return t.rank === 'subspecies' && parts.length === 2 && n[0] === parts[0] && n[n.length - 1] === parts[1];
+          })[0] ||
+          // moved to another genus ("Troglodytes hiemalis" -> "Nannus hiemalis")
+          res.filter(function (t) {
+            var n = String(t.name).toLowerCase().split(' '), m = String(t.matched_term || '').toLowerCase().split(' ');
+            return t.rank === 'species' && parts.length === 2 && n[n.length - 1] === parts[1] && m.indexOf(parts[0]) >= 0 && m[m.length - 1] === parts[1];
+          })[0];
         if (hit) idCache[k] = hit.id;
       }, function () {});
     })).then(function () { store.set(NS + 'taxonIds', idCache); return idCache; });
@@ -885,7 +942,9 @@
             var list = (t.taxon_photos || []).map(function (tp) { return tp.photo; });
             if (!list.length && t.default_photo) list = [t.default_photo];
             out[k] = list.filter(function (p) { return p && USABLE[p.license_code]; }).map(function (p) {
-              return { url: medium(p.url || p.medium_url), by: photoCredit(p), license: p.license_code, taxon_id: t.id };
+              var d = p.original_dimensions || {};
+              return { url: medium(p.url || p.medium_url), by: photoCredit(p), license: p.license_code, taxon_id: t.id,
+                photo_id: p.id, page: p.id ? 'https://www.inaturalist.org/photos/' + p.id : '', w: d.width, h: d.height };
             });
           });
         });
@@ -898,9 +957,9 @@
     setStatus('Fetching featured photos from iNaturalist…');
     return featuredPhotos(all).then(function (got) {
       all.forEach(function (k) {
-        var p = (got[k] || [])[0];
+        var p = bestOf(got[k]);
         if (!p) return;
-        store.set(refreshedKey(k), { url: p.url, by: p.by, license: p.license });
+        store.set(refreshedKey(k), { url: p.url, by: p.by, license: p.license, page: photoPage(p) });
         if (!chosenPhoto(k)) { PHOTOS[k] = p.url; SPECIES[k].by = p.by; }
         updated++;
       });
@@ -912,6 +971,43 @@
       setStatus('Could not reach iNaturalist — photos unchanged. Try again when you’re online.');
     }).then(function () { $$('.refresh-photo-btn').forEach(function (b) { b.disabled = false; }); });
   }
+
+  // Every species gets a photo: any the page has no photo of are fetched in the background
+  // (iNaturalist's featured photos, else the most-favorited research-grade observation photo)
+  // and saved, so this happens once per browser.
+  function topObservationPhoto(k) {
+    var taxon = idCache[k] ? 'taxon_id=' + idCache[k] : 'taxon_name=' + encodeURIComponent(sciOf(k));
+    return inat('observations?' + taxon + '&quality_grade=research&photos=true&order_by=votes&order=desc' +
+      '&photo_license=' + Object.keys(USABLE).join(',') + '&per_page=20').then(function (d) {
+      var list = [];
+      (d.results || []).forEach(function (o) {
+        var p = (o.photos || []).filter(function (x) { return USABLE[x.license_code]; })[0];
+        if (!p) return;
+        var dim = p.original_dimensions || {};
+        list.push({ url: medium(p.url), by: photoCredit(p) || (o.user ? o.user.login : ''), license: p.license_code,
+          page: 'https://www.inaturalist.org/observations/' + o.id, w: dim.width, h: dim.height });
+      });
+      return bestOf(list);
+    });
+  }
+  function autoFillMissingPhotos() {
+    var missing = Object.keys(SPECIES).filter(function (k) { return !PHOTOS[k] && sciOf(k); });
+    if (!missing.length) return;
+    function use(k, p) {
+      if (!p || PHOTOS[k]) return;
+      store.set(autoKey(k), { url: p.url, by: p.by, license: p.license, page: photoPage(p) });
+      PHOTOS[k] = p.url;
+    }
+    featuredPhotos(missing).then(function (got) {
+      missing.forEach(function (k) { use(k, bestOf(got[k])); });
+      return Promise.all(missing.filter(function (k) { return !PHOTOS[k]; }).map(function (k) {
+        return topObservationPhoto(k).then(function (p) { use(k, p); }, function () {});
+      }));
+    }).then(function () {
+      if (missing.some(function (k) { return PHOTOS[k]; })) { missing.forEach(paint); rerender(); }
+    }, function () {});
+  }
+  setTimeout(autoFillMissingPhotos, 0);
 
   // Photo picker: featured photos first, a Louisiana-only choice, an adults / living filter,
   // more photos per page with "Show more", and a link to each source observation.
@@ -1056,7 +1152,7 @@
       Object.keys(SPECIES).forEach(function (k) {
         if (!chosenPhoto(k)) return;
         store.del('pp:' + k); n++;
-        var r = store.get(refreshedKey(k));
+        var r = effectivePhoto(k);
         PHOTOS[k] = r ? r.url : ORIGINAL[k];
         paint(k);
       });

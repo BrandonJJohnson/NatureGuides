@@ -176,8 +176,9 @@ whole places from iNaturalist the first time. It is one file per place in `asset
 - **Automatic** places (currently the four Louisiana ones) load into an empty browser on the
   first visit, in a few seconds. A browser that already has data gets a "Load starter data"
   button instead.
-- **On-demand** places (currently Mississippi, Alabama, Arkansas and Texas) load only when
-  someone searches that place, so big states don't slow down everyone's first visit.
+- **On-demand** places (currently the other 63 Louisiana parishes, plus Mississippi, Texas,
+  Alabama, Arkansas, Florida, Georgia and Tennessee) load only when someone searches that
+  place, so they don't slow down everyone's first visit.
 
 Either way it is merged like "Import from file": anything newer in the browser is kept, and
 afterwards the page fetches only what changed on iNaturalist.
@@ -186,16 +187,19 @@ To update it, search the places you want in the page, export a backup ("Export t
 use your linked auto-save file), then:
 
 ```
-python tools/make_starter.py path/to/inat-highlights-backup.zip --no-users --on-demand 37,18,19,36
+python tools/make_starter.py path/to/inat-highlights-backup.zip --no-users --auto 27,2208,152125,224376
 python tools/sync_shared.py
 ```
 
 Options:
 - `--places 27,2208` keeps only some places.
-- `--on-demand 37,18` lists the place ids that load only when searched; every other place loads automatically.
+- `--auto 27,2208` lists the place ids that load on the first visit; every other place loads only when searched.
+  (`--on-demand 37,18` is the reverse: those load only when searched, everything else automatically.)
 - `--no-users` leaves out people. Without it, users in the backup are included, and `--users a,b` picks which ones.
 - `--note "…"` and `--shared-by "…"` add text that visitors see.
 - `--remove` stops offering a starter.
 
-Place ids: Louisiana 27, Mississippi 37, Alabama 19, Arkansas 36, Texas 18, East Baton Rouge
-2208. Cloud backup settings in the backup are always removed.
+Place ids: Louisiana 27, Mississippi 37, Alabama 19, Arkansas 36, Texas 18, Florida 21,
+Georgia 23, Tennessee 45, East Baton Rouge Parish 2208. Every place's id is in
+`assets/highlights-starter-info.js`, or at the end of its iNaturalist URL
+(inaturalist.org/places/<id>). Cloud backup settings in the backup are always removed.

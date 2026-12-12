@@ -6,12 +6,15 @@ over 15,000 species. The starter dataset ships those downloads with the site, on
 place:
   - "automatic" places are loaded into an empty browser on the first visit (and offered with a
     button to browsers that already have data);
-  - "on demand" places (--on-demand) are loaded only when someone searches that place, so big
-    neighbouring states don't slow down everyone's first visit.
+  - "on demand" places are loaded only when someone searches that place, so big neighbouring
+    states and the parishes don't slow down everyone's first visit.
+Name one group and the rest are the other: --auto lists the automatic places (everything else
+is on demand), --on-demand lists the on-demand ones (everything else is automatic).
 Either way it is merged like the page's "Import from file": anything newer already in the
 browser is kept, and afterwards the page fetches only what changed on iNaturalist.
 
-    python tools/make_starter.py ~/Downloads/inat-highlights-backup.zip --no-users --on-demand 37,18,19,36
+    python tools/make_starter.py ~/Downloads/inat-highlights-backup.zip --no-users --auto 27,2208,152125,224376
+    python tools/make_starter.py backup.zip --no-users --on-demand 37,18,19,36
     python tools/make_starter.py backup.zip --places 27,2208 --no-users
     python tools/make_starter.py backup.zip --note "Louisiana and neighbouring states, Dec 2026"
     python tools/make_starter.py --remove         # stop offering a starter dataset
@@ -67,6 +70,25 @@ def read_backup(path):
     if data.get('format') != 2:
         raise SystemExit(f'{path}: backup format {data.get("format")}; re-export it from the current page first')
     return data
+
+
+def fetch_places(ids):
+    """Name and level (state, parish/county...) of places from iNaturalist's public API, for
+    backups made before the page saved them. Places it can't look up are just listed by name."""
+    import urllib.request
+    found = {}
+    for i in range(0, len(ids), 30):
+        chunk = ids[i:i + 30]
+        url = 'https://api.inaturalist.org/v1/places/' + ','.join(map(str, chunk))
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'naturedocs-make-starter'})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                for rec in json.load(r).get('results') or []:
+                    found[rec['id']] = rec
+        except Exception as e:   # offline: the starter still works, the page just names every place
+            print(f'could not look up place levels ({e}); continuing without them', file=sys.stderr)
+            break
+    return found
 
 
 def rows(table):
@@ -150,6 +172,7 @@ def main():
     ap.add_argument('--no-users', action='store_true', help='leave out every user (places only)')
     ap.add_argument('--places', help='only these place ids (comma-separated); default all in the backup')
     ap.add_argument('--on-demand', default='', help='place ids loaded only when someone searches them (comma-separated)')
+    ap.add_argument('--auto', default='', help='place ids loaded on the first visit; every other place is on demand')
     ap.add_argument('--note', default='', help='shown to visitors, e.g. what it covers')
     ap.add_argument('--shared-by', default='', help='shown to visitors as who prepared it')
     ap.add_argument('--remove', action='store_true', help='delete the starter dataset files')
@@ -188,10 +211,14 @@ def main():
         missing = want - {p['placeId'] for p in places}
         if missing:
             raise SystemExit('place ids not in the backup: ' + ', '.join(map(str, sorted(missing))))
-    on_demand = {int(p) for p in a.on_demand.split(',') if p.strip()}
-    unknown = on_demand - {p['placeId'] for p in places}
+    if a.auto and a.on_demand:
+        raise SystemExit('give --auto or --on-demand, not both')
+    ids = lambda text: {int(p) for p in text.split(',') if p.strip()}
+    all_ids = {p['placeId'] for p in places}
+    unknown = (ids(a.auto) | ids(a.on_demand)) - all_ids
     if unknown:
-        raise SystemExit('--on-demand place ids not in the starter: ' + ', '.join(map(str, sorted(unknown))))
+        raise SystemExit('place ids not in the starter: ' + ', '.join(map(str, sorted(unknown))))
+    on_demand = all_ids - ids(a.auto) if a.auto else ids(a.on_demand)
 
     remove_parts()
     parts = []
@@ -203,10 +230,23 @@ def main():
               + json.dumps(str(key)) + '] = "' + base64.b64encode(zipped).decode('ascii') + '";\n')
         parts.append({'key': str(key), 'file': rel, 'version': version, 'bytes': len(zipped), **extra})
 
+    # exports keep only the place name in each place's meta; the level and full name are in adminPlaces
+    admin = {}
+    table = data.get('adminPlaces') or {}
+    cols = table.get('cols') or []
+    for row in table.get('rows') or []:
+        rec = dict(zip(cols, row))
+        admin[rec.get('id')] = rec
+    missing = [p['placeId'] for p in places
+               if (p.get('meta') or {}).get('adminLevel') is None and p['placeId'] not in admin]
+    admin.update(fetch_places(missing))
     for p in places:
-        meta = p.get('meta') or {}
+        meta = dict(admin.get(p['placeId']) and {'displayName': admin[p['placeId']].get('display_name'),
+                                                  'adminLevel': admin[p['placeId']].get('admin_level')} or {})
+        meta.update({k: v for k, v in (p.get('meta') or {}).items() if v is not None})
         emit(p['placeId'], part_backup(data, places=[p]), {
             'kind': 'place', 'placeId': p['placeId'], 'name': meta.get('placeName') or f'Place {p["placeId"]}',
+            'displayName': meta.get('displayName') or '', 'adminLevel': meta.get('adminLevel'),
             'species': rows(p.get('species')), 'records': rows(p.get('records')), 'lastSyncAt': meta.get('lastSyncAt'),
             'auto': p['placeId'] not in on_demand})
     if users:

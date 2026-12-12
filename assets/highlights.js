@@ -391,7 +391,7 @@
       if (!placeSections.has(p)) placeSections.set(p, { placeId: p, meta: null, species: [], records: [] });
       return placeSections.get(p);
     };
-    for (const m of placeMeta) if (wantPlace(m.placeId)) placeSection(m.placeId).meta = { placeName: m.placeName, lastSyncAt: m.lastSyncAt, count: m.count };
+    for (const m of placeMeta) if (wantPlace(m.placeId)) placeSection(m.placeId).meta = { placeName: m.placeName, displayName: m.displayName, adminLevel: m.adminLevel, lastSyncAt: m.lastSyncAt, count: m.count };
     for (const s of spAll) if (wantPlace(s.placeId)) placeSection(s.placeId).species.push({ ...s, taxon: dict.ref(s.taxon) });
     for (const r of recAll) if (wantPlace(r.placeId)) placeSection(r.placeId).records.push(r);
 
@@ -5682,7 +5682,17 @@
     const parts = [];
     if (autoPlaces.length) parts.push(`${placeList(autoPlaces)}`);
     if (users.length) parts.push(`${users.length} observer${users.length === 1 ? '' : 's'}: ${users.join(', ')}`);
-    if (lazyPlaces.length) parts.push(`and, when you search them, ${placeList(lazyPlaces)}`);
+    if (lazyPlaces.length) {
+      // name the big places; counties/parishes (admin level 20) are summarised as a count
+      const local = lazyPlaces.filter((p) => p.adminLevel === 20);
+      const named = lazyPlaces.filter((p) => p.adminLevel !== 20);
+      const word = local.every((p) => /parish/i.test(p.displayName || p.name)) ? 'parish' : 'county';
+      const plural = word === 'parish' ? 'parishes' : 'counties';
+      const bits = [];
+      if (named.length) bits.push(placeList(named));
+      if (local.length) bits.push(local.length === 1 ? placeList(local) : `${n(local.length)} ${plural}`);
+      parts.push(`and, when you search them, ${bits.join(' and ')}`);
+    }
     return parts.join('; ');
   }
 

@@ -11,6 +11,9 @@
     data-class="cls"        adds the value's classes
     data-slot="feats"       where guide-app.js puts repeated pieces (list items, cards, bars...)
   These attributes are removed once the template is filled.
+
+  data-sp="<species key>" on a button means "tap to open this species" (one click handler in
+  shared/guide.js does it), so don't use it for anything else.
 -->
 
 <template id="t-page">
@@ -114,7 +117,7 @@
 <!-- ── Key: one answer to the current question ── -->
 <template id="t-choice">
   <div class="choice-item">
-    <div class="choice-photo-frame" data-show="photo" data-attr="data-sp=sp" onclick="openPhotoLb(this.dataset.sp)">
+    <div class="choice-photo-frame" data-show="photo" data-attr="data-enlarge=sp" onclick="openPhotoLb(this.dataset.enlarge)">
       <img class="choice-photo" data-attr="data-species-photo=sp src=photo alt=name">
       <span class="photo-zoom-badge">&#x1F50D; View Photo</span>
     </div>
@@ -139,7 +142,8 @@
   <div class="result-card">
     <div class="result-top">
       <div class="result-photo-wrap">
-        <img class="result-photo" data-show="photo" data-attr="data-species-photo=sp src=photo alt=name data-sp=sp" loading="lazy" onclick="openPhotoLb(this.dataset.sp)">
+        <button class="photo-pick-btn" data-attr="data-pick=sp" onclick="openPhotoPicker(this.dataset.pick, event)">&#x270F; Choose Photo</button>
+        <img class="result-photo" data-show="photo" data-attr="data-species-photo=sp src=photo alt=name" loading="lazy" onclick="openPhotoLb(this.dataset.speciesPhoto)">
         <div class="result-photo-missing" data-show="!photo">No photo available</div>
       </div>
       <div>
@@ -245,3 +249,228 @@
 </template>
 
 <template id="t-picker-message"><div class="picker-loading" data-text="text"></div></template>
+
+
+<!-- ════════════════════════════════════════════════════════════════════════════════
+     Added by shared/guide.js: the key's extras, species extras, gallery and tab-bar tools,
+     the photo picker's options, and the flow chart's tree and numbered key.
+     ════════════════════════════════════════════════════════════════════════════════ -->
+
+<template id="t-rarity-chip"><span class="choice-rarity" data-class="cls" data-text="text"></span></template>
+
+<!-- A species as a small photo button (species still possible, similar species). -->
+<template id="t-mini">
+  <button type="button" class="nd-mini" data-attr="data-sp=sp">
+    <img data-show="photo" data-attr="src=photo data-species-photo=sp" alt="" loading="lazy">
+    <span class="nd-mini-noimg" data-show="!photo"></span>
+    <span data-text="name"></span>
+  </button>
+</template>
+
+<!-- ── Key step ── -->
+<template id="t-step-num">Step <span data-text="step"></span><span class="nd-step-meta" data-text="meta"></span></template>
+
+<template id="t-trail-lead"><span class="nd-trail-lead">Your answers (tap to change):</span></template>
+
+<template id="t-trail-btn">
+  <button type="button" class="nd-trail-btn" data-attr="data-jump=index title=title"><b data-text="code"></b> <span data-text="text"></span></button>
+</template>
+
+<template id="t-leads">
+  <div class="nd-leads"><span data-show="one">Identifies: <b data-text="one"></b></span><span data-show="many" data-text="many"></span></div>
+</template>
+
+<template id="t-possible">
+  <details id="nd-possible" class="nd-possible"><summary></summary><div class="nd-mini-grid"></div></details>
+</template>
+
+<template id="t-key-hint">
+  <div id="nd-key-hint" class="nd-key-hint">Keyboard: A / B to answer · ← or Backspace to go back</div>
+</template>
+
+<!-- ── Species card extras ── -->
+<template id="t-no-photo">
+  <div class="result-photo-missing nd-no-photo">No freely licensed photo of this species exists yet.<a data-attr="href=url" target="_blank" rel="noopener">Look it up on iNaturalist ↗</a></div>
+</template>
+
+<!-- "Photo: <name> · iNaturalist · CC BY-NC", the name linked to the photo's page when known. -->
+<template id="t-credit">Photo: <a data-show="page" data-attr="href=page" target="_blank" rel="noopener" data-text="by"></a><span data-show="!page" data-text="by"></span> · <span data-text="source"></span><span data-show="license"> · <span data-text="license"></span></span></template>
+
+<template id="t-similar">
+  <div class="nd-similar"><div class="nd-sec-title">Similar species — compare before deciding</div><div class="nd-mini-grid" data-slot="grid"></div></div>
+</template>
+
+<template id="t-keypath">
+  <details class="nd-keypath"><summary data-text="summary"></summary><ol data-slot="steps"></ol></details>
+</template>
+
+<template id="t-keypath-step"><li><span class="nd-kp-num" data-text="code"></span> <span data-text="text"></span></li></template>
+
+<template id="t-sp-links">
+  <div class="nd-sp-links">
+    <button type="button" class="nd-link-btn" data-show="chart" data-attr="data-chart-sp=sp">Show in flow chart</button>
+    <a class="nd-link-btn" data-attr="href=taxonUrl" target="_blank" rel="noopener">iNaturalist species page ↗</a>
+    <a class="nd-link-btn" data-attr="href=mapUrl" target="_blank" rel="noopener">Louisiana map ↗</a>
+  </div>
+</template>
+
+<!-- ── Gallery tools ── -->
+<template id="t-gal-tools">
+  <div id="nd-gal-tools" class="nd-gal-tools">
+    <input type="search" id="nd-gal-q" placeholder="Search by name, scientific name or family…" aria-label="Search species">
+    <label>Sort <select id="nd-gal-sort">
+      <option value="name">Name A–Z</option>
+      <option value="common">Most recorded in Louisiana</option>
+      <option value="rare">Least recorded first</option>
+      <option value="sci">Scientific name</option>
+      <option value="family">Family</option>
+      <option value="season" data-show="seasonLabel" data-text="seasonLabel"></option>
+    </select></label>
+    <span id="nd-gal-count" class="nd-gal-count"></span>
+  </div>
+</template>
+
+<template id="t-gal-none">
+  <div id="nd-gal-none" class="nd-gal-none">No species match. Try fewer letters, or choose "All Species" above.</div>
+</template>
+
+<template id="t-card-photo-btn">
+  <button type="button" class="nd-card-photo-btn" data-attr="title=title">&#x270F; Photo</button>
+</template>
+
+<!-- ── Photo picker ── -->
+<template id="t-picker-show-label"><span class="picker-sort-label">Show:</span></template>
+
+<template id="t-nd-picker-sort">
+  <button type="button" class="picker-sort-btn" data-class="cls" data-attr="data-nd-sort=index title=desc" data-text="label"></button>
+</template>
+
+<template id="t-picker-opts">
+  <div id="nd-picker-opts" class="nd-picker-opts">
+    <label>Only <select id="nd-picker-annot">
+      <option value="any">any photo</option>
+      <option value="adult">adults</option>
+      <option value="alive">living animals (no specimens or roadkill)</option>
+    </select></label>
+    <span class="nd-picker-note">Filters use observers’ annotations, so some good photos are left out.</span>
+  </div>
+</template>
+
+<template id="t-nd-picker-option">
+  <div class="picker-option" data-class="cls">
+    <div class="picker-checkmark">✓</div><img data-attr="src=url alt=name" loading="lazy">
+    <div class="picker-label-bar">
+      <div class="picker-label-name" data-text="desc"></div>
+      <div class="picker-label-by"><span data-show="by">by <span data-text="by"></span> · </span><span data-text="license"></span><span data-show="obsUrl"> · <a data-attr="href=obsUrl" target="_blank" rel="noopener">observation ↗</a></span></div>
+    </div>
+  </div>
+</template>
+
+<template id="t-picker-more">
+  <button type="button" id="nd-picker-more" class="nd-picker-more">Show more photos</button>
+</template>
+
+<!-- ── Tab bar: find a species, data & photos menu ── -->
+<template id="t-tabtools">
+  <div id="nd-tabtools" class="nd-tabtools">
+    <div class="nd-find">
+      <input type="search" id="nd-find" list="nd-find-list" placeholder="Find a species…" aria-label="Find a species" autocomplete="off">
+      <datalist id="nd-find-list" data-slot="names"></datalist>
+    </div>
+    <details class="nd-data-menu" id="nd-data-menu"><summary>Data &amp; photos</summary><div class="nd-data-panel">
+      <div class="nd-counts-note"></div>
+      <div class="nd-data-row"><button type="button" class="refresh-btn refresh-inat-btn" onclick="refreshInatData()">↻ Refresh record counts</button></div>
+      <div class="nd-data-row nd-photo-row">
+        <label class="nd-data-label" for="nd-photo-source">Photos from</label>
+        <select id="nd-photo-source" class="photo-sort-select" data-slot="sources"><option data-attr="value=featured">Featured (iNaturalist curators)</option></select>
+        <button type="button" class="refresh-btn refresh-photo-btn" onclick="refreshPhotos(this)">↻ Refresh photos</button>
+      </div>
+      <div class="nd-data-row">
+        <button type="button" class="refresh-btn" onclick="refreshAudio(this)">▶ Refresh sounds</button>
+        <button type="button" class="refresh-btn" id="nd-reset-photos">Undo my photo choices</button>
+      </div>
+      <div class="refresh-status nd-data-status" role="status"></div>
+      <p class="nd-data-help">Counts and photos come from iNaturalist and are saved in this browser. To pick one species’ photo, use ✎ Photo on its card.</p>
+    </div></details>
+  </div>
+</template>
+
+<template id="t-find-option"><option data-attr="value=name" data-text="sci"></option></template>
+
+<!-- ── Flow chart: view switcher and tools ── -->
+<template id="t-fc-subtab">
+  <button type="button" class="fc-sub" data-attr="data-fc-view=view" data-text="label"></button>
+</template>
+
+<template id="t-fc-tools">
+  <div id="nd-fc-tools" class="nd-fc-tools">
+    <div class="nd-find"><input type="search" id="nd-fc-find" list="nd-find-list" placeholder="Highlight a species’ path…" aria-label="Highlight a species in the chart" autocomplete="off"></div>
+    <button type="button" class="nd-fc-btn" id="nd-fc-clear" hidden>Clear highlight</button>
+    <span class="nd-fc-only" data-for="tree"><button type="button" class="nd-fc-btn" data-tree="open">Expand all</button><button type="button" class="nd-fc-btn" data-tree="close">Collapse all</button></span>
+    <span class="nd-fc-only" data-for="visual"><button type="button" class="nd-fc-btn" data-zoom="-1" aria-label="Zoom out">−</button><span id="nd-zoom-pct" class="nd-zoom-pct"></span><button type="button" class="nd-fc-btn" data-zoom="1" aria-label="Zoom in">+</button><button type="button" class="nd-fc-btn" data-zoom="fit">Fit</button></span>
+  </div>
+</template>
+
+<template id="t-fc-tree"><div id="fc-tree" class="fc-sec"></div></template>
+
+<!-- ── Flow chart: tree view ── -->
+<template id="t-fct">
+  <div class="fct"></div>
+</template>
+
+<template id="t-fct-node">
+  <div class="fct-node" data-attr="data-node=id">
+    <div class="fct-q">
+      <span class="fct-num" data-attr="id=numId" data-text="num"></span>
+      <div class="fct-qbody">
+        <div class="fct-qtext" data-text="q"></div>
+        <details class="fct-tip" data-show="tip"><summary>Tip</summary><div data-text="tip"></div></details>
+      </div>
+      <button type="button" class="fct-start" data-attr="data-start=id" title="Continue in the interactive key from this question">Key from here</button>
+    </div>
+    <div class="fct-branches" data-slot="branches"></div>
+  </div>
+</template>
+
+<!-- An answer's letter and text, at the top of a branch. -->
+<template id="t-fct-head"><span class="fct-letter" data-text="letter"></span><span class="fct-ctext" data-text="text"></span></template>
+
+<!-- An answer that names a species. -->
+<template id="t-fct-leaf-branch">
+  <div class="fct-br fct-br-leaf" data-attr="data-node=id data-choice=choice"><div class="fct-sum" data-slot="head"></div></div>
+</template>
+
+<!-- An answer that leads to another question (which goes inside). -->
+<template id="t-fct-branch">
+  <details class="fct-br" data-attr="data-node=id data-choice=choice"><summary data-slot="head"><span class="fct-count" data-text="count"></span></summary></details>
+</template>
+
+<template id="t-fct-leaf">
+  <button type="button" class="fct-leaf" data-attr="data-sp=sp data-leaf=sp">
+    <img data-show="photo" data-attr="src=photo data-species-photo=sp" alt="" loading="lazy">
+    <span class="nd-mini-noimg" data-show="!photo"></span>
+    <span class="fct-leaf-text" data-slot="text"><b data-text="name"></b><i data-text="sci"></i></span>
+  </button>
+</template>
+
+<!-- ── Flow chart: numbered key ── -->
+<template id="t-nd-fc-note">
+  <p class="fc-note">At each couplet choose <b>a</b> or <b>b</b>. “→ 5” means go to couplet 5 (tap it to jump there); a species name is the identification (tap it for details). “from 3b” shows which answer led here.</p>
+</template>
+
+<template id="t-nd-fc-couplet">
+  <div class="fc-coup" data-attr="id=anchor data-node=id">
+    <span class="fc-cn"><span data-text="num"></span><small class="nd-from" data-show="from" data-text="from"></small></span>
+    <div class="fc-cb" data-slot="rows"><div class="nd-cq-question" data-text="q"></div></div>
+  </div>
+</template>
+
+<template id="t-nd-fc-row">
+  <div class="fc-cr" data-attr="data-node=id data-choice=choice">
+    <span class="fc-cl" data-text="letter"></span><span class="fc-cq" data-text="text"></span>
+    <span class="fc-ct">
+      <button type="button" class="nd-cn-sp" data-show="sp" data-attr="data-sp=sp data-leaf=sp"><strong data-text="name"></strong> <em data-text="sci"></em></button>
+      <a class="fc-nr" data-show="!sp" data-attr="href=href data-goto=next">→ <span data-text="next"></span></a>
+    </span>
+  </div>
+</template>

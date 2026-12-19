@@ -365,7 +365,8 @@ function showResult(spId) {
   document.getElementById('key-step').style.display = 'none';
   var el = document.getElementById('key-result');
   el.style.display = 'block';
-  el.innerHTML = buildResultHTML(spId, true);
+  el.textContent = '';
+  el.appendChild(buildResult(spId, true));
 }
 
 /* ════════════════ SPECIES CARD ════════════════ */
@@ -383,8 +384,8 @@ function soundLabel(spId, short) {
   return SOUND_LABEL + (AUDIO[spId] ? '' : short ? ' (internet)' : ' (needs internet)');
 }
 
-// The species card as an element. buildResultHTML() is the same as HTML, which is what
-// shared/guide.js adds its extras to (similar species, links, photo credit...).
+// The species card as an element (shared/guide.js wraps this to add similar species, links
+// and the photo credit). buildResultHTML() is the same card as HTML.
 function buildResult(spId, fromKey) {
   var sp = SPECIES[spId], st = statusOf(sp), obs = OBS[spId] || 0, r = rarity(obs);
   var card = one('t-result', {
@@ -443,7 +444,7 @@ function openModal(spId) {
   var box = document.getElementById('modal-box');
   box.textContent = '';
   box.appendChild(one('t-modal-close'));
-  box.insertAdjacentHTML('beforeend', buildResultHTML(spId, false));
+  box.appendChild(buildResult(spId, false));
   document.getElementById('modal').classList.remove('hidden');
 }
 function closeModal(e) {

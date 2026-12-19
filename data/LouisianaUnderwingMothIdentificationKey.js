@@ -29,6 +29,9 @@ window.GUIDE_DATA = {
     "description": "Flush a resting Catocala moth for a flash of hindwing color and work through forewing pattern and host tree to identify 54 of Louisiana's underwing moth species.",
     "cover": "catocala_amatrix"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-18",
+  "monthBaseline": [28991, 35921, 80740, 156102, 96640, 69775, 73248, 64212, 62557, 67923, 46684, 34628],
   "species": {
     "catocala_amatrix": {
       "name": "Sweetheart Underwing",
@@ -48,7 +51,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Frequently confused with the Darling Underwing, its fellow willow-feeder. Sweetheart is distinguished by its darker, higher-contrast, boldly mottled forewing with a bold basal dash, versus Darling's plainer, more uniform gray forewing.",
       "groups": ["red_pink_hindwing"],
-      "records": 3
+      "records": 3,
+      "months": [0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0]
     },
     "catocala_cara": {
       "name": "Darling Underwing",
@@ -68,7 +72,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Paired with the Sweetheart Underwing as look-alikes — both are large, pink-hindwinged, and feed on willows/poplars. Darling shows a plainer, softer gray forewing and a straighter hindwing band, while Sweetheart's forewing is notably darker and higher-contrast with a bold basal dash.",
       "groups": ["red_pink_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 1, 7, 58, 51, 21, 24, 9, 1, 0]
     },
     "catocala_carissima": {
       "name": "Precious Underwing",
@@ -88,7 +93,8 @@ window.GUIDE_DATA = {
       ],
       "note": "One of the most frequently photographed underwings in the state on iNaturalist. Its sharp dark apical patch and cream hindwing fringe help separate it from the Sweetheart and Darling Underwings.",
       "groups": ["red_pink_hindwing"],
-      "records": 166
+      "records": 166,
+      "months": [0, 0, 0, 1, 7, 58, 51, 21, 24, 9, 1, 0]
     },
     "catocala_pinicola": {
       "name": "Pine Underwing",
@@ -108,7 +114,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its pine-feeding habit is the best clue separating it from the willow/cottonwood-feeding Sweetheart and Darling Underwings, which share a similar hindwing tone.",
       "groups": ["red_pink_hindwing"],
-      "records": 3
+      "records": 3,
+      "months": [0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0]
     },
     "catocala_alabamae": {
       "name": "Alabama Underwing",
@@ -128,7 +135,8 @@ window.GUIDE_DATA = {
       ],
       "note": "One of the smallest underwings in this guide. Its greenish-gray, often nearly plain forewing separates it from the more boldly marked small yellow-orange underwings nearby in this key.",
       "groups": ["yellow_hindwing"],
-      "records": 6
+      "records": 6,
+      "months": [0, 0, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0]
     },
     "catocala_jair": {
       "name": "Jair Underwing",
@@ -148,7 +156,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Best told from the very similar Girlfriend Underwing by forewing shape (broader, blunter) and a straighter, less-toothed postmedial line — the hindwings themselves offer little help.",
       "groups": ["yellow_hindwing"],
-      "records": 1
+      "records": 1,
+      "months": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
     },
     "catocala_amica": {
       "name": "Girlfriend Underwing",
@@ -168,7 +177,8 @@ window.GUIDE_DATA = {
       ],
       "note": "A pale, thin-lined form once treated as part of this species has since been elevated to its own species, the Little Lined Underwing.",
       "groups": ["yellow_hindwing"],
-      "records": 18
+      "records": 18,
+      "months": [0, 0, 0, 0, 14, 33, 12, 0, 0, 0, 0, 0]
     },
     "catocala_lineella": {
       "name": "Little Lined Underwing",
@@ -188,7 +198,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Formerly treated as a form of the Girlfriend Underwing before being elevated to full species status; separated mainly by the missing hindwing marginal band and distinct forewing spot pattern.",
       "groups": ["yellow_hindwing"],
-      "records": 40
+      "records": 40,
+      "months": [0, 0, 0, 0, 10, 22, 9, 0, 0, 0, 0, 0]
     },
     "catocala_minuta": {
       "name": "Little Underwing",
@@ -208,7 +219,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Closely resembles the Similar Underwing; Little Underwing's hindwing inner band forms a complete loop, while Similar Underwing lacks this feature.",
       "groups": ["yellow_hindwing"],
-      "records": 12
+      "records": 12,
+      "months": [0, 0, 0, 0, 9, 2, 1, 0, 0, 0, 0, 0]
     },
     "catocala_similis": {
       "name": "Similar Underwing",
@@ -228,7 +240,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Named for its close resemblance to the Little Underwing; distinguished mainly by an incomplete (not looped) hindwing inner band and the distinctive pale apical patch.",
       "groups": ["yellow_hindwing"],
-      "records": 2
+      "records": 2,
+      "months": [0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_charlottae": {
       "name": "Charlotte's Underwing",
@@ -248,7 +261,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Described in honor of Charlotte Brou, a longtime student of Louisiana Lepidoptera; closely related to the Praeclara Underwing found elsewhere in this key.",
       "groups": ["yellow_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_micronympha": {
       "name": "Little Nymph Underwing",
@@ -268,7 +282,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Extremely variable — some individuals show forewings washed almost entirely black, others nearly white in the median area — but its small size is the quickest tell against its larger relatives.",
       "groups": ["yellow_hindwing"],
-      "records": 24
+      "records": 24,
+      "months": [0, 0, 1, 3, 11, 8, 0, 1, 0, 0, 0, 0]
     },
     "catocala_connubialis": {
       "name": "Connubial Underwing",
@@ -288,7 +303,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Highly variable species — do not rely on forewing pattern alone, since typical, faint-marked, and melanic forms can all occur in the same population.",
       "groups": ["yellow_hindwing"],
-      "records": 49
+      "records": 49,
+      "months": [0, 0, 1, 3, 33, 12, 1, 0, 0, 0, 0, 0]
     },
     "catocala_bastropi": {
       "name": "Bastrop Underwing",
@@ -308,7 +324,8 @@ window.GUIDE_DATA = {
       ],
       "note": "A taxonomically recent split — records once attributed to Louisa's Underwing in Louisiana are now assigned to this species.",
       "groups": ["yellow_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_gracilis": {
       "name": "Graceful Underwing",
@@ -328,7 +345,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The presence of a basal dash and an incomplete hindwing band loop are the most reliable marks separating it from its very similar relatives in this group.",
       "groups": ["yellow_hindwing"],
-      "records": 2
+      "records": 2,
+      "months": [0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0]
     },
     "catocala_messalina": {
       "name": "Messalina Underwing",
@@ -348,7 +366,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The hindwing's missing inner black band, unusual among Louisiana's underwings, is the quickest way to recognize this species.",
       "groups": ["yellow_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_pretiosa": {
       "name": "Precious Underwing (Texas-Arkansas form)",
@@ -368,7 +387,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its tie to false indigo along river bottoms is the best habitat clue; the wide pale median band and heavily checkered fringe help confirm identification.",
       "groups": ["yellow_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_mira": {
       "name": "Wonderful Underwing",
@@ -388,7 +408,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its pale forewing base separates it immediately from the similar Charming and Hawthorn Underwings, both of which have darker forewing bases.",
       "groups": ["orange_hindwing"],
-      "records": 1
+      "records": 1,
+      "months": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_blandula": {
       "name": "Charming Underwing",
@@ -408,7 +429,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Very similar to the Wonderful Underwing; Charming Underwing shows dark contrasting forewing lines that the Wonderful Underwing lacks.",
       "groups": ["orange_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_crataegi": {
       "name": "Hawthorn Underwing",
@@ -428,7 +450,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The dark forewing base and broken outer hindwing band separate it from the pale-based Wonderful and Charming Underwings.",
       "groups": ["orange_hindwing"],
-      "records": 1
+      "records": 1,
+      "months": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_grynea": {
       "name": "Woody Underwing",
@@ -448,7 +471,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Closely resembles the Praeclara Underwing; Woody Underwing has a more saturated orange hindwing and lacks the pale break in brown forewing shading that Praeclara shows.",
       "groups": ["orange_hindwing"],
-      "records": 1
+      "records": 1,
+      "months": [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]
     },
     "catocala_praeclara": {
       "name": "Praeclara Underwing",
@@ -468,7 +492,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Separated from the very similar Woody Underwing by its paler hindwing and a break in the brown forewing shading between the antemedial and postmedial lines.",
       "groups": ["orange_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_lincolnana": {
       "name": "Lincoln Underwing",
@@ -488,7 +513,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Genuinely uncommon in collections — its preference for bait over lights means it is under-recorded relative to its true abundance.",
       "groups": ["yellow_hindwing"],
-      "records": 2
+      "records": 2,
+      "months": [0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_clintonii": {
       "name": "Clinton's Underwing",
@@ -508,7 +534,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The absence of a black basal dash is the key mark separating it from the Magdalen Underwing, which otherwise looks quite similar.",
       "groups": ["orange_hindwing"],
-      "records": 5
+      "records": 5,
+      "months": [0, 0, 2, 5, 14, 8, 0, 1, 0, 0, 0, 0]
     },
     "catocala_ilia": {
       "name": "Ilia Underwing (Wife Underwing)",
@@ -528,7 +555,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Closely resembles the Epione Underwing in general size, but Epione has a black (not orange-pink) hindwing — check hindwing color first, then forewing variability, to confirm Ilia.",
       "groups": ["orange_hindwing"],
-      "records": 96
+      "records": 96,
+      "months": [0, 0, 7, 16, 45, 32, 4, 0, 0, 0, 0, 0]
     },
     "catocala_umbrosa": {
       "name": "Umber Underwing",
@@ -548,7 +576,8 @@ window.GUIDE_DATA = {
       ],
       "note": "A subtly marked, easily overlooked species best confirmed by its distinctive double antemedial line and multi-toothed postmedial line.",
       "groups": ["orange_hindwing"],
-      "records": 8
+      "records": 8,
+      "months": [0, 0, 0, 1, 3, 4, 0, 0, 0, 0, 0, 0]
     },
     "catocala_piatrix": {
       "name": "Penitent Underwing",
@@ -568,7 +597,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The pale band linking the subreniform spot to the costa, combined with heavy black veining outside the reniform spot, is diagnostic.",
       "groups": ["orange_hindwing"],
-      "records": 12
+      "records": 12,
+      "months": [0, 0, 0, 0, 1, 0, 9, 2, 3, 0, 0, 0]
     },
     "catocala_neogama": {
       "name": "Bride Underwing",
@@ -588,7 +618,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Often confused with the Betrothed Underwing — both show bright yellow hindwings. Bride has a broader, straighter black band and feeds on hickory, while Betrothed shows a narrower, slightly curved band and feeds almost exclusively on honey locust.",
       "groups": ["yellow_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_innubens": {
       "name": "Betrothed Underwing",
@@ -608,7 +639,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Paired with the Bride Underwing as a yellow-hindwing look-alike. Betrothed is smaller and paler with a narrower, curved hindwing band, and its caterpillars specialize on honey locust rather than hickory.",
       "groups": ["yellow_hindwing"],
-      "records": 7
+      "records": 7,
+      "months": [0, 0, 0, 0, 0, 5, 2, 0, 0, 0, 0, 0]
     },
     "catocala_illecta": {
       "name": "Magdalen Underwing",
@@ -628,7 +660,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its pale gray forewing pattern resembles several relatives in this key, but its light yellow (not black or orange) hindwing is a quick, reliable distinguishing feature.",
       "groups": ["yellow_hindwing"],
-      "records": 4
+      "records": 4,
+      "months": [0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0]
     },
     "catocala_muliercula": {
       "name": "Little Wife Underwing",
@@ -648,7 +681,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its heavily dark-scaled hindwing base and distinctive two-lobed antemedial line separate it from other orange-hindwing underwings of similar size.",
       "groups": ["orange_hindwing"],
-      "records": 17
+      "records": 17,
+      "months": [0, 0, 0, 1, 8, 6, 2, 0, 0, 0, 0, 0]
     },
     "catocala_consors": {
       "name": "Consort Underwing",
@@ -668,7 +702,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its irregular, zigzagged orange-yellow hindwing band is distinctive among the state's larger underwings.",
       "groups": ["orange_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_coccinata": {
       "name": "Scarlet Underwing",
@@ -688,7 +723,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its heavily checkered white-and-salmon hindwing fringe over a scarlet ground is a good field mark distinguishing it from the more orange-hindwing relatives nearby in this key.",
       "groups": ["orange_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_nebulosa": {
       "name": "Clouded Underwing",
@@ -708,7 +744,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from Bride and Epione Underwings mainly by its diffuse, softly blended 'clouded' forewing pattern rather than crisply outlined bark markings.",
       "groups": ["yellow_hindwing"],
-      "records": 2
+      "records": 2,
+      "months": [0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0]
     },
     "catocala_marmorata": {
       "name": "Marbled Underwing",
@@ -728,7 +765,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its large size and the white patch bordering the subreniform spot help separate it from the similarly large Ilia and Sad Underwings.",
       "groups": ["orange_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_ultronia": {
       "name": "Ultronia Underwing",
@@ -748,7 +786,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from the larger oak- and hickory-feeding orange-hindwing species mainly by its smaller size, dark subapical arc, and Prunus host plants.",
       "groups": ["orange_hindwing"],
-      "records": 59
+      "records": 59,
+      "months": [0, 0, 0, 3, 32, 24, 0, 0, 0, 0, 0, 0]
     },
     "catocala_vidua": {
       "name": "Widow Underwing",
@@ -768,7 +807,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Very similar to the larger Sad Underwing; Widow shows a dark median bar parallel to the inner margin that Sad Underwing lacks.",
       "groups": ["black_hindwing"],
-      "records": 8
+      "records": 8,
+      "months": [0, 0, 0, 0, 0, 0, 3, 4, 1, 2, 1, 0]
     },
     "catocala_maestosa": {
       "name": "Sad Underwing",
@@ -788,7 +828,8 @@ window.GUIDE_DATA = {
       ],
       "note": "One of the largest underwings in the state, and easily confused with the smaller Widow Underwing — Sad Underwing lacks Widow's dark bar paralleling the inner margin.",
       "groups": ["black_hindwing"],
-      "records": 192
+      "records": 192,
+      "months": [0, 0, 0, 1, 0, 24, 88, 60, 30, 21, 3, 2]
     },
     "catocala_epione": {
       "name": "Epione Underwing",
@@ -808,7 +849,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Despite superficially resembling the Ilia Underwing in size and forewing tone, Epione has a solid black hindwing rather than Ilia's orange-pink hindwing — hindwing color separates them instantly.",
       "groups": ["black_hindwing"],
-      "records": 24
+      "records": 24,
+      "months": [0, 0, 0, 1, 8, 11, 4, 0, 0, 0, 0, 0]
     },
     "catocala_judith": {
       "name": "Judith's Underwing",
@@ -828,7 +870,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The absence of a white hindwing fringe — present on almost every other black-hindwing underwing in this guide — is the quickest way to recognize this species.",
       "groups": ["black_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_miranda": {
       "name": "Miranda Underwing",
@@ -848,7 +891,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Smaller overall size and a dark median bar near the inner margin separate it from the similar, slightly larger Orba Underwing.",
       "groups": ["black_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_orba": {
       "name": "Orba Underwing",
@@ -868,7 +912,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Larger than its close look-alike, the Miranda Underwing, and lacking Miranda's dark median bar near the inner margin.",
       "groups": ["black_hindwing"],
-      "records": 9
+      "records": 9,
+      "months": [0, 0, 0, 1, 7, 1, 0, 0, 0, 0, 0, 0]
     },
     "catocala_andromedae": {
       "name": "Gloomy Underwing",
@@ -888,7 +933,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The dark 'flying saucer' mark linking the subreniform spot to the antemedial line, combined with a dark gray (not white) hindwing fringe, helps separate it from other black-hindwing underwings.",
       "groups": ["black_hindwing"],
-      "records": 22
+      "records": 22,
+      "months": [0, 0, 0, 1, 16, 5, 0, 0, 0, 0, 0, 0]
     },
     "catocala_ulalume": {
       "name": "Ulalume Underwing",
@@ -908,7 +954,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its subdued, low-contrast forewing pattern lacking bold dashes or bars is the best way to separate it from more sharply marked black-hindwing relatives.",
       "groups": ["black_hindwing"],
-      "records": 7
+      "records": 7,
+      "months": [0, 0, 0, 0, 0, 5, 1, 1, 0, 0, 0, 0]
     },
     "catocala_dejecta": {
       "name": "Dejected Underwing",
@@ -928,7 +975,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The pale gray patch connecting the reniform and subreniform spots to the costa is the most reliable identifying mark.",
       "groups": ["black_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_insolabilis": {
       "name": "Inconsolable Underwing",
@@ -948,7 +996,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The nearly all-black ventral hindwing surface, visible when the moth is handled or photographed from below, is the most distinctive confirming mark.",
       "groups": ["black_hindwing"],
-      "records": 9
+      "records": 9,
+      "months": [0, 0, 0, 0, 3, 7, 1, 0, 0, 0, 0, 0]
     },
     "catocala_sappho": {
       "name": "Sappho Underwing",
@@ -968,7 +1017,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its pale, off-white, finely peppered forewing with a nearly pure white subreniform spot stands out among the generally grayer black-hindwing relatives nearby in this key.",
       "groups": ["black_hindwing"],
-      "records": 64
+      "records": 64,
+      "months": [0, 0, 0, 0, 3, 36, 24, 5, 0, 0, 0, 0]
     },
     "catocala_lacrymosa": {
       "name": "Tearful Underwing",
@@ -988,7 +1038,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Extremely variable in forewing darkness — rely on the whitish crescents along the inner margin and the checkered (not plain) hindwing fringe rather than overall forewing tone.",
       "groups": ["black_hindwing"],
-      "records": 2
+      "records": 2,
+      "months": [0, 0, 0, 0, 0, 5, 3, 1, 0, 0, 0, 0]
     },
     "catocala_robinsonii": {
       "name": "Robinson's Underwing",
@@ -1008,7 +1059,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Closely resembles a barred form of a similar hickory-feeding relative, but Robinson's Underwing shows a thinner postmedial line and lacks an upper black line inside the reniform spot.",
       "groups": ["black_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_atocala": {
       "name": "Atocala Underwing",
@@ -1028,7 +1080,8 @@ window.GUIDE_DATA = {
       ],
       "note": "One of the trickiest pairs in this guide to separate from the Agrippina Underwing — check for the ventral hindwing discal bulge, present here but absent in Agrippina.",
       "groups": ["black_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_agrippina": {
       "name": "Agrippina Underwing",
@@ -1048,7 +1101,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Females typically show a distinct basal dash lacking in the very similar Atocala Underwing, which also lacks Agrippina's ventral hindwing discal bulge.",
       "groups": ["black_hindwing"],
-      "records": 39
+      "records": 39,
+      "months": [0, 0, 0, 0, 5, 17, 14, 6, 1, 0, 0, 0]
     },
     "catocala_palaeogama": {
       "name": "Old Wife Underwing",
@@ -1068,7 +1122,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Used as a size and pattern reference point against the very similar Bride Underwing in regional keys — smaller overall size is the quickest tell against Bride.",
       "groups": ["black_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_retecta": {
       "name": "Yellow-gray Underwing",
@@ -1088,7 +1143,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The only species in this gray-hindwing group with a yellowish wash to the hindwing color; without that tint it would be easily confused with the Old Wife or Obscure Underwing.",
       "groups": ["black_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "catocala_obscura": {
       "name": "Obscure Underwing",
@@ -1108,7 +1164,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Its unusually plain, weakly marked forewing separates it from the more distinctly patterned Old Wife and Magdalen Underwings.",
       "groups": ["black_hindwing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     }
   },
   "key": {

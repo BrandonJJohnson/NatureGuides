@@ -29,6 +29,9 @@ window.GUIDE_DATA = {
     "description": "Identify 31 species of Louisiana frogs and toads with a step-by-step key, photo gallery, and calls via iNaturalist.",
     "cover": "green_treefrog"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-18",
+  "monthBaseline": [28991, 35921, 80740, 156102, 96640, 69775, 73248, 64212, 62557, 67923, 46684, 34628],
   "species": {
     "bullfrog": {
       "name": "American Bullfrog",
@@ -44,7 +47,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Louisiana's largest native frog. Males have tympanum distinctly larger than the eye; females equal. No dorsolateral ridges. Very abundant in ponds and lakes.",
       "groups": ["Ranidae"],
-      "records": 2547
+      "records": 2547,
+      "months": [11, 43, 88, 168, 91, 60, 35, 37, 50, 53, 12, 11]
     },
     "green_frog": {
       "name": "Green Frog",
@@ -60,7 +64,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Prominent dorsolateral folds. A distinct ridge runs from the tympanum to the shoulder. Male tympanum larger than eye; female equal to eye.",
       "groups": ["Ranidae"],
-      "records": 447
+      "records": 447,
+      "months": [56, 190, 370, 601, 320, 195, 181, 156, 131, 78, 76, 70]
     },
     "pig_frog": {
       "name": "Pig Frog",
@@ -76,7 +81,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Very large tympanum (distinctly larger than eye). Prominent dorsolateral folds. Hindlegs fully webbed. Lives in deep water. An important game species in Louisiana.",
       "groups": ["Ranidae"],
-      "records": 812
+      "records": 812,
+      "months": [3, 1, 30, 31, 25, 21, 14, 11, 7, 7, 0, 5]
     },
     "river_frog": {
       "name": "River Frog",
@@ -92,7 +98,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Dark brownish-black above; cream belly with dark marbling. No dorsolateral folds. Rough, granular skin. White spots on lip. Found in large permanent water bodies.",
       "groups": ["Ranidae"],
-      "records": 88
+      "records": 88,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "pickerel_frog": {
       "name": "Pickerel Frog",
@@ -108,7 +115,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Two rows of square or rectangular dark spots on back — the only Louisiana frog with this pattern. Bright yellow or yellow-green on hidden surfaces of groin and thighs. Skin secretions mildly toxic.",
       "groups": ["Ranidae"],
-      "records": 118
+      "records": 118,
+      "months": [1, 1, 0, 6, 1, 6, 3, 4, 6, 2, 9, 1]
     },
     "leopard_frog": {
       "name": "Southern Leopard Frog",
@@ -124,7 +132,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Louisiana's most abundant true frog. Numerous round brown spots on tan or greenish background. Distinct white stripe along upper lip. Pointed snout. Dorsolateral folds present.",
       "groups": ["Ranidae"],
-      "records": 3621
+      "records": 3621,
+      "months": [32, 91, 171, 251, 220, 143, 156, 117, 158, 90, 40, 33]
     },
     "crawfish_frog": {
       "name": "Crawfish Frog",
@@ -140,7 +149,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Heavy-bodied. Very large tympanum. Dorsal spots ringed by a light border. Strongly associated with crayfish burrows where it shelters year-round.",
       "groups": ["Ranidae"],
-      "records": 72
+      "records": 72,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "gopher_frog": {
       "name": "Gopher Frog",
@@ -156,7 +166,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Heavy-bodied with rough, warty skin. Bold dark spots on whitish or buff ground. Associated with gopher tortoise burrows. State-listed species of conservation concern.",
       "groups": ["Ranidae"],
-      "records": 23
+      "records": 23,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "green_treefrog": {
       "name": "Green Treefrog",
@@ -172,7 +183,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Bright green with a sharp white or cream stripe from lip along side to groin. One of Louisiana's most recognizable treefrogs. Commonly found on vegetation at night.",
       "groups": ["Hylidae"],
-      "records": 4312
+      "records": 4312,
+      "months": [56, 186, 469, 548, 383, 233, 309, 340, 385, 320, 234, 103]
     },
     "barking_treefrog": {
       "name": "Barking Treefrog",
@@ -188,7 +200,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Louisiana's largest treefrog. Bright green with round yellow-edged spots. Heavily granular skin. Can change color from green to gray-brown. Often calls from high in trees.",
       "groups": ["Hylidae"],
-      "records": 176
+      "records": 176,
+      "months": [0, 0, 3, 9, 5, 6, 4, 3, 1, 2, 0, 0]
     },
     "gray_treefrog": {
       "name": "Gray Treefrog",
@@ -204,7 +217,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Gray or brownish with lichen-like mottling. Bright orange-yellow on hidden thigh surfaces. Visually identical to Cope's Gray Treefrog — call is the most reliable field character. Tetraploid (4N).",
       "groups": ["Hylidae"],
-      "records": 318
+      "records": 318,
+      "months": [16, 24, 71, 184, 100, 63, 54, 69, 62, 65, 25, 16]
     },
     "copes_gray": {
       "name": "Cope's Gray Treefrog",
@@ -220,7 +234,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Diploid counterpart to Gray Treefrog. Virtually identical in appearance; separated by call rate. Orange-yellow on hidden thighs. Lichen-like gray dorsal pattern.",
       "groups": ["Hylidae"],
-      "records": 274
+      "records": 274,
+      "months": [16, 22, 69, 179, 96, 60, 54, 65, 59, 64, 25, 15]
     },
     "squirrel_treefrog": {
       "name": "Squirrel Treefrog",
@@ -236,7 +251,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Highly variable color — green, brown, spotted, or plain. No bold stripe or spots. One of the most adaptable treefrogs; very common in suburban areas.",
       "groups": ["Hylidae"],
-      "records": 942
+      "records": 942,
+      "months": [36, 49, 104, 213, 210, 171, 137, 110, 110, 114, 95, 48]
     },
     "birdvoiced_treefrog": {
       "name": "Bird-voiced Treefrog",
@@ -252,7 +268,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Green with white spots below the eye and sometimes on dorsum. Inner thigh surface whitish-green (not bright orange). Found in permanently flooded swamps.",
       "groups": ["Hylidae"],
-      "records": 92
+      "records": 92,
+      "months": [3, 1, 11, 57, 28, 21, 11, 10, 13, 6, 3, 3]
     },
     "pinewoods_treefrog": {
       "name": "Pine Woods Treefrog",
@@ -268,7 +285,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Brown with small white spot below eye. Hidden thigh surfaces orange or reddish with dark spots. Restricted to SE Louisiana's longleaf pine ecosystem.",
       "groups": ["Hylidae"],
-      "records": 31
+      "records": 31,
+      "months": [17, 23, 73, 182, 101, 63, 59, 65, 59, 64, 30, 16]
     },
     "spring_peeper": {
       "name": "Spring Peeper",
@@ -284,7 +302,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "The bold X or cross mark on the back is diagnostic. Dark stripe through the eye. Brown to tan overall. One of the first frogs to call in late winter/early spring.",
       "groups": ["Hylidae"],
-      "records": 276
+      "records": 276,
+      "months": [32, 70, 42, 32, 16, 18, 8, 10, 12, 7, 12, 37]
     },
     "upland_chorus": {
       "name": "Upland Chorus Frog",
@@ -300,7 +319,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Three dark stripes on back, usually continuous. Belly white with few spots. 5th toe approximately equal to 4th. Found in upland grassland and agricultural areas.",
       "groups": ["Hylidae"],
-      "records": 108
+      "records": 108,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "southern_chorus": {
       "name": "Southern Chorus Frog",
@@ -316,7 +336,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Three dark stripes often broken into irregular spots. Belly mottled or spotted. Associated with wet pine flatwoods and pitcher plant savannas.",
       "groups": ["Hylidae"],
-      "records": 57
+      "records": 57,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "cajun_chorus": {
       "name": "Cajun Chorus Frog",
@@ -332,7 +353,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Formerly lumped with Upland Chorus Frog. Key character: 5th toe noticeably longer than 4th toe. Most common chorus frog in central and eastern Louisiana. Breeds in winter and early spring.",
       "groups": ["Hylidae"],
-      "records": 648
+      "records": 648,
+      "months": [53, 64, 39, 27, 10, 5, 5, 5, 1, 7, 11, 34]
     },
     "ornate_chorus": {
       "name": "Ornate Chorus Frog",
@@ -348,7 +370,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Bold dark spots (not stripes) on back. Strong dark face mask through the eye. Pinkish-red or salmon coloring on sides. One of the most distinctively patterned chorus frogs.",
       "groups": ["Hylidae"],
-      "records": 42
+      "records": 42,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "little_grass": {
       "name": "Little Grass Frog",
@@ -364,7 +387,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "North America's smallest frog. Reddish-brown to greenish with a dark side stripe. Found in sedge meadows and bog edges. Easily overlooked due to tiny size.",
       "groups": ["Hylidae"],
-      "records": 14
+      "records": 14,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "n_cricket": {
       "name": "Northern Cricket Frog",
@@ -380,7 +404,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Skin notably rough/bumpy for a treefrog. Dark triangle between the eyes. Back stripe varies: green, red, or gray. Toe pads small. One of Louisiana's most abundant frogs.",
       "groups": ["Hylidae"],
-      "records": 3814
+      "records": 3814,
+      "months": [61, 96, 246, 217, 62, 38, 53, 49, 53, 111, 115, 70]
     },
     "s_cricket": {
       "name": "Southern Cricket Frog",
@@ -396,7 +421,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Very similar to Northern Cricket Frog. Slightly smoother skin. Back stripe often reddish or orange. More coastal and southern distribution.",
       "groups": ["Hylidae"],
-      "records": 218
+      "records": 218,
+      "months": [6, 21, 34, 18, 4, 7, 6, 2, 4, 6, 10, 8]
     },
     "american_toad": {
       "name": "American Toad",
@@ -412,7 +438,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Subspecies charlesmithi in Louisiana. Parotoid glands large and oval, clearly separated from the cranial crests. 1–2 warts per dark spot. Belly lightly spotted.",
       "groups": ["Bufonidae"],
-      "records": 43
+      "records": 43,
+      "months": [0, 2, 6, 12, 4, 0, 0, 1, 0, 3, 3, 1]
     },
     "fowlers_toad": {
       "name": "Fowler's Toad",
@@ -428,7 +455,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "The most common toad statewide. 3 or more warts per dark spot. Parotoid glands elongate, connected to cranial crests by a spur. Belly heavily spotted.",
       "groups": ["Bufonidae"],
-      "records": 374
+      "records": 374,
+      "months": [6, 43, 126, 154, 94, 64, 72, 67, 58, 63, 36, 21]
     },
     "gulf_toad": {
       "name": "Gulf Coast Toad",
@@ -444,7 +472,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "No cranial crests (or extremely faint). Very large kidney-shaped parotoid glands with a deep groove. Dark stripe along each side. Extremely common in urban coastal Louisiana.",
       "groups": ["Bufonidae"],
-      "records": 1512
+      "records": 1512,
+      "months": [23, 37, 122, 414, 461, 450, 392, 345, 310, 147, 67, 26]
     },
     "oak_toad": {
       "name": "Oak Toad",
@@ -460,7 +489,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "North America's smallest toad. Usually has a pale or yellowish dorsal stripe. Small parotoid glands. Found only in sandy longleaf pine areas in SE Louisiana.",
       "groups": ["Bufonidae"],
-      "records": 52
+      "records": 52,
+      "months": [0, 0, 1, 3, 4, 0, 1, 1, 1, 0, 0, 0]
     },
     "southern_toad": {
       "name": "Southern Toad",
@@ -476,7 +506,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Knobby, prominently raised cranial crests that touch and often fuse directly to the parotoid glands. This fusion with the crests is the key field mark distinguishing it from Fowler's Toad.",
       "groups": ["Bufonidae"],
-      "records": 416
+      "records": 416,
+      "months": [0, 1, 3, 4, 2, 0, 1, 1, 2, 2, 2, 1]
     },
     "e_spadefoot": {
       "name": "Eastern Spadefoot",
@@ -492,7 +523,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Hard dark sickle-shaped spade on inner hind foot. Raised boss between the eyes. Vertical slit pupil. Fossorial — spends most time underground. Breeds explosively after heavy rains.",
       "groups": ["Scaphiopodidae"],
-      "records": 174
+      "records": 174,
+      "months": [5, 4, 3, 22, 5, 10, 10, 3, 3, 8, 1, 16]
     },
     "hurterii_spadefoot": {
       "name": "Hurter's Spadefoot",
@@ -508,7 +540,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "Similar to Eastern Spadefoot but no boss between eyes; slightly larger and more robust. Tan to brown with irregular dark blotches. Sickle-shaped spade on inner hind foot.",
       "groups": ["Scaphiopodidae"],
-      "records": 71
+      "records": 71,
+      "months": [2, 1, 1, 1, 4, 0, 4, 1, 1, 0, 0, 2]
     },
     "narrowmouth": {
       "name": "Eastern Narrowmouth Toad",
@@ -524,7 +557,8 @@ window.GUIDE_DATA = {
       "habitats": [],
       "note": "The narrow, sharply pointed head and conspicuous fold of skin across the back of the head are diagnostic. Smooth gray to brown skin. Secretive; usually found under cover.",
       "groups": ["Microhylidae"],
-      "records": 644
+      "records": 644,
+      "months": [22, 28, 74, 179, 174, 102, 103, 83, 43, 39, 24, 22]
     }
   },
   "key": {

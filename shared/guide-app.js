@@ -6,7 +6,8 @@
      shared/guide-app.js      this file: turns GUIDE_DATA into the page
      shared/guide.js          site-wide extras (search, live photos and counts, keyboard, ...)
 
-   This file renders the page into <div id="nd-app"> and defines the globals guide.js builds
+   This file renders the page into <div id="nd-app"> from the <template> elements in
+   shared/guide-templates.html (copied into every page), and defines the globals guide.js builds
    on: SPECIES, KEY, KEY_PHOTOS, OBS, AUDIO, history, currentNode, galleryBuilt, fcBuilt,
    TOTAL_OBS, PICKER_SORTS ... Change behaviour here once and every guide gets it. */
 
@@ -67,86 +68,74 @@ const PICKER_SORTS = [
 ];
 const PP_LICENSES = ['cc0','cc-by','cc-by-sa','cc-by-nc','cc-by-nc-sa'];
 
+/* ════════════════ TEMPLATES ════════════════ */
+// All markup lives in <template> elements: shared/guide-templates.html, which
+// tools/sync_shared.py copies into every guide page. render() clones one and fills it in from
+// a plain object (data-text, data-html, data-show, data-attr, data-class: see that file).
+function render(id, data) {
+  var t = document.getElementById(id);
+  if (!t) throw new Error('This page has no <template id="' + id + '">: rebuild it with python tools/sync_shared.py');
+  var frag = t.content.cloneNode(true), d = data || {};
+  var val = function (k) { return d[k] == null ? '' : d[k]; };
+  // Drop the template file's comments and line-break indentation (but keep single spaces).
+  var walk = document.createTreeWalker(frag, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_COMMENT), drop = [];
+  while (walk.nextNode()) { var n = walk.currentNode; if (n.nodeType === 8 || /^\s*\n\s*$/.test(n.data)) drop.push(n); }
+  drop.forEach(function (n) { n.remove(); });
+  frag.querySelectorAll('[data-show]').forEach(function (el) {
+    var k = el.dataset.show, not = k.charAt(0) === '!', v = d[not ? k.slice(1) : k];
+    if (not ? v : !v) el.remove(); else el.removeAttribute('data-show');
+  });
+  frag.querySelectorAll('[data-attr]').forEach(function (el) {
+    el.dataset.attr.split(/\s+/).forEach(function (pair) {
+      var i = pair.indexOf('='), v = d[pair.slice(i + 1)];
+      if (v != null && v !== false && v !== '') el.setAttribute(pair.slice(0, i), v);
+    });
+    el.removeAttribute('data-attr');
+  });
+  frag.querySelectorAll('[data-class]').forEach(function (el) {
+    String(val(el.dataset.class)).split(/\s+/).forEach(function (c) { if (c) el.classList.add(c); });
+    el.removeAttribute('data-class');
+  });
+  frag.querySelectorAll('[data-text]').forEach(function (el) { el.textContent = val(el.dataset.text); el.removeAttribute('data-text'); });
+  frag.querySelectorAll('[data-html]').forEach(function (el) { el.innerHTML = val(el.dataset.html); el.removeAttribute('data-html'); });
+  return frag;
+}
+// A template with a single top-level element, as that element.
+function one(id, data) { return render(id, data).firstElementChild; }
+// The element a template marks data-slot="name", for adding repeated pieces to.
+function slot(root, name) {
+  var el = root.querySelector('[data-slot="' + name + '"]');
+  if (el) el.removeAttribute('data-slot');
+  return el;
+}
+
 /* ════════════════ PAGE ════════════════ */
 function renderPage() {
   var g = GUIDE, n = Object.keys(SPECIES).length;
-  var sortSelect = function (id) {
-    return '<label class="photo-controls-label" for="' + id + '">Sort:</label><select id="' + id + '" class="photo-sort-select" title="Photo source">'
-      + PICKER_SORTS.map(function (s) { return '<option value="' + s.params.replace(/&/g, '&amp;') + '">' + s.label + '</option>'; }).join('')
-      + '</select>';
-  };
-  var filters = (g.filters || []).map(function (f) {
-    return '<button class="filter-btn" onclick="filterGallery(\'' + f.group + '\',this)">' + f.label + '</button>';
-  }).join('');
+  var page = render('t-page', {
+    count: n, title: g.title, subtitle: g.subtitle, tabLabel: g.tabLabel || 'Key Out a Species',
+    introTitle: g.introTitle || 'Identify Your Species', intro: g.intro, introNote: g.introNote,
+    galleryNote: g.galleryNote || 'click any card for full details', footer: g.footer
+  });
+  ['sort-keynav', 'sort-gallery'].forEach(function (name) {
+    var sel = slot(page, name);
+    PICKER_SORTS.forEach(function (s) { sel.add(new Option(s.label, s.params)); });
+  });
+  var bar = slot(page, 'filters'), after = bar.querySelector('.refresh-inat-btn');
+  (g.filters || []).forEach(function (f) { bar.insertBefore(one('t-filter-btn', { group: f.group, label: f.label }), after); });
+  if (seasonalKey()) bar.insertBefore(one('t-filter-btn', {
+    group: '__now', cls: 'filter-season', title: 'Species in season or at their peak this month',
+    label: 'In season now (' + MONTH_NAMES[NOW_MONTH] + ')'
+  }), after);
+  var sorts = slot(page, 'picker-sorts');
+  PICKER_SORTS.forEach(function (s, i) {
+    sorts.appendChild(one('t-picker-sort-btn', { index: i, cls: i ? '' : 'active', label: s.label.replace('Voted On', 'Voted') }));
+  });
 
   document.body.classList.add('nd-pattern-' + (g.headerPattern || 'waves'));
-  document.getElementById('nd-app').innerHTML =
-    '<header class="guide-header"><div class="header-inner">'
-  + '<div class="hdr-eye">Field Identification Key · ' + n + ' Species</div>'
-  + '<h1 class="hdr-title">' + g.title + '</h1>'
-  + '<p class="hdr-sub">' + (g.subtitle || '') + '</p>'
-  + '</div></header>'
-
-  + '<nav class="tabs"><div class="tabs-inner">'
-  + '<button class="tab-btn active" data-tab="key">' + (g.tabLabel || 'Key Out a Species') + '</button>'
-  + '<button class="tab-btn" data-tab="gallery">Species Gallery</button>'
-  + '<button class="tab-btn" data-tab="flowchart">Flow Chart</button>'
-  + '</div></nav>'
-
-  + '<section id="key" class="panel active"><div class="panel-inner"><div class="key-wrapper">'
-  + '<div id="key-intro">'
-  +   '<div class="key-intro-card"><h2>' + (g.introTitle || 'Identify Your Species') + '</h2>'
-  +   '<p>' + (g.intro || '') + '</p>'
-  +   '<button class="btn-start" onclick="startKey()">Begin Key</button>'
-  +   '<div style="margin-top:.75rem"><button class="btn-chart" onclick="openFlowchart()">View Printable Flow Chart</button></div></div>'
-  +   (g.introNote ? '<div class="key-intro-note">' + g.introNote + '</div>' : '')
-  +   '<div style="text-align:center;margin-top:1rem"><button class="refresh-btn refresh-inat-btn" onclick="refreshInatData()">↻ Refresh iNaturalist Counts</button>'
-  +   '<button class="refresh-btn" onclick="refreshAudio(this)" style="margin-left:.4rem">▶ Refresh Sounds</button>'
-  +   '<span class="refresh-status" style="display:block;margin-top:.4rem"></span><div class="nd-counts-note"></div></div>'
-  + '</div>'
-  + '<div id="key-step" style="display:none">'
-  +   '<div class="key-trail" id="key-trail"></div><div class="key-step-num" id="key-step-num"></div>'
-  +   '<div class="question-card"><div class="question-text" id="q-text"></div><div class="question-tip" id="q-tip"></div>'
-  +   '<div class="choices-hint"><span>&#x1F50D; Tap a photo to view it enlarged</span><span class="hint-sep">&middot;</span><span>&#x1F449; Tap a button below to choose your answer and continue</span></div>'
-  +   '<div class="choices" id="choices-wrap"></div></div>'
-  +   '<div class="key-nav"><button class="btn-back" onclick="goBack()">← Back</button>'
-  +   '<button class="btn-restart" onclick="startKey()">Start Over</button>'
-  +   '<button class="refresh-btn refresh-inat-btn" onclick="refreshInatData()" style="margin-left:auto">↻ Refresh Counts</button>'
-  +   '<span class="photo-controls">' + sortSelect('photoSortKeynav')
-  +   '<button class="refresh-btn refresh-photo-btn" onclick="refreshPhotos(this)" title="Fetch best CC-licensed photos from iNaturalist (requires internet)">↻ Refresh Photos</button></span>'
-  +   '<span class="refresh-status" style="align-self:center"></span></div>'
-  + '</div>'
-  + '<div id="key-result" style="display:none"></div>'
-  + '</div></div></section>'
-
-  + '<section id="gallery" class="panel"><div class="panel-inner">'
-  + '<div class="gallery-header"><h2>Species Gallery</h2><p>' + n + ' species · ' + (g.galleryNote || 'click any card for full details') + '</p>'
-  + '<div class="nd-counts-note" style="text-align:inherit"></div></div>'
-  + '<div class="filter-bar"><button class="filter-btn active" onclick="filterGallery(\'all\',this)">All Species</button>' + filters
-  + '<button class="refresh-btn refresh-inat-btn" onclick="refreshInatData()">↻ Refresh iNat Counts</button>'
-  + '<span class="photo-controls" style="margin-left:auto">' + sortSelect('photoSortGallery')
-  + '<button class="refresh-btn refresh-photo-btn" onclick="refreshPhotos(this)" title="Fetch the best CC-licensed photo for each species from iNaturalist (requires internet)">↻ Refresh Photos</button></span>'
-  + '<span class="refresh-status"></span></div>'
-  + '<div class="gallery-grid" id="gallery-grid"></div>'
-  + '</div></section>'
-
-  + '<section id="flowchart" class="panel"><div class="panel-inner">'
-  + '<div class="fc-header-bar"><h2 class="fc-title">Identification Key — Flow Chart</h2>'
-  + '<div class="fc-subtabs"><button class="fc-sub on" onclick="fcShow(\'visual\')">Visual Chart</button><button class="fc-sub" onclick="fcShow(\'numbered\')">Numbered Key</button></div>'
-  + '<button class="fc-print-btn" onclick="window.print()">&#128424; Print</button>'
-  + '<p class="fc-hint" id="fc-hint">Scroll right to see the full tree — use Numbered Key tab for a compact printable version</p></div>'
-  + '<div id="fc-visual" class="fc-sec on"></div><div id="fc-numbered" class="fc-sec" style="max-width:820px"></div>'
-  + '</div></section>'
-
-  + '<div class="modal-overlay hidden" id="modal" onclick="closeModal(event)"><div class="modal-box" id="modal-box"></div></div>'
-  + '<div class="photo-lb hidden" id="photo-lb" onclick="closePhotoLb()"><img id="photo-lb-img" alt=""><div class="photo-lb-cap" id="photo-lb-cap"></div><div class="photo-lb-hint">Click anywhere or press Esc to close</div></div>'
-  + '<div id="audio-bar"><audio id="audio-player" controls></audio><span id="audio-label"></span><button id="audio-close" onclick="stopAudio()" title="Close">&#x2715;</button></div>'
-  + '<div class="photo-picker-overlay hidden" id="photo-picker" onclick="closePhotoPicker(event)"><div class="photo-picker-box" onclick="event.stopPropagation()">'
-  + '<div class="picker-hdr"><h3 id="picker-title">Choose Photo</h3><div class="picker-hdr-btns"><button class="btn-picker-reset" onclick="resetPickerPhoto()">&#8635; Reset to Default</button><button class="btn-picker-close" onclick="closePhotoPicker()">&times;</button></div></div>'
-  + '<div class="picker-sort-bar"><span class="picker-sort-label">Sort:</span>'
-  + PICKER_SORTS.map(function (s, i) { return '<button class="picker-sort-btn' + (i ? '' : ' active') + '" onclick="setPickerSort(' + i + ',this)">' + s.label.replace('Voted On', 'Voted') + '</button>'; }).join('')
-  + '</div><p class="picker-hint">Click a photo to use it everywhere this species appears. Your choice is saved in this browser.</p><div class="picker-grid" id="picker-grid"></div></div></div>'
-  + '<footer class="guide-footer">' + (g.footer || '') + '</footer>';
+  var app = document.getElementById('nd-app');
+  app.textContent = '';
+  app.appendChild(page);
 
   document.querySelectorAll('.tab-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -181,6 +170,106 @@ function rarity(obs) {
   return               {label:'Very rare',         cls:'rc-vrare'};
 }
 
+/* ════════════════ SEASON ════════════════ */
+// Guides with "seasonal": true carry each species' Louisiana records per month ("months",
+// January first) and the same for the whole group ("monthBaseline"), written by
+// tools/update_seasonality.py. Dividing one by the other removes observer effort (far more
+// people are out in April than in January), so the chart shows when the species itself is
+// around. Levels are relative to the species' own best month.
+var MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+var NOW_MONTH = new Date().getMonth();
+var MIN_SEASON_RECORDS = 20;   // fewer than this and no season is claimed
+var SEASON_LEVELS = [          // [lowest share of the peak, label, class]
+  [0.6,  'Peak season',  'rc-vcommon'],
+  [0.25, 'In season',    'rc-common'],
+  [0.08, 'Scarce',       'rc-uncommon'],
+  [1e-9, 'Rare',         'rc-rare'],
+  [0,    'Not recorded', 'rc-vrare']
+];
+var _seasonCache = {};
+function seasonOf(spId) {
+  if (!GUIDE.seasonal) return null;
+  if (spId in _seasonCache) return _seasonCache[spId];
+  var sp = SPECIES[spId] || {}, m = sp.months, base = GUIDE.monthBaseline;
+  var out = null;
+  if (m && m.length === 12) {
+    var total = m.reduce(function (a, b) { return a + b; }, 0);
+    if (total < MIN_SEASON_RECORDS) out = { few: true, total: total };
+    else {
+      var r = m.map(function (x, i) { return base && base[i] ? x / base[i] : x; });
+      var max = Math.max.apply(null, r) || 1;
+      out = { total: total, rel: r.map(function (x) { return x / max; }),
+              share: m.map(function (x) { return x / total; }) };
+    }
+  }
+  return (_seasonCache[spId] = out);
+}
+function seasonLevel(rel) {
+  for (var i = 0; i < SEASON_LEVELS.length; i++) if (rel >= SEASON_LEVELS[i][0]) return { label: SEASON_LEVELS[i][1], cls: SEASON_LEVELS[i][2] };
+  return { label: SEASON_LEVELS[4][1], cls: SEASON_LEVELS[4][2] };
+}
+function inSeasonNow(spId) { var s = seasonOf(spId); return !!(s && s.rel && s.rel[NOW_MONTH] >= 0.25); }
+// Month runs where rel >= min, wrapping round the year: "Nov–Feb", "Apr–May, Sep".
+function monthRuns(rel, min) {
+  var on = rel.map(function (x) { return x >= min; });
+  if (on.every(Boolean)) return 'all year';
+  var start = on.indexOf(false), runs = [], cur = null;
+  for (var j = 1; j <= 12; j++) {
+    var i = (start + j) % 12;
+    if (on[i]) { if (cur) cur[1] = i; else cur = [i, i]; }
+    else if (cur) { runs.push(cur); cur = null; }
+  }
+  if (cur) runs.push(cur);
+  var ab = function (i) { return MONTH_NAMES[i].slice(0, 3); };
+  return runs.map(function (x) { return x[0] === x[1] ? ab(x[0]) : ab(x[0]) + '–' + ab(x[1]); }).join(', ');
+}
+function seasonChart(spId) {
+  var s = seasonOf(spId);
+  if (!s) return null;
+  if (s.few) return one('t-season-few', {
+    foot: (s.total ? 'Only ' + s.total + ' dated research-grade Louisiana record' + (s.total === 1 ? '' : 's') : 'No research-grade Louisiana records')
+      + ' on iNaturalist: too few to show a season.'
+  });
+  var lv = seasonLevel(s.rel[NOW_MONTH]), peak = monthRuns(s.rel, 0.6), around = monthRuns(s.rel, 0.08);
+  var chart = one('t-season-chart', {
+    cls: lv.cls, now: MONTH_NAMES[NOW_MONTH] + ': ' + lv.label,
+    foot: (peak === 'all year' ? 'Seen all year' : 'Most often seen ' + peak
+      + (around === 'all year' ? '; some records in every month' : around ? '; recorded ' + around : ''))
+      + '. From ' + s.total.toLocaleString() + ' research-grade iNaturalist records, adjusted for how many people are out observing each month.'
+  });
+  var bars = slot(chart, 'bars');
+  s.rel.forEach(function (x, i) {
+    var l = seasonLevel(x), pct = Math.round(s.share[i] * 100);
+    bars.appendChild(one('t-season-bar', {
+      cls: i === NOW_MONTH ? 'now' : '', level: l.cls, initial: MONTH_NAMES[i].charAt(0),
+      title: MONTH_NAMES[i] + ': ' + l.label.toLowerCase() + ' (' + (pct || (x > 0 ? '<1' : 0)) + '% of its records)',
+      style: 'height:' + Math.max(x > 0 ? 6 : 0, Math.round(x * 100)) + '%'
+    }));
+  });
+  return chart;
+}
+// The gallery card's small chart and this month's level (two elements, as a fragment).
+function seasonMini(spId) {
+  var s = seasonOf(spId);
+  if (!s || s.few) return null;
+  var lv = seasonLevel(s.rel[NOW_MONTH]);
+  var frag = render('t-season-mini', { cls: lv.cls, now: MONTH_NAMES[NOW_MONTH].slice(0, 3) + ': ' + lv.label }), bars = slot(frag, 'bars');
+  s.rel.forEach(function (x, i) {
+    bars.appendChild(one('t-season-mini-bar', {
+      cls: (i === NOW_MONTH ? 'now ' : '') + seasonLevel(x).cls,
+      style: 'height:' + Math.max(x > 0 ? 10 : 0, Math.round(x * 100)) + '%'
+    }));
+  });
+  return frag;
+}
+// Records expected this month: the year's records times the share that fall in this month.
+// Species without enough data count as evenly spread over the year.
+function obsThisMonth(spId) {
+  var s = seasonOf(spId), obs = OBS[spId] || 0;
+  return s && s.share ? obs * s.share[NOW_MONTH] : obs / 12;
+}
+function seasonalKey() { return !!GUIDE.seasonal && Object.keys(SPECIES).some(function (k) { var s = seasonOf(k); return s && s.share; }); }
+
 function openPhotoLb(spId) {
   document.getElementById('photo-lb-img').src = PHOTOS[spId];
   document.getElementById('photo-lb-cap').textContent = SPECIES[spId].name + ' — ' + SPECIES[spId].sci;
@@ -208,33 +297,28 @@ function branchSpecies(nodeId, choice) {
 
 function branchLikelihood(nodeId, choice) {
   var spp = branchSpecies(nodeId, choice);
-  var total = spp.reduce(function (s, sp) { return s + (OBS[sp] || 0); }, 0);
-  var pct = TOTAL_OBS > 0 ? total / TOTAL_OBS : 0;
+  var seasonal = seasonalKey(), weight = seasonal ? obsThisMonth : function (sp) { return OBS[sp] || 0; };
+  var total = spp.reduce(function (s, sp) { return s + weight(sp); }, 0);
+  var all = seasonal ? Object.keys(SPECIES).reduce(function (s, sp) { return s + weight(sp); }, 0) : TOTAL_OBS;
+  var pct = all > 0 ? total / all : 0;
   var label, cls;
   if      (pct >= 0.40) { label = 'Most likely';  cls = 'rc-vcommon';  }
   else if (pct >= 0.15) { label = 'Likely';        cls = 'rc-common';   }
   else if (pct >= 0.05) { label = 'Possible';      cls = 'rc-uncommon'; }
   else if (pct >= 0.01) { label = 'Less likely';   cls = 'rc-rare';     }
   else                  { label = 'Uncommon path'; cls = 'rc-vrare';    }
-  return { label: label, cls: cls, total: total, pct: pct, count: spp.length };
+  return { label: label, cls: cls, total: total, pct: pct, count: spp.length, seasonal: seasonal };
 }
 
 function buildChoiceCard(choiceLetter, text, spId, nodeId) {
-  var bl = branchLikelihood(nodeId, choiceLetter);
-  var pctStr = bl.pct >= 0.005 ? Math.round(bl.pct * 100) + '% of LA records' : '<1% of LA records';
-  var html = '';
-  if (spId && PHOTOS[spId]) {
-    html = '<div class="choice-photo-frame" onclick="openPhotoLb(\'' + spId + '\')">'
-      + '<img class="choice-photo" data-species-photo="' + spId + '" src="' + PHOTOS[spId] + '" alt="' + SPECIES[spId].name + '">'
-      + '<span class="photo-zoom-badge">&#x1F50D; View Photo</span></div>'
-      + '<div class="choice-meta"><span class="choice-caption">' + SPECIES[spId].name + ' (example)</span>';
-  } else {
-    html = '<div class="choice-meta">';
-  }
-  html += '<span class="choice-rarity ' + bl.cls + '">' + bl.label + ' &middot; ' + bl.count + ' species &middot; ' + pctStr + '</span></div>';
-  return '<div class="choice-item">' + html
-    + '<button class="choice-btn" onclick="choose(\'' + choiceLetter + '\')">'
-    + '<span class="choice-label">' + choiceLetter.toUpperCase() + '</span>' + text + '</button></div>';
+  var bl = branchLikelihood(nodeId, choiceLetter), photo = spId && PHOTOS[spId];
+  var pctStr = (bl.pct >= 0.005 ? Math.round(bl.pct * 100) + '%' : '<1%') + ' of LA records'
+    + (bl.seasonal ? ' in ' + MONTH_NAMES[NOW_MONTH] : '');
+  return one('t-choice', {
+    letter: choiceLetter, LETTER: choiceLetter.toUpperCase(), text: text,
+    sp: spId, photo: photo, name: photo ? SPECIES[spId].name : '',
+    cls: bl.cls, likelihood: bl.label + ' · ' + bl.count + ' species · ' + pctStr
+  });
 }
 
 function renderStep(nodeId) {
@@ -242,19 +326,20 @@ function renderStep(nodeId) {
   var node = KEY[nodeId], kp = KEY_PHOTOS[nodeId] || {};
   document.getElementById('q-text').textContent = node.q;
   document.getElementById('q-tip').textContent = node.tip;
-  document.getElementById('choices-wrap').innerHTML = choiceLetters(nodeId).map(function (L) {
-    return buildChoiceCard(L, node[L].text, kp[L] || node[L].result, nodeId);
-  }).join('');
+  var wrap = document.getElementById('choices-wrap');
+  wrap.textContent = '';
+  choiceLetters(nodeId).forEach(function (L) { wrap.appendChild(buildChoiceCard(L, node[L].text, kp[L] || node[L].result, nodeId)); });
   document.getElementById('key-step-num').textContent = 'Step ' + (history.length + 1);
 
   var trailEl = document.getElementById('key-trail');
   if (history.length === 0) { trailEl.style.display = 'none'; return; }
   trailEl.style.display = 'flex';
-  trailEl.innerHTML = history.map(function (h, i) {
+  trailEl.textContent = '';
+  history.forEach(function (h, i) {
     var label = KEY[h.node][h.choice].text;
-    var short = label.length > 40 ? label.substring(0, 38) + '…' : label;
-    return '<span class="trail-item">' + short + '</span>' + (i < history.length - 1 ? '<span class="trail-sep">›</span>' : '');
-  }).join('');
+    if (i) trailEl.appendChild(one('t-trail-sep'));
+    trailEl.appendChild(one('t-trail-item', { text: label.length > 40 ? label.substring(0, 38) + '…' : label }));
+  });
 }
 
 function choose(choice) {
@@ -294,44 +379,31 @@ function statusOf(sp) {
 function inatObsURL(sp) {
   return 'https://www.inaturalist.org/observations?taxon_name=' + encodeURIComponent(sp.sci) + '&place_id=' + PLACE_ID + '&quality_grade=research';
 }
-function playButton(spId, cls, short) {
-  return '<button class="' + cls + '" data-audio-key="' + spId + '" onclick="event.stopPropagation();playCall(\'' + spId + '\')">'
-    + '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>'
-    + '<span>' + SOUND_LABEL + (AUDIO[spId] ? '' : short ? ' (internet)' : ' (needs internet)') + '</span></button>';
+function soundLabel(spId, short) {
+  return SOUND_LABEL + (AUDIO[spId] ? '' : short ? ' (internet)' : ' (needs internet)');
 }
 
-function buildResultHTML(spId, fromKey) {
-  var sp = SPECIES[spId], photo = PHOTOS[spId], st = statusOf(sp);
-  var photoHTML = photo
-    ? '<img class="result-photo" data-species-photo="' + spId + '" src="' + photo + '" alt="' + sp.name + '" loading="lazy" onclick="openPhotoLb(\'' + spId + '\')">'
-    : '<div class="result-photo-missing">No photo available</div>';
-  var featsHTML = (sp.features || []).map(function (f) { return '<li>' + f + '</li>'; }).join('');
-  var habHTML = (sp.habitats || []).map(function (h) { return '<span class="tag">' + h + '</span>'; }).join('');
-  var noteHTML = sp.note ? '<div class="result-note' + (st.note ? ' ' + st.note : '') + '">' + sp.note + '</div>' : '';
-  var obs = OBS[spId] || 0, r = rarity(obs);
-  var creditHTML = '<div class="result-credit">Photo: ' + (sp.by || 'unknown') + ' · iNaturalist · CC BY-NC</div>'
-    + '<div style="width:100%;margin-top:.35rem"><span class="choice-rarity ' + r.cls + '">' + r.label
-    + (obs > 0 ? ' &middot; ' + obs.toLocaleString() + ' research-grade Louisiana records' : '') + '</span></div>'
-    + '<a class="inat-link" href="' + inatObsURL(sp) + '" target="_blank" rel="noopener">&#x1F50D; Louisiana observations on iNaturalist</a>';
-
-  return '<div class="result-card"><div class="result-top">'
-    + '<div class="result-photo-wrap">' + photoHTML + '</div><div>'
-    + '<div class="result-sci">' + sp.sci + '</div>'
-    + '<div class="result-name">' + sp.name + '</div>'
-    + (sp.aka ? '<div class="result-aka">Also called: ' + sp.aka + '</div>' : '')
-    + '<div class="result-badge ' + st.cls + '">' + st.label + (sp.family ? ' · ' + sp.family : '') + '</div>'
-    + (sp.season ? '<span class="season-badge">' + sp.season + '</span>' : '')
-    + (sp.length ? '<div class="result-len">Typical length: ' + sp.length + '</div>' : '')
-    + '<ul class="result-feats">' + featsHTML + '</ul>'
-    + '</div></div>'
-    + '<div class="result-bottom">' + habHTML + noteHTML + creditHTML + '</div>'
-    + '<div class="result-actions">'
-    + (fromKey ? '<button class="btn-back-result" onclick="goBack()">← Back</button>'
-               : '<button class="btn-back-result" onclick="closeModal()">Close</button>')
-    + (fromKey ? '<button class="btn-again" onclick="startKey()">' + (GUIDE.againLabel || 'Key Another Species') + '</button>' : '')
-    + playButton(spId, 'play-call-btn', false)
-    + '</div></div>';
+// The species card as an element. buildResultHTML() is the same as HTML, which is what
+// shared/guide.js adds its extras to (similar species, links, photo credit...).
+function buildResult(spId, fromKey) {
+  var sp = SPECIES[spId], st = statusOf(sp), obs = OBS[spId] || 0, r = rarity(obs);
+  var card = one('t-result', {
+    sp: spId, photo: PHOTOS[spId], name: sp.name, sci: sp.sci, aka: sp.aka, season: sp.season, length: sp.length,
+    statusCls: st.cls, badge: st.label + (sp.family ? ' · ' + sp.family : ''),
+    credit: 'Photo: ' + (sp.by || 'unknown') + ' · iNaturalist · CC BY-NC',
+    rarityCls: r.cls, rarity: r.label + (obs > 0 ? ' · ' + obs.toLocaleString() + ' research-grade Louisiana records' : ''),
+    inatUrl: inatObsURL(sp), fromKey: fromKey, againLabel: GUIDE.againLabel || 'Key Another Species', soundLabel: soundLabel(spId, false)
+  });
+  var feats = slot(card, 'feats');
+  (sp.features || []).forEach(function (f) { feats.appendChild(one('t-feature', { html: f })); });
+  var bottom = slot(card, 'bottom'), credit = bottom.firstElementChild;
+  (sp.habitats || []).forEach(function (h) { bottom.insertBefore(one('t-tag', { text: h }), credit); });
+  if (sp.note) bottom.insertBefore(one('t-note', { cls: st.note, html: sp.note }), credit);
+  var chart = seasonChart(spId);
+  if (chart) bottom.insertBefore(chart, credit);
+  return card;
 }
+function buildResultHTML(spId, fromKey) { return buildResult(spId, fromKey).outerHTML; }
 
 /* ════════════════ GALLERY ════════════════ */
 function galleryRank(sp) { return sp.venomous === true ? 0 : sp.introduced ? 2 : 1; }
@@ -342,23 +414,20 @@ function buildGallery() {
   var order = Object.keys(SPECIES).sort(function (a, b) {
     return galleryRank(SPECIES[a]) - galleryRank(SPECIES[b]) || SPECIES[a].name.localeCompare(SPECIES[b].name);
   });
-  document.getElementById('gallery-grid').innerHTML = order.map(function (id) {
-    var sp = SPECIES[id], photo = PHOTOS[id], st = statusOf(sp), obs = OBS[id] || 0, r = rarity(obs);
-    var photoHTML = photo
-      ? '<img class="sp-photo" data-species-photo="' + id + '" src="' + photo + '" alt="' + sp.name + '" loading="lazy">'
-      : '<div class="sp-photo-miss">No photo</div>';
-    return '<div class="sp-card ' + st.cls + '" data-filter="' + (sp.groups || []).join(' ') + '" onclick="openModal(\'' + id + '\')">'
-      + photoHTML + '<div class="sp-body">'
-      + '<div class="sp-sci">' + sp.sci + '</div>'
-      + '<div class="sp-name">' + sp.name + '</div>'
-      + '<span class="sp-badge ' + st.cls + '">' + st.label + '</span>'
-      + (sp.season ? '<span class="season-badge">' + sp.season + '</span>' : '')
-      + '<div><span class="choice-rarity ' + r.cls + '" style="margin-top:.4rem;display:inline-block">' + r.label
-      + (obs > 0 ? ' &middot; ' + obs.toLocaleString() + ' LA records' : '') + '</span></div>'
-      + '<div style="margin-top:.5rem"><a class="inat-link" href="' + inatObsURL(sp) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">&#x1F50D; LA observations</a></div>'
-      + playButton(id, 'sp-audio-btn', true)
-      + '</div></div>';
-  }).join('');
+  var grid = document.getElementById('gallery-grid');
+  grid.textContent = '';
+  order.forEach(function (id) {
+    var sp = SPECIES[id], st = statusOf(sp), obs = OBS[id] || 0, r = rarity(obs);
+    var card = one('t-gallery-card', {
+      sp: id, photo: PHOTOS[id], name: sp.name, sci: sp.sci, season: sp.season,
+      statusCls: st.cls, badge: st.label, filter: (sp.groups || []).concat(inSeasonNow(id) ? ['__now'] : []).join(' '),
+      rarityCls: r.cls, rarity: r.label + (obs > 0 ? ' · ' + obs.toLocaleString() + ' LA records' : ''),
+      inatUrl: inatObsURL(sp), soundLabel: soundLabel(id, true)
+    });
+    var body = slot(card, 'body'), link = slot(card, 'link'), mini = seasonMini(id);
+    if (mini) body.insertBefore(mini, link);
+    grid.appendChild(card);
+  });
 }
 
 function filterGallery(filter, btn) {
@@ -371,7 +440,10 @@ function filterGallery(filter, btn) {
 }
 
 function openModal(spId) {
-  document.getElementById('modal-box').innerHTML = '<button class="modal-close" onclick="closeModal()">✕</button>' + buildResultHTML(spId, false);
+  var box = document.getElementById('modal-box');
+  box.textContent = '';
+  box.appendChild(one('t-modal-close'));
+  box.insertAdjacentHTML('beforeend', buildResultHTML(spId, false));
   document.getElementById('modal').classList.remove('hidden');
 }
 function closeModal(e) {
@@ -391,9 +463,14 @@ function fcShow(tab) {
 }
 
 // Plain SVG tree and numbered key. shared/guide.js replaces this with its interactive chart.
+function svgEl(tag, attrs, text) {
+  var el = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  Object.keys(attrs).forEach(function (a) { el.setAttribute(a, attrs[a]); });
+  if (text != null) el.textContent = text;
+  return el;
+}
 function buildFlowchart() {
   fcBuilt = true;
-  var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
   var QW = 130, QH = 44, RW = 110, RH = 30, VGAP = 56, HGAP = 10, qPos = {}, rList = [], leaf = 0;
   function lay(id, depth) {
     var y = depth * (QH + VGAP);
@@ -415,31 +492,35 @@ function buildFlowchart() {
   var W = 20, H = 20;
   Object.values(qPos).forEach(function (p) { W = Math.max(W, p.x + QW + 10); H = Math.max(H, p.y + QH + 10); });
   rList.forEach(function (r) { W = Math.max(W, r.x + RW + 10); H = Math.max(H, r.y + RH + 10); });
-  var s = '<svg xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '">';
+  var svg = svgEl('svg', { width: W, height: H, viewBox: '0 0 ' + W + ' ' + H });
+  var font = { 'text-anchor': 'middle', 'font-family': 'sans-serif' };
+  var txt = function (x, y, extra, text) { return svgEl('text', Object.assign({ x: x, y: y }, font, extra), text); };
   Object.keys(qPos).forEach(function (id) {
     var p = qPos[id];
     choiceLetters(id).forEach(function (L) {
       var br = KEY[id][L], t = br.result ? rList.filter(function (r) { return r.id === br.result; })[0] : qPos[br.next];
       var bot = p.y + QH, my = (bot + t.y) / 2, lx = (p.cx + t.cx) / 2, ly = bot + (t.y - bot) * 0.38;
-      s += '<path d="M' + p.cx + ',' + bot + 'C' + p.cx + ',' + my + ' ' + t.cx + ',' + my + ' ' + t.cx + ',' + t.y + '" fill="none" stroke="#BEA87C" stroke-width="1.2"/>'
-        + '<circle cx="' + lx + '" cy="' + ly + '" r="6.5" fill="#9A7C24"/>'
-        + '<text x="' + lx + '" y="' + (ly + 3.5) + '" text-anchor="middle" font-size="7.5" fill="white" font-weight="bold" font-family="sans-serif">' + L.toUpperCase() + '</text>';
+      svg.appendChild(svgEl('path', { d: 'M' + p.cx + ',' + bot + 'C' + p.cx + ',' + my + ' ' + t.cx + ',' + my + ' ' + t.cx + ',' + t.y, fill: 'none', stroke: '#BEA87C', 'stroke-width': 1.2 }));
+      svg.appendChild(svgEl('circle', { cx: lx, cy: ly, r: 6.5, fill: '#9A7C24' }));
+      svg.appendChild(txt(lx, ly + 3.5, { 'font-size': 7.5, fill: 'white', 'font-weight': 'bold' }, L.toUpperCase()));
     });
     var words = KEY[id].q.split(' '), lines = [], cur = '';
     words.forEach(function (w) { if (lines.length < 3) { var t = cur ? cur + ' ' + w : w; if (t.length > 20 && cur) { lines.push(cur); cur = w; } else cur = t; } });
     if (cur && lines.length < 3) lines.push(cur);
-    s += '<rect x="' + p.x + '" y="' + p.y + '" width="' + QW + '" height="' + QH + '" rx="3" fill="#F4EDD8" stroke="#BEA87C"/>';
+    svg.appendChild(svgEl('rect', { x: p.x, y: p.y, width: QW, height: QH, rx: 3, fill: '#F4EDD8', stroke: '#BEA87C' }));
     var y0 = p.y + (QH - lines.length * 12) / 2 + 11;
-    lines.forEach(function (l, i) { s += '<text x="' + p.cx + '" y="' + (y0 + i * 12) + '" text-anchor="middle" font-size="8" fill="#1A2A16" font-family="sans-serif">' + esc(l) + '</text>'; });
+    lines.forEach(function (l, i) { svg.appendChild(txt(p.cx, y0 + i * 12, { 'font-size': 8, fill: '#1A2A16' }, l)); });
   });
   rList.forEach(function (r) {
     var sp = SPECIES[r.id], nm = sp.name.length > 17 ? sp.name.substring(0, 16) + '…' : sp.name;
     var sci = sp.sci.split(' '), abbr = sci.length > 1 ? sci[0][0] + '. ' + sci.slice(1).join(' ') : sp.sci;
-    s += '<rect x="' + r.x + '" y="' + r.y + '" width="' + RW + '" height="' + RH + '" rx="' + (RH / 2) + '" fill="#E4F0E0" stroke="#3A6830"/>'
-      + '<text x="' + r.cx + '" y="' + (r.y + 12) + '" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#1e4a1e" font-family="sans-serif">' + esc(nm) + '</text>'
-      + '<text x="' + r.cx + '" y="' + (r.y + 23) + '" text-anchor="middle" font-size="6.5" font-style="italic" fill="#3A6830" font-family="sans-serif">' + esc(abbr) + '</text>';
+    svg.appendChild(svgEl('rect', { x: r.x, y: r.y, width: RW, height: RH, rx: RH / 2, fill: '#E4F0E0', stroke: '#3A6830' }));
+    svg.appendChild(txt(r.cx, r.y + 12, { 'font-size': 7.5, 'font-weight': 'bold', fill: '#1e4a1e' }, nm));
+    svg.appendChild(txt(r.cx, r.y + 23, { 'font-size': 6.5, 'font-style': 'italic', fill: '#3A6830' }, abbr));
   });
-  document.getElementById('fc-visual').innerHTML = s + '</svg>';
+  var vis = document.getElementById('fc-visual');
+  vis.textContent = '';
+  vis.appendChild(svg);
 
   var num = {}, queue = ['root'], next = 1;
   while (queue.length) {
@@ -447,17 +528,17 @@ function buildFlowchart() {
     num[id] = next++;
     choiceLetters(id).forEach(function (L) { if (KEY[id][L].next) queue.push(KEY[id][L].next); });
   }
-  var tk = '<p class="fc-note">At each couplet, choose one option. A bold number after → is the next couplet; a species name is the identification.</p>';
+  var box = document.getElementById('fc-numbered');
+  box.textContent = '';
+  box.appendChild(one('t-fc-note'));
   Object.keys(num).sort(function (a, b) { return num[a] - num[b]; }).forEach(function (id) {
-    tk += '<div class="fc-coup"><span class="fc-cn">' + num[id] + '</span><div class="fc-cb">'
-      + choiceLetters(id).map(function (L) {
-        var br = KEY[id][L];
-        var to = br.result ? '<strong>' + SPECIES[br.result].name + '</strong> <em>' + SPECIES[br.result].sci + '</em>'
-                           : '<strong class="fc-nr">→ ' + num[br.next] + '</strong>';
-        return '<div class="fc-cr"><span class="fc-cl">' + L + '.</span><span class="fc-cq">' + br.text + '</span><span class="fc-ct">' + to + '</span></div>';
-      }).join('') + '</div></div>';
+    var coup = one('t-fc-couplet', { num: num[id] }), rows = slot(coup, 'rows');
+    choiceLetters(id).forEach(function (L) {
+      var br = KEY[id][L], sp = br.result && SPECIES[br.result];
+      rows.appendChild(one('t-fc-row', { letter: L + '.', text: br.text, species: sp && sp.name, sci: sp && sp.sci, next: br.next && num[br.next] }));
+    });
+    box.appendChild(coup);
   });
-  document.getElementById('fc-numbered').innerHTML = tk;
 }
 
 /* ════════════════ SOUNDS, PHOTOS, COUNTS ════════════════
@@ -533,16 +614,13 @@ function setPickerSort(idx, btn) {
 }
 function loadPickerGrid(key, sortIdx) {
   var grid = document.getElementById('picker-grid'), sp = SPECIES[key];
-  grid.innerHTML = '<div class="picker-loading">Fetching photos from iNaturalist…</div>';
+  var say = function (text) { grid.textContent = ''; grid.appendChild(one('t-picker-message', { text: text })); };
+  say('Fetching photos from iNaturalist…');
   fetchPickerCandidates(sp.sci, sortIdx).then(function (photos) {
-    if (!photos.length) { grid.innerHTML = '<div class="picker-loading">No CC-licensed photos found for this sort option.<br>Try a different sort.</div>'; return; }
-    grid.innerHTML = '';
+    if (!photos.length) { say('No CC-licensed photos found for this sort option. Try a different sort.'); return; }
+    grid.textContent = '';
     photos.forEach(function (p) {
-      var div = document.createElement('div');
-      div.className = 'picker-option';
-      div.innerHTML = '<div class="picker-checkmark">✓</div><img src="' + p.url + '" alt="' + sp.name + '" loading="lazy">'
-        + '<div class="picker-label-bar"><div class="picker-label-name">' + PICKER_SORTS[sortIdx].desc + '</div>'
-        + '<div class="picker-label-by">by ' + p.by + ' · ' + p.license + '</div></div>';
+      var div = one('t-picker-option', { url: p.url, name: sp.name, desc: PICKER_SORTS[sortIdx].desc, by: p.by, license: p.license });
       div.addEventListener('click', function () { applyPickerChoice(key, p, div); });
       grid.appendChild(div);
     });

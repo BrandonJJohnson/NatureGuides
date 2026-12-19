@@ -32,6 +32,9 @@ window.GUIDE_DATA = {
     "description": "Identify 32 species of Louisiana damselflies with a step-by-step key, photo gallery, and iNaturalist records.",
     "cover": "ebony_jewelwing"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-18",
+  "monthBaseline": [28991, 35921, 80740, 156102, 96640, 69775, 73248, 64212, 62557, 67923, 46684, 34628],
   "species": {
     "fragile_forktail": {
       "name": "Fragile Forktail",
@@ -48,7 +51,8 @@ window.GUIDE_DATA = {
       "groups": ["forktail", "common"],
       "introduced": false,
       "season": "Year-round",
-      "records": 1054
+      "records": 1054,
+      "months": [17, 89, 228, 183, 161, 127, 79, 57, 44, 39, 20, 10]
     },
     "rambur_s_forktail": {
       "name": "Rambur's Forktail",
@@ -65,7 +69,8 @@ window.GUIDE_DATA = {
       "groups": ["forktail", "common"],
       "introduced": false,
       "season": "Year-round",
-      "records": 981
+      "records": 981,
+      "months": [3, 12, 69, 136, 188, 187, 108, 76, 67, 89, 40, 6]
     },
     "ebony_jewelwing": {
       "name": "Ebony Jewelwing",
@@ -78,7 +83,8 @@ window.GUIDE_DATA = {
       "groups": ["broadwing", "common"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 481
+      "records": 481,
+      "months": [1, 0, 34, 155, 116, 64, 56, 30, 20, 5, 0, 0]
     },
     "citrine_forktail": {
       "name": "Citrine Forktail",
@@ -91,7 +97,8 @@ window.GUIDE_DATA = {
       "groups": ["forktail", "common"],
       "introduced": false,
       "season": "Year-round",
-      "records": 382
+      "records": 382,
+      "months": [3, 13, 43, 81, 61, 58, 44, 23, 20, 25, 6, 5]
     },
     "blue_tipped_dancer": {
       "name": "Blue-tipped Dancer",
@@ -104,7 +111,8 @@ window.GUIDE_DATA = {
       "groups": ["dancer", "common"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 328
+      "records": 328,
+      "months": [0, 0, 10, 75, 89, 56, 48, 27, 19, 4, 0, 0]
     },
     "blue_fronted_dancer": {
       "name": "Blue-fronted Dancer",
@@ -117,7 +125,8 @@ window.GUIDE_DATA = {
       "groups": ["dancer", "common"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 184
+      "records": 184,
+      "months": [0, 0, 0, 24, 34, 43, 34, 21, 20, 6, 2, 0]
     },
     "orange_bluet": {
       "name": "Orange Bluet",
@@ -130,7 +139,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 140
+      "records": 140,
+      "months": [0, 3, 33, 40, 18, 10, 7, 6, 9, 11, 3, 0]
     },
     "smoky_rubyspot": {
       "name": "Smoky Rubyspot",
@@ -147,7 +157,8 @@ window.GUIDE_DATA = {
       "groups": ["broadwing"],
       "introduced": false,
       "season": "May–Nov",
-      "records": 111
+      "records": 111,
+      "months": [0, 0, 0, 0, 4, 8, 74, 8, 3, 10, 3, 1]
     },
     "powdered_dancer": {
       "name": "Powdered Dancer",
@@ -160,7 +171,8 @@ window.GUIDE_DATA = {
       "groups": ["dancer"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 95
+      "records": 95,
+      "months": [0, 0, 0, 5, 8, 18, 26, 21, 15, 1, 1, 0]
     },
     "familiar_bluet": {
       "name": "Familiar Bluet",
@@ -173,7 +185,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet", "common"],
       "introduced": false,
       "season": "Year-round",
-      "records": 70
+      "records": 70,
+      "months": [0, 1, 4, 3, 9, 8, 15, 10, 3, 10, 4, 3]
     },
     "southern_spreadwing": {
       "name": "Southern Spreadwing",
@@ -186,7 +199,8 @@ window.GUIDE_DATA = {
       "groups": ["spreadwing"],
       "introduced": false,
       "season": "Feb–Jun",
-      "records": 69
+      "records": 69,
+      "months": [0, 1, 13, 13, 8, 1, 8, 4, 7, 7, 6, 1]
     },
     "seepage_dancer": {
       "name": "Seepage Dancer",
@@ -199,7 +213,8 @@ window.GUIDE_DATA = {
       "groups": ["dancer", "rare"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 54
+      "records": 54,
+      "months": [0, 0, 2, 24, 5, 10, 4, 3, 3, 3, 0, 0]
     },
     "sparkling_jewelwing": {
       "name": "Sparkling Jewelwing",
@@ -212,7 +227,8 @@ window.GUIDE_DATA = {
       "groups": ["broadwing"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 51
+      "records": 51,
+      "months": [0, 0, 8, 26, 6, 3, 2, 5, 1, 0, 0, 0]
     },
     "big_bluet": {
       "name": "Big Bluet",
@@ -225,7 +241,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 48
+      "records": 48,
+      "months": [0, 0, 6, 13, 12, 8, 2, 1, 1, 5, 0, 0]
     },
     "duckweed_firetail": {
       "name": "Duckweed Firetail",
@@ -238,7 +255,8 @@ window.GUIDE_DATA = {
       "groups": ["forktail"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 47
+      "records": 47,
+      "months": [1, 0, 1, 4, 20, 10, 2, 4, 5, 0, 0, 0]
     },
     "blue_ringed_dancer": {
       "name": "Blue-ringed Dancer",
@@ -251,7 +269,8 @@ window.GUIDE_DATA = {
       "groups": ["dancer"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 32
+      "records": 32,
+      "months": [0, 1, 0, 8, 6, 7, 3, 5, 1, 1, 0, 0]
     },
     "rainpool_spreadwing": {
       "name": "Rainpool Spreadwing",
@@ -264,7 +283,8 @@ window.GUIDE_DATA = {
       "groups": ["spreadwing", "rare"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 31
+      "records": 31,
+      "months": [0, 1, 0, 3, 2, 4, 5, 5, 4, 3, 4, 0]
     },
     "variable_dancer": {
       "name": "Variable Dancer",
@@ -277,7 +297,8 @@ window.GUIDE_DATA = {
       "groups": ["dancer"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 29
+      "records": 29,
+      "months": [0, 0, 4, 6, 7, 4, 3, 4, 1, 0, 0, 0]
     },
     "american_rubyspot": {
       "name": "American Rubyspot",
@@ -290,7 +311,8 @@ window.GUIDE_DATA = {
       "groups": ["broadwing", "rare"],
       "introduced": false,
       "season": "May–Oct",
-      "records": 28
+      "records": 28,
+      "months": [0, 0, 1, 5, 0, 6, 5, 3, 2, 6, 0, 0]
     },
     "lilypad_forktail": {
       "name": "Lilypad Forktail",
@@ -303,7 +325,8 @@ window.GUIDE_DATA = {
       "groups": ["forktail", "rare"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 26
+      "records": 26,
+      "months": [0, 0, 0, 3, 1, 10, 5, 3, 4, 0, 0, 0]
     },
     "southern_sprite": {
       "name": "Southern Sprite",
@@ -316,7 +339,8 @@ window.GUIDE_DATA = {
       "groups": ["forktail"],
       "introduced": false,
       "season": "Mar–Nov",
-      "records": 26
+      "records": 26,
+      "months": [0, 0, 0, 4, 13, 4, 1, 3, 1, 0, 0, 0]
     },
     "turquoise_bluet": {
       "name": "Turquoise Bluet",
@@ -329,7 +353,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet", "rare"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 23
+      "records": 23,
+      "months": [0, 0, 3, 16, 4, 0, 0, 0, 0, 0, 0, 0]
     },
     "swamp_spreadwing": {
       "name": "Swamp Spreadwing",
@@ -342,7 +367,8 @@ window.GUIDE_DATA = {
       "groups": ["spreadwing", "rare"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 21
+      "records": 21,
+      "months": [0, 0, 0, 1, 6, 2, 3, 2, 2, 5, 0, 0]
     },
     "furtive_forktail": {
       "name": "Furtive Forktail",
@@ -355,7 +381,8 @@ window.GUIDE_DATA = {
       "groups": ["forktail", "rare"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 17
+      "records": 17,
+      "months": [0, 1, 6, 5, 1, 1, 3, 0, 0, 0, 0, 0]
     },
     "vesper_bluet": {
       "name": "Vesper Bluet",
@@ -368,7 +395,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet", "rare"],
       "introduced": false,
       "season": "May–Sep",
-      "records": 14
+      "records": 14,
+      "months": [0, 0, 4, 4, 2, 1, 2, 0, 1, 0, 0, 0]
     },
     "atlantic_bluet": {
       "name": "Atlantic Bluet",
@@ -381,7 +409,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet", "rare"],
       "introduced": false,
       "season": "Mar–Sep",
-      "records": 14
+      "records": 14,
+      "months": [0, 0, 0, 2, 7, 0, 3, 1, 0, 1, 0, 0]
     },
     "skimming_bluet": {
       "name": "Skimming Bluet",
@@ -394,7 +423,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet", "rare"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 14
+      "records": 14,
+      "months": [0, 0, 1, 9, 3, 0, 1, 0, 0, 0, 0, 0]
     },
     "burgundy_bluet": {
       "name": "Burgundy Bluet",
@@ -407,7 +437,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet", "rare"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 12
+      "records": 12,
+      "months": [0, 0, 0, 5, 1, 2, 2, 2, 0, 0, 0, 0]
     },
     "attenuated_bluet": {
       "name": "Attenuated Bluet",
@@ -420,7 +451,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet", "rare"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 9
+      "records": 9,
+      "months": [0, 0, 0, 4, 5, 0, 0, 0, 0, 0, 0, 0]
     },
     "stream_bluet": {
       "name": "Stream Bluet",
@@ -433,7 +465,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet", "rare"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 9
+      "records": 9,
+      "months": [0, 0, 0, 0, 1, 0, 0, 7, 1, 0, 0, 0]
     },
     "sphagnum_sprite": {
       "name": "Sphagnum Sprite",
@@ -446,7 +479,8 @@ window.GUIDE_DATA = {
       "groups": ["forktail", "rare"],
       "introduced": false,
       "season": "Apr–Aug",
-      "records": 7
+      "records": 7,
+      "months": [0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 0]
     },
     "double_striped_bluet": {
       "name": "Double-striped Bluet",
@@ -459,7 +493,8 @@ window.GUIDE_DATA = {
       "groups": ["bluet", "rare"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 5
+      "records": 5,
+      "months": [0, 0, 0, 1, 1, 0, 1, 2, 0, 0, 0, 0]
     }
   },
   "key": {

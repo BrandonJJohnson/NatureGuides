@@ -36,6 +36,9 @@ window.GUIDE_DATA = {
     "description": "From swallowtails and fritillaries to hairstreaks and the many small skippers, identify 101 of Louisiana's regularly occurring butterflies.",
     "cover": "eastern_tiger_swallowtail"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-18",
+  "monthBaseline": [28991, 35921, 80740, 156102, 96640, 69775, 73248, 64212, 62557, 67923, 46684, 34628],
   "species": {
     "pipevine_swallowtail": {
       "name": "Pipevine Swallowtail",
@@ -55,7 +58,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Frequently confused with dark-form female Eastern Tiger Swallowtail, Spicebush Swallowtail, and Black Swallowtail — the classic 'dark swallowtail' group. Pipevine is told apart by its strong all-over blue-green iridescence and single row of bold round orange spots below, without the double spot rows or pale body-side spots of Spicebush, and without the neat double row of yellow spots of Black Swallowtail.",
       "groups": ["swallowtail"],
-      "records": 900
+      "records": 900,
+      "months": [2, 3, 70, 175, 155, 63, 116, 142, 173, 82, 8, 0]
     },
     "black_swallowtail": {
       "name": "Black Swallowtail",
@@ -75,7 +79,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Part of the dark swallowtail look-alike group. Distinguished from Pipevine, Spicebush, and dark female Tiger Swallowtails by its neat double row of yellow (not pale blue-green) spots and the sharp black-centered orange bullseye near the tail.",
       "groups": ["swallowtail"],
-      "records": 1602
+      "records": 1602,
+      "months": [19, 43, 105, 268, 449, 399, 198, 118, 37, 12, 4, 6]
     },
     "eastern_tiger_swallowtail": {
       "name": "Eastern Tiger Swallowtail",
@@ -95,7 +100,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The dark female morph is a member of the dark swallowtail look-alike group alongside Pipevine, Black, and Spicebush Swallowtails. It can usually be told apart by faint tiger-stripe shadowing still visible on the black wing and a single (not double) orange eyespot near the tail.",
       "groups": ["swallowtail"],
-      "records": 1195
+      "records": 1195,
+      "months": [2, 15, 165, 131, 155, 153, 224, 238, 145, 14, 1, 2]
     },
     "spicebush_swallowtail": {
       "name": "Spicebush Swallowtail",
@@ -115,7 +121,8 @@ window.GUIDE_DATA = {
       ],
       "note": "A member of the dark swallowtail look-alike group. Separated from Pipevine Swallowtail by its two rows of orange spots (versus one) on the hindwing underside and by pale spots along the body sides, which Pipevine lacks.",
       "groups": ["swallowtail"],
-      "records": 1080
+      "records": 1080,
+      "months": [1, 14, 129, 101, 120, 127, 170, 256, 224, 52, 14, 6]
     },
     "palamedes_swallowtail": {
       "name": "Palamedes Swallowtail",
@@ -135,7 +142,8 @@ window.GUIDE_DATA = {
       ],
       "note": "The broad pale stripe on the hindwing underside readily separates this species from the other dark swallowtails (Pipevine, Black, Spicebush, dark-form Tiger), none of which show this mark.",
       "groups": ["swallowtail"],
-      "records": 413
+      "records": 413,
+      "months": [0, 1, 55, 105, 27, 66, 54, 57, 54, 31, 2, 1]
     },
     "giant_swallowtail": {
       "name": "Giant Swallowtail",
@@ -154,7 +162,8 @@ window.GUIDE_DATA = {
         "Multiple broods from spring through fall"
       ],
       "groups": ["swallowtail"],
-      "records": 1625
+      "records": 1625,
+      "months": [0, 27, 127, 117, 200, 213, 280, 303, 351, 123, 34, 5]
     },
     "zebra_swallowtail": {
       "name": "Zebra Swallowtail",
@@ -173,7 +182,8 @@ window.GUIDE_DATA = {
         "Multiple broods March through October, with spring-brood individuals smaller and shorter-tailed than summer-brood individuals"
       ],
       "groups": ["swallowtail"],
-      "records": 228
+      "records": 228,
+      "months": [0, 4, 55, 46, 56, 27, 22, 24, 7, 0, 1, 0]
     },
     "gulf_fritillary": {
       "name": "Gulf Fritillary",
@@ -193,7 +203,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from Variegated Fritillary by its brilliant metallic silver underwing spots, which Variegated Fritillary entirely lacks, and from Julia Heliconian by its heavy black spotting versus Julia's nearly unmarked orange.",
       "groups": ["longwing"],
-      "records": 3738
+      "records": 3738,
+      "months": [54, 18, 38, 88, 158, 260, 462, 659, 849, 1092, 582, 151]
     },
     "zebra_longwing": {
       "name": "Zebra Longwing",
@@ -212,7 +223,8 @@ window.GUIDE_DATA = {
         "Active nearly year-round in the southern part of the state, most numerous in warmer months"
       ],
       "groups": ["longwing"],
-      "records": 66
+      "records": 66,
+      "months": [1, 0, 0, 1, 0, 0, 3, 4, 13, 27, 10, 7]
     },
     "variegated_fritillary": {
       "name": "Variegated Fritillary",
@@ -232,7 +244,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Lacks the brilliant silver spots on the hindwing underside that identify Gulf Fritillary, and shows a mottled patchwork rather than Gulf Fritillary's bold orange-and-black pattern.",
       "groups": ["longwing"],
-      "records": 342
+      "records": 342,
+      "months": [3, 4, 12, 34, 43, 55, 29, 25, 55, 73, 35, 3]
     },
     "julia_heliconian": {
       "name": "Julia Heliconian",
@@ -252,7 +265,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Told apart from Gulf Fritillary by its lack of heavy black spotting and absence of silver underwing spots, and from Zebra Longwing by its solid orange color rather than black-and-yellow stripes.",
       "groups": ["longwing"],
-      "records": 2
+      "records": 2,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
     },
     "cabbage_white": {
       "name": "Cabbage White",
@@ -273,7 +287,8 @@ window.GUIDE_DATA = {
       "note": "Told from Checkered White by its clean, mostly unmarked wings — Checkered White shows a bold black checkerboard pattern instead of one or two simple dots.",
       "groups": ["white_sulphur", "introduced"],
       "introduced": true,
-      "records": 12
+      "records": 12,
+      "months": [1, 0, 0, 1, 3, 3, 0, 0, 0, 1, 2, 1]
     },
     "checkered_white": {
       "name": "Checkered White",
@@ -293,7 +308,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from the introduced Cabbage White by its bold overall checkerboard pattern rather than one or two isolated black dots.",
       "groups": ["white_sulphur"],
-      "records": 73
+      "records": 73,
+      "months": [1, 1, 2, 16, 13, 23, 8, 3, 1, 4, 3, 0]
     },
     "great_southern_white": {
       "name": "Great Southern White",
@@ -312,7 +328,8 @@ window.GUIDE_DATA = {
         "Present year-round in south Louisiana with strong late-summer coastal movements"
       ],
       "groups": ["white_sulphur"],
-      "records": 67
+      "records": 67,
+      "months": [6, 0, 4, 34, 13, 9, 3, 2, 2, 4, 0, 0]
     },
     "falcate_orangetip": {
       "name": "Falcate Orangetip",
@@ -331,7 +348,8 @@ window.GUIDE_DATA = {
         "Single early spring brood, among the first whites on the wing each year"
       ],
       "groups": ["white_sulphur"],
-      "records": 128
+      "records": 128,
+      "months": [0, 33, 93, 3, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "clouded_sulphur": {
       "name": "Clouded Sulphur",
@@ -351,7 +369,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Very similar to Orange Sulphur; best separated by the single (not double) silver underside spot and a solid, unbroken black upperside border with no orange tones.",
       "groups": ["white_sulphur"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "orange_sulphur": {
       "name": "Orange Sulphur",
@@ -371,7 +390,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Very similar to Clouded Sulphur; look for orange wash above and a double silver spot on the underside hindwing rather than a single round spot.",
       "groups": ["white_sulphur"],
-      "records": 155
+      "records": 155,
+      "months": [1, 9, 19, 52, 31, 13, 6, 2, 4, 14, 9, 0]
     },
     "cloudless_sulphur": {
       "name": "Cloudless Sulphur",
@@ -391,7 +411,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Compare with Orange-barred Sulphur, which is larger with a distinct pink-magenta border on the underside hindwing.",
       "groups": ["white_sulphur"],
-      "records": 989
+      "records": 989,
+      "months": [42, 42, 59, 36, 21, 31, 97, 183, 194, 211, 104, 67]
     },
     "orange_barred_sulphur": {
       "name": "Orange-barred Sulphur",
@@ -411,7 +432,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Larger than Cloudless Sulphur with a rosy-pink underside hindwing border that Cloudless Sulphur lacks.",
       "groups": ["white_sulphur"],
-      "records": 3
+      "records": 3,
+      "months": [0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0]
     },
     "sleepy_orange": {
       "name": "Sleepy Orange",
@@ -430,7 +452,8 @@ window.GUIDE_DATA = {
         "Flies nearly year-round in south Louisiana with darker, mottled forms appearing in cooler months"
       ],
       "groups": ["white_sulphur"],
-      "records": 371
+      "records": 371,
+      "months": [3, 8, 12, 6, 14, 21, 53, 69, 88, 62, 43, 30]
     },
     "little_yellow": {
       "name": "Little Yellow",
@@ -449,7 +472,8 @@ window.GUIDE_DATA = {
         "Flies nearly year-round in southern Louisiana, most numerous late summer into fall"
       ],
       "groups": ["white_sulphur"],
-      "records": 681
+      "records": 681,
+      "months": [8, 4, 0, 7, 29, 53, 117, 115, 168, 176, 84, 32]
     },
     "dainty_sulphur": {
       "name": "Dainty Sulphur",
@@ -468,7 +492,8 @@ window.GUIDE_DATA = {
         "Present nearly year-round in south Louisiana, more numerous following mild winters"
       ],
       "groups": ["white_sulphur"],
-      "records": 100
+      "records": 100,
+      "months": [1, 0, 0, 7, 6, 6, 14, 8, 15, 39, 24, 1]
     },
     "southern_dogface": {
       "name": "Southern Dogface",
@@ -487,7 +512,8 @@ window.GUIDE_DATA = {
         "Flies spring through fall, most conspicuous during late-summer movements"
       ],
       "groups": ["white_sulphur"],
-      "records": 51
+      "records": 51,
+      "months": [0, 2, 3, 1, 4, 4, 8, 11, 16, 10, 4, 0]
     },
     "american_copper": {
       "name": "American Copper",
@@ -507,7 +533,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from Gray Hairstreak by its bright copper-orange upperside and lack of an orange-and-black tail spot.",
       "groups": ["gossamer_wing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "great_purple_hairstreak": {
       "name": "Great Purple Hairstreak",
@@ -526,7 +553,8 @@ window.GUIDE_DATA = {
         "Flies nearly year-round in south Louisiana with several overlapping broods"
       ],
       "groups": ["gossamer_wing"],
-      "records": 102
+      "records": 102,
+      "months": [1, 0, 3, 10, 7, 7, 7, 8, 26, 30, 6, 1]
     },
     "red_banded_hairstreak": {
       "name": "Red-banded Hairstreak",
@@ -545,7 +573,8 @@ window.GUIDE_DATA = {
         "Common and multi-brooded from spring through fall in Louisiana"
       ],
       "groups": ["gossamer_wing"],
-      "records": 1030
+      "records": 1030,
+      "months": [3, 48, 192, 67, 133, 113, 174, 78, 103, 134, 34, 6]
     },
     "gray_hairstreak": {
       "name": "Gray Hairstreak",
@@ -565,7 +594,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Told from American Copper by its overall gray tone (rather than coppery-orange) and the bold orange-and-black tail spot.",
       "groups": ["gossamer_wing"],
-      "records": 902
+      "records": 902,
+      "months": [7, 11, 39, 68, 98, 105, 143, 144, 162, 184, 8, 4]
     },
     "henrys_elfin": {
       "name": "Henry's Elfin",
@@ -584,7 +614,8 @@ window.GUIDE_DATA = {
         "One of the earliest hairstreaks on the wing, flying only in a single brief spring brood, February to April"
       ],
       "groups": ["gossamer_wing"],
-      "records": 14
+      "records": 14,
+      "months": [0, 1, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "juniper_hairstreak": {
       "name": "Juniper Hairstreak",
@@ -603,7 +634,8 @@ window.GUIDE_DATA = {
         "Overwinters as an adult, so it can be seen on warm days nearly year-round, with peak numbers in spring and fall"
       ],
       "groups": ["gossamer_wing"],
-      "records": 38
+      "records": 38,
+      "months": [0, 0, 17, 3, 2, 3, 8, 4, 2, 0, 0, 0]
     },
     "white_m_hairstreak": {
       "name": "White M Hairstreak",
@@ -622,7 +654,8 @@ window.GUIDE_DATA = {
         "Flies in two broods, one in spring and a larger one in late summer/fall"
       ],
       "groups": ["gossamer_wing"],
-      "records": 59
+      "records": 59,
+      "months": [1, 2, 3, 11, 10, 6, 9, 5, 8, 9, 0, 0]
     },
     "coral_hairstreak": {
       "name": "Coral Hairstreak",
@@ -642,7 +675,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Separated from Banded Hairstreak by its lack of a functional tail and its row of orange spots rather than one orange-capped eyespot.",
       "groups": ["gossamer_wing"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "banded_hairstreak": {
       "name": "Banded Hairstreak",
@@ -661,7 +695,8 @@ window.GUIDE_DATA = {
         "Single brood, flying in early-to-mid summer"
       ],
       "groups": ["gossamer_wing"],
-      "records": 37
+      "records": 37,
+      "months": [0, 0, 1, 19, 17, 0, 0, 0, 0, 0, 0, 0]
     },
     "harvester": {
       "name": "Harvester",
@@ -680,7 +715,8 @@ window.GUIDE_DATA = {
         "Flies in several broods from spring through fall wherever aphid colonies are present"
       ],
       "groups": ["gossamer_wing"],
-      "records": 17
+      "records": 17,
+      "months": [0, 0, 3, 4, 1, 2, 0, 6, 1, 1, 0, 0]
     },
     "little_metalmark": {
       "name": "Little Metalmark",
@@ -699,7 +735,8 @@ window.GUIDE_DATA = {
         "Multiple broods, flying from spring through fall"
       ],
       "groups": ["gossamer_wing"],
-      "records": 58
+      "records": 58,
+      "months": [0, 2, 7, 3, 10, 4, 6, 5, 9, 13, 3, 0]
     },
     "eastern_tailed_blue": {
       "name": "Eastern Tailed-Blue",
@@ -719,7 +756,8 @@ window.GUIDE_DATA = {
         "Flies in multiple broods from early spring through fall"
       ],
       "groups": ["gossamer_wing"],
-      "records": 251
+      "records": 251,
+      "months": [0, 0, 31, 33, 60, 54, 27, 25, 23, 12, 1, 0]
     },
     "spring_azure": {
       "name": "Spring Azure",
@@ -740,7 +778,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Nearly identical to Summer Azure; the most reliable way to separate them is flight season — Spring Azure appears very early and is gone before most trees fully leaf out, while Summer Azure takes over afterward.",
       "groups": ["gossamer_wing"],
-      "records": 6
+      "records": 6,
+      "months": [0, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "summer_azure": {
       "name": "Summer Azure",
@@ -761,7 +800,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Nearly identical to Spring Azure in pattern and color; distinguish mainly by timing — Summer Azure is on the wing from mid-spring into fall, after Spring Azure's brief early-spring flight is over.",
       "groups": ["gossamer_wing"],
-      "records": 57
+      "records": 57,
+      "months": [0, 0, 2, 3, 25, 10, 6, 9, 7, 0, 0, 0]
     },
     "ceraunus_blue": {
       "name": "Ceraunus Blue",
@@ -781,7 +821,8 @@ window.GUIDE_DATA = {
         "Flies in multiple broods, most numerous in warmer months along the coast"
       ],
       "groups": ["gossamer_wing"],
-      "records": 31
+      "records": 31,
+      "months": [0, 0, 0, 0, 0, 0, 6, 3, 15, 35, 14, 3]
     },
     "reakirts_blue": {
       "name": "Reakirt's Blue",
@@ -801,7 +842,8 @@ window.GUIDE_DATA = {
         "Most often seen in mid- to late summer and fall"
       ],
       "groups": ["gossamer_wing"],
-      "records": 4
+      "records": 4,
+      "months": [0, 0, 0, 0, 2, 1, 0, 0, 0, 1, 0, 0]
     },
     "red_spotted_purple": {
       "name": "Red-spotted Purple",
@@ -822,7 +864,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Told from Viceroy by color and pattern rather than close mimicry — Red-spotted Purple is blue-black with no bold orange, and it lacks the single black line that crosses the Viceroy's hindwing.",
       "groups": ["admiral"],
-      "records": 864
+      "records": 864,
+      "months": [1, 0, 41, 98, 114, 126, 153, 210, 140, 53, 9, 0]
     },
     "viceroy": {
       "name": "Viceroy",
@@ -843,7 +886,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Easily mistaken for Monarch or Queen at a glance, but the bold black line crossing the hindwing is present only on Viceroy — Monarch and Queen both lack it.",
       "groups": ["admiral"],
-      "records": 1187
+      "records": 1187,
+      "months": [0, 0, 27, 84, 108, 132, 186, 229, 286, 226, 68, 7]
     },
     "hackberry_emperor": {
       "name": "Hackberry Emperor",
@@ -864,7 +908,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Very similar to Tawny Emperor; look for the blue-pupiled forewing eyespot, which Tawny Emperor lacks entirely.",
       "groups": ["admiral"],
-      "records": 587
+      "records": 587,
+      "months": [0, 0, 2, 37, 103, 128, 104, 129, 95, 49, 2, 0]
     },
     "tawny_emperor": {
       "name": "Tawny Emperor",
@@ -885,7 +930,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Best separated from Hackberry Emperor by the absence of any forewing eyespot and a plainer, more uniformly tawny wing.",
       "groups": ["admiral"],
-      "records": 451
+      "records": 451,
+      "months": [0, 0, 0, 17, 43, 29, 121, 117, 112, 47, 1, 0]
     },
     "goatweed_leafwing": {
       "name": "Goatweed Leafwing",
@@ -905,7 +951,8 @@ window.GUIDE_DATA = {
         "Flies in multiple broods from spring through fall; adults can overwinter in leaf litter"
       ],
       "groups": ["admiral"],
-      "records": 206
+      "records": 206,
+      "months": [0, 7, 58, 36, 17, 8, 11, 19, 30, 34, 6, 1]
     },
     "american_snout": {
       "name": "American Snout",
@@ -925,7 +972,8 @@ window.GUIDE_DATA = {
         "Flies nearly year-round in the Deep South, with occasional mass emergences"
       ],
       "groups": ["admiral"],
-      "records": 452
+      "records": 452,
+      "months": [18, 18, 50, 142, 95, 40, 25, 18, 11, 22, 13, 12]
     },
     "monarch": {
       "name": "Monarch",
@@ -946,7 +994,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Compare with Viceroy, which mimics Monarch's orange-and-black pattern but is smaller and shows a bold black line across the hindwing that Monarch lacks; also compare with Queen, which has much less contrast between the wing veins and background color.",
       "groups": ["milkweed"],
-      "records": 2764
+      "records": 2764,
+      "months": [73, 40, 291, 406, 183, 165, 188, 229, 338, 555, 367, 162]
     },
     "queen": {
       "name": "Queen",
@@ -967,7 +1016,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from Monarch by its much less contrasting wing veins and extra scattered white spots on the hindwing; distinguished from Viceroy by the lack of any black line crossing the hindwing.",
       "groups": ["milkweed"],
-      "records": 138
+      "records": 138,
+      "months": [4, 2, 1, 13, 5, 16, 14, 26, 21, 27, 19, 5]
     },
     "american_lady": {
       "name": "American Lady",
@@ -987,7 +1037,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Separated from painted lady by the two large ventral hindwing eyespots (vs. four small ones) and the small white spot within the orange forewing band, which painted lady lacks.",
       "groups": ["brushfoot"],
-      "records": 509
+      "records": 509,
+      "months": [3, 7, 82, 174, 119, 67, 21, 6, 3, 8, 15, 6]
     },
     "painted_lady": {
       "name": "Painted Lady",
@@ -1007,7 +1058,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from American lady by four small ventral hindwing eyespots (vs. two large ones) and lack of the small white dot in the orange forewing band.",
       "groups": ["brushfoot"],
-      "records": 260
+      "records": 260,
+      "months": [4, 3, 4, 17, 7, 8, 18, 56, 75, 76, 44, 0]
     },
     "red_admiral": {
       "name": "Red Admiral",
@@ -1026,7 +1078,8 @@ window.GUIDE_DATA = {
         "Active nearly year-round in south Louisiana; often basks with wings open on sunny paths"
       ],
       "groups": ["brushfoot"],
-      "records": 1030
+      "records": 1030,
+      "months": [27, 79, 223, 178, 107, 51, 60, 61, 42, 57, 128, 61]
     },
     "common_buckeye": {
       "name": "Common Buckeye",
@@ -1045,7 +1098,8 @@ window.GUIDE_DATA = {
         "Present spring through fall, with numbers building through late summer as it moves north then south again"
       ],
       "groups": ["brushfoot"],
-      "records": 1897
+      "records": 1897,
+      "months": [23, 66, 107, 299, 172, 101, 95, 125, 335, 478, 241, 47]
     },
     "question_mark": {
       "name": "Question Mark",
@@ -1065,7 +1119,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Best told from eastern comma by the two-part silvery hindwing mark (a curve plus a dot, forming a question mark) and a longer hindwing tail; eastern comma's mark is a simple unbroken comma.",
       "groups": ["brushfoot"],
-      "records": 1067
+      "records": 1067,
+      "months": [12, 66, 155, 323, 166, 82, 75, 65, 81, 59, 32, 10]
     },
     "eastern_comma": {
       "name": "Eastern Comma",
@@ -1085,7 +1140,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Separated from question mark by its unbroken comma-shaped silvery hindwing mark (no separate dot) and shorter hindwing tail.",
       "groups": ["brushfoot"],
-      "records": 16
+      "records": 16,
+      "months": [0, 1, 3, 2, 2, 3, 2, 4, 1, 1, 0, 0]
     },
     "mourning_cloak": {
       "name": "Mourning Cloak",
@@ -1104,7 +1160,8 @@ window.GUIDE_DATA = {
         "Overwinters as an adult in tree cavities or bark crevices, often the first butterfly seen on warm late-winter days"
       ],
       "groups": ["brushfoot"],
-      "records": 36
+      "records": 36,
+      "months": [0, 3, 7, 6, 17, 0, 0, 0, 1, 1, 1, 0]
     },
     "pearl_crescent": {
       "name": "Pearl Crescent",
@@ -1123,7 +1180,8 @@ window.GUIDE_DATA = {
         "Flies from spring through fall in multiple broods"
       ],
       "groups": ["brushfoot"],
-      "records": 1878
+      "records": 1878,
+      "months": [5, 39, 267, 338, 377, 207, 160, 142, 164, 192, 91, 5]
     },
     "phaon_crescent": {
       "name": "Phaon Crescent",
@@ -1142,7 +1200,8 @@ window.GUIDE_DATA = {
         "Flies nearly year-round in south Louisiana in repeated broods"
       ],
       "groups": ["brushfoot"],
-      "records": 731
+      "records": 731,
+      "months": [1, 10, 69, 74, 55, 36, 57, 90, 133, 188, 101, 9]
     },
     "silvery_checkerspot": {
       "name": "Silvery Checkerspot",
@@ -1161,7 +1220,8 @@ window.GUIDE_DATA = {
         "Flies primarily late spring through summer in one or two broods"
       ],
       "groups": ["brushfoot"],
-      "records": 278
+      "records": 278,
+      "months": [0, 0, 26, 41, 33, 45, 56, 50, 35, 4, 0, 0]
     },
     "texan_crescent": {
       "name": "Texan Crescent",
@@ -1180,7 +1240,8 @@ window.GUIDE_DATA = {
         "Flies spring through fall, more common after rainy periods"
       ],
       "groups": ["brushfoot"],
-      "records": 266
+      "records": 266,
+      "months": [0, 6, 10, 19, 38, 61, 63, 20, 7, 28, 17, 0]
     },
     "white_peacock": {
       "name": "White Peacock",
@@ -1199,7 +1260,8 @@ window.GUIDE_DATA = {
         "A tropical resident that strays north; most numerous in late summer and fall"
       ],
       "groups": ["brushfoot"],
-      "records": 80
+      "records": 80,
+      "months": [2, 0, 0, 9, 4, 1, 2, 5, 13, 37, 21, 6]
     },
     "malachite": {
       "name": "Malachite",
@@ -1218,7 +1280,8 @@ window.GUIDE_DATA = {
         "A tropical stray/resident, most often seen late summer into fall"
       ],
       "groups": ["brushfoot"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "carolina_satyr": {
       "name": "Carolina Satyr",
@@ -1238,7 +1301,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Nearly identical to the Gemmed Satyr; the Gemmed Satyr shows distinct silvery-purple 'gem' spots on the underside hindwing that the Carolina Satyr lacks.",
       "groups": ["satyr"],
-      "records": 733
+      "records": 733,
+      "months": [1, 22, 194, 108, 58, 51, 93, 94, 72, 82, 42, 1]
     },
     "gemmed_satyr": {
       "name": "Gemmed Satyr",
@@ -1258,7 +1322,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Best told from the very similar Carolina Satyr by the silvery-purple gem spots on the underside hindwing, which the Carolina Satyr does not have.",
       "groups": ["satyr"],
-      "records": 188
+      "records": 188,
+      "months": [1, 8, 60, 22, 8, 10, 20, 9, 22, 19, 19, 5]
     },
     "common_wood_nymph": {
       "name": "Common Wood Nymph",
@@ -1277,7 +1342,8 @@ window.GUIDE_DATA = {
         "Single flight in Louisiana mainly from late spring through summer"
       ],
       "groups": ["satyr"],
-      "records": 58
+      "records": 58,
+      "months": [0, 0, 0, 0, 6, 18, 8, 6, 17, 6, 1, 0]
     },
     "little_wood_satyr": {
       "name": "Little Wood Satyr",
@@ -1296,7 +1362,8 @@ window.GUIDE_DATA = {
         "Flies mainly in a single spring-to-early-summer brood in Louisiana"
       ],
       "groups": ["satyr"],
-      "records": 364
+      "records": 364,
+      "months": [0, 0, 117, 145, 77, 24, 1, 0, 0, 0, 0, 0]
     },
     "southern_pearly_eye": {
       "name": "Southern Pearly-eye",
@@ -1315,7 +1382,8 @@ window.GUIDE_DATA = {
         "Flies in multiple broods from spring through fall in Louisiana's wetland forests"
       ],
       "groups": ["satyr"],
-      "records": 265
+      "records": 265,
+      "months": [0, 2, 48, 37, 18, 28, 23, 37, 23, 43, 21, 3]
     },
     "silver_spotted_skipper": {
       "name": "Silver-spotted Skipper",
@@ -1334,7 +1402,8 @@ window.GUIDE_DATA = {
         "Flies in multiple broods from spring through fall across Louisiana"
       ],
       "groups": ["skipper"],
-      "records": 604
+      "records": 604,
+      "months": [0, 10, 93, 77, 42, 88, 106, 128, 85, 17, 2, 0]
     },
     "long_tailed_skipper": {
       "name": "Long-tailed Skipper",
@@ -1353,7 +1422,8 @@ window.GUIDE_DATA = {
         "Flies from summer into fall in Louisiana, more common southward"
       ],
       "groups": ["skipper"],
-      "records": 1564
+      "records": 1564,
+      "months": [21, 8, 20, 19, 24, 46, 99, 246, 341, 581, 278, 80]
     },
     "horaces_duskywing": {
       "name": "Horace's Duskywing",
@@ -1373,7 +1443,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Very similar to Juvenal's Duskywing; Horace's lacks the two small pale subapical spots on the underside hindwing that Juvenal's shows, and it flies later into summer.",
       "groups": ["skipper"],
-      "records": 485
+      "records": 485,
+      "months": [0, 5, 20, 52, 98, 72, 140, 73, 71, 24, 2, 0]
     },
     "juvenals_duskywing": {
       "name": "Juvenal's Duskywing",
@@ -1393,7 +1464,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from the very similar Horace's Duskywing by two small pale subapical spots on the underside hindwing and an earlier spring flight period.",
       "groups": ["skipper"],
-      "records": 87
+      "records": 87,
+      "months": [0, 13, 62, 12, 1, 0, 0, 0, 0, 0, 0, 0]
     },
     "zarucco_duskywing": {
       "name": "Zarucco Duskywing",
@@ -1413,7 +1485,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Separated from the similar Funereal Duskywing by its plain dusky hindwing fringe, lacking the pale contrasting fringe of the Funereal Duskywing.",
       "groups": ["skipper"],
-      "records": 5
+      "records": 5,
+      "months": [0, 0, 0, 0, 0, 1, 1, 0, 3, 0, 0, 0]
     },
     "funereal_duskywing": {
       "name": "Funereal Duskywing",
@@ -1433,7 +1506,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Best told from the very similar Zarucco Duskywing by its pale white-fringed hindwing margin, which Zarucco lacks.",
       "groups": ["skipper"],
-      "records": 56
+      "records": 56,
+      "months": [1, 1, 5, 1, 6, 11, 7, 7, 11, 7, 3, 1]
     },
     "common_checkered_skipper": {
       "name": "Common Checkered-Skipper",
@@ -1453,7 +1527,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Extremely similar to the Tropical Checkered-Skipper; confirm with the single pale antenna-club spot and the more restricted, crisper checkering pattern.",
       "groups": ["skipper"],
-      "records": 89
+      "records": 89,
+      "months": [0, 7, 8, 2, 8, 1, 6, 10, 12, 17, 17, 2]
     },
     "tropical_checkered_skipper": {
       "name": "Tropical Checkered-Skipper",
@@ -1473,7 +1548,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Best separated from the Common Checkered-Skipper by the underside antenna club (two-plus pale spots vs. one) and its more southerly, coastal distribution in Louisiana.",
       "groups": ["skipper"],
-      "records": 536
+      "records": 536,
+      "months": [5, 7, 25, 19, 36, 36, 85, 97, 114, 103, 81, 11]
     },
     "hayhursts_scallopwing": {
       "name": "Hayhurst's Scallopwing",
@@ -1492,7 +1568,8 @@ window.GUIDE_DATA = {
         "Multiple broods from spring through fall, most common in warmer months"
       ],
       "groups": ["skipper"],
-      "records": 71
+      "records": 71,
+      "months": [0, 0, 11, 2, 9, 5, 18, 26, 6, 0, 0, 0]
     },
     "common_sootywing": {
       "name": "Common Sootywing",
@@ -1512,7 +1589,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from Hayhurst's Scallopwing by smooth (not scalloped) wing edges, deeper black color, and a crisper, brighter row of white forewing spots.",
       "groups": ["skipper"],
-      "records": 2
+      "records": 2,
+      "months": [0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]
     },
     "brazilian_skipper": {
       "name": "Brazilian Skipper",
@@ -1531,7 +1609,8 @@ window.GUIDE_DATA = {
         "Present from late spring through fall, with several broods in the warm Gulf Coast climate"
       ],
       "groups": ["skipper"],
-      "records": 105
+      "records": 105,
+      "months": [0, 1, 0, 13, 8, 10, 22, 30, 12, 8, 3, 3]
     },
     "fiery_skipper": {
       "name": "Fiery Skipper",
@@ -1551,7 +1630,8 @@ window.GUIDE_DATA = {
       ],
       "note": "One of a trio of small orange grass skippers alongside Sachem and Whirlabout; check the male stigma shape and the female hindwing spot pattern to separate them.",
       "groups": ["skipper"],
-      "records": 1406
+      "records": 1406,
+      "months": [11, 21, 71, 76, 119, 198, 229, 183, 200, 317, 96, 24]
     },
     "sachem": {
       "name": "Sachem",
@@ -1571,7 +1651,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Told from Fiery Skipper and Whirlabout by the male's bent, boomerang-shaped stigma and the single large square translucent spot on the female's hindwing underside.",
       "groups": ["skipper"],
-      "records": 47
+      "records": 47,
+      "months": [0, 0, 0, 1, 3, 6, 3, 9, 7, 17, 2, 0]
     },
     "whirlabout": {
       "name": "Whirlabout",
@@ -1591,7 +1672,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Separated from Sachem by the male's shorter, straighter stigma and from both Sachem and Fiery Skipper by the loose scatter of rounded spots (rather than neat rows or one large square spot) on the hindwing underside.",
       "groups": ["skipper"],
-      "records": 204
+      "records": 204,
+      "months": [0, 0, 4, 15, 10, 29, 44, 30, 31, 58, 3, 0]
     },
     "least_skipper": {
       "name": "Least Skipper",
@@ -1610,7 +1692,8 @@ window.GUIDE_DATA = {
         "Multiple broods from spring through fall, favoring consistently moist habitat"
       ],
       "groups": ["skipper"],
-      "records": 283
+      "records": 283,
+      "months": [0, 0, 8, 17, 13, 34, 96, 71, 27, 23, 24, 2]
     },
     "southern_skipperling": {
       "name": "Southern Skipperling",
@@ -1629,7 +1712,8 @@ window.GUIDE_DATA = {
         "Multiple broods spring through fall, active nearly year-round in mild winters"
       ],
       "groups": ["skipper"],
-      "records": 174
+      "records": 174,
+      "months": [0, 3, 14, 1, 22, 20, 23, 33, 29, 17, 17, 1]
     },
     "swarthy_skipper": {
       "name": "Swarthy Skipper",
@@ -1648,7 +1732,8 @@ window.GUIDE_DATA = {
         "Multiple broods from late spring through fall"
       ],
       "groups": ["skipper"],
-      "records": 68
+      "records": 68,
+      "months": [0, 0, 3, 13, 5, 24, 12, 12, 9, 4, 0, 0]
     },
     "clouded_skipper": {
       "name": "Clouded Skipper",
@@ -1667,7 +1752,8 @@ window.GUIDE_DATA = {
         "Common from spring through fall, among the most frequently seen dark skippers in Louisiana yards"
       ],
       "groups": ["skipper"],
-      "records": 836
+      "records": 836,
+      "months": [3, 5, 34, 61, 38, 76, 132, 160, 168, 198, 50, 3]
     },
     "dun_skipper": {
       "name": "Dun Skipper",
@@ -1686,7 +1772,8 @@ window.GUIDE_DATA = {
         "Flies in overlapping broods from late spring through early fall"
       ],
       "groups": ["skipper"],
-      "records": 309
+      "records": 309,
+      "months": [0, 0, 16, 49, 12, 33, 40, 72, 63, 40, 0, 0]
     },
     "southern_broken_dash": {
       "name": "Southern Broken-Dash",
@@ -1706,7 +1793,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Extremely similar to Northern Broken-Dash; separated mainly by a duller, more staggered, lower-contrast pale band on the hindwing underside and generally more southern/coastal distribution.",
       "groups": ["skipper"],
-      "records": 286
+      "records": 286,
+      "months": [0, 0, 1, 23, 42, 81, 27, 38, 104, 29, 0, 0]
     },
     "northern_broken_dash": {
       "name": "Northern Broken-Dash",
@@ -1726,7 +1814,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Best told from Southern Broken-Dash by the crisper, better-aligned, higher-contrast pale band on the hindwing underside; ranges broadly overlap so wing pattern is the safest clue.",
       "groups": ["skipper"],
-      "records": 38
+      "records": 38,
+      "months": [0, 0, 0, 0, 3, 12, 0, 1, 11, 11, 0, 0]
     },
     "ocola_skipper": {
       "name": "Ocola Skipper",
@@ -1745,7 +1834,8 @@ window.GUIDE_DATA = {
         "Strongly migratory, with numbers building through summer and peaking in fall"
       ],
       "groups": ["skipper"],
-      "records": 393
+      "records": 393,
+      "months": [2, 1, 0, 0, 3, 2, 14, 59, 94, 131, 100, 20]
     },
     "broad_winged_skipper": {
       "name": "Broad-Winged Skipper",
@@ -1764,7 +1854,8 @@ window.GUIDE_DATA = {
         "Flies in a long season from early summer into fall"
       ],
       "groups": ["skipper"],
-      "records": 169
+      "records": 169,
+      "months": [1, 2, 8, 37, 13, 16, 20, 23, 18, 31, 13, 0]
     },
     "delaware_skipper": {
       "name": "Delaware Skipper",
@@ -1783,7 +1874,8 @@ window.GUIDE_DATA = {
         "Flies primarily in a single brood from late spring through mid-summer"
       ],
       "groups": ["skipper"],
-      "records": 52
+      "records": 52,
+      "months": [0, 0, 0, 4, 0, 3, 9, 14, 17, 6, 0, 0]
     },
     "byssus_skipper": {
       "name": "Byssus Skipper",
@@ -1802,7 +1894,8 @@ window.GUIDE_DATA = {
         "Flies in a single brood, mainly during summer"
       ],
       "groups": ["skipper"],
-      "records": 4
+      "records": 4,
+      "months": [0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0]
     },
     "eufala_skipper": {
       "name": "Eufala Skipper",
@@ -1821,7 +1914,8 @@ window.GUIDE_DATA = {
         "Flies over a long warm-season stretch with several broods"
       ],
       "groups": ["skipper"],
-      "records": 44
+      "records": 44,
+      "months": [0, 0, 0, 1, 1, 8, 0, 3, 10, 17, 4, 1]
     },
     "crossline_skipper": {
       "name": "Crossline Skipper",
@@ -1841,7 +1935,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Very close to Tawny-Edged Skipper; males are best told by the shorter, thicker, more sharply bent forewing stigma and slightly less extensive orange patch.",
       "groups": ["skipper"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "tawny_edged_skipper": {
       "name": "Tawny-Edged Skipper",
@@ -1861,7 +1956,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from Crossline Skipper mainly by the male's longer, straighter, thinner stigma and more extensive orange forewing patch; females are best separated by range and habitat context.",
       "groups": ["skipper"],
-      "records": 58
+      "records": 58,
+      "months": [0, 0, 4, 11, 2, 6, 11, 8, 3, 12, 1, 0]
     },
     "obscure_skipper": {
       "name": "Obscure Skipper",
@@ -1880,7 +1976,8 @@ window.GUIDE_DATA = {
         "Flies nearly year-round in the mild coastal climate, with peak activity in warmer months"
       ],
       "groups": ["skipper"],
-      "records": 35
+      "records": 35,
+      "months": [0, 0, 0, 0, 0, 0, 0, 2, 5, 23, 4, 1]
     },
     "three_spotted_skipper": {
       "name": "Three-Spotted Skipper",
@@ -1899,7 +1996,8 @@ window.GUIDE_DATA = {
         "Flies in a warm-season flight, with sightings most frequent in summer and early fall"
       ],
       "groups": ["skipper"],
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "twin_spot_skipper": {
       "name": "Twin-spot Skipper",
@@ -1918,7 +2016,8 @@ window.GUIDE_DATA = {
         "Flies in two to three broods, roughly April through September along the Gulf Coast"
       ],
       "groups": ["skipper", "rare"],
-      "records": 33
+      "records": 33,
+      "months": [0, 0, 0, 6, 7, 2, 0, 13, 7, 0, 0, 0]
     },
     "salt_marsh_skipper": {
       "name": "Salt Marsh Skipper",
@@ -1937,7 +2036,8 @@ window.GUIDE_DATA = {
         "Multiple broods keep adults on the wing from spring through fall along the Louisiana coast"
       ],
       "groups": ["skipper", "rare"],
-      "records": 73
+      "records": 73,
+      "months": [0, 0, 3, 6, 2, 8, 0, 8, 16, 30, 2, 0]
     },
     "aarons_skipper": {
       "name": "Aaron's Skipper",
@@ -1956,7 +2056,8 @@ window.GUIDE_DATA = {
         "Flies in overlapping broods roughly April through October"
       ],
       "groups": ["skipper", "rare"],
-      "records": 12
+      "records": 12,
+      "months": [0, 0, 0, 1, 0, 0, 0, 0, 3, 8, 0, 0]
     },
     "yehl_skipper": {
       "name": "Yehl Skipper",
@@ -1975,7 +2076,8 @@ window.GUIDE_DATA = {
         "Two broods, roughly late May into June and again mid-August into November"
       ],
       "groups": ["skipper", "rare"],
-      "records": 34
+      "records": 34,
+      "months": [0, 0, 0, 0, 1, 9, 0, 0, 15, 15, 0, 0]
     },
     "dukes_skipper": {
       "name": "Duke's Skipper",
@@ -1995,7 +2097,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Easily confused with Palatka Skipper where the two overlap in swamp sedges; Duke's Skipper is smaller and darker overall, with a muted, low-contrast pale hindwing patch rather than Palatka's larger, sharply contrasting one.",
       "groups": ["skipper", "rare"],
-      "records": 78
+      "records": 78,
+      "months": [0, 0, 0, 8, 8, 2, 22, 24, 19, 8, 0, 0]
     },
     "palatka_skipper": {
       "name": "Palatka Skipper",
@@ -2015,7 +2118,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Compare carefully with Duke's Skipper in shared swamp habitat; Palatka Skipper runs noticeably larger with a bolder, more contrasting pale ventral hindwing patch, while Duke's Skipper is smaller, darker, and more subdued.",
       "groups": ["skipper", "rare"],
-      "records": 23
+      "records": 23,
+      "months": [0, 0, 3, 10, 3, 0, 2, 0, 3, 2, 0, 0]
     }
   },
   "key": {

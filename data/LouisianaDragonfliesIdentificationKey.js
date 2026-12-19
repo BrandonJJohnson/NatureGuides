@@ -32,6 +32,9 @@ window.GUIDE_DATA = {
     "description": "Identify 60 species of Louisiana dragonflies with a step-by-step key, photo gallery, and iNaturalist records.",
     "cover": "eastern_pondhawk"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-18",
+  "monthBaseline": [28991, 35921, 80740, 156102, 96640, 69775, 73248, 64212, 62557, 67923, 46684, 34628],
   "species": {
     "eastern_pondhawk": {
       "name": "Eastern Pondhawk",
@@ -48,7 +51,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer", "common"],
       "introduced": false,
       "season": "Mar–Nov",
-      "records": 4940
+      "records": 4940,
+      "months": [3, 10, 335, 1125, 930, 691, 680, 460, 422, 229, 50, 5]
     },
     "blue_dasher": {
       "name": "Blue Dasher",
@@ -65,7 +69,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer", "common"],
       "introduced": false,
       "season": "Mar–Nov",
-      "records": 4285
+      "records": 4285,
+      "months": [3, 9, 319, 1055, 683, 542, 668, 545, 277, 151, 33, 0]
     },
     "great_blue_skimmer": {
       "name": "Great Blue Skimmer",
@@ -82,7 +87,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer", "common"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 1889
+      "records": 1889,
+      "months": [0, 0, 21, 373, 472, 352, 311, 282, 78, 2, 0, 0]
     },
     "common_whitetail": {
       "name": "Common Whitetail",
@@ -98,7 +104,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer", "common"],
       "introduced": false,
       "season": "Feb–Oct",
-      "records": 1066
+      "records": 1066,
+      "months": [1, 3, 124, 177, 126, 159, 220, 161, 84, 11, 1, 0]
     },
     "common_green_darner": {
       "name": "Common Green Darner",
@@ -115,7 +122,8 @@ window.GUIDE_DATA = {
       "groups": ["darner", "common"],
       "introduced": false,
       "season": "Year-round; most Feb–Nov",
-      "records": 996
+      "records": 996,
+      "months": [14, 11, 108, 123, 57, 20, 29, 93, 194, 246, 87, 14]
     },
     "eastern_amberwing": {
       "name": "Eastern Amberwing",
@@ -128,7 +136,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer", "common"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 891
+      "records": 891,
+      "months": [1, 0, 15, 157, 154, 119, 124, 128, 129, 57, 4, 4]
     },
     "needham_s_skimmer": {
       "name": "Needham's Skimmer",
@@ -145,7 +154,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Mar–Nov",
-      "records": 648
+      "records": 648,
+      "months": [0, 0, 1, 14, 99, 201, 184, 117, 31, 0, 0, 1]
     },
     "four_spotted_pennant": {
       "name": "Four-spotted Pennant",
@@ -162,7 +172,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Nov",
-      "records": 644
+      "records": 644,
+      "months": [0, 1, 1, 44, 105, 151, 133, 120, 71, 14, 4, 0]
     },
     "roseate_skimmer": {
       "name": "Roseate Skimmer",
@@ -175,7 +186,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer", "common"],
       "introduced": false,
       "season": "Mar–Dec",
-      "records": 566
+      "records": 566,
+      "months": [3, 0, 0, 13, 52, 36, 73, 88, 128, 101, 59, 13]
     },
     "slaty_skimmer": {
       "name": "Slaty Skimmer",
@@ -192,7 +204,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer", "common"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 560
+      "records": 560,
+      "months": [0, 0, 0, 7, 56, 162, 207, 106, 21, 1, 0, 0]
     },
     "halloween_pennant": {
       "name": "Halloween Pennant",
@@ -205,7 +218,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 420
+      "records": 420,
+      "months": [0, 0, 2, 13, 57, 146, 132, 54, 11, 4, 1, 0]
     },
     "blue_corporal": {
       "name": "Blue Corporal",
@@ -221,7 +235,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Feb–May",
-      "records": 270
+      "records": 270,
+      "months": [1, 12, 146, 109, 2, 0, 0, 0, 0, 0, 0, 0]
     },
     "wandering_glider": {
       "name": "Wandering Glider",
@@ -234,7 +249,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer", "common"],
       "introduced": false,
       "season": "Apr–Nov",
-      "records": 264
+      "records": 264,
+      "months": [0, 0, 0, 0, 4, 7, 56, 76, 56, 44, 20, 1]
     },
     "golden_winged_skimmer": {
       "name": "Golden-winged Skimmer",
@@ -247,7 +263,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 234
+      "records": 234,
+      "months": [0, 0, 0, 7, 60, 62, 68, 32, 6, 0, 0, 0]
     },
     "swamp_darner": {
       "name": "Swamp Darner",
@@ -264,7 +281,8 @@ window.GUIDE_DATA = {
       "groups": ["darner"],
       "introduced": false,
       "season": "Mar–Jul",
-      "records": 233
+      "records": 233,
+      "months": [0, 2, 44, 51, 52, 45, 24, 10, 5, 0, 0, 0]
     },
     "black_saddlebags": {
       "name": "Black Saddlebags",
@@ -277,7 +295,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Mar–Nov",
-      "records": 221
+      "records": 221,
+      "months": [0, 0, 4, 22, 14, 17, 19, 24, 57, 47, 17, 0]
     },
     "variegated_meadowhawk": {
       "name": "Variegated Meadowhawk",
@@ -293,7 +312,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Sep–May",
-      "records": 206
+      "records": 206,
+      "months": [2, 1, 25, 15, 5, 0, 0, 0, 0, 54, 83, 23]
     },
     "seaside_dragonlet": {
       "name": "Seaside Dragonlet",
@@ -306,7 +326,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Mar–Nov",
-      "records": 176
+      "records": 176,
+      "months": [0, 0, 3, 45, 25, 36, 26, 16, 21, 4, 0, 0]
     },
     "banded_pennant": {
       "name": "Banded Pennant",
@@ -319,7 +340,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 174
+      "records": 174,
+      "months": [0, 0, 0, 17, 58, 37, 34, 19, 7, 3, 0, 0]
     },
     "little_blue_dragonlet": {
       "name": "Little Blue Dragonlet",
@@ -332,7 +354,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Mar–Nov",
-      "records": 170
+      "records": 170,
+      "months": [0, 0, 7, 20, 32, 33, 18, 26, 16, 9, 3, 6]
     },
     "two_striped_forceptail": {
       "name": "Two-striped Forceptail",
@@ -349,7 +372,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "May–Sep",
-      "records": 145
+      "records": 145,
+      "months": [0, 0, 0, 1, 10, 38, 42, 45, 7, 2, 0, 0]
     },
     "red_saddlebags": {
       "name": "Red Saddlebags",
@@ -362,7 +386,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 121
+      "records": 121,
+      "months": [1, 2, 3, 5, 2, 13, 15, 27, 15, 29, 9, 0]
     },
     "calico_pennant": {
       "name": "Calico Pennant",
@@ -375,7 +400,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 116
+      "records": 116,
+      "months": [0, 0, 3, 40, 30, 9, 12, 17, 3, 2, 0, 0]
     },
     "yellow_sided_skimmer": {
       "name": "Yellow-sided Skimmer",
@@ -392,7 +418,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 105
+      "records": 105,
+      "months": [0, 0, 0, 5, 21, 35, 30, 10, 3, 1, 0, 0]
     },
     "ashy_clubtail": {
       "name": "Ashy Clubtail",
@@ -409,7 +436,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "Mar–May",
-      "records": 100
+      "records": 100,
+      "months": [0, 0, 60, 37, 1, 0, 0, 0, 0, 0, 1, 1]
     },
     "carolina_saddlebags": {
       "name": "Carolina Saddlebags",
@@ -422,7 +450,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 99
+      "records": 99,
+      "months": [1, 0, 1, 8, 24, 14, 14, 10, 13, 11, 3, 0]
     },
     "common_sanddragon": {
       "name": "Common Sanddragon",
@@ -435,7 +464,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 95
+      "records": 95,
+      "months": [1, 0, 6, 8, 23, 25, 18, 6, 3, 2, 1, 2]
     },
     "lancet_clubtail": {
       "name": "Lancet Clubtail",
@@ -448,7 +478,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "Mar–Jun",
-      "records": 92
+      "records": 92,
+      "months": [0, 2, 56, 32, 2, 0, 0, 0, 0, 0, 0, 0]
     },
     "regal_darner": {
       "name": "Regal Darner",
@@ -465,7 +496,8 @@ window.GUIDE_DATA = {
       "groups": ["darner"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 88
+      "records": 88,
+      "months": [0, 0, 2, 25, 22, 12, 8, 6, 11, 2, 0, 0]
     },
     "prince_baskettail": {
       "name": "Prince Baskettail",
@@ -482,7 +514,8 @@ window.GUIDE_DATA = {
       "groups": ["cruiser"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 85
+      "records": 85,
+      "months": [0, 0, 1, 9, 22, 36, 13, 4, 0, 0, 0, 0]
     },
     "widow_skimmer": {
       "name": "Widow Skimmer",
@@ -499,7 +532,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "May–Sep",
-      "records": 83
+      "records": 83,
+      "months": [0, 0, 0, 0, 17, 34, 17, 13, 2, 0, 0, 0]
     },
     "gray_petaltail": {
       "name": "Gray Petaltail",
@@ -512,7 +546,8 @@ window.GUIDE_DATA = {
       "groups": ["spiketail", "rare"],
       "introduced": false,
       "season": "Apr–Jul",
-      "records": 83
+      "records": 83,
+      "months": [0, 0, 12, 23, 31, 12, 4, 0, 0, 1, 0, 0]
     },
     "painted_skimmer": {
       "name": "Painted Skimmer",
@@ -525,7 +560,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Aug",
-      "records": 79
+      "records": 79,
+      "months": [0, 1, 14, 40, 13, 8, 3, 0, 0, 0, 0, 0]
     },
     "sarracenia_spiketail": {
       "name": "Sarracenia Spiketail",
@@ -542,7 +578,8 @@ window.GUIDE_DATA = {
       "groups": ["spiketail", "rare"],
       "introduced": false,
       "season": "Mar–May",
-      "records": 77
+      "records": 77,
+      "months": [1, 0, 38, 38, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "spot_winged_glider": {
       "name": "Spot-winged Glider",
@@ -555,7 +592,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Nov",
-      "records": 75
+      "records": 75,
+      "months": [0, 0, 0, 3, 12, 15, 20, 21, 4, 0, 0, 0]
     },
     "cyrano_darner": {
       "name": "Cyrano Darner",
@@ -572,7 +610,8 @@ window.GUIDE_DATA = {
       "groups": ["darner"],
       "introduced": false,
       "season": "Apr–Aug",
-      "records": 67
+      "records": 67,
+      "months": [0, 1, 15, 17, 8, 14, 5, 5, 1, 0, 0, 1]
     },
     "marl_pennant": {
       "name": "Marl Pennant",
@@ -585,7 +624,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Oct",
-      "records": 63
+      "records": 63,
+      "months": [0, 0, 0, 1, 9, 7, 15, 5, 15, 11, 0, 0]
     },
     "hyacinth_glider": {
       "name": "Hyacinth Glider",
@@ -598,7 +638,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Nov",
-      "records": 58
+      "records": 58,
+      "months": [0, 0, 1, 2, 3, 6, 5, 8, 10, 20, 3, 0]
     },
     "broad_striped_forceptail": {
       "name": "Broad-striped Forceptail",
@@ -615,7 +656,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "May–Sep",
-      "records": 55
+      "records": 55,
+      "months": [0, 0, 0, 0, 9, 17, 22, 6, 1, 0, 0, 0]
     },
     "oklahoma_clubtail": {
       "name": "Oklahoma Clubtail",
@@ -628,7 +670,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "Mar–May",
-      "records": 55
+      "records": 55,
+      "months": [0, 0, 21, 31, 3, 0, 0, 0, 0, 0, 0, 0]
     },
     "arrowhead_spiketail": {
       "name": "Arrowhead Spiketail",
@@ -644,7 +687,8 @@ window.GUIDE_DATA = {
       "groups": ["spiketail", "rare"],
       "introduced": false,
       "season": "May–Jul",
-      "records": 53
+      "records": 53,
+      "months": [0, 0, 3, 4, 22, 18, 5, 0, 0, 0, 0, 1]
     },
     "red_tailed_pennant": {
       "name": "Red-tailed Pennant",
@@ -657,7 +701,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "May–Oct",
-      "records": 52
+      "records": 52,
+      "months": [0, 0, 0, 0, 5, 12, 5, 15, 8, 7, 0, 0]
     },
     "black_shouldered_spinyleg": {
       "name": "Black-shouldered Spinyleg",
@@ -674,7 +719,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "May–Sep",
-      "records": 52
+      "records": 52,
+      "months": [0, 0, 0, 0, 11, 22, 16, 2, 0, 0, 0, 2]
     },
     "blue_faced_meadowhawk": {
       "name": "Blue-faced Meadowhawk",
@@ -687,7 +733,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Jun–Nov",
-      "records": 48
+      "records": 48,
+      "months": [0, 0, 0, 0, 3, 2, 3, 4, 5, 15, 15, 1]
     },
     "spangled_skimmer": {
       "name": "Spangled Skimmer",
@@ -704,7 +751,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Aug",
-      "records": 47
+      "records": 47,
+      "months": [0, 0, 0, 7, 25, 15, 0, 0, 0, 0, 0, 0]
     },
     "swift_river_cruiser": {
       "name": "Swift River Cruiser",
@@ -721,7 +769,8 @@ window.GUIDE_DATA = {
       "groups": ["cruiser"],
       "introduced": false,
       "season": "May–Aug",
-      "records": 46
+      "records": 46,
+      "months": [4, 1, 1, 1, 14, 6, 2, 11, 3, 1, 1, 1]
     },
     "stream_cruiser": {
       "name": "Stream Cruiser",
@@ -734,7 +783,8 @@ window.GUIDE_DATA = {
       "groups": ["cruiser"],
       "introduced": false,
       "season": "Apr–Jun",
-      "records": 46
+      "records": 46,
+      "months": [0, 4, 27, 12, 1, 0, 0, 0, 0, 0, 1, 1]
     },
     "dragonhunter": {
       "name": "Dragonhunter",
@@ -751,7 +801,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "May–Sep",
-      "records": 44
+      "records": 44,
+      "months": [1, 0, 2, 2, 10, 6, 5, 9, 0, 2, 1, 6]
     },
     "russet_tipped_clubtail": {
       "name": "Russet-tipped Clubtail",
@@ -764,7 +815,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "Jul–Oct",
-      "records": 44
+      "records": 44,
+      "months": [0, 0, 1, 0, 2, 11, 16, 9, 5, 0, 0, 0]
     },
     "jade_clubtail": {
       "name": "Jade Clubtail",
@@ -777,7 +829,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "Apr–Jul",
-      "records": 43
+      "records": 43,
+      "months": [0, 0, 1, 2, 17, 10, 6, 7, 0, 0, 0, 0]
     },
     "cocoa_clubtail": {
       "name": "Cocoa Clubtail",
@@ -790,7 +843,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail"],
       "introduced": false,
       "season": "Apr–Jun",
-      "records": 43
+      "records": 43,
+      "months": [0, 0, 28, 13, 2, 0, 0, 0, 0, 0, 0, 0]
     },
     "fawn_darner": {
       "name": "Fawn Darner",
@@ -807,7 +861,8 @@ window.GUIDE_DATA = {
       "groups": ["darner"],
       "introduced": false,
       "season": "May–Oct",
-      "records": 42
+      "records": 42,
+      "months": [1, 0, 2, 0, 15, 6, 5, 7, 0, 1, 1, 4]
     },
     "bar_winged_skimmer": {
       "name": "Bar-winged Skimmer",
@@ -820,7 +875,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer"],
       "introduced": false,
       "season": "Apr–Sep",
-      "records": 38
+      "records": 38,
+      "months": [0, 0, 0, 3, 8, 9, 9, 8, 1, 0, 0, 0]
     },
     "royal_river_cruiser": {
       "name": "Royal River Cruiser",
@@ -837,7 +893,8 @@ window.GUIDE_DATA = {
       "groups": ["cruiser"],
       "introduced": false,
       "season": "May–Aug",
-      "records": 38
+      "records": 38,
+      "months": [0, 0, 0, 0, 7, 9, 9, 9, 2, 0, 0, 2]
     },
     "bayou_clubtail": {
       "name": "Bayou Clubtail",
@@ -850,7 +907,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail", "rare"],
       "introduced": false,
       "season": "Apr–Jun",
-      "records": 36
+      "records": 36,
+      "months": [0, 0, 0, 8, 18, 8, 2, 0, 0, 0, 0, 0]
     },
     "southern_snaketail": {
       "name": "Southern Snaketail",
@@ -863,7 +921,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail", "rare"],
       "introduced": false,
       "season": "Apr–Jun",
-      "records": 34
+      "records": 34,
+      "months": [0, 0, 26, 7, 1, 0, 0, 0, 0, 0, 0, 0]
     },
     "amanda_s_pennant": {
       "name": "Amanda's Pennant",
@@ -876,7 +935,8 @@ window.GUIDE_DATA = {
       "groups": ["skimmer", "rare"],
       "introduced": false,
       "season": "May–Aug",
-      "records": 30
+      "records": 30,
+      "months": [0, 0, 0, 0, 2, 3, 15, 7, 3, 0, 0, 0]
     },
     "banner_clubtail": {
       "name": "Banner Clubtail",
@@ -889,7 +949,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail", "rare"],
       "introduced": false,
       "season": "Apr–Jun",
-      "records": 30
+      "records": 30,
+      "months": [0, 0, 8, 21, 1, 0, 0, 0, 0, 0, 0, 0]
     },
     "common_baskettail": {
       "name": "Common Baskettail",
@@ -906,7 +967,8 @@ window.GUIDE_DATA = {
       "groups": ["cruiser"],
       "introduced": false,
       "season": "Feb–May",
-      "records": 27
+      "records": 27,
+      "months": [0, 2, 16, 9, 0, 0, 0, 0, 0, 0, 0, 0]
     },
     "laura_s_clubtail": {
       "name": "Laura's Clubtail",
@@ -919,7 +981,8 @@ window.GUIDE_DATA = {
       "groups": ["clubtail", "rare"],
       "introduced": false,
       "season": "Jun–Sep",
-      "records": 26
+      "records": 26,
+      "months": [0, 0, 1, 0, 8, 7, 3, 2, 0, 0, 4, 1]
     }
   },
   "key": {

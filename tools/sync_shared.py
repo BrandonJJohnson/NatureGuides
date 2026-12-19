@@ -140,7 +140,9 @@ def insert_before_head_end(text, content):
 
 def guide_page(data, item):
     """The whole page of a guide. It is only a shell: shared/guide-app.js renders the guide from
-    data/<id>.js into #nd-app, so nothing guide-specific is written here but the <head> text."""
+    data/<id>.js into #nd-app, using the <template>s of shared/guide-templates.html (copied in
+    here, because a page opened straight from disk can't fetch another file). Nothing
+    guide-specific is written here but the <head> text."""
     esc = html.escape
     gid = data["id"]
     photos_js = f"photos/{gid}/photos.js"
@@ -161,6 +163,7 @@ def guide_page(data, item):
         nav_html(item["href"]),
         '<div id="nd-app"><noscript><p style="padding:2rem;text-align:center">'
         "This identification key needs JavaScript turned on.</p></noscript></div>",
+        (SHARED / "guide-templates.html").read_text(encoding="utf-8").strip(),
         *(f'<script src="{versioned(src)}"></script>' for src in scripts),
         "</body>",
         "</html>",

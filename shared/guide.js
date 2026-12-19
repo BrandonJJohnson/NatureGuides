@@ -834,6 +834,8 @@
       rare: function (a, b) { return (OBS[a] || 0) - (OBS[b] || 0) || nameOf(a).localeCompare(nameOf(b)); },
       sci: function (a, b) { return String(sciOf(a)).localeCompare(String(sciOf(b))); },
       family: function (a, b) { return String(SPECIES[a].family || '').localeCompare(String(SPECIES[b].family || '')) || nameOf(a).localeCompare(nameOf(b)); },
+      // seasonal guides: most likely to be seen this month first (see seasonOf in guide-app.js)
+      season: typeof obsThisMonth === 'function' ? function (a, b) { return obsThisMonth(b) - obsThisMonth(a) || nameOf(a).localeCompare(nameOf(b)); } : null,
     }[gal.sort] || null;
     if (cmp) cards.slice().sort(function (x, y) { return cmp(cardKey(x), cardKey(y)); }).forEach(function (c) { grid.appendChild(c); });
     var shown = 0;
@@ -855,7 +857,8 @@
     bar.id = 'nd-gal-tools';
     bar.className = 'nd-gal-tools';
     bar.innerHTML = '<input type="search" id="nd-gal-q" placeholder="Search by name, scientific name or family…" aria-label="Search species">' +
-      '<label>Sort <select id="nd-gal-sort"><option value="name">Name A–Z</option><option value="common">Most recorded in Louisiana</option><option value="rare">Least recorded first</option><option value="sci">Scientific name</option><option value="family">Family</option></select></label>' +
+      '<label>Sort <select id="nd-gal-sort"><option value="name">Name A–Z</option><option value="common">Most recorded in Louisiana</option><option value="rare">Least recorded first</option><option value="sci">Scientific name</option><option value="family">Family</option>' +
+      (typeof seasonalKey === 'function' && seasonalKey() ? '<option value="season">Most seen in ' + MONTH_NAMES[NOW_MONTH] + '</option>' : '') + '</select></label>' +
       '<span id="nd-gal-count" class="nd-gal-count"></span>';
     grid.parentNode.insertBefore(bar, grid);
     var none = document.createElement('div');
@@ -864,6 +867,7 @@
     none.textContent = 'No species match. Try fewer letters, or choose "All Species" above.';
     grid.parentNode.insertBefore(none, grid.nextSibling);
     $('#nd-gal-sort').value = gal.sort;
+    if ($('#nd-gal-sort').value !== gal.sort) gal.sort = $('#nd-gal-sort').value = 'name';
     $('#nd-gal-q').addEventListener('input', function (e) { gal.q = e.target.value; applyGallery(); });
     $('#nd-gal-sort').addEventListener('change', function (e) { gal.sort = e.target.value; store.set(NS + 'galSort', gal.sort); applyGallery(); });
   }

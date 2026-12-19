@@ -19,9 +19,9 @@ PREFIX = 'window.GUIDE_DATA = '
 # Order of the top-level fields when a dataset is written out.
 FIELDS = ['id', 'pageTitle', 'description', 'title', 'subtitle', 'tabLabel', 'introTitle', 'intro',
           'introNote', 'galleryNote', 'filters', 'againLabel', 'footer', 'headerPattern', 'soundLabel',
-          'inaturalist', 'card', 'species', 'key']
+          'inaturalist', 'card', 'seasonal', 'seasonUpdated', 'monthBaseline', 'species', 'key']
 SPECIES_FIELDS = ['name', 'sci', 'family', 'length', 'features', 'habitats', 'note', 'groups', 'venomous',
-                  'introduced', 'season', 'aka', 'records']
+                  'introduced', 'season', 'aka', 'records', 'months']
 REQUIRED = ['id', 'title', 'species', 'key']
 SPECIES_REQUIRED = ['name', 'sci']
 KEY_RE = re.compile(r'[A-Za-z0-9_-]+')
@@ -92,6 +92,10 @@ def save(data):
     return False
 
 
+def _twelve(v):
+    return isinstance(v, list) and len(v) == 12 and all(isinstance(x, int) and x >= 0 for x in v)
+
+
 def problems(data):
     """Everything that would break or mislead in the built guide."""
     out = []
@@ -108,6 +112,10 @@ def problems(data):
         for f in ('features', 'habitats', 'groups'):
             if f in sp and not isinstance(sp[f], list):
                 out.append(f'species "{k}": "{f}" must be a list')
+        if 'months' in sp and not _twelve(sp['months']):
+            out.append(f'species "{k}": "months" must be 12 record counts, January first')
+    if 'monthBaseline' in data and not _twelve(data['monthBaseline']):
+        out.append('"monthBaseline" must be 12 record counts, January first')
     if key and 'root' not in key:
         out.append('key: the first question must be called "root"')
     leaves = set()

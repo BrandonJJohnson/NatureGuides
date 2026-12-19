@@ -27,6 +27,9 @@ window.GUIDE_DATA = {
     "description": "Ducks, geese, and whistling-ducks — identify 23 Louisiana waterfowl species, mostly winter residents on marshes, ponds, and flooded fields.",
     "cover": "wood_duck"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-18",
+  "monthBaseline": [28991, 35921, 80740, 156102, 96640, 69775, 73248, 64212, 62557, 67923, 46684, 34628],
   "species": {
     "wood_duck": {
       "name": "Wood Duck",
@@ -47,7 +50,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterfowl"],
       "season": "Year-round resident",
-      "records": 1163
+      "records": 1163,
+      "months": [70, 113, 152, 242, 149, 69, 55, 71, 87, 88, 69, 64]
     },
     "mallard": {
       "name": "Mallard",
@@ -68,7 +72,8 @@ window.GUIDE_DATA = {
       "note": "Female Mallard is frequently confused with Mottled Duck; check for Mallard's contrasting dark eye-line, white outer tail feathers, and bolder white speculum borders, all reduced or absent in Mottled Duck.",
       "groups": ["waterfowl"],
       "season": "Winter resident, some year-round",
-      "records": 2749
+      "records": 2749,
+      "months": [178, 225, 390, 740, 300, 116, 95, 101, 129, 223, 187, 207]
     },
     "mottled_duck": {
       "name": "Mottled Duck",
@@ -89,7 +94,8 @@ window.GUIDE_DATA = {
       "note": "Louisiana's only true year-round 'default' dabbler in coastal marsh; easily mistaken for female Mallard, but plainer face, darker body, and reduced white in tail/speculum help confirm ID. Hybridization with Mallard is an increasing conservation concern.",
       "groups": ["waterfowl"],
       "season": "Year-round resident",
-      "records": 201
+      "records": 201,
+      "months": [21, 20, 15, 54, 20, 12, 7, 6, 8, 13, 19, 20]
     },
     "blue_winged_teal": {
       "name": "Blue-winged Teal",
@@ -109,7 +115,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterfowl"],
       "season": "Migrant (spring & fall), some winter",
-      "records": 529
+      "records": 529,
+      "months": [42, 42, 117, 173, 21, 1, 2, 9, 35, 52, 26, 44]
     },
     "green_winged_teal": {
       "name": "Green-winged Teal",
@@ -129,7 +136,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 172
+      "records": 172,
+      "months": [34, 35, 22, 8, 1, 0, 0, 1, 1, 22, 26, 41]
     },
     "northern_shoveler": {
       "name": "Northern Shoveler",
@@ -149,7 +157,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 376
+      "records": 376,
+      "months": [66, 79, 54, 19, 2, 0, 0, 0, 4, 34, 69, 86]
     },
     "gadwall": {
       "name": "Gadwall",
@@ -169,7 +178,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 219
+      "records": 219,
+      "months": [58, 35, 11, 4, 0, 1, 2, 1, 1, 21, 45, 68]
     },
     "american_wigeon": {
       "name": "American Wigeon",
@@ -186,7 +196,8 @@ window.GUIDE_DATA = {
       "habitats": ["Marshes, lakes, flooded fields, and grassy pond edges", "Common winter resident across Louisiana"],
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 103
+      "records": 103,
+      "months": [20, 15, 8, 3, 0, 0, 0, 0, 0, 20, 29, 22]
     },
     "ring_necked_duck": {
       "name": "Ring-necked Duck",
@@ -207,7 +218,8 @@ window.GUIDE_DATA = {
       "note": "The bill ring is far more reliable in the field than the faint chestnut neck ring the name references.",
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 345
+      "records": 345,
+      "months": [101, 54, 27, 11, 1, 4, 1, 2, 1, 8, 62, 88]
     },
     "hooded_merganser": {
       "name": "Hooded Merganser",
@@ -227,7 +239,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterfowl"],
       "season": "Winter resident, some year-round",
-      "records": 206
+      "records": 206,
+      "months": [42, 14, 7, 11, 12, 6, 2, 1, 1, 3, 59, 57]
     },
     "canada_goose": {
       "name": "Canada Goose",
@@ -247,7 +260,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 1566
+      "records": 1566,
+      "months": [89, 135, 255, 472, 205, 35, 56, 49, 59, 88, 109, 67]
     },
     "snow_goose": {
       "name": "Snow Goose",
@@ -267,7 +281,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 298
+      "records": 298,
+      "months": [85, 40, 23, 10, 0, 1, 0, 0, 0, 10, 49, 88]
     },
     "black_bellied_whistling_duck": {
       "name": "Black-bellied Whistling-Duck",
@@ -289,7 +304,8 @@ window.GUIDE_DATA = {
       "note": "Increasingly common and expanding in south Louisiana; often confused only with Fulvous Whistling-Duck, which lacks the pink bill/legs and white wing patch.",
       "groups": ["waterfowl"],
       "season": "Year-round resident",
-      "records": 2945
+      "records": 2945,
+      "months": [171, 172, 287, 508, 399, 258, 257, 244, 185, 326, 204, 205]
     },
     "fulvous_whistling_duck": {
       "name": "Fulvous Whistling-Duck",
@@ -307,7 +323,8 @@ window.GUIDE_DATA = {
       "note": "Less common than Black-bellied Whistling-Duck; lacks pink bill/legs and white wing patch.",
       "groups": ["waterfowl"],
       "season": "Year-round resident",
-      "records": 201
+      "records": 201,
+      "months": [19, 22, 20, 45, 13, 12, 15, 9, 2, 18, 11, 22]
     },
     "greater_white_fronted_goose": {
       "name": "Greater White-fronted Goose",
@@ -324,7 +341,8 @@ window.GUIDE_DATA = {
       "habitats": ["Rice fields and agricultural fields in southwest Louisiana", "Marshes and prairies"],
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 182
+      "records": 182,
+      "months": [42, 29, 5, 4, 1, 0, 0, 0, 0, 35, 41, 34]
     },
     "ross_goose": {
       "name": "Ross's Goose",
@@ -342,7 +360,8 @@ window.GUIDE_DATA = {
       "note": "Requires careful bill comparison with the larger, more common Snow Goose, which has a longer bill with a black grinning patch.",
       "groups": ["waterfowl", "rare"],
       "season": "Winter resident",
-      "records": 57
+      "records": 57,
+      "months": [18, 11, 2, 0, 0, 0, 1, 3, 2, 1, 8, 17]
     },
     "redhead": {
       "name": "Redhead",
@@ -360,7 +379,8 @@ window.GUIDE_DATA = {
       "note": "Compare to Canvasback (sloped wedge-shaped forehead/bill profile, pale back) and Lesser Scaup (peaked head, grayish-barred back).",
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 69
+      "records": 69,
+      "months": [9, 9, 7, 1, 0, 0, 0, 0, 1, 5, 26, 23]
     },
     "canvasback": {
       "name": "Canvasback",
@@ -378,7 +398,8 @@ window.GUIDE_DATA = {
       "note": "Unique wedge-shaped head/bill profile separates it from the round-headed Redhead.",
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 97
+      "records": 97,
+      "months": [29, 19, 7, 1, 0, 0, 0, 1, 0, 1, 16, 28]
     },
     "lesser_scaup": {
       "name": "Lesser Scaup",
@@ -396,7 +417,8 @@ window.GUIDE_DATA = {
       "note": "Purplish head gloss and grayish back barring distinguish it from the much rarer Greater Scaup, which shows greenish head gloss and whiter back.",
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 451
+      "records": 451,
+      "months": [134, 87, 49, 33, 4, 4, 1, 2, 0, 5, 47, 101]
     },
     "bufflehead": {
       "name": "Bufflehead",
@@ -413,7 +435,8 @@ window.GUIDE_DATA = {
       "habitats": ["Lakes, ponds, and sheltered coastal water"],
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 205
+      "records": 205,
+      "months": [60, 27, 11, 1, 0, 0, 0, 0, 0, 0, 34, 88]
     },
     "ruddy_duck": {
       "name": "Ruddy Duck",
@@ -431,7 +454,8 @@ window.GUIDE_DATA = {
       "note": "Most Louisiana birds are seen in dull winter plumage without the bright blue bill of breeding males.",
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 158
+      "records": 158,
+      "months": [30, 23, 14, 1, 0, 1, 0, 0, 0, 9, 55, 68]
     },
     "red_breasted_merganser": {
       "name": "Red-breasted Merganser",
@@ -449,7 +473,8 @@ window.GUIDE_DATA = {
       "note": "Compare to Hooded Merganser, which has a fan-shaped crest and prefers wooded ponds/swamps rather than open coastal water.",
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 98
+      "records": 98,
+      "months": [18, 9, 18, 13, 4, 0, 0, 1, 0, 0, 22, 22]
     },
     "northern_pintail": {
       "name": "Northern Pintail",
@@ -470,7 +495,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterfowl"],
       "season": "Winter resident",
-      "records": 119
+      "records": 119,
+      "months": [37, 19, 4, 0, 0, 0, 0, 0, 4, 19, 24, 25]
     }
   },
   "key": {

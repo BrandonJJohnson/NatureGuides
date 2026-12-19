@@ -6,7 +6,8 @@ two guides is the dataset it reads. To change a guide, edit its dataset. To add 
 ```
 data/<GuideId>.js          the guide: text, species, key      ← edit this
 photos/<GuideId>/          one photo per species + photos.js  ← tools/update_photos.py
-shared/guide-app.js        builds the page from the dataset   (same for every guide)
+shared/guide-templates.html the page's markup, as <template>s (copied into every guide page)
+shared/guide-app.js        fills the templates from the dataset (same for every guide)
 shared/guide.js            search, live photos/counts/sounds, interactive flow chart
 shared/guide-base.css      the look of every guide
 shared/site.json           the site menu (which guides exist, under which heading)
@@ -81,6 +82,8 @@ as written.
 | `soundLabel` | Sound button text: "Play Call" or "Play Sound". |
 | `inaturalist` | `{"ancestor": <taxon id>, "placeId": 27}`. The live Louisiana record counts and photo look-ups are limited to this taxon. 27 is Louisiana. |
 | `card` | Home-page card: `{"title", "description" (HTML), "cover": <species key whose photo is shown>}`. |
+| `seasonal` | `true` turns on the month-by-month charts (see [Seasonality](#seasonality)). |
+| `monthBaseline`, `seasonUpdated` | Written by `tools/update_seasonality.py`: all Louisiana records per month (any species, a measure of how many people are out observing), and the date they were fetched. |
 | `species` | See below. |
 | `key` | See below. |
 
@@ -119,6 +122,7 @@ photo file (`photos/<id>/<key>.jpg`), so don't rename it casually.
 | `season` | Optional season badge, e.g. "Winter (Nov–Mar)". |
 | `aka` | Optional "Also called: …" line. |
 | `records` | Research-grade Louisiana iNaturalist records, used offline. Online, the page updates it live. It drives the "Common / Rare" labels and the likelihood shown on each key choice. |
+| `months` | Written by `tools/update_seasonality.py`: research-grade Louisiana records in each month, January first, e.g. `[11, 43, 88, 168, 91, 60, 35, 37, 50, 53, 12, 11]`. |
 
 ### Key
 
@@ -144,6 +148,39 @@ photo file (`photos/<id>/<key>.jpg`), so don't rename it casually.
   some choice. The checker reports anything that isn't.
 - The flow chart and numbered key on the "Flow Chart" tab are drawn from this automatically.
 
+## Seasonality
+
+When a species is around helps tell look-alikes apart: a winter-only duck, a spring migrant
+warbler, a butterfly that flies only in summer. Guides with `"seasonal": true` show:
+
+- **On each species:** a chart titled "When it's seen in Louisiana", with this month marked,
+  this month's level (Peak season, In season, Scarce, Rare or Not recorded), and the months it
+  is most often seen.
+- **In the gallery:** a small version of the chart on every card, an **In season now** filter
+  button and a **Most seen in <month>** sort.
+- **In the key:** the "Most likely / Possible…" hint on each choice uses records from the
+  current month instead of the whole year.
+
+The levels compare each month with the species' own best month. Each month is first divided
+by all Louisiana records that month (any species), so the chart isn't skewed by far more people
+observing in spring than in winter. Species with fewer than 20 dated
+records say there are too few records instead of showing a chart.
+
+It is on for the bird, insect and frog guides. To turn it on for another guide, add
+`"seasonal": true` to its dataset. Then fetch the numbers (they are saved in the dataset, so
+the page still works offline) and rebuild:
+
+```
+python tools/update_seasonality.py --only Snake     # or no --only for every seasonal guide
+python tools/sync_shared.py
+```
+
+New species are filled in on the next run. Add `--refresh` to fetch every species again,
+e.g. once a year.
+
+The hand-written `season` badge ("Winter resident", "Apr–Oct") stays as it is. It is a
+summary, and the chart shows the detail behind it.
+
 ## Photos
 
 `python tools/update_photos.py` picks the best freely licensed photo for every species that
@@ -162,11 +199,18 @@ their browser.
 
 ## Changing how every guide looks or behaves
 
-- Layout, wording of buttons, result card, gallery card: `shared/guide-app.js`
+- Layout and fixed wording (header, tabs, buttons, result card, gallery card, season chart,
+  numbered key): `shared/guide-templates.html`. Each piece is a `<template>` of plain HTML. Its
+  `data-text`, `data-html`, `data-show`, `data-attr` and `data-class` attributes say where the
+  dataset's values go (the top of the file explains them).
+- What goes into the templates (which values, likelihoods, season levels, sorting):
+  `shared/guide-app.js`
 - Colours and styles: `shared/guide-base.css` (the guide theme is at the end of the file)
 - Search, sorting, live counts, sounds, keyboard shortcuts, interactive chart: `shared/guide.js`
 
-Then run `python tools/sync_shared.py`, so browsers pick up the new files instead of cached ones.
+Then run `python tools/sync_shared.py`. It copies the templates into every guide page (a page
+opened straight from disk can't load them from another file) and makes browsers pick up the new
+files instead of cached ones.
 
 ## iNaturalist Highlights starter data
 

@@ -29,6 +29,9 @@ window.GUIDE_DATA = {
     "description": "Gulls, terns, pelicans, cormorants, loons, and grebes — identify 23 Louisiana seabird and open-water species.",
     "cover": "brown_pelican"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-18",
+  "monthBaseline": [28991, 35921, 80740, 156102, 96640, 69775, 73248, 64212, 62557, 67923, 46684, 34628],
   "species": {
     "double_crested_cormorant": {
       "name": "Double-crested Cormorant",
@@ -48,7 +51,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterbird"],
       "season": "Year-round resident",
-      "records": 1114
+      "records": 1114,
+      "months": [201, 194, 208, 69, 15, 10, 13, 9, 24, 104, 156, 196]
     },
     "anhinga": {
       "name": "Anhinga",
@@ -68,7 +72,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterbird"],
       "season": "Summer resident (year-round in south LA)",
-      "records": 1901
+      "records": 1901,
+      "months": [220, 157, 165, 186, 124, 115, 166, 127, 164, 216, 233, 265]
     },
     "american_white_pelican": {
       "name": "American White Pelican",
@@ -88,7 +93,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterbird"],
       "season": "Winter resident",
-      "records": 800
+      "records": 800,
+      "months": [146, 116, 105, 62, 24, 23, 9, 14, 9, 86, 124, 141]
     },
     "brown_pelican": {
       "name": "Brown Pelican",
@@ -108,7 +114,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["waterbird"],
       "season": "Year-round resident",
-      "records": 1416
+      "records": 1416,
+      "months": [197, 147, 128, 248, 108, 86, 34, 44, 53, 113, 170, 201]
     },
     "laughing_gull": {
       "name": "Laughing Gull",
@@ -129,7 +136,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gull_tern"],
       "season": "Year-round resident (coastal)",
-      "records": 1910
+      "records": 1910,
+      "months": [100, 124, 219, 555, 183, 140, 141, 112, 92, 162, 102, 110]
     },
     "ring_billed_gull": {
       "name": "Ring-billed Gull",
@@ -149,7 +157,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gull_tern"],
       "season": "Winter resident",
-      "records": 702
+      "records": 702,
+      "months": [154, 143, 56, 57, 7, 0, 3, 2, 1, 35, 128, 185]
     },
     "herring_gull": {
       "name": "Herring Gull",
@@ -169,7 +178,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gull_tern"],
       "season": "Winter resident",
-      "records": 409
+      "records": 409,
+      "months": [61, 59, 72, 82, 28, 5, 5, 3, 1, 31, 34, 46]
     },
     "royal_tern": {
       "name": "Royal Tern",
@@ -190,7 +200,8 @@ window.GUIDE_DATA = {
       "note": "Separated from the very similar Caspian Tern by its slimmer orange (not thick blood-red) bill, shaggier/more ragged black crest, and lack of a dark underwing tip patch.",
       "groups": ["gull_tern"],
       "season": "Year-round resident (coastal)",
-      "records": 770
+      "records": 770,
+      "months": [37, 21, 55, 229, 92, 103, 56, 47, 44, 73, 41, 31]
     },
     "caspian_tern": {
       "name": "Caspian Tern",
@@ -211,7 +222,8 @@ window.GUIDE_DATA = {
       "note": "Told from Royal Tern by its thicker, more blood-red bill, darker underwing tips in flight, and heavier overall build.",
       "groups": ["gull_tern"],
       "season": "Year-round resident (coastal)",
-      "records": 309
+      "records": 309,
+      "months": [21, 25, 31, 80, 36, 14, 3, 8, 30, 55, 21, 19]
     },
     "forsters_tern": {
       "name": "Forster's Tern",
@@ -231,7 +243,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gull_tern"],
       "season": "Year-round resident (coastal), more in winter",
-      "records": 542
+      "records": 542,
+      "months": [41, 41, 52, 156, 37, 13, 31, 26, 42, 72, 36, 53]
     },
     "black_skimmer": {
       "name": "Black Skimmer",
@@ -252,7 +265,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gull_tern"],
       "season": "Summer resident (year-round in south coastal)",
-      "records": 220
+      "records": 220,
+      "months": [3, 7, 10, 48, 31, 28, 24, 29, 17, 18, 12, 10]
     },
     "pied_billed_grebe": {
       "name": "Pied-billed Grebe",
@@ -271,7 +285,8 @@ window.GUIDE_DATA = {
       "note": "Not a duck — grebes have lobed toes; its stubby bill separates it from the thin-billed Horned Grebe.",
       "groups": ["waterbird"],
       "season": "Year-round resident",
-      "records": 691
+      "records": 691,
+      "months": [139, 88, 74, 45, 8, 8, 8, 12, 19, 82, 129, 141]
     },
     "horned_grebe": {
       "name": "Horned Grebe",
@@ -289,7 +304,8 @@ window.GUIDE_DATA = {
       "note": "Distinguished from Pied-billed Grebe by its thin straight bill and crisp black-and-white winter head pattern.",
       "groups": ["waterbird", "rare"],
       "season": "Winter resident",
-      "records": 58
+      "records": 58,
+      "months": [9, 11, 4, 0, 0, 1, 0, 0, 0, 1, 14, 20]
     },
     "common_loon": {
       "name": "Common Loon",
@@ -307,7 +323,8 @@ window.GUIDE_DATA = {
       "note": "Much larger and heavier-billed than either grebe; unrelated to ducks but useful as a large diving-waterbird comparison.",
       "groups": ["waterbird", "rare"],
       "season": "Winter resident",
-      "records": 203
+      "records": 203,
+      "months": [36, 35, 38, 24, 11, 7, 0, 0, 0, 1, 18, 33]
     },
     "bonapartes_gull": {
       "name": "Bonaparte's Gull",
@@ -325,7 +342,8 @@ window.GUIDE_DATA = {
       "note": "Much daintier and more buoyant in flight than the common Laughing or Ring-billed Gulls; often forages in tight flocks picking food from the water's surface.",
       "groups": ["gull_tern"],
       "season": "Winter resident",
-      "records": 84
+      "records": 84,
+      "months": [25, 18, 14, 5, 2, 0, 0, 0, 0, 0, 2, 23]
     },
     "lesser_black_backed_gull": {
       "name": "Lesser Black-backed Gull",
@@ -347,7 +365,8 @@ window.GUIDE_DATA = {
       "note": "An increasingly regular but still uncommon winter visitor to the Gulf Coast; larger and noticeably darker-backed than any regularly occurring Louisiana gull, and told from similar dark-backed gulls by its yellow (not pink) legs.",
       "groups": ["gull_tern", "rare"],
       "season": "Winter resident, rare/local",
-      "records": 217
+      "records": 217,
+      "months": [15, 38, 38, 22, 5, 9, 2, 4, 15, 29, 37, 40]
     },
     "gull_billed_tern": {
       "name": "Gull-billed Tern",
@@ -365,7 +384,8 @@ window.GUIDE_DATA = {
       "note": "Unlike other terns, forages mainly by hawking insects over marshes and fields rather than plunge-diving for fish.",
       "groups": ["gull_tern"],
       "season": "Summer resident (coastal breeder)",
-      "records": 152
+      "records": 152,
+      "months": [0, 3, 3, 44, 30, 13, 14, 11, 13, 20, 7, 4]
     },
     "least_tern": {
       "name": "Least Tern",
@@ -382,7 +402,8 @@ window.GUIDE_DATA = {
       "habitats": ["Sandy beaches and barrier islands", "Sandbars and gravel bars along rivers", "Coastal lagoons"],
       "groups": ["gull_tern"],
       "season": "Summer resident (coastal breeder)",
-      "records": 330
+      "records": 330,
+      "months": [0, 0, 0, 104, 84, 83, 48, 40, 13, 0, 0, 0]
     },
     "sandwich_tern": {
       "name": "Sandwich Tern",
@@ -399,7 +420,8 @@ window.GUIDE_DATA = {
       "habitats": ["Coastal beaches and barrier islands", "Nearshore Gulf waters", "Tidal passes and inlets"],
       "groups": ["gull_tern"],
       "season": "Summer resident (coastal breeder)",
-      "records": 290
+      "records": 290,
+      "months": [0, 0, 9, 135, 43, 64, 32, 19, 8, 9, 2, 0]
     },
     "black_tern": {
       "name": "Black Tern",
@@ -421,7 +443,8 @@ window.GUIDE_DATA = {
       "note": "Unlike any other Louisiana tern, breeding-plumaged birds are entirely dark-bodied; look for migrants over freshwater rice fields and marshes rather than the coast.",
       "groups": ["gull_tern"],
       "season": "Migrant (spring & fall)",
-      "records": 153
+      "records": 153,
+      "months": [0, 0, 0, 15, 51, 16, 39, 38, 19, 5, 0, 0]
     },
     "franklins_gull": {
       "name": "Franklin's Gull",
@@ -438,7 +461,8 @@ window.GUIDE_DATA = {
       "note": "Distinguished from the similar, more common Laughing Gull by fuller black hood, complete white eye crescents, shorter bill, and rosy breast tinge; Franklin's Gull is a passage migrant while Laughing Gull breeds along the coast.",
       "groups": ["seabird"],
       "season": "Migrant (spring & fall)",
-      "records": 86
+      "records": 86,
+      "months": [1, 0, 1, 5, 7, 0, 0, 0, 0, 18, 56, 21]
     },
     "great_black_backed_gull": {
       "name": "Great Black-backed Gull",
@@ -455,7 +479,8 @@ window.GUIDE_DATA = {
       "note": "Much larger and darker-backed than the more common Herring Gull, with a bulkier build and heavier bill.",
       "groups": ["seabird"],
       "season": "Winter resident",
-      "records": 3
+      "records": 3,
+      "months": [1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
     },
     "common_tern": {
       "name": "Common Tern",
@@ -472,7 +497,8 @@ window.GUIDE_DATA = {
       "note": "Compare to Forster's Tern, which has an all-orange bill without a black tip (breeding), paler primaries, and a longer tail; also compare to Least Tern's much smaller size and yellow bill.",
       "groups": ["seabird"],
       "season": "Migrant (spring & fall)",
-      "records": 83
+      "records": 83,
+      "months": [0, 0, 1, 24, 39, 10, 2, 3, 1, 3, 2, 1]
     }
   },
   "key": {

@@ -28,6 +28,9 @@ window.GUIDE_DATA = {
     "description": "Quail, turkey, and doves — identify all 7 Louisiana game bird species, including the introduced Eurasian Collared-Dove.",
     "cover": "wild_turkey"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-18",
+  "monthBaseline": [28991, 35921, 80740, 156102, 96640, 69775, 73248, 64212, 62557, 67923, 46684, 34628],
   "species": {
     "northern_bobwhite": {
       "name": "Northern Bobwhite",
@@ -49,7 +52,8 @@ window.GUIDE_DATA = {
       "note": "Populations have declined sharply across Louisiana due to loss of early-successional habitat and fire suppression, making this a genuinely uncommon find in many areas today.",
       "groups": ["upland", "rare"],
       "season": "Year-round resident",
-      "records": 56
+      "records": 56,
+      "months": [0, 2, 0, 7, 15, 15, 9, 6, 2, 2, 1, 1]
     },
     "wild_turkey": {
       "name": "Wild Turkey",
@@ -70,7 +74,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["upland"],
       "season": "Year-round resident",
-      "records": 246
+      "records": 246,
+      "months": [9, 11, 31, 45, 32, 16, 19, 20, 21, 29, 22, 9]
     },
     "mourning_dove": {
       "name": "Mourning Dove",
@@ -92,7 +97,8 @@ window.GUIDE_DATA = {
       "note": "Told from the introduced Eurasian Collared-Dove by its pointed (not squared) tail, white-spotted outer tail feathers, lack of a nape collar, and single mournful coo rather than a three-syllable call.",
       "groups": ["dove"],
       "season": "Year-round resident",
-      "records": 1756
+      "records": 1756,
+      "months": [127, 135, 207, 484, 245, 112, 107, 104, 108, 68, 71, 83]
     },
     "eurasian_collared_dove": {
       "name": "Eurasian Collared-Dove",
@@ -115,7 +121,8 @@ window.GUIDE_DATA = {
       "groups": ["dove", "introduced"],
       "introduced": true,
       "season": "Year-round resident",
-      "records": 286
+      "records": 286,
+      "months": [24, 29, 31, 56, 25, 23, 20, 23, 18, 16, 12, 26]
     },
     "common_ground_dove": {
       "name": "Common Ground Dove",
@@ -132,7 +139,8 @@ window.GUIDE_DATA = {
       "note": "Smaller and chunkier than Inca Dove with a shorter tail and stronger rufous wing flash; both are much smaller than Mourning Dove.",
       "groups": ["dove"],
       "season": "Year-round resident",
-      "records": 18
+      "records": 18,
+      "months": [2, 0, 0, 0, 1, 2, 3, 1, 0, 5, 2, 2]
     },
     "inca_dove": {
       "name": "Inca Dove",
@@ -149,7 +157,8 @@ window.GUIDE_DATA = {
       "note": "Slimmer and longer-tailed than Common Ground Dove, with scaling covering the whole body rather than just the breast and back.",
       "groups": ["dove"],
       "season": "Year-round resident",
-      "records": 317
+      "records": 317,
+      "months": [24, 15, 24, 58, 37, 15, 21, 32, 38, 34, 21, 31]
     },
     "white_winged_dove": {
       "name": "White-winged Dove",
@@ -166,7 +175,8 @@ window.GUIDE_DATA = {
       "note": "The white wing patch, visible both perched and in flight, readily separates it from Mourning Dove, which lacks white wing markings and has a longer pointed tail.",
       "groups": ["dove"],
       "season": "Year-round resident",
-      "records": 426
+      "records": 426,
+      "months": [41, 33, 32, 122, 51, 23, 25, 21, 10, 27, 31, 30]
     }
   },
   "key": {

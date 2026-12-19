@@ -28,6 +28,9 @@ window.GUIDE_DATA = {
     "description": "Hawks, eagles, falcons, kites, vultures, and owls — identify all 22 regularly occurring birds of prey found across Louisiana.",
     "cover": "red_tailed_hawk"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-18",
+  "monthBaseline": [28991, 35921, 80740, 156102, 96640, 69775, 73248, 64212, 62557, 67923, 46684, 34628],
   "species": {
     "turkey_vulture": {
       "name": "Turkey Vulture",
@@ -48,7 +51,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["raptor"],
       "season": "Year-round resident",
-      "records": 1033
+      "records": 1033,
+      "months": [155, 116, 125, 151, 71, 46, 46, 33, 49, 80, 106, 136]
     },
     "black_vulture": {
       "name": "Black Vulture",
@@ -68,7 +72,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["raptor"],
       "season": "Year-round resident",
-      "records": 796
+      "records": 796,
+      "months": [71, 54, 70, 157, 102, 63, 57, 47, 34, 77, 67, 65]
     },
     "bald_eagle": {
       "name": "Bald Eagle",
@@ -89,7 +94,8 @@ window.GUIDE_DATA = {
       "note": "Federally protected under both the Migratory Bird Treaty Act and the Bald and Golden Eagle Protection Act.",
       "groups": ["raptor"],
       "season": "Year-round resident",
-      "records": 1183
+      "records": 1183,
+      "months": [176, 143, 164, 164, 48, 7, 9, 16, 55, 143, 201, 146]
     },
     "osprey": {
       "name": "Osprey",
@@ -109,7 +115,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["raptor"],
       "season": "Summer resident, some winter",
-      "records": 943
+      "records": 943,
+      "months": [83, 63, 135, 173, 56, 28, 71, 63, 71, 134, 94, 106]
     },
     "red_tailed_hawk": {
       "name": "Red-tailed Hawk",
@@ -129,7 +136,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["raptor"],
       "season": "Year-round resident",
-      "records": 1318
+      "records": 1318,
+      "months": [232, 175, 115, 102, 58, 43, 54, 45, 43, 121, 204, 234]
     },
     "red_shouldered_hawk": {
       "name": "Red-shouldered Hawk",
@@ -149,7 +157,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["raptor"],
       "season": "Year-round resident",
-      "records": 1120
+      "records": 1120,
+      "months": [161, 158, 83, 128, 96, 51, 46, 52, 68, 123, 140, 152]
     },
     "coopers_hawk": {
       "name": "Cooper's Hawk",
@@ -170,7 +179,8 @@ window.GUIDE_DATA = {
       "note": "Extremely difficult to separate from Sharp-shinned Hawk — one of the toughest ID pairs in North America. Size alone is unreliable because a large female Sharp-shinned overlaps a small male Cooper's; instead compare head projection, tail shape/band thickness, and flight rhythm together.",
       "groups": ["raptor"],
       "season": "Year-round resident (more in winter)",
-      "records": 633
+      "records": 633,
+      "months": [69, 71, 57, 52, 46, 38, 62, 58, 59, 71, 68, 74]
     },
     "sharp_shinned_hawk": {
       "name": "Sharp-shinned Hawk",
@@ -191,7 +201,8 @@ window.GUIDE_DATA = {
       "note": "Extremely difficult to separate from Cooper's Hawk — one of the toughest ID pairs in North America; compare head projection, tail shape/band thickness, and flight rhythm rather than relying on size alone.",
       "groups": ["raptor"],
       "season": "Winter resident",
-      "records": 77
+      "records": 77,
+      "months": [21, 11, 6, 1, 0, 0, 0, 1, 2, 11, 19, 10]
     },
     "mississippi_kite": {
       "name": "Mississippi Kite",
@@ -211,7 +222,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["raptor"],
       "season": "Summer resident",
-      "records": 1280
+      "records": 1280,
+      "months": [0, 0, 4, 296, 348, 273, 308, 279, 18, 2, 2, 0]
     },
     "swallow_tailed_kite": {
       "name": "Swallow-tailed Kite",
@@ -232,7 +244,8 @@ window.GUIDE_DATA = {
       "note": "Louisiana's breeding range is limited and local, and the species has experienced historical declines, so consider it a genuinely uncommon/local find compared to most other species in this guide.",
       "groups": ["raptor", "rare"],
       "season": "Summer resident",
-      "records": 259
+      "records": 259,
+      "months": [0, 1, 47, 75, 54, 29, 45, 21, 0, 0, 0, 0]
     },
     "northern_harrier": {
       "name": "Northern Harrier",
@@ -252,7 +265,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["raptor"],
       "season": "Winter resident",
-      "records": 321
+      "records": 321,
+      "months": [59, 32, 32, 7, 0, 0, 0, 0, 3, 54, 75, 79]
     },
     "american_kestrel": {
       "name": "American Kestrel",
@@ -272,7 +286,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["raptor"],
       "season": "Winter resident",
-      "records": 517
+      "records": 517,
+      "months": [109, 48, 37, 6, 2, 1, 2, 5, 3, 119, 135, 123]
     },
     "great_horned_owl": {
       "name": "Great Horned Owl",
@@ -293,7 +308,8 @@ window.GUIDE_DATA = {
       "note": "Native owls, hawks, eagles, and falcons in this guide are all federally protected under the Migratory Bird Treaty Act — it is illegal to harm, kill, or possess them (or their feathers/nests) without a permit.",
       "groups": ["owl"],
       "season": "Year-round resident",
-      "records": 386
+      "records": 386,
+      "months": [43, 33, 46, 41, 44, 26, 19, 34, 28, 36, 25, 35]
     },
     "barred_owl": {
       "name": "Barred Owl",
@@ -313,7 +329,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["owl"],
       "season": "Year-round resident",
-      "records": 1051
+      "records": 1051,
+      "months": [62, 69, 143, 214, 154, 71, 57, 67, 69, 66, 67, 76]
     },
     "eastern_screech_owl": {
       "name": "Eastern Screech-Owl",
@@ -333,11 +350,12 @@ window.GUIDE_DATA = {
       ],
       "groups": ["owl"],
       "season": "Year-round resident",
-      "records": 176
+      "records": 176,
+      "months": [7, 12, 29, 39, 24, 21, 6, 12, 9, 6, 7, 12]
     },
     "barn_owl": {
       "name": "Barn Owl",
-      "sci": "Tyto alba",
+      "sci": "Tyto furcata",
       "family": "Tytonidae",
       "length": "14–20 in",
       "features": [
@@ -353,7 +371,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["owl"],
       "season": "Year-round resident",
-      "records": 2
+      "records": 60,
+      "months": [8, 6, 4, 6, 0, 1, 2, 1, 2, 7, 11, 12]
     },
     "white_tailed_kite": {
       "name": "White-tailed Kite",
@@ -371,7 +390,8 @@ window.GUIDE_DATA = {
       "note": "Increasing but still uncommon and local in Louisiana; the hovering hunting style over open fields is a key giveaway.",
       "groups": ["raptor", "rare"],
       "season": "Year-round resident, rare/local",
-      "records": 52
+      "records": 52,
+      "months": [8, 9, 1, 1, 0, 0, 2, 1, 3, 5, 16, 11]
     },
     "crested_caracara": {
       "name": "Crested Caracara",
@@ -394,7 +414,8 @@ window.GUIDE_DATA = {
       "note": "A specialty of the southwest Louisiana prairies; frequently seen walking on the ground and associating with vultures at carcasses, unlike typical perching raptors.",
       "groups": ["raptor", "rare"],
       "season": "Year-round resident, rare/local",
-      "records": 290
+      "records": 290,
+      "months": [23, 16, 13, 38, 29, 12, 11, 12, 12, 48, 49, 52]
     },
     "merlin": {
       "name": "Merlin",
@@ -412,7 +433,8 @@ window.GUIDE_DATA = {
       "note": "Often confused with American Kestrel, but Merlin is darker overall, lacks the kestrel's rufous back/tail and bold mustache stripe, and flies with faster, more powerful wingbeats.",
       "groups": ["raptor"],
       "season": "Winter resident",
-      "records": 167
+      "records": 167,
+      "months": [15, 12, 19, 22, 4, 0, 0, 1, 4, 34, 39, 32]
     },
     "peregrine_falcon": {
       "name": "Peregrine Falcon",
@@ -434,7 +456,8 @@ window.GUIDE_DATA = {
       "note": "Famous for high-speed hunting stoops on other birds, especially shorebirds along the coast; most numerous during migration, with a few wintering.",
       "groups": ["raptor"],
       "season": "Migrant (spring & fall), some winter",
-      "records": 97
+      "records": 97,
+      "months": [13, 8, 5, 11, 9, 0, 1, 1, 6, 20, 15, 14]
     },
     "broad_winged_hawk": {
       "name": "Broad-winged Hawk",
@@ -456,7 +479,8 @@ window.GUIDE_DATA = {
       "note": "Famous for migrating through Louisiana in enormous swirling flocks called \"kettles,\" sometimes numbering in the thousands, especially in fall.",
       "groups": ["raptor"],
       "season": "Migrant (spring & fall)",
-      "records": 309
+      "records": 309,
+      "months": [9, 8, 21, 126, 32, 17, 21, 29, 32, 19, 15, 3]
     },
     "short_eared_owl": {
       "name": "Short-eared Owl",
@@ -474,7 +498,8 @@ window.GUIDE_DATA = {
       "note": "Unusual among owls for hunting by coursing low over open ground in daylight or at dusk (crepuscular/diurnal), rather than being strictly nocturnal.",
       "groups": ["raptor", "rare"],
       "season": "Winter resident, rare/local",
-      "records": 14
+      "records": 14,
+      "months": [4, 5, 0, 0, 0, 0, 0, 0, 0, 0, 3, 4]
     }
   },
   "key": {

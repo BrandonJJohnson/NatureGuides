@@ -29,6 +29,9 @@ window.GUIDE_DATA = {
     "description": "Warblers, sparrows, blackbirds, flycatchers, and other perching birds — identify 134 Louisiana songbird species with expected season noted for each.",
     "cover": "northern_cardinal"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-18",
+  "monthBaseline": [28991, 35921, 80740, 156102, 96640, 69775, 73248, 64212, 62557, 67923, 46684, 34628],
   "species": {
     "yellow_billed_cuckoo": {
       "name": "Yellow-billed Cuckoo",
@@ -49,7 +52,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 461
+      "records": 461,
+      "months": [0, 0, 1, 152, 121, 48, 32, 32, 36, 57, 11, 1]
     },
     "chuck_wills_widow": {
       "name": "Chuck-will's-widow",
@@ -71,7 +75,8 @@ window.GUIDE_DATA = {
       "note": "Much larger and heavier than Common Nighthawk, and almost never observed in flight during the day; best located at night by its distinctive repeated song.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 62
+      "records": 62,
+      "months": [0, 0, 2, 21, 19, 7, 3, 2, 4, 1, 1, 4]
     },
     "common_nighthawk": {
       "name": "Common Nighthawk",
@@ -93,7 +98,8 @@ window.GUIDE_DATA = {
       "note": "Told from Chuck-will's-widow by its smaller size, pointed wings with bold white patches, forked tail, frequent daytime/dusk flight over open areas, and different call.",
       "groups": ["songbird"],
       "season": "Summer resident, migrant",
-      "records": 281
+      "records": 281,
+      "months": [0, 0, 0, 81, 78, 51, 48, 27, 10, 5, 1, 1]
     },
     "ruby_throated_hummingbird": {
       "name": "Ruby-throated Hummingbird",
@@ -114,7 +120,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 1437
+      "records": 1437,
+      "months": [36, 30, 80, 458, 126, 54, 87, 145, 380, 90, 21, 34]
     },
     "belted_kingfisher": {
       "name": "Belted Kingfisher",
@@ -135,7 +142,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Year-round resident (more in winter)",
-      "records": 610
+      "records": 610,
+      "months": [82, 62, 56, 23, 6, 5, 14, 25, 43, 138, 127, 116]
     },
     "pileated_woodpecker": {
       "name": "Pileated Woodpecker",
@@ -156,7 +164,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["woodpecker"],
       "season": "Year-round resident",
-      "records": 467
+      "records": 467,
+      "months": [26, 40, 60, 90, 41, 21, 23, 34, 31, 50, 46, 46]
     },
     "red_bellied_woodpecker": {
       "name": "Red-bellied Woodpecker",
@@ -178,7 +187,8 @@ window.GUIDE_DATA = {
       "note": "Despite the name, the reddish belly wash is subtle and rarely the best field mark — its barred back and red crown/nape (not an entirely red head) separate it from Red-headed Woodpecker.",
       "groups": ["woodpecker"],
       "season": "Year-round resident",
-      "records": 1574
+      "records": 1574,
+      "months": [171, 104, 127, 386, 189, 107, 92, 52, 65, 105, 127, 151]
     },
     "red_headed_woodpecker": {
       "name": "Red-headed Woodpecker",
@@ -200,7 +210,8 @@ window.GUIDE_DATA = {
       "note": "The fully red hood (not just a nape or crown patch) instantly separates this species from Red-bellied Woodpecker.",
       "groups": ["woodpecker"],
       "season": "Year-round resident",
-      "records": 575
+      "records": 575,
+      "months": [22, 25, 36, 139, 101, 48, 59, 52, 48, 33, 29, 41]
     },
     "downy_woodpecker": {
       "name": "Downy Woodpecker",
@@ -222,7 +233,8 @@ window.GUIDE_DATA = {
       "note": "Nearly identical to Hairy Woodpecker; best distinguished by the Downy's much shorter, stubby bill and spotted outer tail feathers, plus its smaller overall size.",
       "groups": ["woodpecker"],
       "season": "Year-round resident",
-      "records": 1259
+      "records": 1259,
+      "months": [142, 107, 128, 249, 151, 50, 47, 55, 77, 91, 93, 128]
     },
     "hairy_woodpecker": {
       "name": "Hairy Woodpecker",
@@ -244,7 +256,8 @@ window.GUIDE_DATA = {
       "note": "Separated from the very similar Downy Woodpecker by its longer bill (about as long as the head) and unspotted white outer tail feathers.",
       "groups": ["woodpecker"],
       "season": "Year-round resident",
-      "records": 69
+      "records": 69,
+      "months": [7, 1, 7, 14, 9, 3, 2, 3, 3, 9, 9, 9]
     },
     "northern_flicker": {
       "name": "Northern Flicker",
@@ -265,7 +278,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["woodpecker"],
       "season": "Year-round resident (more in winter)",
-      "records": 363
+      "records": 363,
+      "months": [38, 37, 30, 46, 35, 28, 17, 15, 20, 51, 52, 30]
     },
     "yellow_bellied_sapsucker": {
       "name": "Yellow-bellied Sapsucker",
@@ -287,7 +301,8 @@ window.GUIDE_DATA = {
       "note": "A winter resident/migrant in Louisiana rather than a breeder; look for its face stripes and the telltale rows of drilled sap wells as the best confirming sign.",
       "groups": ["woodpecker"],
       "season": "Winter resident",
-      "records": 586
+      "records": 586,
+      "months": [113, 67, 64, 31, 4, 1, 3, 3, 5, 108, 110, 122]
     },
     "eastern_phoebe": {
       "name": "Eastern Phoebe",
@@ -308,7 +323,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 1153
+      "records": 1153,
+      "months": [232, 149, 45, 23, 23, 14, 5, 6, 22, 247, 291, 229]
     },
     "great_crested_flycatcher": {
       "name": "Great Crested Flycatcher",
@@ -329,7 +345,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 646
+      "records": 646,
+      "months": [1, 0, 12, 267, 181, 92, 37, 41, 37, 1, 0, 0]
     },
     "eastern_kingbird": {
       "name": "Eastern Kingbird",
@@ -349,7 +366,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 1767
+      "records": 1767,
+      "months": [48, 25, 51, 562, 379, 218, 224, 142, 88, 126, 71, 56]
     },
     "scissor_tailed_flycatcher": {
       "name": "Scissor-tailed Flycatcher",
@@ -369,7 +387,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 412
+      "records": 412,
+      "months": [5, 12, 13, 53, 99, 65, 76, 48, 15, 104, 34, 9]
     },
     "loggerhead_shrike": {
       "name": "Loggerhead Shrike",
@@ -390,7 +409,8 @@ window.GUIDE_DATA = {
       "note": "A predatory songbird sometimes mistaken for a mockingbird at a distance, but the black mask and hooked bill are diagnostic; mockingbirds lack the mask.",
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 742
+      "records": 742,
+      "months": [105, 67, 58, 97, 63, 47, 40, 33, 34, 75, 92, 81]
     },
     "white_eyed_vireo": {
       "name": "White-eyed Vireo",
@@ -411,7 +431,8 @@ window.GUIDE_DATA = {
       "note": "Juveniles and young birds can have dark eyes, not yet white — rely on the yellow spectacles and white wing bars to confirm identity in that case.",
       "groups": ["songbird"],
       "season": "Year-round resident (summer breeder, some winter)",
-      "records": 783
+      "records": 783,
+      "months": [19, 19, 102, 293, 99, 34, 32, 32, 66, 74, 24, 17]
     },
     "red_eyed_vireo": {
       "name": "Red-eyed Vireo",
@@ -429,7 +450,8 @@ window.GUIDE_DATA = {
       "note": "Juveniles have brownish eyes rather than red, so use the gray cap and bold eyebrow stripe (not eye color alone) to distinguish from white-eyed vireo, which shows wing bars and yellow spectacles instead.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 324
+      "records": 324,
+      "months": [0, 0, 3, 180, 69, 13, 11, 9, 41, 17, 1, 0]
     },
     "blue_jay": {
       "name": "Blue Jay",
@@ -449,7 +471,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 1833
+      "records": 1833,
+      "months": [100, 112, 168, 503, 279, 140, 125, 114, 86, 118, 97, 109]
     },
     "american_crow": {
       "name": "American Crow",
@@ -466,7 +489,8 @@ window.GUIDE_DATA = {
       "habitats": ["Open woodlands, farmland, urban and suburban areas", "Year-round resident throughout Louisiana"],
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 394
+      "records": 394,
+      "months": [31, 27, 51, 81, 42, 13, 20, 14, 19, 41, 28, 40]
     },
     "purple_martin": {
       "name": "Purple Martin",
@@ -486,7 +510,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 575
+      "records": 575,
+      "months": [4, 32, 75, 196, 111, 87, 64, 17, 12, 1, 0, 0]
     },
     "barn_swallow": {
       "name": "Barn Swallow",
@@ -507,7 +532,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 754
+      "records": 754,
+      "months": [0, 5, 61, 260, 170, 115, 97, 48, 40, 18, 5, 4]
     },
     "carolina_chickadee": {
       "name": "Carolina Chickadee",
@@ -524,7 +550,8 @@ window.GUIDE_DATA = {
       "habitats": ["Deciduous and mixed woodlands, suburban yards, feeders", "Year-round resident throughout Louisiana"],
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 1604
+      "records": 1604,
+      "months": [196, 175, 159, 356, 172, 66, 56, 47, 84, 83, 133, 152]
     },
     "tufted_titmouse": {
       "name": "Tufted Titmouse",
@@ -540,7 +567,8 @@ window.GUIDE_DATA = {
       "habitats": ["Deciduous and mixed forests, suburban yards, feeders", "Year-round resident throughout Louisiana"],
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 861
+      "records": 861,
+      "months": [89, 84, 91, 201, 92, 48, 32, 21, 32, 48, 66, 86]
     },
     "white_breasted_nuthatch": {
       "name": "White-breasted Nuthatch",
@@ -560,7 +588,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 89
+      "records": 89,
+      "months": [13, 15, 12, 5, 7, 3, 5, 5, 4, 6, 5, 18]
     },
     "brown_headed_nuthatch": {
       "name": "Brown-headed Nuthatch",
@@ -578,7 +607,8 @@ window.GUIDE_DATA = {
       "note": "Closely tied to pine habitat — if in an oak/hardwood stand with no pines nearby, look more carefully at white-breasted nuthatch instead.",
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 207
+      "records": 207,
+      "months": [21, 24, 20, 49, 14, 10, 5, 6, 9, 19, 25, 18]
     },
     "carolina_wren": {
       "name": "Carolina Wren",
@@ -598,7 +628,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 1999
+      "records": 1999,
+      "months": [141, 157, 218, 526, 250, 120, 120, 103, 100, 105, 131, 117]
     },
     "eastern_bluebird": {
       "name": "Eastern Bluebird",
@@ -619,7 +650,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 1826
+      "records": 1826,
+      "months": [199, 189, 174, 436, 244, 107, 76, 44, 82, 96, 139, 138]
     },
     "american_robin": {
       "name": "American Robin",
@@ -641,7 +673,8 @@ window.GUIDE_DATA = {
       "note": "Much larger than the sparrows and warblers in this batch; brick-orange breast distinguishes it from the paler, smaller eastern bluebird.",
       "groups": ["songbird"],
       "season": "Winter resident, local breeder",
-      "records": 1423
+      "records": 1423,
+      "months": [170, 235, 222, 329, 181, 46, 52, 32, 17, 33, 57, 101]
     },
     "northern_mockingbird": {
       "name": "Northern Mockingbird",
@@ -662,7 +695,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 3364
+      "records": 3364,
+      "months": [310, 319, 362, 797, 382, 197, 148, 132, 122, 240, 257, 278]
     },
     "gray_catbird": {
       "name": "Gray Catbird",
@@ -684,7 +718,8 @@ window.GUIDE_DATA = {
       "note": "Told from northern mockingbird by its uniform slate-gray color, black cap, and lack of white wing patches or white in the tail.",
       "groups": ["songbird"],
       "season": "Summer resident, some winter",
-      "records": 566
+      "records": 566,
+      "months": [42, 26, 27, 224, 60, 6, 12, 5, 16, 103, 35, 39]
     },
     "brown_thrasher": {
       "name": "Brown Thrasher",
@@ -706,7 +741,8 @@ window.GUIDE_DATA = {
       "note": "Larger and more richly colored than a thrush; the long curved bill and yellow eye separate it from any sparrow.",
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 1035
+      "records": 1035,
+      "months": [55, 69, 98, 320, 171, 85, 57, 28, 50, 69, 38, 32]
     },
     "yellow_rumped_warbler": {
       "name": "Yellow-rumped Warbler",
@@ -728,7 +764,8 @@ window.GUIDE_DATA = {
       "note": "By far the most common and widespread winter warbler in Louisiana; the yellow rump is diagnostic even on drab, dull winter birds.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 1887
+      "records": 1887,
+      "months": [483, 349, 250, 111, 2, 0, 0, 1, 0, 88, 302, 413]
     },
     "common_yellowthroat": {
       "name": "Common Yellowthroat",
@@ -750,7 +787,8 @@ window.GUIDE_DATA = {
       "note": "Female lacks the black mask and can be confused with other plain warblers, but the yellow throat and marsh/brush habitat help confirm ID.",
       "groups": ["songbird"],
       "season": "Year-round resident (summer breeder, winters in south)",
-      "records": 700
+      "records": 700,
+      "months": [30, 19, 19, 96, 46, 5, 18, 6, 161, 302, 28, 23]
     },
     "pine_warbler": {
       "name": "Pine Warbler",
@@ -772,7 +810,8 @@ window.GUIDE_DATA = {
       "note": "The plainest-faced warbler in this group; strong association with pine trees and lack of streaking separate it from yellow-throated warbler and yellow-rumped warbler.",
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 949
+      "records": 949,
+      "months": [221, 133, 42, 71, 52, 24, 12, 18, 46, 83, 132, 186]
     },
     "prothonotary_warbler": {
       "name": "Prothonotary Warbler",
@@ -794,7 +833,8 @@ window.GUIDE_DATA = {
       "note": "The only eastern warbler that nests in cavities over water; its all-golden head and body with blue-gray wings are unmistakable in Louisiana's swamps.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 1169
+      "records": 1169,
+      "months": [2, 0, 141, 524, 259, 141, 50, 42, 33, 2, 0, 0]
     },
     "yellow_throated_warbler": {
       "name": "Yellow-throated Warbler",
@@ -816,7 +856,8 @@ window.GUIDE_DATA = {
       "note": "Bark-foraging habit and sharply contrasting yellow throat against black-and-white streaked sides distinguish it from pine warbler and common yellowthroat.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 221
+      "records": 221,
+      "months": [21, 18, 53, 51, 16, 2, 1, 14, 28, 19, 11, 18]
     },
     "northern_parula": {
       "name": "Northern Parula",
@@ -838,7 +879,8 @@ window.GUIDE_DATA = {
       "note": "One of the smallest warblers in Louisiana; the two-toned back patch and dark breast band separate it from yellow-throated warbler and common yellowthroat.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 555
+      "records": 555,
+      "months": [3, 3, 180, 187, 73, 27, 9, 10, 30, 54, 8, 2]
     },
     "american_redstart": {
       "name": "American Redstart",
@@ -860,7 +902,8 @@ window.GUIDE_DATA = {
       "note": "The constant tail-fanning behavior is diagnostic even when the bold black-and-orange male plumage isn't fully visible; females/immatures show the same pattern in yellow.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 262
+      "records": 262,
+      "months": [1, 1, 0, 63, 56, 1, 0, 4, 52, 124, 4, 0]
     },
     "chipping_sparrow": {
       "name": "Chipping Sparrow",
@@ -882,7 +925,8 @@ window.GUIDE_DATA = {
       "note": "Winter birds show a duller, streakier crown than breeding adults but retain the black eyeline and plain gray breast that separate them from white-throated sparrow.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 526
+      "records": 526,
+      "months": [116, 91, 72, 24, 13, 5, 2, 3, 8, 14, 86, 110]
     },
     "song_sparrow": {
       "name": "Song Sparrow",
@@ -904,7 +948,8 @@ window.GUIDE_DATA = {
       "note": "The central breast spot is a reliable mark separating it from the finer, more even streaking of savannah sparrow.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 343
+      "records": 343,
+      "months": [80, 55, 30, 0, 0, 0, 0, 0, 0, 20, 87, 88]
     },
     "white_throated_sparrow": {
       "name": "White-throated Sparrow",
@@ -926,7 +971,8 @@ window.GUIDE_DATA = {
       "note": "Larger than chipping sparrow with a distinct white throat bib and yellow lores; the tan-striped morph can look drab but the throat and lore spot remain visible.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 721
+      "records": 721,
+      "months": [176, 124, 85, 77, 3, 0, 0, 0, 0, 16, 118, 154]
     },
     "savannah_sparrow": {
       "name": "Savannah Sparrow",
@@ -948,7 +994,8 @@ window.GUIDE_DATA = {
       "note": "The yellow loral spot is variable and not diagnostic alone; combined with fine even streaking, a notched tail, and open grassland habitat it separates this species from song sparrow.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 1118
+      "records": 1118,
+      "months": [222, 134, 123, 114, 8, 0, 0, 0, 1, 141, 207, 219]
     },
     "eastern_towhee": {
       "name": "Eastern Towhee",
@@ -970,7 +1017,8 @@ window.GUIDE_DATA = {
       "note": "Much larger and more boldly patterned than the true sparrows in this batch; often heard before seen due to loud 'drink-your-tea' song or noisy ground-scratching.",
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 269
+      "records": 269,
+      "months": [23, 37, 31, 57, 32, 18, 18, 6, 2, 5, 19, 26]
     },
     "northern_cardinal": {
       "name": "Northern Cardinal",
@@ -991,7 +1039,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 4368
+      "records": 4368,
+      "months": [392, 319, 458, 991, 500, 254, 229, 231, 371, 378, 184, 272]
     },
     "blue_grosbeak": {
       "name": "Blue Grosbeak",
@@ -1008,7 +1057,8 @@ window.GUIDE_DATA = {
       "note": "Often confused with indigo bunting — the blue grosbeak's much larger, thicker bill and chestnut wing bars are the key differences.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 376
+      "records": 376,
+      "months": [3, 0, 0, 200, 37, 23, 28, 9, 46, 43, 11, 1]
     },
     "painted_bunting": {
       "name": "Painted Bunting",
@@ -1025,7 +1075,8 @@ window.GUIDE_DATA = {
       "note": "No other small Louisiana songbird is as uniformly lime-green as female/immature painted buntings.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 625
+      "records": 625,
+      "months": [16, 4, 8, 266, 162, 62, 55, 28, 21, 16, 4, 13]
     },
     "indigo_bunting": {
       "name": "Indigo Bunting",
@@ -1046,7 +1097,8 @@ window.GUIDE_DATA = {
       "note": "Told from blue grosbeak by its smaller size, smaller bill, and lack of chestnut wing bars.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 955
+      "records": 955,
+      "months": [3, 3, 9, 478, 131, 56, 47, 18, 35, 194, 34, 3]
     },
     "summer_tanager": {
       "name": "Summer Tanager",
@@ -1067,7 +1119,8 @@ window.GUIDE_DATA = {
       "note": "Told from the male northern cardinal by lacking a crest and black face mask; scarlet tanager (with black wings) is only a rare migrant here.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 953
+      "records": 953,
+      "months": [20, 11, 7, 483, 178, 46, 33, 35, 79, 86, 19, 9]
     },
     "red_winged_blackbird": {
       "name": "Red-winged Blackbird",
@@ -1088,7 +1141,8 @@ window.GUIDE_DATA = {
       "note": "Female red-winged blackbirds are frequently mistaken for large sparrows — look for the streaky brown body paired with a thick blackbird-type bill and marshy habitat.",
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 2399
+      "records": 2399,
+      "months": [186, 247, 309, 708, 331, 175, 155, 44, 12, 82, 106, 131]
     },
     "common_grackle": {
       "name": "Common Grackle",
@@ -1109,7 +1163,8 @@ window.GUIDE_DATA = {
       "note": "Similar to boat-tailed grackle but smaller with a less deeply keeled tail; found in a much wider range of inland habitats.",
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 600
+      "records": 600,
+      "months": [51, 52, 78, 186, 113, 43, 19, 12, 10, 21, 17, 18]
     },
     "boat_tailed_grackle": {
       "name": "Boat-tailed Grackle",
@@ -1130,7 +1185,8 @@ window.GUIDE_DATA = {
       "note": "Best separated from common grackle by larger size, deeper tail keel, and strong association with coastal marsh habitat.",
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 767
+      "records": 767,
+      "months": [49, 52, 114, 210, 78, 41, 26, 15, 32, 86, 61, 56]
     },
     "brown_headed_cowbird": {
       "name": "Brown-headed Cowbird",
@@ -1151,7 +1207,8 @@ window.GUIDE_DATA = {
       "note": "A brood parasite — females lay their eggs in the nests of other songbird species rather than raising their own young.",
       "groups": ["songbird"],
       "season": "Year-round resident (more in winter)",
-      "records": 907
+      "records": 907,
+      "months": [61, 103, 116, 310, 140, 74, 55, 12, 3, 21, 27, 23]
     },
     "eastern_meadowlark": {
       "name": "Eastern Meadowlark",
@@ -1167,7 +1224,8 @@ window.GUIDE_DATA = {
       "habitats": ["Open pastures and hayfields", "Grasslands and prairies", "Agricultural fields with short grass"],
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 375
+      "records": 375,
+      "months": [60, 37, 41, 61, 40, 20, 12, 7, 3, 23, 39, 42]
     },
     "baltimore_oriole": {
       "name": "Baltimore Oriole",
@@ -1187,7 +1245,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 329
+      "records": 329,
+      "months": [13, 12, 6, 185, 46, 9, 8, 11, 29, 9, 1, 13]
     },
     "american_goldfinch": {
       "name": "American Goldfinch",
@@ -1207,7 +1266,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 669
+      "records": 669,
+      "months": [290, 146, 44, 32, 1, 0, 0, 0, 1, 0, 47, 123]
     },
     "european_starling": {
       "name": "European Starling",
@@ -1229,7 +1289,8 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "introduced"],
       "introduced": true,
       "season": "Year-round resident",
-      "records": 859
+      "records": 859,
+      "months": [57, 77, 90, 242, 147, 40, 28, 32, 31, 63, 49, 58]
     },
     "house_sparrow": {
       "name": "House Sparrow",
@@ -1251,7 +1312,8 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "introduced"],
       "introduced": true,
       "season": "Year-round resident",
-      "records": 2019
+      "records": 2019,
+      "months": [170, 173, 227, 463, 264, 143, 130, 89, 78, 105, 119, 113]
     },
     "black_and_white_warbler": {
       "name": "Black-and-white Warbler",
@@ -1268,7 +1330,8 @@ window.GUIDE_DATA = {
       "note": "Unique among Louisiana warblers for creeping up and around tree trunks and branches like a nuthatch or creeper — behavior alone confirms ID.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 343
+      "records": 343,
+      "months": [7, 9, 43, 119, 32, 2, 6, 13, 44, 50, 21, 20]
     },
     "hooded_warbler": {
       "name": "Hooded Warbler",
@@ -1284,7 +1347,8 @@ window.GUIDE_DATA = {
       "habitats": ["Dense understory of mature bottomland and upland forest", "Forages low, often near the ground"],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 495
+      "records": 495,
+      "months": [0, 0, 63, 268, 59, 25, 23, 17, 30, 21, 3, 0]
     },
     "worm_eating_warbler": {
       "name": "Worm-eating Warbler",
@@ -1301,7 +1365,8 @@ window.GUIDE_DATA = {
       "note": "Its leaf-probing foraging behavior — poking into curled dead leaves — is a strong behavioral clue in addition to the striped head.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 92
+      "records": 92,
+      "months": [0, 0, 16, 63, 3, 2, 0, 2, 5, 3, 0, 0]
     },
     "swainsons_warbler": {
       "name": "Swainson's Warbler",
@@ -1318,7 +1383,8 @@ window.GUIDE_DATA = {
       "note": "Extremely skulking and secretive — far more often heard (a loud, ringing, whistled song) than seen. A genuine challenge even for experienced Louisiana birders.",
       "groups": ["songbird", "rare"],
       "season": "Summer resident",
-      "records": 126
+      "records": 126,
+      "months": [0, 0, 1, 59, 35, 18, 6, 5, 4, 1, 0, 0]
     },
     "kentucky_warbler": {
       "name": "Kentucky Warbler",
@@ -1334,7 +1400,8 @@ window.GUIDE_DATA = {
       "habitats": ["Moist woodland understory", "Forages on or near the ground"],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 155
+      "records": 155,
+      "months": [0, 0, 3, 91, 26, 9, 8, 6, 20, 0, 0, 0]
     },
     "louisiana_waterthrush": {
       "name": "Louisiana Waterthrush",
@@ -1351,7 +1418,8 @@ window.GUIDE_DATA = {
       "note": "Easily confused with Northern Waterthrush — separate by the eyebrow flaring/widening behind the eye (vs. even width), pinkish legs, and preference for fast rocky streams over stillwater habitat.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 72
+      "records": 72,
+      "months": [0, 0, 28, 24, 4, 3, 10, 3, 3, 1, 0, 0]
     },
     "northern_waterthrush": {
       "name": "Northern Waterthrush",
@@ -1371,11 +1439,12 @@ window.GUIDE_DATA = {
       "note": "Classic confusion species with Louisiana Waterthrush. Key differences: eyebrow stays an even width (doesn't flare behind the eye), and it favors stiller swampy or pond-edge water rather than fast rocky streams.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 189
+      "records": 189,
+      "months": [0, 2, 1, 61, 14, 0, 0, 27, 69, 30, 2, 4]
     },
     "yellow_warbler": {
       "name": "Yellow Warbler",
-      "sci": "Setophaga petechia",
+      "sci": "Setophaga aestiva",
       "family": "Parulidae",
       "length": "4.5–5.1 in",
       "features": [
@@ -1387,7 +1456,8 @@ window.GUIDE_DATA = {
       "habitats": ["Willows, shrubby edges, and thickets, especially near water during migration"],
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 1
+      "records": 317,
+      "months": [2, 0, 0, 70, 41, 0, 3, 88, 72, 38, 2, 1]
     },
     "magnolia_warbler": {
       "name": "Magnolia Warbler",
@@ -1403,7 +1473,8 @@ window.GUIDE_DATA = {
       "habitats": ["Forest edges and mid-story foliage during migration"],
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 307
+      "records": 307,
+      "months": [0, 0, 0, 43, 99, 0, 0, 1, 57, 121, 25, 0]
     },
     "blackburnian_warbler": {
       "name": "Blackburnian Warbler",
@@ -1419,7 +1490,8 @@ window.GUIDE_DATA = {
       "habitats": ["Forest canopy during migration, often high in tall trees"],
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 109
+      "records": 109,
+      "months": [0, 0, 0, 53, 40, 0, 0, 1, 8, 6, 3, 0]
     },
     "blackpoll_warbler": {
       "name": "Blackpoll Warbler",
@@ -1436,7 +1508,8 @@ window.GUIDE_DATA = {
       "note": "Fall Blackpoll vs. fall Bay-breasted is one of the toughest ID pairs in the warbler world. Blackpoll has pale/yellowish legs and lacks a buffy flank wash; Bay-breasted has dark legs and often a hint of buffy wash on the flanks/undertail.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 54
+      "records": 54,
+      "months": [0, 0, 0, 48, 4, 0, 0, 0, 0, 1, 0, 1]
     },
     "bay_breasted_warbler": {
       "name": "Bay-breasted Warbler",
@@ -1453,7 +1526,8 @@ window.GUIDE_DATA = {
       "note": "Nearly identical to fall Blackpoll Warbler. Best mark is leg color — Bay-breasted has dark legs (Blackpoll has pale/yellowish legs) — plus a subtle buffy wash on the flanks/undertail coverts that Blackpoll lacks.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 0
+      "records": 0,
+      "months": [0, 0, 0, 55, 98, 0, 0, 0, 1, 14, 6, 2]
     },
     "tennessee_warbler": {
       "name": "Tennessee Warbler",
@@ -1470,7 +1544,8 @@ window.GUIDE_DATA = {
       "note": "A nondescript 'green-and-white' migrant easily overlooked; lacks any streaking, unlike many other warblers passing through at the same time.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 351
+      "records": 351,
+      "months": [0, 0, 0, 191, 40, 0, 0, 0, 24, 80, 50, 1]
     },
     "orange_crowned_warbler": {
       "name": "Orange-crowned Warbler",
@@ -1486,7 +1561,8 @@ window.GUIDE_DATA = {
       "habitats": ["Thickets, brushy edges, and hedgerows", "Regularly found in winter, unlike most other warblers"],
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 607
+      "records": 607,
+      "months": [147, 105, 70, 17, 0, 0, 0, 0, 0, 30, 102, 165]
     },
     "yellow_breasted_chat": {
       "name": "Yellow-breasted Chat",
@@ -1504,7 +1580,8 @@ window.GUIDE_DATA = {
       "note": "Gives a bizarre, far-carrying variety of chattering, whistling, and mimicking notes, often at dawn or dusk, from deep within thickets — usually heard well before seen.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 200
+      "records": 200,
+      "months": [0, 1, 0, 81, 58, 25, 7, 12, 20, 2, 1, 0]
     },
     "blue_headed_vireo": {
       "name": "Blue-headed Vireo",
@@ -1522,7 +1599,8 @@ window.GUIDE_DATA = {
       "note": "Distinctly more boldly patterned than the plainer White-eyed or Red-eyed Vireos also found in Louisiana; some individuals linger into winter in the southern part of the state.",
       "groups": ["songbird"],
       "season": "Summer resident, some winter",
-      "records": 270
+      "records": 270,
+      "months": [65, 37, 34, 28, 9, 0, 0, 0, 0, 9, 44, 59]
     },
     "wood_thrush": {
       "name": "Wood Thrush",
@@ -1543,7 +1621,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 226
+      "records": 226,
+      "months": [1, 1, 2, 126, 25, 5, 5, 2, 10, 53, 9, 0]
     },
     "veery": {
       "name": "Veery",
@@ -1565,7 +1644,8 @@ window.GUIDE_DATA = {
       "note": "Part of the notoriously difficult Catharus thrush trio. Veery is the warmest, most uniformly reddish-brown of the three with the faintest breast spotting and no strong eye-ring; Swainson's Thrush shows a bold buffy eye-ring and face; Hermit Thrush shows a reddish tail contrasting with a duller olive-brown back and habitually pumps its tail. Unlike Hermit Thrush, Veery does not winter in Louisiana — it is only seen passing through on migration.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 74
+      "records": 74,
+      "months": [0, 0, 0, 45, 20, 0, 0, 0, 6, 4, 0, 0]
     },
     "swainsons_thrush": {
       "name": "Swainson's Thrush",
@@ -1587,7 +1667,8 @@ window.GUIDE_DATA = {
       "note": "Best distinguished from Veery and Hermit Thrush by its bold buffy eye-ring and buffy face. Does not winter in Louisiana, unlike Hermit Thrush; passes through only during migration.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 177
+      "records": 177,
+      "months": [0, 0, 0, 99, 63, 0, 0, 0, 2, 18, 2, 0]
     },
     "hermit_thrush": {
       "name": "Hermit Thrush",
@@ -1609,7 +1690,8 @@ window.GUIDE_DATA = {
       "note": "The only one of the three Catharus thrushes (Veery, Swainson's, Hermit) that regularly spends the winter in Louisiana — the other two are seen only as migrants. Best told by its reddish tail contrasting against an olive-brown back, plus its habit of slowly pumping its tail.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 399
+      "records": 399,
+      "months": [78, 55, 55, 31, 0, 0, 0, 0, 0, 25, 118, 69]
     },
     "blue_gray_gnatcatcher": {
       "name": "Blue-gray Gnatcatcher",
@@ -1626,7 +1708,8 @@ window.GUIDE_DATA = {
       "habitats": ["Deciduous and mixed woodlands", "Forest edges and open woods", "Riparian thickets"],
       "groups": ["songbird"],
       "season": "Summer resident, some winter",
-      "records": 595
+      "records": 595,
+      "months": [90, 40, 36, 64, 34, 14, 15, 36, 57, 58, 81, 112]
     },
     "ruby_crowned_kinglet": {
       "name": "Ruby-crowned Kinglet",
@@ -1644,7 +1727,8 @@ window.GUIDE_DATA = {
       "note": "Told from Golden-crowned Kinglet by its bold broken white eye-ring and lack of a black-and-white striped face; its red crown patch is usually concealed, unlike the Golden-crowned's always-visible crown stripe.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 953
+      "records": 953,
+      "months": [239, 134, 91, 47, 4, 0, 0, 0, 1, 68, 211, 238]
     },
     "golden_crowned_kinglet": {
       "name": "Golden-crowned Kinglet",
@@ -1662,7 +1746,8 @@ window.GUIDE_DATA = {
       "note": "Unlike Ruby-crowned Kinglet's usually-hidden red crown patch, the Golden-crowned's black-bordered orange-yellow crown stripe is always visible; it also lacks the Ruby-crowned's white eye-ring, instead showing a bold black-and-white striped face.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 179
+      "records": 179,
+      "months": [54, 16, 7, 0, 0, 0, 0, 0, 0, 11, 68, 49]
     },
     "acadian_flycatcher": {
       "name": "Acadian Flycatcher",
@@ -1684,7 +1769,8 @@ window.GUIDE_DATA = {
       "note": "Acadian and Willow Flycatchers are essentially identical in the field visually — reliable separation requires voice and habitat, not plumage. Acadian gives an explosive 'pizza!' song and breeds in shady, mature bottomland forest ravines near running water, while Willow Flycatcher gives a burry 'fitz-bew' and prefers open brushy wet thickets.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 157
+      "records": 157,
+      "months": [0, 0, 0, 40, 35, 11, 13, 19, 53, 10, 1, 0]
     },
     "willow_flycatcher": {
       "name": "Willow Flycatcher",
@@ -1706,7 +1792,8 @@ window.GUIDE_DATA = {
       "note": "Visually almost inseparable from Acadian Flycatcher; the practical field marks are voice and habitat. Willow Flycatcher gives a burry 'fitz-bew' song and favors open, shrubby wet thickets and willow tangles, while Acadian gives an explosive 'pizza!' song in shady, mature bottomland forest. Willow Flycatcher only passes through Louisiana on migration and does not breed here.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 6
+      "records": 6,
+      "months": [0, 0, 0, 0, 5, 0, 0, 1, 1, 0, 0, 0]
     },
     "eastern_wood_pewee": {
       "name": "Eastern Wood-Pewee",
@@ -1723,7 +1810,8 @@ window.GUIDE_DATA = {
       "habitats": ["Open deciduous and mixed woodlands", "Forest edges and clearings", "Perches on exposed dead branches"],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 475
+      "records": 475,
+      "months": [0, 0, 0, 123, 136, 17, 16, 23, 102, 80, 10, 0]
     },
     "vesper_sparrow": {
       "name": "Vesper Sparrow",
@@ -1741,7 +1829,8 @@ window.GUIDE_DATA = {
       "note": "Uncommon and local in Louisiana in winter; scan open grassy fields and watch for the flash of white outer tail feathers as birds flush.",
       "groups": ["songbird", "rare"],
       "season": "Winter resident",
-      "records": 108
+      "records": 108,
+      "months": [29, 10, 8, 2, 0, 0, 0, 0, 0, 4, 28, 29]
     },
     "field_sparrow": {
       "name": "Field Sparrow",
@@ -1758,7 +1847,8 @@ window.GUIDE_DATA = {
       "habitats": ["Old fields with scattered shrubs", "Brushy pastures", "Woodland edges and hedgerows"],
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 94
+      "records": 94,
+      "months": [23, 9, 9, 3, 5, 0, 3, 0, 0, 4, 34, 14]
     },
     "lincolns_sparrow": {
       "name": "Lincoln's Sparrow",
@@ -1776,7 +1866,8 @@ window.GUIDE_DATA = {
       "note": "Easily confused with Song Sparrow, but Lincoln's Sparrow shows finer, crisper, buffier breast streaking and a grayer face, plus more skulking behavior — it often stays low and out of sight rather than singing from an open perch.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 144
+      "records": 144,
+      "months": [7, 11, 2, 43, 11, 0, 0, 0, 1, 45, 26, 7]
     },
     "swamp_sparrow": {
       "name": "Swamp Sparrow",
@@ -1794,7 +1885,8 @@ window.GUIDE_DATA = {
       "note": "Unlike the other sparrows in this group, Swamp Sparrow is closely tied to marshy, wet habitats rather than upland fields or brush — check wetland edges specifically.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 688
+      "records": 688,
+      "months": [110, 86, 69, 69, 1, 0, 0, 0, 0, 124, 141, 126]
     },
     "house_finch": {
       "name": "House Finch",
@@ -1817,7 +1909,8 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "introduced"],
       "introduced": true,
       "season": "Year-round resident",
-      "records": 1092
+      "records": 1092,
+      "months": [140, 99, 67, 239, 170, 77, 55, 49, 58, 53, 61, 90]
     },
     "rose_breasted_grosbeak": {
       "name": "Rose-breasted Grosbeak",
@@ -1838,7 +1931,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 571
+      "records": 571,
+      "months": [2, 2, 4, 429, 73, 1, 2, 1, 1, 49, 10, 3]
     },
     "dickcissel": {
       "name": "Dickcissel",
@@ -1856,7 +1950,8 @@ window.GUIDE_DATA = {
       "note": "Mainly passes through Louisiana on migration in grassy fields, though small numbers of rare summer breeders occur in prairie habitat in north Louisiana.",
       "groups": ["songbird", "rare"],
       "season": "Migrant (spring & fall), rare summer breeder",
-      "records": 268
+      "records": 268,
+      "months": [2, 2, 0, 93, 111, 24, 13, 9, 14, 14, 3, 3]
     },
     "eastern_whip_poor_will": {
       "name": "Eastern Whip-poor-will",
@@ -1873,7 +1968,8 @@ window.GUIDE_DATA = {
       "note": "Nearly invisible when roosting on leaf litter by day due to cryptic camouflage; best located by voice at dusk and after dark.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 8
+      "records": 8,
+      "months": [0, 1, 3, 2, 0, 0, 0, 0, 0, 2, 0, 0]
     },
     "rufous_hummingbird": {
       "name": "Rufous Hummingbird",
@@ -1890,7 +1986,8 @@ window.GUIDE_DATA = {
       "note": "The most frequently found wintering hummingbird in Louisiana; separated from the similarly rufous-tailed Allen's Hummingbird mainly by tail feather shape, usually requiring in-hand examination.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 293
+      "records": 293,
+      "months": [80, 49, 25, 3, 0, 0, 1, 3, 15, 9, 49, 66]
     },
     "vermilion_flycatcher": {
       "name": "Vermilion Flycatcher",
@@ -1907,7 +2004,8 @@ window.GUIDE_DATA = {
       "note": "Unmistakable when seen well; no other Louisiana flycatcher shows this much red.",
       "groups": ["songbird"],
       "season": "Rare visitor",
-      "records": 279
+      "records": 279,
+      "months": [39, 23, 5, 1, 0, 0, 0, 1, 4, 82, 70, 80]
     },
     "says_phoebe": {
       "name": "Say's Phoebe",
@@ -1924,7 +2022,8 @@ window.GUIDE_DATA = {
       "note": "Distinguished from the regularly occurring Eastern Phoebe by its warm orange belly (Eastern Phoebe has a whitish belly with pale yellowish wash) and slightly grayer, less brown upperparts.",
       "groups": ["songbird"],
       "season": "Rare visitor",
-      "records": 50
+      "records": 50,
+      "months": [10, 3, 2, 1, 0, 0, 0, 1, 1, 13, 16, 6]
     },
     "fish_crow": {
       "name": "Fish Crow",
@@ -1941,7 +2040,8 @@ window.GUIDE_DATA = {
       "note": "Best distinguished from the larger American Crow by voice; the nasal, higher-pitched double call differs from American Crow's single flat 'caw'.",
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 292
+      "records": 292,
+      "months": [8, 16, 60, 79, 37, 23, 17, 10, 9, 21, 11, 17]
     },
     "tree_swallow": {
       "name": "Tree Swallow",
@@ -1958,7 +2058,8 @@ window.GUIDE_DATA = {
       "note": "Unusual among swallows for regularly overwintering this far north, huge flocks gather in coastal Louisiana marshes to eat wax myrtle berries when flying insects are scarce.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 279
+      "records": 279,
+      "months": [25, 25, 35, 71, 10, 13, 3, 2, 14, 53, 24, 40]
     },
     "northern_rough_winged_swallow": {
       "name": "Northern Rough-winged Swallow",
@@ -1975,7 +2076,8 @@ window.GUIDE_DATA = {
       "note": "Easily confused with Bank Swallow; the key difference is the dingy, gradually-fading throat/breast with no distinct band, versus Bank Swallow's crisp complete breast band. Nests solitarily in burrows, pipes, and culverts rather than in dense colonies.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 191
+      "records": 191,
+      "months": [1, 1, 24, 41, 21, 23, 18, 27, 43, 39, 4, 1]
     },
     "bank_swallow": {
       "name": "Bank Swallow",
@@ -1996,7 +2098,8 @@ window.GUIDE_DATA = {
       "note": "The crisp, complete breast band is the key mark separating Bank Swallow from the very similar Northern Rough-winged Swallow, which lacks any distinct band. Nests colonially in burrows dug into sandy banks.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 202
+      "records": 202,
+      "months": [9, 8, 7, 17, 36, 12, 29, 43, 52, 17, 15, 16]
     },
     "cliff_swallow": {
       "name": "Cliff Swallow",
@@ -2017,7 +2120,8 @@ window.GUIDE_DATA = {
       "note": "Builds distinctive gourd-shaped mud nests in dense colonies plastered under bridges and eaves; the square tail and orange rump are the quickest marks in flight.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 257
+      "records": 257,
+      "months": [1, 0, 21, 84, 74, 49, 23, 16, 19, 7, 3, 1]
     },
     "house_wren": {
       "name": "House Wren",
@@ -2033,7 +2137,8 @@ window.GUIDE_DATA = {
       "habitats": ["Brushy yards and gardens", "Woodland edges and thickets", "Suburban shrubbery"],
       "groups": ["songbird"],
       "season": "Winter resident, uncommon summer breeder",
-      "records": 209
+      "records": 209,
+      "months": [24, 21, 8, 12, 0, 0, 0, 0, 1, 84, 40, 36]
     },
     "winter_wren": {
       "name": "Winter Wren",
@@ -2050,7 +2155,8 @@ window.GUIDE_DATA = {
       "note": "Smaller, darker, and much shorter-tailed than House Wren, with distinct belly barring; forages mouse-like near the ground in the darkest tangles.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 125
+      "records": 125,
+      "months": [20, 20, 17, 1, 0, 0, 0, 0, 0, 9, 30, 36]
     },
     "sedge_wren": {
       "name": "Sedge Wren",
@@ -2067,7 +2173,8 @@ window.GUIDE_DATA = {
       "note": "Smaller and buffier than Marsh Wren, with fine streaking extending onto the crown (Marsh Wren's crown is unstreaked); prefers drier sedge/grass habitat over cattail marsh.",
       "groups": ["songbird", "rare"],
       "season": "Migrant (spring & fall), also winters",
-      "records": 167
+      "records": 167,
+      "months": [9, 21, 9, 11, 0, 0, 0, 0, 0, 42, 60, 19]
     },
     "marsh_wren": {
       "name": "Marsh Wren",
@@ -2084,7 +2191,8 @@ window.GUIDE_DATA = {
       "note": "Larger and more boldly patterned than Sedge Wren, with an unstreaked crown and a clean white eyebrow; found in cattail/bulrush marsh rather than grassy sedge meadows.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 192
+      "records": 192,
+      "months": [14, 5, 10, 27, 1, 3, 0, 0, 8, 86, 43, 11]
     },
     "brown_creeper": {
       "name": "Brown Creeper",
@@ -2101,7 +2209,8 @@ window.GUIDE_DATA = {
       "note": "Unique foraging behavior: spirals upward from the base of a tree trunk, then flies down to the base of the next tree to start again — unlike any wren.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 66
+      "records": 66,
+      "months": [13, 7, 10, 0, 0, 0, 0, 0, 0, 5, 16, 23]
     },
     "cedar_waxwing": {
       "name": "Cedar Waxwing",
@@ -2118,7 +2227,8 @@ window.GUIDE_DATA = {
       "note": "Travels in tight, vocal flocks that strip berries from trees; numbers are irruptive and tied to fruit crops, so flocks can appear or vanish unpredictably from season to season.",
       "groups": ["songbird"],
       "season": "Winter resident (irregular)",
-      "records": 695
+      "records": 695,
+      "months": [101, 118, 188, 199, 29, 0, 0, 0, 0, 2, 9, 53]
     },
     "american_pipit": {
       "name": "American Pipit",
@@ -2135,7 +2245,8 @@ window.GUIDE_DATA = {
       "note": "The constant tail-bobbing gait combined with a slim, streaky build distinguishes it from any sparrow-shaped bird sharing its open-field habitat.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 164
+      "records": 164,
+      "months": [67, 30, 6, 1, 0, 0, 0, 0, 0, 1, 17, 48]
     },
     "horned_lark": {
       "name": "Horned Lark",
@@ -2152,7 +2263,8 @@ window.GUIDE_DATA = {
       "note": "The black facial mask, breast band, and tiny head tufts are unmistakable among Louisiana's open-field ground birds; American Pipit lacks these marks and instead bobs its tail constantly.",
       "groups": ["songbird", "rare"],
       "season": "Winter resident",
-      "records": 34
+      "records": 34,
+      "months": [3, 15, 6, 2, 3, 1, 0, 0, 0, 3, 0, 1]
     },
     "nashville_warbler": {
       "name": "Nashville Warbler",
@@ -2169,7 +2281,8 @@ window.GUIDE_DATA = {
       "habitats": ["Woodland edges and thickets", "Shrubby second growth", "Mixed woodlands during migration"],
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 58
+      "records": 58,
+      "months": [0, 3, 0, 24, 5, 0, 0, 0, 6, 34, 1, 0]
     },
     "blue_winged_warbler": {
       "name": "Blue-winged Warbler",
@@ -2185,7 +2298,8 @@ window.GUIDE_DATA = {
       "habitats": ["Shrubby old fields and forest edges", "Second-growth woodlands", "Brushy thickets during migration"],
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 74
+      "records": 74,
+      "months": [0, 0, 0, 64, 2, 0, 0, 4, 6, 1, 0, 0]
     },
     "chestnut_sided_warbler": {
       "name": "Chestnut-sided Warbler",
@@ -2202,7 +2316,8 @@ window.GUIDE_DATA = {
       "note": "Fall-plumaged birds look very different from breeding adults — lime-green above with a clean white eye-ring and no chestnut on the sides.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 126
+      "records": 126,
+      "months": [0, 0, 0, 61, 44, 0, 0, 0, 8, 20, 2, 0]
     },
     "cape_may_warbler": {
       "name": "Cape May Warbler",
@@ -2221,7 +2336,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 34
+      "records": 34,
+      "months": [2, 0, 0, 29, 1, 0, 0, 0, 0, 1, 0, 1]
     },
     "prairie_warbler": {
       "name": "Prairie Warbler",
@@ -2242,7 +2358,8 @@ window.GUIDE_DATA = {
       "note": "Despite the name, it favors scrubby second-growth habitat, not open prairie; it is a local and uncommon breeder in Louisiana.",
       "groups": ["songbird", "rare"],
       "season": "Summer resident, local",
-      "records": 113
+      "records": 113,
+      "months": [9, 0, 2, 33, 18, 10, 6, 12, 9, 7, 11, 3]
     },
     "palm_warbler": {
       "name": "Palm Warbler",
@@ -2260,7 +2377,8 @@ window.GUIDE_DATA = {
       "note": "One of the few warblers regularly seen walking on the ground, and one of the few present in Louisiana in winter.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 234
+      "records": 234,
+      "months": [38, 17, 26, 25, 2, 0, 0, 0, 8, 48, 44, 44]
     },
     "wilsons_warbler": {
       "name": "Wilson's Warbler",
@@ -2277,7 +2395,8 @@ window.GUIDE_DATA = {
       "habitats": ["Shrubby thickets and woodland edges", "Streamside vegetation", "Dense low shrubs during migration"],
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 84
+      "records": 84,
+      "months": [18, 7, 5, 2, 3, 0, 0, 0, 18, 30, 6, 13]
     },
     "canada_warbler": {
       "name": "Canada Warbler",
@@ -2294,7 +2413,8 @@ window.GUIDE_DATA = {
       "note": "One of the latest warblers to arrive in spring and one of the earliest to depart in fall.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 29
+      "records": 29,
+      "months": [1, 0, 0, 0, 8, 0, 0, 6, 21, 0, 0, 0]
     },
     "cerulean_warbler": {
       "name": "Cerulean Warbler",
@@ -2311,7 +2431,8 @@ window.GUIDE_DATA = {
       "note": "A genuinely declining species and a real conservation concern; hard to find because it stays high in the canopy.",
       "groups": ["songbird", "rare"],
       "season": "Migrant (spring & fall)",
-      "records": 37
+      "records": 37,
+      "months": [0, 0, 0, 31, 6, 0, 0, 1, 0, 0, 0, 0]
     },
     "scarlet_tanager": {
       "name": "Scarlet Tanager",
@@ -2328,7 +2449,8 @@ window.GUIDE_DATA = {
       "note": "Unlike the all rosy-red Summer Tanager (no black in the wings), Scarlet Tanager shows contrasting jet-black wings and tail in breeding males.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 357
+      "records": 357,
+      "months": [0, 0, 1, 292, 47, 0, 0, 0, 3, 16, 1, 1]
     },
     "yellow_throated_vireo": {
       "name": "Yellow-throated Vireo",
@@ -2345,7 +2467,8 @@ window.GUIDE_DATA = {
       "habitats": ["Mature deciduous and mixed forest canopy", "Open woodlands and forest edges"],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 145
+      "records": 145,
+      "months": [0, 0, 25, 65, 27, 8, 4, 1, 15, 9, 0, 0]
     },
     "warbling_vireo": {
       "name": "Warbling Vireo",
@@ -2363,7 +2486,8 @@ window.GUIDE_DATA = {
       "note": "The plainest, most nondescript vireo in Louisiana — often located by voice before it is seen.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 34
+      "records": 34,
+      "months": [0, 0, 0, 31, 4, 0, 0, 0, 2, 1, 0, 0]
     },
     "grasshopper_sparrow": {
       "name": "Grasshopper Sparrow",
@@ -2381,7 +2505,8 @@ window.GUIDE_DATA = {
       "note": "Secretive and hard to flush; more often heard as a thin buzzy insect-like trill than seen.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 34
+      "records": 34,
+      "months": [11, 1, 0, 4, 0, 0, 0, 0, 0, 5, 10, 4]
     },
     "henslows_sparrow": {
       "name": "Henslow's Sparrow",
@@ -2399,7 +2524,8 @@ window.GUIDE_DATA = {
       "note": "A species of significant conservation concern due to habitat loss; very difficult to observe as it rarely flushes and skulks in dense grass.",
       "groups": ["songbird", "rare"],
       "season": "Winter resident",
-      "records": 39
+      "records": 39,
+      "months": [9, 12, 8, 1, 0, 0, 0, 0, 0, 1, 4, 8]
     },
     "seaside_sparrow": {
       "name": "Seaside Sparrow",
@@ -2416,7 +2542,8 @@ window.GUIDE_DATA = {
       "note": "Restricted entirely to coastal marsh, never found away from it. Compare with the much brighter, more orange Nelson's Sparrow, which can occur in the same marshes.",
       "groups": ["songbird"],
       "season": "Year-round resident",
-      "records": 109
+      "records": 109,
+      "months": [3, 0, 3, 27, 11, 5, 15, 6, 7, 28, 9, 4]
     },
     "nelsons_sparrow": {
       "name": "Nelson's Sparrow",
@@ -2433,7 +2560,8 @@ window.GUIDE_DATA = {
       "note": "Closely related to and often found alongside Seaside Sparrow but much brighter and more orange overall; compare also to LeConte's Sparrow, which is similarly orange but found in drier grassy fields, not salt marsh.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 75
+      "records": 75,
+      "months": [1, 3, 3, 3, 6, 0, 0, 0, 1, 31, 30, 7]
     },
     "leconte_sparrow": {
       "name": "LeConte's Sparrow",
@@ -2450,7 +2578,8 @@ window.GUIDE_DATA = {
       "note": "Told from the similarly orange-faced Nelson's and Seaside sparrows by its preference for drier grassy/sedge habitat rather than salt marsh. Extremely secretive, usually only flushed underfoot.",
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 108
+      "records": 108,
+      "months": [15, 8, 4, 0, 0, 0, 0, 0, 0, 14, 44, 24]
     },
     "fox_sparrow": {
       "name": "Fox Sparrow",
@@ -2466,7 +2595,8 @@ window.GUIDE_DATA = {
       "habitats": ["Wooded thickets", "Brushy undergrowth", "Bottomland forest edges"],
       "groups": ["songbird"],
       "season": "Winter resident",
-      "records": 103
+      "records": 103,
+      "months": [35, 42, 0, 0, 0, 0, 0, 0, 0, 0, 6, 20]
     },
     "clay_colored_sparrow": {
       "name": "Clay-colored Sparrow",
@@ -2483,7 +2613,8 @@ window.GUIDE_DATA = {
       "note": "A scarce but regular migrant through Louisiana; look for the gray nape patch and crisp mustache stripe to separate it from other Spizella-like sparrows.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 28
+      "records": 28,
+      "months": [0, 2, 2, 2, 1, 0, 0, 0, 0, 13, 5, 5]
     },
     "orchard_oriole": {
       "name": "Orchard Oriole",
@@ -2500,7 +2631,8 @@ window.GUIDE_DATA = {
       "note": "Male is much darker chestnut than the flame-orange Baltimore Oriole already in the guide, and noticeably smaller and slimmer.",
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 583
+      "records": 583,
+      "months": [2, 1, 6, 368, 113, 45, 34, 24, 5, 1, 0, 1]
     },
     "bobolink": {
       "name": "Bobolink",
@@ -2517,7 +2649,8 @@ window.GUIDE_DATA = {
       "note": "Breeding males show an 'upside-down' pattern unlike almost any other bird; fall birds resemble large streaky sparrows. Often migrates in large flocks over rice fields.",
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
-      "records": 97
+      "records": 97,
+      "months": [0, 0, 0, 30, 66, 1, 0, 0, 1, 1, 1, 0]
     },
     "rusty_blackbird": {
       "name": "Rusty Blackbird",
@@ -2534,7 +2667,8 @@ window.GUIDE_DATA = {
       "note": "A species that has declined severely and is of significant conservation concern; found in wooded swamp habitat, unlike the open-country grackles and Red-winged Blackbirds already in the guide.",
       "groups": ["songbird", "rare"],
       "season": "Winter resident",
-      "records": 86
+      "records": 86,
+      "months": [46, 25, 5, 0, 0, 0, 0, 0, 0, 1, 3, 9]
     },
     "great_tailed_grackle": {
       "name": "Great-tailed Grackle",
@@ -2551,7 +2685,8 @@ window.GUIDE_DATA = {
       "note": "An expanding species found increasingly in open urban/agricultural areas across the state, including inland areas, unlike the coastal-marsh-restricted Boat-tailed Grackle.",
       "groups": ["songbird"],
       "season": "Year-round resident (expanding)",
-      "records": 429
+      "records": 429,
+      "months": [13, 16, 46, 122, 46, 36, 43, 27, 26, 52, 40, 18]
     },
     "purple_finch": {
       "name": "Purple Finch",
@@ -2568,7 +2703,8 @@ window.GUIDE_DATA = {
       "note": "Male's raspberry wash covers the whole head/breast/back, unlike the localized red patches of House Finch already in the guide; female's bold eyebrow and cheek patch distinguish her from the plain-faced female House Finch. Less common than House Finch in Louisiana.",
       "groups": ["songbird"],
       "season": "Winter resident (irregular/irruptive)",
-      "records": 215
+      "records": 215,
+      "months": [85, 58, 16, 2, 0, 0, 0, 0, 0, 0, 4, 53]
     },
     "chimney_swift": {
       "name": "Chimney Swift",
@@ -2589,7 +2725,8 @@ window.GUIDE_DATA = {
       ],
       "groups": ["songbird"],
       "season": "Summer resident",
-      "records": 184
+      "records": 184,
+      "months": [0, 0, 5, 74, 32, 14, 23, 18, 65, 23, 3, 0]
     }
   },
   "key": {

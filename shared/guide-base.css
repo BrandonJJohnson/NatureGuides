@@ -188,6 +188,27 @@ body{background:var(--parchment);color:var(--ink);font-family:var(--f-body);font
 .result-badge{display:inline-flex;align-self:flex-start;font-family:var(--f-ui);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;font-weight:bold;padding:.2em .6em;border-radius:2px;margin-bottom:.75rem}
 .result-badge.native{background:var(--safe-tint);color:var(--safe)}
 .result-badge.inv{background:var(--inv-tint);color:var(--inv)}
+/* month-by-month chart (guide-app.js seasonChartHTML / seasonMiniHTML) */
+.season-chart{width:100%;margin:.8rem 0 .4rem;padding:.6rem .75rem .5rem;background:var(--aged);border-radius:2px}
+.season-head{display:flex;flex-wrap:wrap;gap:.4rem .75rem;align-items:center;justify-content:space-between;margin-bottom:.45rem}
+.season-title{font-family:var(--f-ui);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.season-bars{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;align-items:end;height:64px}
+.season-bars .sb{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;height:100%;position:relative}
+.season-bars .sb i{display:block;border-radius:2px 2px 0 0;min-height:0}
+.season-bars .sb b{font-family:var(--f-ui);font-size:.6rem;font-weight:400;text-align:center;color:var(--muted);line-height:1;padding-top:3px;height:14px;flex:none}
+.season-bars .sb.now b{color:var(--ink,#222);font-weight:700}
+.season-bars .sb.now{box-shadow:0 0 0 1.5px currentColor;border-radius:2px;color:#6a5418}
+.season-foot{font-family:var(--f-ui);font-size:.68rem;line-height:1.45;color:var(--muted);margin-top:.45rem}
+.season-few .season-foot{margin-top:0}
+.season-mini{display:flex;gap:1px;align-items:flex-end;height:18px;margin-top:.45rem;max-width:120px}
+.season-mini i{flex:1;display:block;border-radius:1px 1px 0 0}
+.season-mini i.now{outline:1.5px solid #6a5418;outline-offset:0}
+.season-now{margin-top:.3rem;display:inline-block}
+.filter-btn.filter-season{border-style:dashed}
+.season-bars i.rc-vcommon,.season-mini i.rc-vcommon{background:#3f7a3a}
+.season-bars i.rc-common,.season-mini i.rc-common{background:#86b062}
+.season-bars i.rc-uncommon,.season-mini i.rc-uncommon{background:#d2b04a}
+.season-bars i.rc-rare,.season-mini i.rc-rare{background:#c8784a}
 .season-badge{font-family:var(--f-ui);font-size:.6rem;letter-spacing:.06em;text-transform:uppercase;padding:.15em .55em;border-radius:2px;background:var(--aged);color:#6a5418;display:inline-block;margin-left:.5rem;vertical-align:middle}
 .play-call-btn{font-family:var(--f-ui);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;background:var(--safe);color:#fff;border:none;padding:.55rem 1.25rem;border-radius:2px;cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;transition:background .12s}
 .play-call-btn:hover{background:#2d5225}

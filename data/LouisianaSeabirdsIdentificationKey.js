@@ -24,6 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
+  "resources": ["ebird", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Seabirds",
     "description": "Gulls, terns, pelicans, cormorants, loons, and grebes — identify 23 Louisiana seabird and open-water species.",
@@ -52,7 +53,15 @@ window.GUIDE_DATA = {
       "groups": ["waterbird"],
       "season": "Year-round resident",
       "records": 1114,
-      "months": [201, 194, 208, 69, 15, 10, 13, 9, 24, 104, 156, 196]
+      "months": [201, 194, 208, 69, 15, 10, 13, 9, 24, 104, 156, 196],
+      "taxonId": 1454382,
+      "ebird": "doccor",
+      "status": {"iucn": "LC", "louisiana": "S2S3B,S4N"},
+      "wiki": {
+        "title": "Double-crested cormorant",
+        "url": "https://en.wikipedia.org/wiki/Double-crested_cormorant",
+        "summary": "The double-crested cormorant is a member of the cormorant family of water birds. It is found near rivers and lakes and in coastal areas and is widely distributed across North America, from the Aleutian Islands in Alaska down to Florida and Mexico."
+      }
     },
     "anhinga": {
       "name": "Anhinga",
@@ -73,7 +82,15 @@ window.GUIDE_DATA = {
       "groups": ["waterbird"],
       "season": "Summer resident (year-round in south LA)",
       "records": 1901,
-      "months": [220, 157, 165, 186, 124, 115, 166, 127, 164, 216, 233, 265]
+      "months": [220, 157, 165, 186, 124, 115, 166, 127, 164, 216, 233, 265],
+      "taxonId": 5063,
+      "ebird": "anhing",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Anhinga",
+        "url": "https://en.wikipedia.org/wiki/Anhinga",
+        "summary": "The anhinga, sometimes called darter, American darter, snakebird, or water turkey, is a water bird of the warmer parts of the Americas. The word anhinga comes from a'ñinga in the Brazilian Tupi language and means \"devil bird\" or \"snake bird\"."
+      }
     },
     "american_white_pelican": {
       "name": "American White Pelican",
@@ -94,7 +111,15 @@ window.GUIDE_DATA = {
       "groups": ["waterbird"],
       "season": "Winter resident",
       "records": 800,
-      "months": [146, 116, 105, 62, 24, 23, 9, 14, 9, 86, 124, 141]
+      "months": [146, 116, 105, 62, 24, 23, 9, 14, 9, 86, 124, 141],
+      "taxonId": 4334,
+      "ebird": "amwpel",
+      "status": {"iucn": "LC", "louisiana": "S3N"},
+      "wiki": {
+        "title": "American white pelican",
+        "url": "https://en.wikipedia.org/wiki/American_white_pelican",
+        "summary": "The American white pelican is a large aquatic soaring bird from the order Pelecaniformes. It breeds in interior North America, moving south and to the coasts, as far as Costa Rica, in winter."
+      }
     },
     "brown_pelican": {
       "name": "Brown Pelican",
@@ -115,7 +140,15 @@ window.GUIDE_DATA = {
       "groups": ["waterbird"],
       "season": "Year-round resident",
       "records": 1416,
-      "months": [197, 147, 128, 248, 108, 86, 34, 44, 53, 113, 170, 201]
+      "months": [197, 147, 128, 248, 108, 86, 34, 44, 53, 113, 170, 201],
+      "taxonId": 4328,
+      "ebird": "brnpel",
+      "status": {"iucn": "LC", "louisiana": "S3?"},
+      "wiki": {
+        "title": "Brown pelican",
+        "url": "https://en.wikipedia.org/wiki/Brown_pelican",
+        "summary": "The brown pelican is a bird of the pelican family, Pelecanidae, one of three species found in the Americas and one of two that feed by diving into water."
+      }
     },
     "laughing_gull": {
       "name": "Laughing Gull",
@@ -137,7 +170,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Year-round resident (coastal)",
       "records": 1910,
-      "months": [100, 124, 219, 555, 183, 140, 141, 112, 92, 162, 102, 110]
+      "months": [100, 124, 219, 555, 183, 140, 141, 112, 92, 162, 102, 110],
+      "taxonId": 144514,
+      "ebird": "laugul",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Laughing gull",
+        "url": "https://en.wikipedia.org/wiki/Laughing_gull",
+        "summary": "The laughing gull is a medium-sized gull of North and South America. Named from its laugh-like call, it is an opportunistic omnivore and scavenger. It breeds in large colonies mostly along the Atlantic coast of North America, the Caribbean, and northern South America."
+      }
     },
     "ring_billed_gull": {
       "name": "Ring-billed Gull",
@@ -158,7 +199,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Winter resident",
       "records": 702,
-      "months": [154, 143, 56, 57, 7, 0, 3, 2, 1, 35, 128, 185]
+      "months": [154, 143, 56, 57, 7, 0, 3, 2, 1, 35, 128, 185],
+      "taxonId": 4364,
+      "ebird": "ribgul",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Ring-billed gull",
+        "url": "https://en.wikipedia.org/wiki/Ring-billed_gull",
+        "summary": "The ring-billed gull is a medium-sized gull native to North America, breeding in Canada and the northern Contiguous United States, and wintering mainly in the United States and northern Mexico. The genus name is from Latin Larus which appears to have referred to a gull or other large seabird."
+      }
     },
     "herring_gull": {
       "name": "Herring Gull",
@@ -179,7 +228,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Winter resident",
       "records": 409,
-      "months": [61, 59, 72, 82, 28, 5, 5, 3, 1, 31, 34, 46]
+      "months": [61, 59, 72, 82, 28, 5, 5, 3, 1, 31, 34, 46],
+      "taxonId": 204533,
+      "ebird": "euhgul1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Herring gull",
+        "url": "https://en.wikipedia.org/wiki/Herring_gull",
+        "summary": "Herring gull is a common name for several birds in the genus Larus, all formerly treated as a single species."
+      }
     },
     "royal_tern": {
       "name": "Royal Tern",
@@ -201,7 +258,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Year-round resident (coastal)",
       "records": 770,
-      "months": [37, 21, 55, 229, 92, 103, 56, 47, 44, 73, 41, 31]
+      "months": [37, 21, 55, 229, 92, 103, 56, 47, 44, 73, 41, 31],
+      "taxonId": 144539,
+      "ebird": "royter1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Royal tern",
+        "url": "https://en.wikipedia.org/wiki/Royal_tern",
+        "summary": "The royal tern is a tern in the family Laridae. The species is endemic to the Americas, though vagrants have been identified in Europe."
+      }
     },
     "caspian_tern": {
       "name": "Caspian Tern",
@@ -223,7 +288,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Year-round resident (coastal)",
       "records": 309,
-      "months": [21, 25, 31, 80, 36, 14, 3, 8, 30, 55, 21, 19]
+      "months": [21, 25, 31, 80, 36, 14, 3, 8, 30, 55, 21, 19],
+      "taxonId": 144537,
+      "ebird": "caster1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Caspian tern",
+        "url": "https://en.wikipedia.org/wiki/Caspian_tern",
+        "summary": "The Caspian tern is the world's largest species of tern, with a subcosmopolitan but scattered distribution. Despite its extensive range, it is monotypic of its genus, and has no accepted subspecies. The genus name is from Ancient Greek hudro-, \"water-\", and Latin progne, \"swallow\"."
+      }
     },
     "forsters_tern": {
       "name": "Forster's Tern",
@@ -244,7 +317,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Year-round resident (coastal), more in winter",
       "records": 542,
-      "months": [41, 41, 52, 156, 37, 13, 31, 26, 42, 72, 36, 53]
+      "months": [41, 41, 52, 156, 37, 13, 31, 26, 42, 72, 36, 53],
+      "taxonId": 4457,
+      "ebird": "forter",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Forster's tern",
+        "url": "https://en.wikipedia.org/wiki/Forster's_tern",
+        "summary": "Forster's tern is a tern in the family Laridae. The genus name Sterna is derived from Old English \"stearn\", \"tern\", and forsteri commemorates the naturalist Johann Reinhold Forster."
+      }
     },
     "black_skimmer": {
       "name": "Black Skimmer",
@@ -266,7 +347,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Summer resident (year-round in south coastal)",
       "records": 220,
-      "months": [3, 7, 10, 48, 31, 28, 24, 29, 17, 18, 12, 10]
+      "months": [3, 7, 10, 48, 31, 28, 24, 29, 17, 18, 12, 10],
+      "taxonId": 4496,
+      "ebird": "blkski",
+      "status": {"iucn": "LC", "louisiana": "S3"},
+      "wiki": {
+        "title": "Black skimmer",
+        "url": "https://en.wikipedia.org/wiki/Black_skimmer",
+        "summary": "The black skimmer is a tern-like seabird, one of three similar bird species in the skimmer genus Rynchops in the gull family Laridae. It breeds in North and South America."
+      }
     },
     "pied_billed_grebe": {
       "name": "Pied-billed Grebe",
@@ -286,7 +375,15 @@ window.GUIDE_DATA = {
       "groups": ["waterbird"],
       "season": "Year-round resident",
       "records": 691,
-      "months": [139, 88, 74, 45, 8, 8, 8, 12, 19, 82, 129, 141]
+      "months": [139, 88, 74, 45, 8, 8, 8, 12, 19, 82, 129, 141],
+      "taxonId": 4246,
+      "ebird": "pibgre",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Pied-billed grebe",
+        "url": "https://en.wikipedia.org/wiki/Pied-billed_grebe",
+        "summary": "The pied-billed grebe is a species of the grebe family of water birds primarily found in ponds throughout the Americas."
+      }
     },
     "horned_grebe": {
       "name": "Horned Grebe",
@@ -305,7 +402,15 @@ window.GUIDE_DATA = {
       "groups": ["waterbird", "rare"],
       "season": "Winter resident",
       "records": 58,
-      "months": [9, 11, 4, 0, 0, 1, 0, 0, 0, 1, 14, 20]
+      "months": [9, 11, 4, 0, 0, 1, 0, 0, 0, 1, 14, 20],
+      "taxonId": 4209,
+      "ebird": "horgre",
+      "status": {"iucn": "VU"},
+      "wiki": {
+        "title": "Horned grebe",
+        "url": "https://en.wikipedia.org/wiki/Horned_grebe",
+        "summary": "The horned grebe or Slavonian grebe is a relatively small and threatened species of waterbird in the family Podicipedidae. There are two subspecies, P. a. auritus, which breeds in Eurasia, and P. a. cornutus, which breeds in North America."
+      }
     },
     "common_loon": {
       "name": "Common Loon",
@@ -324,7 +429,15 @@ window.GUIDE_DATA = {
       "groups": ["waterbird", "rare"],
       "season": "Winter resident",
       "records": 203,
-      "months": [36, 35, 38, 24, 11, 7, 0, 0, 0, 1, 18, 33]
+      "months": [36, 35, 38, 24, 11, 7, 0, 0, 0, 1, 18, 33],
+      "taxonId": 4626,
+      "ebird": "comloo",
+      "status": {"iucn": "LC", "louisiana": "S4N"},
+      "wiki": {
+        "title": "Common loon",
+        "url": "https://en.wikipedia.org/wiki/Common_loon",
+        "summary": "The common loon or great northern diver is a large member of the loon, or diver, family of birds."
+      }
     },
     "bonapartes_gull": {
       "name": "Bonaparte's Gull",
@@ -343,7 +456,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Winter resident",
       "records": 84,
-      "months": [25, 18, 14, 5, 2, 0, 0, 0, 0, 0, 2, 23]
+      "months": [25, 18, 14, 5, 2, 0, 0, 0, 0, 0, 2, 23],
+      "taxonId": 144502,
+      "ebird": "bongul",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Bonaparte's gull",
+        "url": "https://en.wikipedia.org/wiki/Bonaparte's_gull",
+        "summary": "Bonaparte's gull is a gull found mainly in northern North America. At 28 to 38 cm in length, it is one of the smallest species of gull. Its plumage is mainly white with grey upperparts. During breeding season, Bonaparte's gull gains a slaty-black hood. The sexes are similar in appearance."
+      }
     },
     "lesser_black_backed_gull": {
       "name": "Lesser Black-backed Gull",
@@ -366,7 +487,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern", "rare"],
       "season": "Winter resident, rare/local",
       "records": 217,
-      "months": [15, 38, 38, 22, 5, 9, 2, 4, 15, 29, 37, 40]
+      "months": [15, 38, 38, 22, 5, 9, 2, 4, 15, 29, 37, 40],
+      "taxonId": 4381,
+      "ebird": "lbbgul",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Lesser black-backed gull",
+        "url": "https://en.wikipedia.org/wiki/Lesser_black-backed_gull",
+        "summary": "The lesser black-backed gull is a large gull that breeds on the Atlantic and Arctic coasts of Europe. It is migratory, wintering from the British Isles south to West Africa. However, it has increased dramatically in North America, especially along the east coast."
+      }
     },
     "gull_billed_tern": {
       "name": "Gull-billed Tern",
@@ -385,7 +514,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Summer resident (coastal breeder)",
       "records": 152,
-      "months": [0, 3, 3, 44, 30, 13, 14, 11, 13, 20, 7, 4]
+      "months": [0, 3, 3, 44, 30, 13, 14, 11, 13, 20, 7, 4],
+      "taxonId": 144536,
+      "ebird": "gubter2",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Gull-billed tern",
+        "url": "https://en.wikipedia.org/wiki/Gull-billed_tern",
+        "summary": "The gull-billed tern is a tern in the family Laridae. It is widely distributed and breeds in scattered localities in Europe, Asia, northwest Africa, and the Americas. The Australian gull-billed tern was previously considered a subspecies."
+      }
     },
     "least_tern": {
       "name": "Least Tern",
@@ -403,7 +540,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Summer resident (coastal breeder)",
       "records": 330,
-      "months": [0, 0, 0, 104, 84, 83, 48, 40, 13, 0, 0, 0]
+      "months": [0, 0, 0, 104, 84, 83, 48, 40, 13, 0, 0, 0],
+      "taxonId": 144530,
+      "ebird": "leater1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Least tern",
+        "url": "https://en.wikipedia.org/wiki/Least_tern",
+        "summary": "The least tern is a species of tern that breeds in North America and locally in northern South America. It is closely related to, and was formerly often considered conspecific with, the little tern of the Old World. Other close relatives include the yellow-billed tern and Peruvian tern, both from South America."
+      }
     },
     "sandwich_tern": {
       "name": "Sandwich Tern",
@@ -421,7 +566,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Summer resident (coastal breeder)",
       "records": 290,
-      "months": [0, 0, 9, 135, 43, 64, 32, 19, 8, 9, 2, 0]
+      "months": [0, 0, 9, 135, 43, 64, 32, 19, 8, 9, 2, 0],
+      "taxonId": 144541,
+      "ebird": "santer1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Sandwich tern",
+        "url": "https://en.wikipedia.org/wiki/Sandwich_tern",
+        "summary": "The Sandwich tern is a tern in the family Laridae. It is very closely related to the lesser crested tern, Chinese crested tern, Cabot's tern, and elegant tern and has been known to interbreed with both elegant and lesser crested terns."
+      }
     },
     "black_tern": {
       "name": "Black Tern",
@@ -444,7 +597,15 @@ window.GUIDE_DATA = {
       "groups": ["gull_tern"],
       "season": "Migrant (spring & fall)",
       "records": 153,
-      "months": [0, 0, 0, 15, 51, 16, 39, 38, 19, 5, 0, 0]
+      "months": [0, 0, 0, 15, 51, 16, 39, 38, 19, 5, 0, 0],
+      "taxonId": 4512,
+      "ebird": "blkter",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Black tern",
+        "url": "https://en.wikipedia.org/wiki/Black_tern",
+        "summary": "The black tern is a small tern generally found in or near inland water that breeds in Europe, Western Asia and North America. In winter the birds migrate to coastal areas of Africa and South America."
+      }
     },
     "franklins_gull": {
       "name": "Franklin's Gull",
@@ -462,7 +623,15 @@ window.GUIDE_DATA = {
       "groups": ["seabird"],
       "season": "Migrant (spring & fall)",
       "records": 86,
-      "months": [1, 0, 1, 5, 7, 0, 0, 0, 0, 18, 56, 21]
+      "months": [1, 0, 1, 5, 7, 0, 0, 0, 0, 18, 56, 21],
+      "taxonId": 144515,
+      "ebird": "fragul",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Franklin's gull",
+        "url": "https://en.wikipedia.org/wiki/Franklin's_gull",
+        "summary": "Franklin's gull is a small gull. The genus name Leucophaeus is from Ancient Greek leukos, \"white\", and phaios, \"dusky\". The specific pipixcan is a Nahuatl name for a type of gull."
+      }
     },
     "great_black_backed_gull": {
       "name": "Great Black-backed Gull",
@@ -480,7 +649,15 @@ window.GUIDE_DATA = {
       "groups": ["seabird"],
       "season": "Winter resident",
       "records": 3,
-      "months": [1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+      "months": [1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+      "taxonId": 4368,
+      "ebird": "gbbgul",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Great black-backed gull",
+        "url": "https://en.wikipedia.org/wiki/Great_black-backed_gull",
+        "summary": "The great black-backed gull is the largest member of the gull and tern family Laridae. It is a very aggressive hunter, pirate and scavenger which breeds on the North Atlantic coasts and islands of northern Europe and northeastern North America."
+      }
     },
     "common_tern": {
       "name": "Common Tern",
@@ -498,7 +675,15 @@ window.GUIDE_DATA = {
       "groups": ["seabird"],
       "season": "Migrant (spring & fall)",
       "records": 83,
-      "months": [0, 0, 1, 24, 39, 10, 2, 3, 1, 3, 2, 1]
+      "months": [0, 0, 1, 24, 39, 10, 2, 3, 1, 3, 2, 1],
+      "taxonId": 4450,
+      "ebird": "comter",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Common tern",
+        "url": "https://en.wikipedia.org/wiki/Common_tern",
+        "summary": "The common tern is a seabird in the family Laridae. This bird has a circumpolar distribution, its four subspecies breeding in temperate and subarctic regions of Europe, Asia and North America. It is strongly migratory, wintering in coastal tropical and subtropical regions."
+      }
     }
   },
   "key": {

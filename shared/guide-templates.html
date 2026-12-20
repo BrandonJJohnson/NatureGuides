@@ -91,7 +91,7 @@
         <button class="fc-print-btn" onclick="window.print()">&#128424; Print</button>
         <p class="fc-hint" id="fc-hint">Scroll right to see the full tree — use Numbered Key tab for a compact printable version</p>
       </div>
-      <div id="fc-visual" class="fc-sec on"></div><div id="fc-numbered" class="fc-sec" style="max-width:820px"></div>
+      <div id="fc-visual" class="fc-sec on"></div><div id="fc-numbered" class="fc-sec"></div>
     </div></section>
 
     <div class="modal-overlay hidden" id="modal" onclick="closeModal(event)"><div class="modal-box" id="modal-box"></div></div>
@@ -170,6 +170,19 @@
     </div>
   </div>
 </template>
+
+<!-- Reference information: conservation status, Wikipedia summary, links to ID resources. -->
+<template id="t-sp-info">
+  <div class="sp-info">
+    <div class="sp-info-row" data-slot="status"><span class="sp-info-label">Conservation</span></div>
+    <p class="sp-info-wiki" data-show="wiki"><span data-text="wiki"></span> <a data-attr="href=wikiUrl" target="_blank" rel="noopener">More on Wikipedia ↗</a></p>
+    <div class="sp-info-row" data-slot="links"><span class="sp-info-label">Learn more &amp; compare</span></div>
+  </div>
+</template>
+
+<template id="t-status-chip"><span class="choice-rarity sp-status" data-class="cls" data-attr="title=title" data-text="text"></span></template>
+
+<template id="t-resource-link"><a class="nd-link-btn" data-attr="href=url title=title" target="_blank" rel="noopener"><span data-text="label"></span> ↗</a></template>
 
 <template id="t-feature"><li data-html="html"></li></template>
 <template id="t-tag"><span class="tag" data-text="text"></span></template>
@@ -308,9 +321,7 @@
 
 <template id="t-sp-links">
   <div class="nd-sp-links">
-    <button type="button" class="nd-link-btn" data-show="chart" data-attr="data-chart-sp=sp">Show in flow chart</button>
-    <a class="nd-link-btn" data-attr="href=taxonUrl" target="_blank" rel="noopener">iNaturalist species page ↗</a>
-    <a class="nd-link-btn" data-attr="href=mapUrl" target="_blank" rel="noopener">Louisiana map ↗</a>
+    <button type="button" class="nd-link-btn" data-attr="data-chart-sp=sp">Show in flow chart</button>
   </div>
 </template>
 
@@ -407,11 +418,36 @@
     <div class="nd-find"><input type="search" id="nd-fc-find" list="nd-find-list" placeholder="Highlight a species’ path…" aria-label="Highlight a species in the chart" autocomplete="off"></div>
     <button type="button" class="nd-fc-btn" id="nd-fc-clear" hidden>Clear highlight</button>
     <span class="nd-fc-only" data-for="tree"><button type="button" class="nd-fc-btn" data-tree="open">Expand all</button><button type="button" class="nd-fc-btn" data-tree="close">Collapse all</button></span>
-    <span class="nd-fc-only" data-for="visual"><button type="button" class="nd-fc-btn" data-zoom="-1" aria-label="Zoom out">−</button><span id="nd-zoom-pct" class="nd-zoom-pct"></span><button type="button" class="nd-fc-btn" data-zoom="1" aria-label="Zoom in">+</button><button type="button" class="nd-fc-btn" data-zoom="fit">Fit</button></span>
+    <span class="nd-fc-only" data-for="visual"><button type="button" class="nd-fc-btn" data-zoom="-1" aria-label="Zoom out">−</button><span id="nd-zoom-pct" class="nd-zoom-pct"></span><button type="button" class="nd-fc-btn" data-zoom="1" aria-label="Zoom in">+</button><button type="button" class="nd-fc-btn" data-zoom="fit" title="Fit the whole chart in view">Fit</button><button type="button" class="nd-fc-btn" data-zoom="read" title="Zoom to a readable size">Readable</button><span class="nd-fc-tip">Ctrl + scroll to zoom</span></span>
+    <button type="button" class="nd-fc-btn nd-fc-full" id="nd-fc-full" title="Use the whole screen (Esc to leave)">⛶ Full screen</button>
   </div>
 </template>
 
 <template id="t-fc-tree"><div id="fc-tree" class="fc-sec"></div></template>
+
+<!-- Flow chart body: the views, plus (on wide screens) a panel showing the species last tapped. -->
+<template id="t-fc-layout">
+  <div class="fc-layout">
+    <div class="fc-main"></div>
+    <aside id="fc-aside" class="fc-aside" aria-live="polite"></aside>
+  </div>
+</template>
+
+<template id="t-fc-aside-empty">
+  <div class="fc-aside-empty">
+    <p class="fc-aside-title">Species details</p>
+    <p>Tap a species in the flow chart to see its photo, description, season and links here; its path through the key is highlighted.</p>
+  </div>
+</template>
+
+<template id="t-fc-aside-head">
+  <div class="fc-aside-head"><span>Selected species</span><button type="button" class="nd-fc-btn" data-attr="data-sp=sp">Open full card</button></div>
+</template>
+
+<!-- Overview of the whole chart; the box shows what is in view. Click or drag to move. -->
+<template id="t-fcv-mini">
+  <div class="fcv-mini" id="fcv-mini" title="Overview: click or drag to move around the chart"><div class="fcv-mini-view" id="fcv-mini-view"></div></div>
+</template>
 
 <!-- ── Flow chart: tree view ── -->
 <template id="t-fct">

@@ -31,6 +31,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 47224, "placeId": 27},
+  "resources": ["bamona", "bugguide"],
   "card": {
     "title": "Butterflies",
     "description": "From swallowtails and fritillaries to hairstreaks and the many small skippers, identify 101 of Louisiana's regularly occurring butterflies.",
@@ -59,7 +60,14 @@ window.GUIDE_DATA = {
       "note": "Frequently confused with dark-form female Eastern Tiger Swallowtail, Spicebush Swallowtail, and Black Swallowtail — the classic 'dark swallowtail' group. Pipevine is told apart by its strong all-over blue-green iridescence and single row of bold round orange spots below, without the double spot rows or pale body-side spots of Spicebush, and without the neat double row of yellow spots of Black Swallowtail.",
       "groups": ["swallowtail"],
       "records": 900,
-      "months": [2, 3, 70, 175, 155, 63, 116, 142, 173, 82, 8, 0]
+      "months": [2, 3, 70, 175, 155, 63, 116, 142, 173, 82, 8, 0],
+      "taxonId": 49972,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Battus philenor",
+        "url": "https://en.wikipedia.org/wiki/Battus_philenor",
+        "summary": "Battus philenor, the pipevine swallowtail or blue swallowtail, is a swallowtail butterfly found in North America and Central America. This butterfly is black with iridescent-blue hindwings. They are found in many different habitats, but are most commonly found in forests."
+      }
     },
     "black_swallowtail": {
       "name": "Black Swallowtail",
@@ -80,7 +88,14 @@ window.GUIDE_DATA = {
       "note": "Part of the dark swallowtail look-alike group. Distinguished from Pipevine, Spicebush, and dark female Tiger Swallowtails by its neat double row of yellow (not pale blue-green) spots and the sharp black-centered orange bullseye near the tail.",
       "groups": ["swallowtail"],
       "records": 1602,
-      "months": [19, 43, 105, 268, 449, 399, 198, 118, 37, 12, 4, 6]
+      "months": [19, 43, 105, 268, 449, 399, 198, 118, 37, 12, 4, 6],
+      "taxonId": 58523,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Papilio polyxenes",
+        "url": "https://en.wikipedia.org/wiki/Papilio_polyxenes",
+        "summary": "Papilio polyxenes, the (eastern) black swallowtail, American swallowtail or parsnip swallowtail, is a butterfly found throughout much of North America."
+      }
     },
     "eastern_tiger_swallowtail": {
       "name": "Eastern Tiger Swallowtail",
@@ -101,7 +116,13 @@ window.GUIDE_DATA = {
       "note": "The dark female morph is a member of the dark swallowtail look-alike group alongside Pipevine, Black, and Spicebush Swallowtails. It can usually be told apart by faint tiger-stripe shadowing still visible on the black wing and a single (not double) orange eyespot near the tail.",
       "groups": ["swallowtail"],
       "records": 1195,
-      "months": [2, 15, 165, 131, 155, 153, 224, 238, 145, 14, 1, 2]
+      "months": [2, 15, 165, 131, 155, 153, 224, 238, 145, 14, 1, 2],
+      "taxonId": 1613196,
+      "wiki": {
+        "title": "Papilio glaucus",
+        "url": "https://en.wikipedia.org/wiki/Papilio_glaucus",
+        "summary": "Papilio glaucus, the eastern tiger swallowtail, is a species of butterfly native to eastern North America. It is one of the most familiar butterflies in the eastern United States, ranging north to southern Ontario, Canada, and is common in many different habitats."
+      }
     },
     "spicebush_swallowtail": {
       "name": "Spicebush Swallowtail",
@@ -122,7 +143,13 @@ window.GUIDE_DATA = {
       "note": "A member of the dark swallowtail look-alike group. Separated from Pipevine Swallowtail by its two rows of orange spots (versus one) on the hindwing underside and by pale spots along the body sides, which Pipevine lacks.",
       "groups": ["swallowtail"],
       "records": 1080,
-      "months": [1, 14, 129, 101, 120, 127, 170, 256, 224, 52, 14, 6]
+      "months": [1, 14, 129, 101, 120, 127, 170, 256, 224, 52, 14, 6],
+      "taxonId": 58525,
+      "wiki": {
+        "title": "Papilio troilus",
+        "url": "https://en.wikipedia.org/wiki/Papilio_troilus",
+        "summary": "Papilio troilus, the spicebush swallowtail or green-clouded butterfly, is a common black swallowtail butterfly found in North America. It has two subspecies, Papilio troilus troilus and Papilio troilus ilioneus, the latter found mainly in the Florida peninsula."
+      }
     },
     "palamedes_swallowtail": {
       "name": "Palamedes Swallowtail",
@@ -143,7 +170,13 @@ window.GUIDE_DATA = {
       "note": "The broad pale stripe on the hindwing underside readily separates this species from the other dark swallowtails (Pipevine, Black, Spicebush, dark-form Tiger), none of which show this mark.",
       "groups": ["swallowtail"],
       "records": 413,
-      "months": [0, 1, 55, 105, 27, 66, 54, 57, 54, 31, 2, 1]
+      "months": [0, 1, 55, 105, 27, 66, 54, 57, 54, 31, 2, 1],
+      "taxonId": 68232,
+      "wiki": {
+        "title": "Papilio palamedes",
+        "url": "https://en.wikipedia.org/wiki/Papilio_palamedes",
+        "summary": "Papilio palamedes, the Palamedes swallowtail or laurel swallowtail, is a North American butterfly in the family Papilionidae."
+      }
     },
     "giant_swallowtail": {
       "name": "Giant Swallowtail",
@@ -163,7 +196,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["swallowtail"],
       "records": 1625,
-      "months": [0, 27, 127, 117, 200, 213, 280, 303, 351, 123, 34, 5]
+      "months": [0, 27, 127, 117, 200, 213, 280, 303, 351, 123, 34, 5],
+      "taxonId": 85024,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Papilio cresphontes",
+        "url": "https://en.wikipedia.org/wiki/Papilio_cresphontes",
+        "summary": "The eastern giant swallowtail is the largest butterfly in North America. It is abundant through many parts of eastern North America; populations from western North America and down into Panama are now considered to belong to a different species, Papilio rumiko."
+      }
     },
     "zebra_swallowtail": {
       "name": "Zebra Swallowtail",
@@ -183,7 +223,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["swallowtail"],
       "records": 228,
-      "months": [0, 4, 55, 46, 56, 27, 22, 24, 7, 0, 1, 0]
+      "months": [0, 4, 55, 46, 56, 27, 22, 24, 7, 0, 1, 0],
+      "taxonId": 83086,
+      "wiki": {
+        "title": "Eurytides marcellus",
+        "url": "https://en.wikipedia.org/wiki/Eurytides_marcellus",
+        "summary": "Eurytides marcellus, the zebra swallowtail, is a swallowtail butterfly native to the eastern United States and south-eastern Canada. It is the state butterfly of Tennessee. Its distinctive wing shape and long tails make it easy to identify, and its black-and-white-striped pattern is reminiscent of a zebra."
+      }
     },
     "gulf_fritillary": {
       "name": "Gulf Fritillary",
@@ -204,7 +250,14 @@ window.GUIDE_DATA = {
       "note": "Distinguished from Variegated Fritillary by its brilliant metallic silver underwing spots, which Variegated Fritillary entirely lacks, and from Julia Heliconian by its heavy black spotting versus Julia's nearly unmarked orange.",
       "groups": ["longwing"],
       "records": 3738,
-      "months": [54, 18, 38, 88, 158, 260, 462, 659, 849, 1092, 582, 151]
+      "months": [54, 18, 38, 88, 158, 260, 462, 659, 849, 1092, 582, 151],
+      "taxonId": 49150,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Gulf fritillary",
+        "url": "https://en.wikipedia.org/wiki/Gulf_fritillary",
+        "summary": "The Gulf fritillary or passion butterfly is a bright orange butterfly in the subfamily Heliconiinae of the family Nymphalidae. That subfamily was formerly set apart as a separate family, the Heliconiidae. The Heliconiinae are \"longwing butterflies\", which have long, narrow wings compared to other butterflies."
+      }
     },
     "zebra_longwing": {
       "name": "Zebra Longwing",
@@ -224,7 +277,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["longwing"],
       "records": 66,
-      "months": [1, 0, 0, 1, 0, 0, 3, 4, 13, 27, 10, 7]
+      "months": [1, 0, 0, 1, 0, 0, 3, 4, 13, 27, 10, 7],
+      "taxonId": 49766,
+      "wiki": {
+        "title": "Heliconius charithonia",
+        "url": "https://en.wikipedia.org/wiki/Heliconius_charithonia",
+        "summary": "Heliconius charithonia, the zebra longwing or zebra heliconian, is a species of butterfly belonging to the subfamily Heliconiinae of the family Nymphalidae. It was first described by Carl Linnaeus in his 1767 12th edition of Systema Naturae."
+      }
     },
     "variegated_fritillary": {
       "name": "Variegated Fritillary",
@@ -245,7 +304,13 @@ window.GUIDE_DATA = {
       "note": "Lacks the brilliant silver spots on the hindwing underside that identify Gulf Fritillary, and shows a mottled patchwork rather than Gulf Fritillary's bold orange-and-black pattern.",
       "groups": ["longwing"],
       "records": 342,
-      "months": [3, 4, 12, 34, 43, 55, 29, 25, 55, 73, 35, 3]
+      "months": [3, 4, 12, 34, 43, 55, 29, 25, 55, 73, 35, 3],
+      "taxonId": 68244,
+      "wiki": {
+        "title": "Euptoieta claudia",
+        "url": "https://en.wikipedia.org/wiki/Euptoieta_claudia",
+        "summary": "Euptoieta claudia, the variegated fritillary, is a North and South American butterfly in the family Nymphalidae. Though the variegated fritillary has some very different characteristics from the Speyeria fritillaries, it is still closely related to them."
+      }
     },
     "julia_heliconian": {
       "name": "Julia Heliconian",
@@ -266,7 +331,13 @@ window.GUIDE_DATA = {
       "note": "Told apart from Gulf Fritillary by its lack of heavy black spotting and absence of silver underwing spots, and from Zebra Longwing by its solid orange color rather than black-and-yellow stripes.",
       "groups": ["longwing"],
       "records": 2,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0],
+      "taxonId": 50073,
+      "wiki": {
+        "title": "Dryas iulia",
+        "url": "https://en.wikipedia.org/wiki/Dryas_iulia",
+        "summary": "Dryas iulia, commonly called the Julia butterfly, Julia heliconian, the flame, or flambeau, is a species of brush-footed butterfly. The sole representative of its genus Dryas, it is native from Brazil to southern Texas and Florida, and in summer can sometimes be found as far north as eastern Nebraska."
+      }
     },
     "cabbage_white": {
       "name": "Cabbage White",
@@ -288,7 +359,13 @@ window.GUIDE_DATA = {
       "groups": ["white_sulphur", "introduced"],
       "introduced": true,
       "records": 12,
-      "months": [1, 0, 0, 1, 3, 3, 0, 0, 0, 1, 2, 1]
+      "months": [1, 0, 0, 1, 3, 3, 0, 0, 0, 1, 2, 1],
+      "taxonId": 55626,
+      "wiki": {
+        "title": "Pieris rapae",
+        "url": "https://en.wikipedia.org/wiki/Pieris_rapae",
+        "summary": "Pieris rapae is a small-to-medium-sized butterfly species of the whites-and-yellows family Pieridae. It is known in Europe as the small white, in North America and the United Kingdom as the cabbage white or cabbage butterfly, on several continents as the small cabbage white, and in New Zealand as the white butterfly."
+      }
     },
     "checkered_white": {
       "name": "Checkered White",
@@ -309,7 +386,14 @@ window.GUIDE_DATA = {
       "note": "Distinguished from the introduced Cabbage White by its bold overall checkerboard pattern rather than one or two isolated black dots.",
       "groups": ["white_sulphur"],
       "records": 73,
-      "months": [1, 1, 2, 16, 13, 23, 8, 3, 1, 4, 3, 0]
+      "months": [1, 1, 2, 16, 13, 23, 8, 3, 1, 4, 3, 0],
+      "taxonId": 59119,
+      "status": {"louisiana": "S4"},
+      "wiki": {
+        "title": "Pontia protodice",
+        "url": "https://en.wikipedia.org/wiki/Pontia_protodice",
+        "summary": "Pontia protodice, the checkered white or southern cabbage butterfly, is a common North American butterfly in the family Pieridae. Its green larva is a type of cabbage worm."
+      }
     },
     "great_southern_white": {
       "name": "Great Southern White",
@@ -329,7 +413,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["white_sulphur"],
       "records": 67,
-      "months": [6, 0, 4, 34, 13, 9, 3, 2, 2, 4, 0, 0]
+      "months": [6, 0, 4, 34, 13, 9, 3, 2, 2, 4, 0, 0],
+      "taxonId": 51536,
+      "wiki": {
+        "title": "Ascia",
+        "url": "https://en.wikipedia.org/wiki/Ascia",
+        "summary": "Ascia is a genus of butterflies in the family Pieridae. It is monotypic, being represented by the single species Ascia monuste, commonly known as the great southern white, In this species the sexes may differ with the female being either light or dark colored."
+      }
     },
     "falcate_orangetip": {
       "name": "Falcate Orangetip",
@@ -349,7 +439,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["white_sulphur"],
       "records": 128,
-      "months": [0, 33, 93, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 33, 93, 3, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 69844,
+      "wiki": {
+        "title": "Anthocharis midea",
+        "url": "https://en.wikipedia.org/wiki/Anthocharis_midea",
+        "summary": "Anthocharis midea, the falcate orangetip, is a North American butterfly that was described in 1809 by Jacob Hübner. It belongs to the family Pieridae, which is the white and sulphurs. These butterflies are mostly seen in the eastern United States, and in Texas and Oklahoma. They eat the nectar of violets and mustards."
+      }
     },
     "clouded_sulphur": {
       "name": "Clouded Sulphur",
@@ -370,7 +466,13 @@ window.GUIDE_DATA = {
       "note": "Very similar to Orange Sulphur; best separated by the single (not double) silver underside spot and a solid, unbroken black upperside border with no orange tones.",
       "groups": ["white_sulphur"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 58531,
+      "wiki": {
+        "title": "Colias philodice",
+        "url": "https://en.wikipedia.org/wiki/Colias_philodice",
+        "summary": "Colias philodice, the common sulphur or clouded sulphur, is a North American butterfly in the family Pieridae, subfamily Coliadinae."
+      }
     },
     "orange_sulphur": {
       "name": "Orange Sulphur",
@@ -391,7 +493,14 @@ window.GUIDE_DATA = {
       "note": "Very similar to Clouded Sulphur; look for orange wash above and a double silver spot on the underside hindwing rather than a single round spot.",
       "groups": ["white_sulphur"],
       "records": 155,
-      "months": [1, 9, 19, 52, 31, 13, 6, 2, 4, 14, 9, 0]
+      "months": [1, 9, 19, 52, 31, 13, 6, 2, 4, 14, 9, 0],
+      "taxonId": 58532,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Colias eurytheme",
+        "url": "https://en.wikipedia.org/wiki/Colias_eurytheme",
+        "summary": "Colias eurytheme, the orange sulphur, also known as the alfalfa butterfly and in its larval stage as the alfalfa caterpillar, is a butterfly of the family Pieridae, where it belongs to the lowland group of \"clouded yellows and sulphurs\" subfamily Coliadinae."
+      }
     },
     "cloudless_sulphur": {
       "name": "Cloudless Sulphur",
@@ -412,7 +521,14 @@ window.GUIDE_DATA = {
       "note": "Compare with Orange-barred Sulphur, which is larger with a distinct pink-magenta border on the underside hindwing.",
       "groups": ["white_sulphur"],
       "records": 989,
-      "months": [42, 42, 59, 36, 21, 31, 97, 183, 194, 211, 104, 67]
+      "months": [42, 42, 59, 36, 21, 31, 97, 183, 194, 211, 104, 67],
+      "taxonId": 48550,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Phoebis sennae",
+        "url": "https://en.wikipedia.org/wiki/Phoebis_sennae",
+        "summary": "Phoebis sennae, the cloudless sulphur, is a mid-sized butterfly in the family Pieridae found in the Americas. There are several similar species such as the clouded sulphur, the yellow angled-sulphur, which has angled wings, the statira sulphur, and other sulphurs, which are much smaller."
+      }
     },
     "orange_barred_sulphur": {
       "name": "Orange-barred Sulphur",
@@ -433,7 +549,13 @@ window.GUIDE_DATA = {
       "note": "Larger than Cloudless Sulphur with a rosy-pink underside hindwing border that Cloudless Sulphur lacks.",
       "groups": ["white_sulphur"],
       "records": 3,
-      "months": [0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0],
+      "taxonId": 133416,
+      "wiki": {
+        "title": "Phoebis philea",
+        "url": "https://en.wikipedia.org/wiki/Phoebis_philea",
+        "summary": "Phoebis philea, the orange-barred sulphur, is a species of butterfly found in the Americas including the Caribbean."
+      }
     },
     "sleepy_orange": {
       "name": "Sleepy Orange",
@@ -453,7 +575,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["white_sulphur"],
       "records": 371,
-      "months": [3, 8, 12, 6, 14, 21, 53, 69, 88, 62, 43, 30]
+      "months": [3, 8, 12, 6, 14, 21, 53, 69, 88, 62, 43, 30],
+      "taxonId": 67439,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eurema nicippe",
+        "url": "https://en.wikipedia.org/wiki/Eurema_nicippe",
+        "summary": "Eurema nicippe, the sleepy orange, is a North American butterfly in the family Pieridae. Its range spans from Central America to north along the United States–Mexico border, and it often travels further to non-mountainous regions of the Southeastern United States."
+      }
     },
     "little_yellow": {
       "name": "Little Yellow",
@@ -473,7 +602,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["white_sulphur"],
       "records": 681,
-      "months": [8, 4, 0, 7, 29, 53, 117, 115, 168, 176, 84, 32]
+      "months": [8, 4, 0, 7, 29, 53, 117, 115, 168, 176, 84, 32],
+      "taxonId": 58530,
+      "wiki": {
+        "title": "Eurema lisa",
+        "url": "https://en.wikipedia.org/wiki/Eurema_lisa",
+        "summary": "Eurema lisa, commonly known as the little yellow, little sulphur or little sulfur, is a butterfly species of subfamily Coliadinae that occurs in Central America and the southern part of North America."
+      }
     },
     "dainty_sulphur": {
       "name": "Dainty Sulphur",
@@ -493,7 +628,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["white_sulphur"],
       "records": 100,
-      "months": [1, 0, 0, 7, 6, 6, 14, 8, 15, 39, 24, 1]
+      "months": [1, 0, 0, 7, 6, 6, 14, 8, 15, 39, 24, 1],
+      "taxonId": 51773,
+      "wiki": {
+        "title": "Nathalis iole",
+        "url": "https://en.wikipedia.org/wiki/Nathalis_iole",
+        "summary": "Nathalis iole, the dainty sulphur or dwarf yellow, is a North American butterfly in the family Pieridae."
+      }
     },
     "southern_dogface": {
       "name": "Southern Dogface",
@@ -513,7 +654,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["white_sulphur"],
       "records": 51,
-      "months": [0, 2, 3, 1, 4, 4, 8, 11, 16, 10, 4, 0]
+      "months": [0, 2, 3, 1, 4, 4, 8, 11, 16, 10, 4, 0],
+      "taxonId": 129362,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Zerene cesonia",
+        "url": "https://en.wikipedia.org/wiki/Zerene_cesonia",
+        "summary": "Zerene cesonia, the southern dogface, is a North and South American butterfly in the family Pieridae, subfamily Coliadinae."
+      }
     },
     "american_copper": {
       "name": "American Copper",
@@ -534,7 +682,13 @@ window.GUIDE_DATA = {
       "note": "Distinguished from Gray Hairstreak by its bright copper-orange upperside and lack of an orange-and-black tail spot.",
       "groups": ["gossamer_wing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 55655,
+      "wiki": {
+        "title": "Lycaena phlaeas",
+        "url": "https://en.wikipedia.org/wiki/Lycaena_phlaeas",
+        "summary": "Lycaena phlaeas, the small copper, American copper, or common copper, is a butterfly of the Lycaenids or gossamer-winged butterfly family. According to Guppy and Shepard (2001), its specific name phlaeas is said to be derived either from the Greek φλέγω (phlégo), \"to burn up\", or from the Latin floreo, \"to flourish\"."
+      }
     },
     "great_purple_hairstreak": {
       "name": "Great Purple Hairstreak",
@@ -554,7 +708,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 102,
-      "months": [1, 0, 3, 10, 7, 7, 7, 8, 26, 30, 6, 1]
+      "months": [1, 0, 3, 10, 7, 7, 7, 8, 26, 30, 6, 1],
+      "taxonId": 59128,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Great purple hairstreak",
+        "url": "https://en.wikipedia.org/wiki/Great_purple_hairstreak",
+        "summary": "The great purple hairstreak, also called the great blue hairstreak, is a common gossamer-winged butterfly species in parts of the United States."
+      }
     },
     "red_banded_hairstreak": {
       "name": "Red-banded Hairstreak",
@@ -574,7 +735,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 1030,
-      "months": [3, 48, 192, 67, 133, 113, 174, 78, 103, 134, 34, 6]
+      "months": [3, 48, 192, 67, 133, 113, 174, 78, 103, 134, 34, 6],
+      "taxonId": 122281,
+      "wiki": {
+        "title": "Red-banded hairstreak",
+        "url": "https://en.wikipedia.org/wiki/Red-banded_hairstreak",
+        "summary": "The red-banded hairstreak is a butterfly native to the southeastern United States. It feeds on fallen leaves of sumac species and other trees. It is 0.9–1.25 inches (23–32 mm) in size. It lives near coastal areas."
+      }
     },
     "gray_hairstreak": {
       "name": "Gray Hairstreak",
@@ -595,7 +762,13 @@ window.GUIDE_DATA = {
       "note": "Told from American Copper by its overall gray tone (rather than coppery-orange) and the bold orange-and-black tail spot.",
       "groups": ["gossamer_wing"],
       "records": 902,
-      "months": [7, 11, 39, 68, 98, 105, 143, 144, 162, 184, 8, 4]
+      "months": [7, 11, 39, 68, 98, 105, 143, 144, 162, 184, 8, 4],
+      "taxonId": 50931,
+      "wiki": {
+        "title": "Gray hairstreak",
+        "url": "https://en.wikipedia.org/wiki/Gray_hairstreak",
+        "summary": "The gray hairstreak is also called the bean lycaenid or cotton square borer. It is a member of the Lycaenidae family, known as the gossamer-winged butterflies and the second-largest family of butterflies. It is one of the most common hairstreaks in North America, ranging over nearly the entire continent."
+      }
     },
     "henrys_elfin": {
       "name": "Henry's Elfin",
@@ -615,7 +788,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 14,
-      "months": [0, 1, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 1, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 127303,
+      "wiki": {
+        "title": "Callophrys henrici",
+        "url": "https://en.wikipedia.org/wiki/Callophrys_henrici",
+        "summary": "Callophrys henrici, the Henry's elfin or woodland elfin, is a North American butterfly in the family Lycaenidae. In Canada it is found from southern Manitoba to southern Nova Scotia."
+      }
     },
     "juniper_hairstreak": {
       "name": "Juniper Hairstreak",
@@ -635,7 +814,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 38,
-      "months": [0, 0, 17, 3, 2, 3, 8, 4, 2, 0, 0, 0]
+      "months": [0, 0, 17, 3, 2, 3, 8, 4, 2, 0, 0, 0],
+      "taxonId": 84239,
+      "wiki": {
+        "title": "Callophrys gryneus",
+        "url": "https://en.wikipedia.org/wiki/Callophrys_gryneus",
+        "summary": "Callophrys gryneus, the juniper hairstreak or olive hairstreak, is a butterfly native to North America. It belongs in the family Lycaenidae."
+      }
     },
     "white_m_hairstreak": {
       "name": "White M Hairstreak",
@@ -655,7 +840,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 59,
-      "months": [1, 2, 3, 11, 10, 6, 9, 5, 8, 9, 0, 0]
+      "months": [1, 2, 3, 11, 10, 6, 9, 5, 8, 9, 0, 0],
+      "taxonId": 127490,
+      "wiki": {
+        "title": "Parrhasius m-album",
+        "url": "https://en.wikipedia.org/wiki/Parrhasius_m-album",
+        "summary": "Parrhasius m-album, or the white M hairstreak, is a species of butterfly of the family Lycaenidae. It is found in the United States from western Connecticut to southeast Iowa, southern Missouri to east Texas, the Gulf Coast, and peninsular Florida. On rare occasions some stray to Michigan and Wisconsin."
+      }
     },
     "coral_hairstreak": {
       "name": "Coral Hairstreak",
@@ -676,7 +867,14 @@ window.GUIDE_DATA = {
       "note": "Separated from Banded Hairstreak by its lack of a functional tail and its row of orange spots rather than one orange-capped eyespot.",
       "groups": ["gossamer_wing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 198804,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Satyrium titus",
+        "url": "https://en.wikipedia.org/wiki/Satyrium_titus",
+        "summary": "Satyrium titus, the coral hairstreak, is a North American butterfly in the family Lycaenidae."
+      }
     },
     "banded_hairstreak": {
       "name": "Banded Hairstreak",
@@ -696,7 +894,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 37,
-      "months": [0, 0, 1, 19, 17, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 1, 19, 17, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 58539,
+      "wiki": {
+        "title": "Satyrium calanus",
+        "url": "https://en.wikipedia.org/wiki/Satyrium_calanus",
+        "summary": "Satyrium calanus, the banded hairstreak, is a butterfly in the family Lycaenidae."
+      }
     },
     "harvester": {
       "name": "Harvester",
@@ -716,7 +920,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 17,
-      "months": [0, 0, 3, 4, 1, 2, 0, 6, 1, 1, 0, 0]
+      "months": [0, 0, 3, 4, 1, 2, 0, 6, 1, 1, 0, 0],
+      "taxonId": 81729,
+      "wiki": {
+        "title": "Feniseca",
+        "url": "https://en.wikipedia.org/wiki/Feniseca",
+        "summary": "Feniseca tarquinius, the harvester, is a butterfly of the family Lycaenidae, and the only member of the monotypic genus Feniseca. It is found in eastern North America."
+      }
     },
     "little_metalmark": {
       "name": "Little Metalmark",
@@ -736,7 +946,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 58,
-      "months": [0, 2, 7, 3, 10, 4, 6, 5, 9, 13, 3, 0]
+      "months": [0, 2, 7, 3, 10, 4, 6, 5, 9, 13, 3, 0],
+      "taxonId": 215703,
+      "wiki": {
+        "title": "Calephelis virginiensis",
+        "url": "https://en.wikipedia.org/wiki/Calephelis_virginiensis",
+        "summary": "Calephelis virginiensis, the little metalmark, is a species of metalmark in the butterfly family Riodinidae. It is found in North America."
+      }
     },
     "eastern_tailed_blue": {
       "name": "Eastern Tailed-Blue",
@@ -757,7 +973,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 251,
-      "months": [0, 0, 31, 33, 60, 54, 27, 25, 23, 12, 1, 0]
+      "months": [0, 0, 31, 33, 60, 54, 27, 25, 23, 12, 1, 0],
+      "taxonId": 58555,
+      "wiki": {
+        "title": "Eastern tailed-blue",
+        "url": "https://en.wikipedia.org/wiki/Eastern_tailed-blue",
+        "summary": "The eastern tailed-blue or eastern tailed blue, also known as Everes comyntas, is a common butterfly of eastern North America. It is a small butterfly that is distinguished from other blues in its range by the small thin tail."
+      }
     },
     "spring_azure": {
       "name": "Spring Azure",
@@ -779,7 +1001,13 @@ window.GUIDE_DATA = {
       "note": "Nearly identical to Summer Azure; the most reliable way to separate them is flight season — Spring Azure appears very early and is gone before most trees fully leaf out, while Summer Azure takes over afterward.",
       "groups": ["gossamer_wing"],
       "records": 6,
-      "months": [0, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 58556,
+      "wiki": {
+        "title": "Celastrina ladon",
+        "url": "https://en.wikipedia.org/wiki/Celastrina_ladon",
+        "summary": "Celastrina ladon, the spring azure or echo blue, is a butterfly of the family Lycaenidae."
+      }
     },
     "summer_azure": {
       "name": "Summer Azure",
@@ -801,7 +1029,13 @@ window.GUIDE_DATA = {
       "note": "Nearly identical to Spring Azure in pattern and color; distinguish mainly by timing — Summer Azure is on the wing from mid-spring into fall, after Spring Azure's brief early-spring flight is over.",
       "groups": ["gossamer_wing"],
       "records": 57,
-      "months": [0, 0, 2, 3, 25, 10, 6, 9, 7, 0, 0, 0]
+      "months": [0, 0, 2, 3, 25, 10, 6, 9, 7, 0, 0, 0],
+      "taxonId": 82792,
+      "wiki": {
+        "title": "Celastrina neglecta",
+        "url": "https://en.wikipedia.org/wiki/Celastrina_neglecta",
+        "summary": "Celastrina neglecta, the summer azure, is a butterfly of the family Lycaenidae. It is found in North America. Layberry, Hall, and Lafontaine, in The Butterflies of Canada, describe the species:The upper surface is pale blue with an extensive dusting of white scales, especially on the hindwing."
+      }
     },
     "ceraunus_blue": {
       "name": "Ceraunus Blue",
@@ -822,7 +1056,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 31,
-      "months": [0, 0, 0, 0, 0, 0, 6, 3, 15, 35, 14, 3]
+      "months": [0, 0, 0, 0, 0, 0, 6, 3, 15, 35, 14, 3],
+      "taxonId": 69940,
+      "wiki": {
+        "title": "Hemiargus ceraunus",
+        "url": "https://en.wikipedia.org/wiki/Hemiargus_ceraunus",
+        "summary": "Hemiargus ceraunus, the Ceraunus blue, is a species of butterfly in the family Lycaenidae. The species was first described by Johan Christian Fabricius in 1793."
+      }
     },
     "reakirts_blue": {
       "name": "Reakirt's Blue",
@@ -843,7 +1083,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["gossamer_wing"],
       "records": 4,
-      "months": [0, 0, 0, 0, 2, 1, 0, 0, 0, 1, 0, 0]
+      "months": [0, 0, 0, 0, 2, 1, 0, 0, 0, 1, 0, 0],
+      "taxonId": 118914,
+      "wiki": {
+        "title": "Echinargus",
+        "url": "https://en.wikipedia.org/wiki/Echinargus",
+        "summary": "Echinargus isola, or Reakirt's blue, is a butterfly of the family Lycaenidae. It is the sole representative of the monotypic genus Echinargus. It is found in Central America and the extreme southern U.S."
+      }
     },
     "red_spotted_purple": {
       "name": "Red-spotted Purple",
@@ -865,7 +1111,13 @@ window.GUIDE_DATA = {
       "note": "Told from Viceroy by color and pattern rather than close mimicry — Red-spotted Purple is blue-black with no bold orange, and it lacks the single black line that crosses the Viceroy's hindwing.",
       "groups": ["admiral"],
       "records": 864,
-      "months": [1, 0, 41, 98, 114, 126, 153, 210, 140, 53, 9, 0]
+      "months": [1, 0, 41, 98, 114, 126, 153, 210, 140, 53, 9, 0],
+      "taxonId": 58585,
+      "wiki": {
+        "title": "Limenitis arthemis",
+        "url": "https://en.wikipedia.org/wiki/Limenitis_arthemis",
+        "summary": "Limenitis arthemis, the red-spotted purple or white admiral, is a North American butterfly species in the cosmopolitan genus Limenitis."
+      }
     },
     "viceroy": {
       "name": "Viceroy",
@@ -887,7 +1139,14 @@ window.GUIDE_DATA = {
       "note": "Easily mistaken for Monarch or Queen at a glance, but the bold black line crossing the hindwing is present only on Viceroy — Monarch and Queen both lack it.",
       "groups": ["admiral"],
       "records": 1187,
-      "months": [0, 0, 27, 84, 108, 132, 186, 229, 286, 226, 68, 7]
+      "months": [0, 0, 27, 84, 108, 132, 186, 229, 286, 226, 68, 7],
+      "taxonId": 58586,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Viceroy (butterfly)",
+        "url": "https://en.wikipedia.org/wiki/Viceroy_(butterfly)",
+        "summary": "The viceroy, also called the false monarch butterfly, is a North American butterfly. It was long thought to be a Batesian mimic of the monarch butterfly, but since the viceroy is also distasteful to predators, it is instead considered a Müllerian mimic."
+      }
     },
     "hackberry_emperor": {
       "name": "Hackberry Emperor",
@@ -909,7 +1168,13 @@ window.GUIDE_DATA = {
       "note": "Very similar to Tawny Emperor; look for the blue-pupiled forewing eyespot, which Tawny Emperor lacks entirely.",
       "groups": ["admiral"],
       "records": 587,
-      "months": [0, 0, 2, 37, 103, 128, 104, 129, 95, 49, 2, 0]
+      "months": [0, 0, 2, 37, 103, 128, 104, 129, 95, 49, 2, 0],
+      "taxonId": 68264,
+      "wiki": {
+        "title": "Asterocampa celtis",
+        "url": "https://en.wikipedia.org/wiki/Asterocampa_celtis",
+        "summary": "Asterocampa celtis, the hackberry emperor, is a North American butterfly that belongs to the brushfooted butterfly family, Nymphalidae. It gets its name from the hackberry tree upon which it lays its eggs. The hackberry tree is the only host plant for A. celtis and is the food source for larvae."
+      }
     },
     "tawny_emperor": {
       "name": "Tawny Emperor",
@@ -931,7 +1196,13 @@ window.GUIDE_DATA = {
       "note": "Best separated from Hackberry Emperor by the absence of any forewing eyespot and a plainer, more uniformly tawny wing.",
       "groups": ["admiral"],
       "records": 451,
-      "months": [0, 0, 0, 17, 43, 29, 121, 117, 112, 47, 1, 0]
+      "months": [0, 0, 0, 17, 43, 29, 121, 117, 112, 47, 1, 0],
+      "taxonId": 58587,
+      "wiki": {
+        "title": "Asterocampa clyton",
+        "url": "https://en.wikipedia.org/wiki/Asterocampa_clyton",
+        "summary": "Asterocampa clyton, the tawny emperor, is a species of brush-footed butterfly. It is native to North America, especially the eastern half from Canada to northern Mexico."
+      }
     },
     "goatweed_leafwing": {
       "name": "Goatweed Leafwing",
@@ -952,7 +1223,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["admiral"],
       "records": 206,
-      "months": [0, 7, 58, 36, 17, 8, 11, 19, 30, 34, 6, 1]
+      "months": [0, 7, 58, 36, 17, 8, 11, 19, 30, 34, 6, 1],
+      "taxonId": 81561,
+      "wiki": {
+        "title": "Anaea andria",
+        "url": "https://en.wikipedia.org/wiki/Anaea_andria",
+        "summary": "Anaea andria, known generally as the goatweed leafwing or goatweed butterfly, is a species of leafwing in the butterfly family Nymphalidae. It is found in North America."
+      }
     },
     "american_snout": {
       "name": "American Snout",
@@ -973,7 +1250,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["admiral"],
       "records": 452,
-      "months": [18, 18, 50, 142, 95, 40, 25, 18, 11, 22, 13, 12]
+      "months": [18, 18, 50, 142, 95, 40, 25, 18, 11, 22, 13, 12],
+      "taxonId": 58561,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American snout",
+        "url": "https://en.wikipedia.org/wiki/American_snout",
+        "summary": "Libytheana carinenta also called the American snout butterfly or common snout butterfly is a member of the subfamily Libytheinae in the brush-footed butterfly family, Nymphalidae. This species is found in both North and South America. The larval host plants are Celtis species on which the eggs are laid singly."
+      }
     },
     "monarch": {
       "name": "Monarch",
@@ -995,7 +1279,14 @@ window.GUIDE_DATA = {
       "note": "Compare with Viceroy, which mimics Monarch's orange-and-black pattern but is smaller and shows a bold black line across the hindwing that Monarch lacks; also compare with Queen, which has much less contrast between the wing veins and background color.",
       "groups": ["milkweed"],
       "records": 2764,
-      "months": [73, 40, 291, 406, 183, 165, 188, 229, 338, 555, 367, 162]
+      "months": [73, 40, 291, 406, 183, 165, 188, 229, 338, 555, 367, 162],
+      "taxonId": 48662,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Monarch butterfly",
+        "url": "https://en.wikipedia.org/wiki/Monarch_butterfly",
+        "summary": "The monarch butterfly or simply monarch is a milkweed butterfly in the family Nymphalidae. Other common names, depending on region, include milkweed, common tiger, wanderer, and black-veined brown."
+      }
     },
     "queen": {
       "name": "Queen",
@@ -1017,7 +1308,14 @@ window.GUIDE_DATA = {
       "note": "Distinguished from Monarch by its much less contrasting wing veins and extra scattered white spots on the hindwing; distinguished from Viceroy by the lack of any black line crossing the hindwing.",
       "groups": ["milkweed"],
       "records": 138,
-      "months": [4, 2, 1, 13, 5, 16, 14, 26, 21, 27, 19, 5]
+      "months": [4, 2, 1, 13, 5, 16, 14, 26, 21, 27, 19, 5],
+      "taxonId": 51743,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Queen (butterfly)",
+        "url": "https://en.wikipedia.org/wiki/Queen_(butterfly)",
+        "summary": "The queen butterfly is a North and South American butterfly in the family Nymphalidae with a wingspan of 80–85 mm. It is orange or brown with black wing borders and small white forewing spots on its dorsal wing surface, and reddish ventral wing surface fairly similar to the dorsal surface."
+      }
     },
     "american_lady": {
       "name": "American Lady",
@@ -1038,7 +1336,14 @@ window.GUIDE_DATA = {
       "note": "Separated from painted lady by the two large ventral hindwing eyespots (vs. four small ones) and the small white spot within the orange forewing band, which painted lady lacks.",
       "groups": ["brushfoot"],
       "records": 509,
-      "months": [3, 7, 82, 174, 119, 67, 21, 6, 3, 8, 15, 6]
+      "months": [3, 7, 82, 174, 119, 67, 21, 6, 3, 8, 15, 6],
+      "taxonId": 48549,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American lady",
+        "url": "https://en.wikipedia.org/wiki/American_lady",
+        "summary": "The American painted lady or American lady is a butterfly found throughout North America."
+      }
     },
     "painted_lady": {
       "name": "Painted Lady",
@@ -1059,7 +1364,14 @@ window.GUIDE_DATA = {
       "note": "Distinguished from American lady by four small ventral hindwing eyespots (vs. two large ones) and lack of the small white dot in the orange forewing band.",
       "groups": ["brushfoot"],
       "records": 260,
-      "months": [4, 3, 4, 17, 7, 8, 18, 56, 75, 76, 44, 0]
+      "months": [4, 3, 4, 17, 7, 8, 18, 56, 75, 76, 44, 0],
+      "taxonId": 48548,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Vanessa cardui",
+        "url": "https://en.wikipedia.org/wiki/Vanessa_cardui",
+        "summary": "Vanessa cardui is the most widespread of all butterfly species. It is commonly called the painted lady, or formerly in North America the cosmopolitan butterfly."
+      }
     },
     "red_admiral": {
       "name": "Red Admiral",
@@ -1079,7 +1391,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["brushfoot"],
       "records": 1030,
-      "months": [27, 79, 223, 178, 107, 51, 60, 61, 42, 57, 128, 61]
+      "months": [27, 79, 223, 178, 107, 51, 60, 61, 42, 57, 128, 61],
+      "taxonId": 49133,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Vanessa atalanta",
+        "url": "https://en.wikipedia.org/wiki/Vanessa_atalanta",
+        "summary": "Vanessa atalanta, the red admiral or, previously, the red admirable, is a well-characterized, medium-sized butterfly with black wings, red bands, and white spots. It has a wingspan of about 2 inches (5 cm). It was first described by Carl Linnaeus in his 1758 10th edition of Systema Naturae."
+      }
     },
     "common_buckeye": {
       "name": "Common Buckeye",
@@ -1099,7 +1418,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["brushfoot"],
       "records": 1897,
-      "months": [23, 66, 107, 299, 172, 101, 95, 125, 335, 478, 241, 47]
+      "months": [23, 66, 107, 299, 172, 101, 95, 125, 335, 478, 241, 47],
+      "taxonId": 48505,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Junonia coenia",
+        "url": "https://en.wikipedia.org/wiki/Junonia_coenia",
+        "summary": "Junonia coenia, known as the common buckeye or buckeye, is a butterfly in the family Nymphalidae. It is found as a resident or vagrant across much of North America and Central America, as well as in parts of northern South America."
+      }
     },
     "question_mark": {
       "name": "Question Mark",
@@ -1120,7 +1446,14 @@ window.GUIDE_DATA = {
       "note": "Best told from eastern comma by the two-part silvery hindwing mark (a curve plus a dot, forming a question mark) and a longer hindwing tail; eastern comma's mark is a simple unbroken comma.",
       "groups": ["brushfoot"],
       "records": 1067,
-      "months": [12, 66, 155, 323, 166, 82, 75, 65, 81, 59, 32, 10]
+      "months": [12, 66, 155, 323, 166, 82, 75, 65, 81, 59, 32, 10],
+      "taxonId": 58579,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Polygonia interrogationis",
+        "url": "https://en.wikipedia.org/wiki/Polygonia_interrogationis",
+        "summary": "Polygonia interrogationis, commonly called the question mark butterfly, is a North American nymphalid butterfly. It lives in wooded areas, city parks, generally in areas with a combination of trees and open space."
+      }
     },
     "eastern_comma": {
       "name": "Eastern Comma",
@@ -1141,7 +1474,13 @@ window.GUIDE_DATA = {
       "note": "Separated from question mark by its unbroken comma-shaped silvery hindwing mark (no separate dot) and shorter hindwing tail.",
       "groups": ["brushfoot"],
       "records": 16,
-      "months": [0, 1, 3, 2, 2, 3, 2, 4, 1, 1, 0, 0]
+      "months": [0, 1, 3, 2, 2, 3, 2, 4, 1, 1, 0, 0],
+      "taxonId": 54064,
+      "wiki": {
+        "title": "Polygonia comma",
+        "url": "https://en.wikipedia.org/wiki/Polygonia_comma",
+        "summary": "Polygonia comma, the eastern comma, is a North American butterfly in the family Nymphalidae, subfamily Nymphalinae."
+      }
     },
     "mourning_cloak": {
       "name": "Mourning Cloak",
@@ -1161,7 +1500,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["brushfoot"],
       "records": 36,
-      "months": [0, 3, 7, 6, 17, 0, 0, 0, 1, 1, 1, 0]
+      "months": [0, 3, 7, 6, 17, 0, 0, 0, 1, 1, 1, 0],
+      "taxonId": 56832,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Nymphalis antiopa",
+        "url": "https://en.wikipedia.org/wiki/Nymphalis_antiopa",
+        "summary": "Nymphalis antiopa, known as the mourning cloak in North America and the Camberwell beauty in Britain, is a large butterfly native to Eurasia and North America. The immature form of this species is sometimes known as the spiny elm caterpillar."
+      }
     },
     "pearl_crescent": {
       "name": "Pearl Crescent",
@@ -1181,7 +1527,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["brushfoot"],
       "records": 1878,
-      "months": [5, 39, 267, 338, 377, 207, 160, 142, 164, 192, 91, 5]
+      "months": [5, 39, 267, 338, 377, 207, 160, 142, 164, 192, 91, 5],
+      "taxonId": 52925,
+      "wiki": {
+        "title": "Pearl crescent",
+        "url": "https://en.wikipedia.org/wiki/Pearl_crescent",
+        "summary": "The pearl crescent is a species of butterfly from North America. It is found in all parts of the United States except the west coast, and throughout Mexico and parts of southern Canada, in particular Ontario. Its habitat is open areas such as pastures, road edges, vacant lots, fields, open pine woods."
+      }
     },
     "phaon_crescent": {
       "name": "Phaon Crescent",
@@ -1201,7 +1553,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["brushfoot"],
       "records": 731,
-      "months": [1, 10, 69, 74, 55, 36, 57, 90, 133, 188, 101, 9]
+      "months": [1, 10, 69, 74, 55, 36, 57, 90, 133, 188, 101, 9],
+      "taxonId": 68274,
+      "wiki": {
+        "title": "Phyciodes phaon",
+        "url": "https://en.wikipedia.org/wiki/Phyciodes_phaon",
+        "summary": "Phyciodes phaon, the Phaon crescent or mat plant crescent, is a species of butterfly found in Florida, neighboring states, west to New Mexico and south to Cuba and the Cayman Islands where it is known as the crescent spot."
+      }
     },
     "silvery_checkerspot": {
       "name": "Silvery Checkerspot",
@@ -1221,7 +1579,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["brushfoot"],
       "records": 278,
-      "months": [0, 0, 26, 41, 33, 45, 56, 50, 35, 4, 0, 0]
+      "months": [0, 0, 26, 41, 33, 45, 56, 50, 35, 4, 0, 0],
+      "taxonId": 62978,
+      "wiki": {
+        "title": "Chlosyne nycteis",
+        "url": "https://en.wikipedia.org/wiki/Chlosyne_nycteis",
+        "summary": "Chlosyne nycteis, the silvery checkerspot, is a species of Nymphalinae butterfly that occurs in North America. In the United States, it is listed as a species of special concern in Connecticut and Maine, and is believed to be extirpated in Connecticut, Massachusetts, and New Hampshire."
+      }
     },
     "texan_crescent": {
       "name": "Texan Crescent",
@@ -1241,7 +1605,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["brushfoot"],
       "records": 266,
-      "months": [0, 6, 10, 19, 38, 61, 63, 20, 7, 28, 17, 0]
+      "months": [0, 6, 10, 19, 38, 61, 63, 20, 7, 28, 17, 0],
+      "taxonId": 132339,
+      "wiki": {
+        "title": "Anthanassa texana",
+        "url": "https://en.wikipedia.org/wiki/Anthanassa_texana",
+        "summary": "Anthanassa texana, the Texan crescentspot, is a species of butterfly in the family Nymphalidae. It is found from Guatemala north through Mexico to southern California, east across the southern United States to northern Florida, Georgia and South Carolina."
+      }
     },
     "white_peacock": {
       "name": "White Peacock",
@@ -1261,7 +1631,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["brushfoot"],
       "records": 80,
-      "months": [2, 0, 0, 9, 4, 1, 2, 5, 13, 37, 21, 6]
+      "months": [2, 0, 0, 9, 4, 1, 2, 5, 13, 37, 21, 6],
+      "taxonId": 49761,
+      "wiki": {
+        "title": "Anartia jatrophae",
+        "url": "https://en.wikipedia.org/wiki/Anartia_jatrophae",
+        "summary": "Anartia jatrophae, the white peacock, is a species of butterfly found in the southeastern United States, Central America, and throughout much of South America. The white peacock's larval hosts are water hyssop, lemon bacopa, tropical waterhyssop, frogfruit, lanceleaf frogfruit, and Carolina wild petunia ."
+      }
     },
     "malachite": {
       "name": "Malachite",
@@ -1281,7 +1657,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["brushfoot"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 50336,
+      "wiki": {
+        "title": "Siproeta stelenes",
+        "url": "https://en.wikipedia.org/wiki/Siproeta_stelenes",
+        "summary": "Siproeta stelenes (malachite) is a Neotropical brush-footed butterfly. The malachite has large wings that are black and brilliant green or yellow-green on the upperside and light brown and olive green on the underside."
+      }
     },
     "carolina_satyr": {
       "name": "Carolina Satyr",
@@ -1302,7 +1684,14 @@ window.GUIDE_DATA = {
       "note": "Nearly identical to the Gemmed Satyr; the Gemmed Satyr shows distinct silvery-purple 'gem' spots on the underside hindwing that the Carolina Satyr lacks.",
       "groups": ["satyr"],
       "records": 733,
-      "months": [1, 22, 194, 108, 58, 51, 93, 94, 72, 82, 42, 1]
+      "months": [1, 22, 194, 108, 58, 51, 93, 94, 72, 82, 42, 1],
+      "taxonId": 60752,
+      "status": {"louisiana": "S5"},
+      "wiki": {
+        "title": "Hermeuptychia sosybius",
+        "url": "https://en.wikipedia.org/wiki/Hermeuptychia_sosybius",
+        "summary": "Hermeuptychia sosybius, the Carolina satyr, is a butterfly of the family Nymphalidae. It is found in the United States from southern New Jersey south along the coast to southern Florida, west to south-eastern Kansas, central Oklahoma and central Texas. It is also found in Mexico and Central America."
+      }
     },
     "gemmed_satyr": {
       "name": "Gemmed Satyr",
@@ -1323,7 +1712,13 @@ window.GUIDE_DATA = {
       "note": "Best told from the very similar Carolina Satyr by the silvery-purple gem spots on the underside hindwing, which the Carolina Satyr does not have.",
       "groups": ["satyr"],
       "records": 188,
-      "months": [1, 8, 60, 22, 8, 10, 20, 9, 22, 19, 19, 5]
+      "months": [1, 8, 60, 22, 8, 10, 20, 9, 22, 19, 19, 5],
+      "taxonId": 143140,
+      "wiki": {
+        "title": "Cyllopsis gemma",
+        "url": "https://en.wikipedia.org/wiki/Cyllopsis_gemma",
+        "summary": "Cyllopsis gemma, the gemmed satyr, is a species of butterfly of the family Nymphalidae. It is found in the southeastern United States and northeastern Mexico."
+      }
     },
     "common_wood_nymph": {
       "name": "Common Wood Nymph",
@@ -1343,7 +1738,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["satyr"],
       "records": 58,
-      "months": [0, 0, 0, 0, 6, 18, 8, 6, 17, 6, 1, 0]
+      "months": [0, 0, 0, 0, 6, 18, 8, 6, 17, 6, 1, 0],
+      "taxonId": 58606,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Common wood-nymph",
+        "url": "https://en.wikipedia.org/wiki/Common_wood-nymph",
+        "summary": "The common wood-nymph is a North American species of butterfly in the family Nymphalidae. It is also known as the wood-nymph, grayling, blue-eyed grayling, and the goggle eye."
+      }
     },
     "little_wood_satyr": {
       "name": "Little Wood Satyr",
@@ -1363,7 +1765,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["satyr"],
       "records": 364,
-      "months": [0, 0, 117, 145, 77, 24, 1, 0, 0, 0, 0, 0]
+      "months": [0, 0, 117, 145, 77, 24, 1, 0, 0, 0, 0, 0],
+      "taxonId": 58603,
+      "wiki": {
+        "title": "Megisto cymela",
+        "url": "https://en.wikipedia.org/wiki/Megisto_cymela",
+        "summary": "Megisto cymela, the Little Wood Satyr, is a butterfly species of the Satyrinae subfamily that occurs in North America."
+      }
     },
     "southern_pearly_eye": {
       "name": "Southern Pearly-eye",
@@ -1383,7 +1791,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["satyr"],
       "records": 265,
-      "months": [0, 2, 48, 37, 18, 28, 23, 37, 23, 43, 21, 3]
+      "months": [0, 2, 48, 37, 18, 28, 23, 37, 23, 43, 21, 3],
+      "taxonId": 223532,
+      "wiki": {
+        "title": "Lethe portlandia",
+        "url": "https://en.wikipedia.org/wiki/Lethe_portlandia",
+        "summary": "Lethe portlandia, the southern pearly eye, Portland pearlyeye or just pearly eye, is a species of butterfly in the family Nymphalidae. It is found in the United States from eastern Oklahoma and eastern Texas east through the south-east."
+      }
     },
     "silver_spotted_skipper": {
       "name": "Silver-spotted Skipper",
@@ -1403,7 +1817,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 604,
-      "months": [0, 10, 93, 77, 42, 88, 106, 128, 85, 17, 2, 0]
+      "months": [0, 10, 93, 77, 42, 88, 106, 128, 85, 17, 2, 0],
+      "taxonId": 81559,
+      "wiki": {
+        "title": "Epargyreus clarus",
+        "url": "https://en.wikipedia.org/wiki/Epargyreus_clarus",
+        "summary": "Epargyreus clarus, the silver-spotted skipper, is a butterfly of the family Hesperiidae. It is claimed to be the most recognized skipper in North America."
+      }
     },
     "long_tailed_skipper": {
       "name": "Long-tailed Skipper",
@@ -1423,7 +1843,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 1564,
-      "months": [21, 8, 20, 19, 24, 46, 99, 246, 341, 581, 278, 80]
+      "months": [21, 8, 20, 19, 24, 46, 99, 246, 341, 581, 278, 80],
+      "taxonId": 67435,
+      "wiki": {
+        "title": "Long-tailed skipper",
+        "url": "https://en.wikipedia.org/wiki/Long-tailed_skipper",
+        "summary": "The long-tailed skipper is a spread-winged skipper butterfly found throughout tropical and subtropical South America, south to Argentina and north into the eastern United States and southern Ontario. It cannot live in areas with prolonged frost."
+      }
     },
     "horaces_duskywing": {
       "name": "Horace's Duskywing",
@@ -1444,7 +1870,13 @@ window.GUIDE_DATA = {
       "note": "Very similar to Juvenal's Duskywing; Horace's lacks the two small pale subapical spots on the underside hindwing that Juvenal's shows, and it flies later into summer.",
       "groups": ["skipper"],
       "records": 485,
-      "months": [0, 5, 20, 52, 98, 72, 140, 73, 71, 24, 2, 0]
+      "months": [0, 5, 20, 52, 98, 72, 140, 73, 71, 24, 2, 0],
+      "taxonId": 50071,
+      "wiki": {
+        "title": "Erynnis horatius",
+        "url": "https://en.wikipedia.org/wiki/Erynnis_horatius",
+        "summary": "Erynnis horatius, commonly known as Horace's duskywing, is a species of butterfly in the family Hesperiidae. It is found in the United States from Massachusetts to Florida, and west to eastern South Dakota, the Gulf Coast, south-eastern Utah, Colorado, north-eastern Arizona, and New Mexico."
+      }
     },
     "juvenals_duskywing": {
       "name": "Juvenal's Duskywing",
@@ -1465,7 +1897,13 @@ window.GUIDE_DATA = {
       "note": "Distinguished from the very similar Horace's Duskywing by two small pale subapical spots on the underside hindwing and an earlier spring flight period.",
       "groups": ["skipper"],
       "records": 87,
-      "months": [0, 13, 62, 12, 1, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 13, 62, 12, 1, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 58475,
+      "wiki": {
+        "title": "Gesta juvenalis",
+        "url": "https://en.wikipedia.org/wiki/Gesta_juvenalis",
+        "summary": "Gesta juvenalis, commonly known as Juvenal's duskywing, is a species of butterfly in the family Hesperiidae."
+      }
     },
     "zarucco_duskywing": {
       "name": "Zarucco Duskywing",
@@ -1486,7 +1924,13 @@ window.GUIDE_DATA = {
       "note": "Separated from the similar Funereal Duskywing by its plain dusky hindwing fringe, lacking the pale contrasting fringe of the Funereal Duskywing.",
       "groups": ["skipper"],
       "records": 5,
-      "months": [0, 0, 0, 0, 0, 1, 1, 0, 3, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 1, 1, 0, 3, 0, 0, 0],
+      "taxonId": 219499,
+      "wiki": {
+        "title": "Erynnis zarucco",
+        "url": "https://en.wikipedia.org/wiki/Erynnis_zarucco",
+        "summary": "Erynnis zarucco, commonly known as the zarucco duskywing, is a species of butterfly in the family Hesperiidae. It is found (rarely) from southern Ontario to the southeastern United States."
+      }
     },
     "funereal_duskywing": {
       "name": "Funereal Duskywing",
@@ -1507,7 +1951,13 @@ window.GUIDE_DATA = {
       "note": "Best told from the very similar Zarucco Duskywing by its pale white-fringed hindwing margin, which Zarucco lacks.",
       "groups": ["skipper"],
       "records": 56,
-      "months": [1, 1, 5, 1, 6, 11, 7, 7, 11, 7, 3, 1]
+      "months": [1, 1, 5, 1, 6, 11, 7, 7, 11, 7, 3, 1],
+      "taxonId": 59188,
+      "wiki": {
+        "title": "Erynnis funeralis",
+        "url": "https://en.wikipedia.org/wiki/Erynnis_funeralis",
+        "summary": "Erynnis funeralis, commonly known as the funereal duskywing, is a species of butterfly of the family Hesperiidae. It is found from southern United States, south to Argentina and Chile. Strays can be found north up to northern Illinois, north-eastern Nebraska, central Colorado, southern Nevada and central California."
+      }
     },
     "common_checkered_skipper": {
       "name": "Common Checkered-Skipper",
@@ -1528,7 +1978,13 @@ window.GUIDE_DATA = {
       "note": "Extremely similar to the Tropical Checkered-Skipper; confirm with the single pale antenna-club spot and the more restricted, crisper checkering pattern.",
       "groups": ["skipper"],
       "records": 89,
-      "months": [0, 7, 8, 2, 8, 1, 6, 10, 12, 17, 17, 2]
+      "months": [0, 7, 8, 2, 8, 1, 6, 10, 12, 17, 17, 2],
+      "taxonId": 986458,
+      "wiki": {
+        "title": "Burnsius communis",
+        "url": "https://en.wikipedia.org/wiki/Burnsius_communis",
+        "summary": "Burnsius communis, the common checkered-skipper, formerly known as Pyrgus communis, is a species of butterfly in the family Hesperiidae. It is known as the frequently seen Pyrginae species in the northern United States by collectors and watchers alike."
+      }
     },
     "tropical_checkered_skipper": {
       "name": "Tropical Checkered-Skipper",
@@ -1549,7 +2005,13 @@ window.GUIDE_DATA = {
       "note": "Best separated from the Common Checkered-Skipper by the underside antenna club (two-plus pale spots vs. one) and its more southerly, coastal distribution in Louisiana.",
       "groups": ["skipper"],
       "records": 536,
-      "months": [5, 7, 25, 19, 36, 36, 85, 97, 114, 103, 81, 11]
+      "months": [5, 7, 25, 19, 36, 36, 85, 97, 114, 103, 81, 11],
+      "taxonId": 1038409,
+      "wiki": {
+        "title": "Burnsius oileus",
+        "url": "https://en.wikipedia.org/wiki/Burnsius_oileus",
+        "summary": "Burnsius oileus, the tropical checkered skipper, is a species of skipper. It is found in the United States, south through the West Indies, Mexico and Central America to Costa Rica. It was transferred to genus Burnsius in 2019, and was previously known as Pyrgus oileus."
+      }
     },
     "hayhursts_scallopwing": {
       "name": "Hayhurst's Scallopwing",
@@ -1569,7 +2031,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 71,
-      "months": [0, 0, 11, 2, 9, 5, 18, 26, 6, 0, 0, 0]
+      "months": [0, 0, 11, 2, 9, 5, 18, 26, 6, 0, 0, 0],
+      "taxonId": 127304,
+      "wiki": {
+        "title": "Staphylus hayhurstii",
+        "url": "https://en.wikipedia.org/wiki/Staphylus_hayhurstii",
+        "summary": "Staphylus hayhurstii, commonly known as Hayhurst's scallopwing, is a species of butterfly in the family Hesperiidae. It is found in the United States from eastern Nebraska east across the southern Midwest to southern Pennsylvania and south to Florida, the Gulf states and central Texas."
+      }
     },
     "common_sootywing": {
       "name": "Common Sootywing",
@@ -1590,7 +2058,13 @@ window.GUIDE_DATA = {
       "note": "Distinguished from Hayhurst's Scallopwing by smooth (not scalloped) wing edges, deeper black color, and a crisper, brighter row of white forewing spots.",
       "groups": ["skipper"],
       "records": 2,
-      "months": [0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0],
+      "taxonId": 58479,
+      "wiki": {
+        "title": "Pholisora catullus",
+        "url": "https://en.wikipedia.org/wiki/Pholisora_catullus",
+        "summary": "Pholisora catullus, the common sootywing or roadside rambler, is a butterfly of the family Hesperiidae. It is found from the central parts of the United States, south to central Mexico. Strays may colonize up to southern British Columbia, northern Michigan, southern Quebec and southern Maine."
+      }
     },
     "brazilian_skipper": {
       "name": "Brazilian Skipper",
@@ -1610,7 +2084,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 105,
-      "months": [0, 1, 0, 13, 8, 10, 22, 30, 12, 8, 3, 3]
+      "months": [0, 1, 0, 13, 8, 10, 22, 30, 12, 8, 3, 3],
+      "taxonId": 53866,
+      "wiki": {
+        "title": "Calpodes ethlius",
+        "url": "https://en.wikipedia.org/wiki/Calpodes_ethlius",
+        "summary": "Calpodes ethlius, the Brazilian skipper, larger canna leafroller or canna skipper, is a butterfly of the family Hesperiidae. It is found in the United States from southern Florida and southern Texas, south through the West Indies, Mexico, and Central America to Argentina."
+      }
     },
     "fiery_skipper": {
       "name": "Fiery Skipper",
@@ -1631,7 +2111,13 @@ window.GUIDE_DATA = {
       "note": "One of a trio of small orange grass skippers alongside Sachem and Whirlabout; check the male stigma shape and the female hindwing spot pattern to separate them.",
       "groups": ["skipper"],
       "records": 1406,
-      "months": [11, 21, 71, 76, 119, 198, 229, 183, 200, 317, 96, 24]
+      "months": [11, 21, 71, 76, 119, 198, 229, 183, 200, 317, 96, 24],
+      "taxonId": 50340,
+      "wiki": {
+        "title": "Fiery skipper",
+        "url": "https://en.wikipedia.org/wiki/Fiery_skipper",
+        "summary": "The fiery skipper is a species of butterfly in the family Hesperiidae. Reaching approximately 1 inch (2.5 cm) in length, male fiery skippers are orange or yellow while the females are dark brown. Small brown spots may be observed on both the hindwing and forewing of both sexes although to a varying degree."
+      }
     },
     "sachem": {
       "name": "Sachem",
@@ -1652,7 +2138,13 @@ window.GUIDE_DATA = {
       "note": "Told from Fiery Skipper and Whirlabout by the male's bent, boomerang-shaped stigma and the single large square translucent spot on the female's hindwing underside.",
       "groups": ["skipper"],
       "records": 47,
-      "months": [0, 0, 0, 1, 3, 6, 3, 9, 7, 17, 2, 0]
+      "months": [0, 0, 0, 1, 3, 6, 3, 9, 7, 17, 2, 0],
+      "taxonId": 52075,
+      "wiki": {
+        "title": "Atalopedes campestris",
+        "url": "https://en.wikipedia.org/wiki/Atalopedes_campestris",
+        "summary": "Atalopedes campestris is a small grass skipper butterfly. It has a wingspan of 35–41 mm. Male is orange, edged with brown, and has a large brown-black stigma. Female is darker with lighter markings in the center of the wing."
+      }
     },
     "whirlabout": {
       "name": "Whirlabout",
@@ -1673,7 +2165,13 @@ window.GUIDE_DATA = {
       "note": "Separated from Sachem by the male's shorter, straighter stigma and from both Sachem and Fiery Skipper by the loose scatter of rounded spots (rather than neat rows or one large square spot) on the hindwing underside.",
       "groups": ["skipper"],
       "records": 204,
-      "months": [0, 0, 4, 15, 10, 29, 44, 30, 31, 58, 3, 0]
+      "months": [0, 0, 4, 15, 10, 29, 44, 30, 31, 58, 3, 0],
+      "taxonId": 1650171,
+      "wiki": {
+        "title": "Polites vibex",
+        "url": "https://en.wikipedia.org/wiki/Polites_vibex",
+        "summary": "Polites vibex, or the whirlabout, is a grass skipper in the family Hesperiidae. The whirlabout gets its name from the landing and take off flight patterns of the adult – a circular or vortex or whirling motion."
+      }
     },
     "least_skipper": {
       "name": "Least Skipper",
@@ -1693,7 +2191,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 283,
-      "months": [0, 0, 8, 17, 13, 34, 96, 71, 27, 23, 24, 2]
+      "months": [0, 0, 8, 17, 13, 34, 96, 71, 27, 23, 24, 2],
+      "taxonId": 58481,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Ancyloxypha numitor",
+        "url": "https://en.wikipedia.org/wiki/Ancyloxypha_numitor",
+        "summary": "Ancyloxypha numitor, the least skipper, is a North American butterfly in the family Hesperiidae. They have a weak, Satyrinae-like flight."
+      }
     },
     "southern_skipperling": {
       "name": "Southern Skipperling",
@@ -1713,7 +2218,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 174,
-      "months": [0, 3, 14, 1, 22, 20, 23, 33, 29, 17, 17, 1]
+      "months": [0, 3, 14, 1, 22, 20, 23, 33, 29, 17, 17, 1],
+      "taxonId": 1599889,
+      "wiki": {
+        "title": "Copaeodes minima",
+        "url": "https://en.wikipedia.org/wiki/Copaeodes_minima",
+        "summary": "Copaeodes minima, the southern skipperling, is a butterfly of the family Hesperiidae. It is found in the United States from Arkansas east to North Carolina, south through Florida, the Gulf States, Texas, and Mexico to Panama."
+      }
     },
     "swarthy_skipper": {
       "name": "Swarthy Skipper",
@@ -1733,7 +2244,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 68,
-      "months": [0, 0, 3, 13, 5, 24, 12, 12, 9, 4, 0, 0]
+      "months": [0, 0, 3, 13, 5, 24, 12, 12, 9, 4, 0, 0],
+      "taxonId": 143664,
+      "wiki": {
+        "title": "Nastra lherminier",
+        "url": "https://en.wikipedia.org/wiki/Nastra_lherminier",
+        "summary": "Nastra lherminier, the swarthy skipper, is a species of grass skipper in the butterfly family Hesperiidae. It is found in Central America and North America."
+      }
     },
     "clouded_skipper": {
       "name": "Clouded Skipper",
@@ -1753,7 +2270,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 836,
-      "months": [3, 5, 34, 61, 38, 76, 132, 160, 168, 198, 50, 3]
+      "months": [3, 5, 34, 61, 38, 76, 132, 160, 168, 198, 50, 3],
+      "taxonId": 142988,
+      "wiki": {
+        "title": "Lerema accius",
+        "url": "https://en.wikipedia.org/wiki/Lerema_accius",
+        "summary": "Lerema accius, the clouded skipper, is a butterfly of the family Hesperiidae. It is found in the United States from Georgia west to Texas, south to Florida, and south through Mexico and Central America to Venezuela and Colombia."
+      }
     },
     "dun_skipper": {
       "name": "Dun Skipper",
@@ -1773,7 +2296,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 309,
-      "months": [0, 0, 16, 49, 12, 33, 40, 72, 63, 40, 0, 0]
+      "months": [0, 0, 16, 49, 12, 33, 40, 72, 63, 40, 0, 0],
+      "taxonId": 58514,
+      "wiki": {
+        "title": "Euphyes vestris",
+        "url": "https://en.wikipedia.org/wiki/Euphyes_vestris",
+        "summary": "Euphyes vestris, commonly referred to as the dun skipper, is a butterfly belonging to the Hesperiidae family. It appears as a brown, medium-sized butterfly found across the United States and southern Canada. Euphyes vestris inhabits multiple environments, including open fields, oak woodlands, and riparian wetlands."
+      }
     },
     "southern_broken_dash": {
       "name": "Southern Broken-Dash",
@@ -1794,7 +2323,13 @@ window.GUIDE_DATA = {
       "note": "Extremely similar to Northern Broken-Dash; separated mainly by a duller, more staggered, lower-contrast pale band on the hindwing underside and generally more southern/coastal distribution.",
       "groups": ["skipper"],
       "records": 286,
-      "months": [0, 0, 1, 23, 42, 81, 27, 38, 104, 29, 0, 0]
+      "months": [0, 0, 1, 23, 42, 81, 27, 38, 104, 29, 0, 0],
+      "taxonId": 1363180,
+      "wiki": {
+        "title": "Wallengrenia otho",
+        "url": "https://en.wikipedia.org/wiki/Wallengrenia_otho",
+        "summary": "Wallengrenia otho, the southern broken dash or broken dash skipper, is a butterfly of the family Hesperiidae. It was originally described by Smith in 1797. It is found from eastern Texas and the southeastern United States, south through the West Indies and Central America to Argentina."
+      }
     },
     "northern_broken_dash": {
       "name": "Northern Broken-Dash",
@@ -1815,7 +2350,13 @@ window.GUIDE_DATA = {
       "note": "Best told from Southern Broken-Dash by the crisper, better-aligned, higher-contrast pale band on the hindwing underside; ranges broadly overlap so wing pattern is the safest clue.",
       "groups": ["skipper"],
       "records": 38,
-      "months": [0, 0, 0, 0, 3, 12, 0, 1, 11, 11, 0, 0]
+      "months": [0, 0, 0, 0, 3, 12, 0, 1, 11, 11, 0, 0],
+      "taxonId": 1363179,
+      "wiki": {
+        "title": "Wallengrenia egeremet",
+        "url": "https://en.wikipedia.org/wiki/Wallengrenia_egeremet",
+        "summary": "Wallengrenia egeremet, the northern broken dash , is a butterfly of the family Hesperiidae. It is found in North America from southern Maine and southern Ontario, west across the Great Lakes states to southeastern North Dakota, south to central Florida, the Gulf Coast and south-eastern Texas."
+      }
     },
     "ocola_skipper": {
       "name": "Ocola Skipper",
@@ -1835,7 +2376,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 393,
-      "months": [2, 1, 0, 0, 3, 2, 14, 59, 94, 131, 100, 20]
+      "months": [2, 1, 0, 0, 3, 2, 14, 59, 94, 131, 100, 20],
+      "taxonId": 147931,
+      "wiki": {
+        "title": "Panoquina ocola",
+        "url": "https://en.wikipedia.org/wiki/Panoquina_ocola",
+        "summary": "Panoquina ocola, the ocola skipper or long-winged skipper, is a species of butterfly of the family Hesperiidae. It is found in Paraguay north through tropical America and the West Indies to south Texas, and strays occur north to southeast Arizona, Kansas, Illinois, Michigan, southern Ontario, and New York."
+      }
     },
     "broad_winged_skipper": {
       "name": "Broad-Winged Skipper",
@@ -1855,7 +2402,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 169,
-      "months": [1, 2, 8, 37, 13, 16, 20, 23, 18, 31, 13, 0]
+      "months": [1, 2, 8, 37, 13, 16, 20, 23, 18, 31, 13, 0],
+      "taxonId": 58511,
+      "wiki": {
+        "title": "Poanes viator",
+        "url": "https://en.wikipedia.org/wiki/Poanes_viator",
+        "summary": "Poanes viator, the broad-winged skipper, is a skipper butterfly found in North America."
+      }
     },
     "delaware_skipper": {
       "name": "Delaware Skipper",
@@ -1875,7 +2428,14 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 52,
-      "months": [0, 0, 0, 4, 0, 3, 9, 14, 17, 6, 0, 0]
+      "months": [0, 0, 0, 4, 0, 3, 9, 14, 17, 6, 0, 0],
+      "taxonId": 58509,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Anatrytone logan",
+        "url": "https://en.wikipedia.org/wiki/Anatrytone_logan",
+        "summary": "Anatrytone logan, the Delaware skipper, is a North American butterfly. It is a member of the subfamily Hesperiinae, the grass skippers. This skipper ranges from the southern Canadian Prairies and southern Ontario through the midwestern and eastern United States."
+      }
     },
     "byssus_skipper": {
       "name": "Byssus Skipper",
@@ -1895,7 +2455,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 4,
-      "months": [0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0],
+      "taxonId": 204814,
+      "wiki": {
+        "title": "Problema byssus",
+        "url": "https://en.wikipedia.org/wiki/Problema_byssus",
+        "summary": "Problema byssus, the byssus skipper or bunchgrass skipper, is a butterfly of the family Hesperiidae. It is found along the Atlantic coastal plain of North America, from North Carolina south to Florida and the Gulf States and from northern Indiana west to Iowa and south to Missouri and Kansas."
+      }
     },
     "eufala_skipper": {
       "name": "Eufala Skipper",
@@ -1915,7 +2481,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 44,
-      "months": [0, 0, 0, 1, 1, 8, 0, 3, 10, 17, 4, 1]
+      "months": [0, 0, 0, 1, 1, 8, 0, 3, 10, 17, 4, 1],
+      "taxonId": 59195,
+      "wiki": {
+        "title": "Lerodea eufala",
+        "url": "https://en.wikipedia.org/wiki/Lerodea_eufala",
+        "summary": "Lerodea eufala, the Eufala skipper or rice leaffolder, is a species of butterfly in the family Hesperiidae. It is found from the coast of Georgia, south through Florida and west across the southern United States to southern California, south through Mexico and Central America to Patagonia."
+      }
     },
     "crossline_skipper": {
       "name": "Crossline Skipper",
@@ -1936,7 +2508,13 @@ window.GUIDE_DATA = {
       "note": "Very close to Tawny-Edged Skipper; males are best told by the shorter, thicker, more sharply bent forewing stigma and slightly less extensive orange patch.",
       "groups": ["skipper"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 1650174,
+      "wiki": {
+        "title": "Polites origenes",
+        "url": "https://en.wikipedia.org/wiki/Polites_origenes",
+        "summary": "Polites origenes, the crossline skipper, is a butterfly in the family Hesperiidae. It is found in the eastern United States, excepting Florida, southern Ontario, and Quebec."
+      }
     },
     "tawny_edged_skipper": {
       "name": "Tawny-Edged Skipper",
@@ -1957,7 +2535,13 @@ window.GUIDE_DATA = {
       "note": "Distinguished from Crossline Skipper mainly by the male's longer, straighter, thinner stigma and more extensive orange forewing patch; females are best separated by range and habitat context.",
       "groups": ["skipper"],
       "records": 58,
-      "months": [0, 0, 4, 11, 2, 6, 11, 8, 3, 12, 1, 0]
+      "months": [0, 0, 4, 11, 2, 6, 11, 8, 3, 12, 1, 0],
+      "taxonId": 58506,
+      "wiki": {
+        "title": "Polites themistocles",
+        "url": "https://en.wikipedia.org/wiki/Polites_themistocles",
+        "summary": "Polites themistocles, the tawny-edged skipper, is a North American butterfly in the family Hesperiidae."
+      }
     },
     "obscure_skipper": {
       "name": "Obscure Skipper",
@@ -1977,7 +2561,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 35,
-      "months": [0, 0, 0, 0, 0, 0, 0, 2, 5, 23, 4, 1]
+      "months": [0, 0, 0, 0, 0, 0, 0, 2, 5, 23, 4, 1],
+      "taxonId": 226902,
+      "wiki": {
+        "title": "Panoquina panoquinoides",
+        "url": "https://en.wikipedia.org/wiki/Panoquina_panoquinoides",
+        "summary": "Panoquina panoquinoides, known generally as the obscure skipper or beach skipper, is a species of grass skipper in the butterfly family Hesperiidae. It is found in the Caribbean Sea, North America, and South America."
+      }
     },
     "three_spotted_skipper": {
       "name": "Three-Spotted Skipper",
@@ -1997,7 +2587,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 218000,
+      "wiki": {
+        "title": "Cymaenes tripunctus",
+        "url": "https://en.wikipedia.org/wiki/Cymaenes_tripunctus",
+        "summary": "Cymaenes tripunctus, known generally as the three-spotted skipper or dingy dotted skipper, is a species of grass skipper in the butterfly family Hesperiidae. It is found in the Caribbean Sea, Central America, Florida, and South America."
+      }
     },
     "twin_spot_skipper": {
       "name": "Twin-spot Skipper",
@@ -2017,7 +2613,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper", "rare"],
       "records": 33,
-      "months": [0, 0, 0, 6, 7, 2, 0, 13, 7, 0, 0, 0]
+      "months": [0, 0, 0, 6, 7, 2, 0, 13, 7, 0, 0, 0],
+      "taxonId": 226361,
+      "wiki": {
+        "title": "Oligoria maculata",
+        "url": "https://en.wikipedia.org/wiki/Oligoria_maculata",
+        "summary": "Oligoria maculata, the twin-spot skipper, is a species of butterfly in the family Hesperiidae. It is found in the United States along the coast of North Carolina south through Florida and west along the Gulf Coast to east Texas. Strays can be found as far north as Pennsylvania, Maryland and New Jersey."
+      }
     },
     "salt_marsh_skipper": {
       "name": "Salt Marsh Skipper",
@@ -2037,7 +2639,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper", "rare"],
       "records": 73,
-      "months": [0, 0, 3, 6, 2, 8, 0, 8, 16, 30, 2, 0]
+      "months": [0, 0, 3, 6, 2, 8, 0, 8, 16, 30, 2, 0],
+      "taxonId": 126606,
+      "wiki": {
+        "title": "Panoquina panoquin",
+        "url": "https://en.wikipedia.org/wiki/Panoquina_panoquin",
+        "summary": "Panoquina panoquin, the salt marsh skipper, is a butterfly of the family Hesperiidae. It is found along the Atlantic Coast of the United States, from New York south to Florida and the Florida Keys, west along the Gulf Coast to southern Texas."
+      }
     },
     "aarons_skipper": {
       "name": "Aaron's Skipper",
@@ -2057,7 +2665,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper", "rare"],
       "records": 12,
-      "months": [0, 0, 0, 1, 0, 0, 0, 0, 3, 8, 0, 0]
+      "months": [0, 0, 0, 1, 0, 0, 0, 0, 3, 8, 0, 0],
+      "taxonId": 228426,
+      "wiki": {
+        "title": "Poanes aaroni",
+        "url": "https://en.wikipedia.org/wiki/Poanes_aaroni",
+        "summary": "Poanes aaroni, the saffron skipper, is a North American butterfly from the skipper family (Hesperiidae) which occurs in salt marshes along the Atlantic coast."
+      }
     },
     "yehl_skipper": {
       "name": "Yehl Skipper",
@@ -2077,7 +2691,13 @@ window.GUIDE_DATA = {
       ],
       "groups": ["skipper", "rare"],
       "records": 34,
-      "months": [0, 0, 0, 0, 1, 9, 0, 0, 15, 15, 0, 0]
+      "months": [0, 0, 0, 0, 1, 9, 0, 0, 15, 15, 0, 0],
+      "taxonId": 202432,
+      "wiki": {
+        "title": "Poanes yehl",
+        "url": "https://en.wikipedia.org/wiki/Poanes_yehl",
+        "summary": "Poanes yehl, the Yehl skipper, is a butterfly of the family Hesperiidae. It is found from southeastern Virginia west to southwestern Missouri and south to eastern Texas, the Gulf Coast and northern Florida."
+      }
     },
     "dukes_skipper": {
       "name": "Duke's Skipper",
@@ -2098,7 +2718,13 @@ window.GUIDE_DATA = {
       "note": "Easily confused with Palatka Skipper where the two overlap in swamp sedges; Duke's Skipper is smaller and darker overall, with a muted, low-contrast pale hindwing patch rather than Palatka's larger, sharply contrasting one.",
       "groups": ["skipper", "rare"],
       "records": 78,
-      "months": [0, 0, 0, 8, 8, 2, 22, 24, 19, 8, 0, 0]
+      "months": [0, 0, 0, 8, 8, 2, 22, 24, 19, 8, 0, 0],
+      "taxonId": 205859,
+      "wiki": {
+        "title": "Euphyes dukesi",
+        "url": "https://en.wikipedia.org/wiki/Euphyes_dukesi",
+        "summary": "Euphyes dukesi, or Dukes' skipper, is a butterfly of the family Hesperiidae. It lives in the eastern United States and in a small portion of southern Ontario, Canada, in three distinct populations. Preferred habitats are shaded wetlands, with various species of sedge plants it uses as host plants for its larvae."
+      }
     },
     "palatka_skipper": {
       "name": "Palatka Skipper",
@@ -2119,7 +2745,13 @@ window.GUIDE_DATA = {
       "note": "Compare carefully with Duke's Skipper in shared swamp habitat; Palatka Skipper runs noticeably larger with a bolder, more contrasting pale ventral hindwing patch, while Duke's Skipper is smaller, darker, and more subdued.",
       "groups": ["skipper", "rare"],
       "records": 23,
-      "months": [0, 0, 3, 10, 3, 0, 2, 0, 3, 2, 0, 0]
+      "months": [0, 0, 3, 10, 3, 0, 2, 0, 3, 2, 0, 0],
+      "taxonId": 219784,
+      "wiki": {
+        "title": "Euphyes pilatka",
+        "url": "https://en.wikipedia.org/wiki/Euphyes_pilatka",
+        "summary": "Euphyes pilatka, the Palatka skipper or saw-grass skipper, is a butterfly of the family Hesperiidae. It is found in the United States from southeastern Virginia south to peninsular Florida and the Florida Keys, then west along the Gulf Coast to southern Mississippi."
+      }
     }
   },
   "key": {

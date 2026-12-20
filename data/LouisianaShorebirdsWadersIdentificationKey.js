@@ -24,6 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
+  "resources": ["ebird", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Shorebirds & Waders",
     "description": "Herons, egrets, ibis, rails, and shorebirds — identify 52 Louisiana wading and shorebird species across marshes, mudflats, and coastline.",
@@ -53,7 +54,15 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Year-round resident",
       "records": 2444,
-      "months": [267, 169, 232, 318, 204, 133, 168, 127, 164, 319, 277, 290]
+      "months": [267, 169, 232, 318, 204, 133, 168, 127, 164, 319, 277, 290],
+      "taxonId": 4956,
+      "ebird": "grbher3",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Great blue heron",
+        "url": "https://en.wikipedia.org/wiki/Great_blue_heron",
+        "summary": "The great blue heron is a large wading bird in the heron family (Ardeidae), common near shores of open water and wetlands over most of North and Central America, as well as Northwestern South America, the Caribbean, and the Galápagos Islands. It is occasionally found in the Azores and is a rare vagrant to Europe."
+      }
     },
     "great_egret": {
       "name": "Great Egret",
@@ -71,7 +80,15 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Year-round resident",
       "records": 4292,
-      "months": [432, 341, 398, 573, 300, 243, 289, 254, 354, 526, 516, 469]
+      "months": [432, 341, 398, 573, 300, 243, 289, 254, 354, 526, 516, 469],
+      "taxonId": 144455,
+      "ebird": "greegr",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Great egret",
+        "url": "https://en.wikipedia.org/wiki/Great_egret",
+        "summary": "The great egret, also known as the common egret, large egret, great white egret, or great white heron, is a large, widely distributed egret. The four subspecies occur in Asia, Africa, the Americas, and Europe."
+      }
     },
     "snowy_egret": {
       "name": "Snowy Egret",
@@ -90,7 +107,15 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Year-round resident (more numerous in summer)",
       "records": 1573,
-      "months": [137, 126, 179, 233, 130, 89, 85, 84, 106, 180, 150, 197]
+      "months": [137, 126, 179, 233, 130, 89, 85, 84, 106, 180, 150, 197],
+      "taxonId": 4940,
+      "ebird": "snoegr",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Snowy egret",
+        "url": "https://en.wikipedia.org/wiki/Snowy_egret",
+        "summary": "The snowy egret is a small white heron. The genus name comes from Provençal French for the little egret, aigrette, which is a diminutive of aigron, 'heron'. The species name thula is the Mapudungun term for the black-necked swan, applied to this species in error by Chilean naturalist Juan Ignacio Molina in 1782."
+      }
     },
     "little_blue_heron": {
       "name": "Little Blue Heron",
@@ -109,7 +134,15 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Year-round resident",
       "records": 1706,
-      "months": [96, 105, 167, 234, 153, 110, 189, 191, 158, 197, 135, 136]
+      "months": [96, 105, 167, 234, 153, 110, 189, 191, 158, 197, 135, 136],
+      "taxonId": 4937,
+      "ebird": "libher",
+      "status": {"iucn": "LC", "louisiana": "S3N,S5B"},
+      "wiki": {
+        "title": "Little blue heron",
+        "url": "https://en.wikipedia.org/wiki/Little_blue_heron",
+        "summary": "The little blue heron is a small heron of the genus Egretta. It is a small, darkly colored heron with a two-toned bill. Juveniles are entirely white, bearing resemblance to the snowy egret. During the breeding season, adults develop different coloration on the head, legs, and feet."
+      }
     },
     "tricolored_heron": {
       "name": "Tricolored Heron",
@@ -127,7 +160,15 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Year-round resident",
       "records": 886,
-      "months": [63, 47, 75, 160, 68, 58, 69, 81, 90, 125, 75, 75]
+      "months": [63, 47, 75, 160, 68, 58, 69, 81, 90, 125, 75, 75],
+      "taxonId": 4938,
+      "ebird": "triher",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Tricolored heron",
+        "url": "https://en.wikipedia.org/wiki/Tricolored_heron",
+        "summary": "The tricolored heron, formerly known as the Louisiana heron, is a small species of heron native to coastal parts of the Americas. The species is more solitary than other species of heron in the Americas and eats a diet consisting mostly of small fish."
+      }
     },
     "cattle_egret": {
       "name": "Cattle Egret",
@@ -146,7 +187,14 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Summer resident",
       "records": 910,
-      "months": [40, 43, 68, 213, 142, 101, 117, 76, 64, 64, 53, 51]
+      "months": [40, 43, 68, 213, 142, 101, 117, 76, 64, 64, 53, 51],
+      "taxonId": 411086,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Cattle egret",
+        "url": "https://en.wikipedia.org/wiki/Cattle_egret",
+        "summary": "The cattle egrets are a cosmopolitan clade of herons in the genus Ardea found in the tropics, subtropics, warm temperate, and increasingly in cooler temperate zones."
+      }
     },
     "green_heron": {
       "name": "Green Heron",
@@ -168,7 +216,14 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Summer resident",
       "records": 1375,
-      "months": [20, 22, 61, 325, 221, 201, 233, 183, 127, 42, 24, 26]
+      "months": [20, 22, 61, 325, 221, 201, 233, 183, 127, 42, 24, 26],
+      "taxonId": 5020,
+      "ebird": "grnher",
+      "wiki": {
+        "title": "Green heron",
+        "url": "https://en.wikipedia.org/wiki/Green_heron",
+        "summary": "The green heron is a small heron of North and Central America. Butorides is from Middle English butor \"bittern\" and Ancient Greek -oides, \"resembling\", and virescens is Latin for \"greenish\"."
+      }
     },
     "black_crowned_night_heron": {
       "name": "Black-crowned Night-Heron",
@@ -190,7 +245,15 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Year-round resident",
       "records": 2264,
-      "months": [48, 43, 128, 486, 393, 342, 341, 234, 179, 138, 62, 64]
+      "months": [48, 43, 128, 486, 393, 342, 341, 234, 179, 138, 62, 64],
+      "taxonId": 4981,
+      "ebird": "bcnher",
+      "status": {"iucn": "LC", "louisiana": "S3N,S5B"},
+      "wiki": {
+        "title": "Black-crowned night heron",
+        "url": "https://en.wikipedia.org/wiki/Black-crowned_night_heron",
+        "summary": "The black-crowned night heron or black-capped night heron, commonly shortened to just night heron in Eurasia, is a medium-sized heron found throughout a large part of the world, including parts of Africa, Asia, Europe, and North and South America."
+      }
     },
     "yellow_crowned_night_heron": {
       "name": "Yellow-crowned Night-Heron",
@@ -212,7 +275,15 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Summer resident",
       "records": 1606,
-      "months": [2, 2, 76, 383, 307, 283, 278, 196, 127, 65, 18, 9]
+      "months": [2, 2, 76, 383, 307, 283, 278, 196, 127, 65, 18, 9],
+      "taxonId": 4999,
+      "ebird": "ycnher",
+      "status": {"iucn": "LC", "louisiana": "S2N,S5B"},
+      "wiki": {
+        "title": "Yellow-crowned night heron",
+        "url": "https://en.wikipedia.org/wiki/Yellow-crowned_night_heron",
+        "summary": "The yellow-crowned night heron is one of two species of night heron in the genus Nyctanassa. Unlike the black-crowned night heron, which has a worldwide distribution, the yellow-crowned is restricted to the Americas."
+      }
     },
     "white_ibis": {
       "name": "White Ibis",
@@ -230,7 +301,15 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Year-round resident",
       "records": 3160,
-      "months": [231, 290, 309, 308, 190, 176, 243, 267, 323, 473, 388, 317]
+      "months": [231, 290, 309, 308, 190, 176, 243, 267, 323, 473, 388, 317],
+      "taxonId": 3751,
+      "ebird": "whiibi",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American white ibis",
+        "url": "https://en.wikipedia.org/wiki/American_white_ibis",
+        "summary": "The American white ibis is a species of bird in the ibis family, Threskiornithidae. It is found from the southern half of the US East Coast, along the Gulf Coast states and south through most of the Caribbean coastal regions of Central America."
+      }
     },
     "glossy_ibis": {
       "name": "Glossy Ibis",
@@ -248,7 +327,15 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Summer resident, some winter",
       "records": 111,
-      "months": [6, 10, 8, 37, 9, 6, 15, 4, 3, 2, 5, 8]
+      "months": [6, 10, 8, 37, 9, 6, 15, 4, 3, 2, 5, 8],
+      "taxonId": 3756,
+      "ebird": "gloibi",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Glossy ibis",
+        "url": "https://en.wikipedia.org/wiki/Glossy_ibis",
+        "summary": "The glossy ibis is a water bird in the order Pelecaniformes and the ibis and spoonbill family Threskiornithidae. The scientific name derives from Ancient Greek plegados and Latin, falcis, both meaning \"sickle\" and referring to the distinctive shape of the bill."
+      }
     },
     "roseate_spoonbill": {
       "name": "Roseate Spoonbill",
@@ -270,7 +357,15 @@ window.GUIDE_DATA = {
       "groups": ["wading"],
       "season": "Year-round resident",
       "records": 929,
-      "months": [48, 43, 105, 147, 59, 65, 87, 82, 87, 114, 111, 56]
+      "months": [48, 43, 105, 147, 59, 65, 87, 82, 87, 114, 111, 56],
+      "taxonId": 62529,
+      "ebird": "rosspo1",
+      "status": {"iucn": "LC", "louisiana": "S3"},
+      "wiki": {
+        "title": "Roseate spoonbill",
+        "url": "https://en.wikipedia.org/wiki/Roseate_spoonbill",
+        "summary": "The roseate spoonbill is a social wading bird of the ibis and spoonbill family, Threskiornithidae. It is a resident breeder in both South and North America. The roseate spoonbill's pink color is diet-derived, consisting of the carotenoid pigment canthaxanthin, like the American flamingo."
+      }
     },
     "wood_stork": {
       "name": "Wood Stork",
@@ -293,7 +388,15 @@ window.GUIDE_DATA = {
       "groups": ["wading", "rare"],
       "season": "Summer & fall visitor (post-breeding)",
       "records": 212,
-      "months": [0, 5, 0, 5, 5, 13, 76, 59, 48, 17, 2, 0]
+      "months": [0, 5, 0, 5, 5, 13, 76, 59, 48, 17, 2, 0],
+      "taxonId": 4742,
+      "ebird": "woosto",
+      "status": {"iucn": "LC", "louisiana": "S3N", "us": "Threatened"},
+      "wiki": {
+        "title": "Wood stork",
+        "url": "https://en.wikipedia.org/wiki/Wood_stork",
+        "summary": "The wood stork is a large wading bird in the family Ciconiidae (storks). Originally described in 1758 by Carl Linnaeus, this stork is native to the subtropics and tropics of the Americas, where it persists in habitats with fluctuating water levels. It is the only stork species that breeds in North America."
+      }
     },
     "sandhill_crane": {
       "name": "Sandhill Crane",
@@ -316,7 +419,15 @@ window.GUIDE_DATA = {
       "groups": ["wading", "rare"],
       "season": "Year-round resident (local), also winter visitor",
       "records": 115,
-      "months": [45, 18, 5, 4, 1, 0, 0, 0, 0, 2, 12, 30]
+      "months": [45, 18, 5, 4, 1, 0, 0, 0, 0, 2, 12, 30],
+      "taxonId": 508048,
+      "ebird": "sancra",
+      "status": {"louisiana": "S2N", "iucn": "LC"},
+      "wiki": {
+        "title": "Sandhill crane",
+        "url": "https://en.wikipedia.org/wiki/Sandhill_crane",
+        "summary": "The sandhill crane is a species of large crane of North America and extreme northeastern Siberia. The common name of this bird refers to its habitat, such as the Platte River, on the edge of Nebraska's Sandhills on the American Great Plains. Sandhill cranes are known to frequent the edges of bodies of water."
+      }
     },
     "king_rail": {
       "name": "King Rail",
@@ -335,7 +446,15 @@ window.GUIDE_DATA = {
       "groups": ["marsh", "rare"],
       "season": "Year-round resident",
       "records": 172,
-      "months": [4, 12, 17, 46, 20, 23, 20, 3, 0, 17, 14, 7]
+      "months": [4, 12, 17, 46, 20, 23, 20, 3, 0, 17, 14, 7],
+      "taxonId": 367715,
+      "ebird": "kinrai4",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "King rail",
+        "url": "https://en.wikipedia.org/wiki/King_rail",
+        "summary": "The king rail is a large, mostly brown rail native to North America, where it breeds in marshes."
+      }
     },
     "clapper_rail": {
       "name": "Clapper Rail",
@@ -358,7 +477,15 @@ window.GUIDE_DATA = {
       "groups": ["marsh"],
       "season": "Year-round resident",
       "records": 236,
-      "months": [15, 7, 16, 66, 24, 26, 21, 16, 3, 34, 16, 7]
+      "months": [15, 7, 16, 66, 24, 26, 21, 16, 3, 34, 16, 7],
+      "taxonId": 367477,
+      "ebird": "clarai11",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Clapper rail",
+        "url": "https://en.wikipedia.org/wiki/Clapper_rail",
+        "summary": "The clapper rail is a member of the rail family, Rallidae. The taxonomy for this species is confusing and still being determined. It is a large brown rail that is resident in wetlands along the Atlantic coasts of the eastern United States, eastern Mexico and some Caribbean islands."
+      }
     },
     "sora": {
       "name": "Sora",
@@ -380,7 +507,15 @@ window.GUIDE_DATA = {
       "groups": ["marsh"],
       "season": "Winter resident & migrant",
       "records": 230,
-      "months": [17, 18, 17, 106, 15, 0, 0, 1, 11, 31, 19, 12]
+      "months": [17, 18, 17, 106, 15, 0, 0, 1, 11, 31, 19, 12],
+      "taxonId": 162,
+      "ebird": "sora",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Sora (bird)",
+        "url": "https://en.wikipedia.org/wiki/Sora_(bird)",
+        "summary": "The sora, sora rail or Carolina crake is a small waterbird of the rail family Rallidae, sometimes also referred to as the sora rail or sora crake, that occurs throughout much of North America. The genus name Porzana is derived from Venetian terms for small rails, and the specific carolina refers to the Carolina Colony."
+      }
     },
     "purple_gallinule": {
       "name": "Purple Gallinule",
@@ -402,7 +537,15 @@ window.GUIDE_DATA = {
       "groups": ["marsh"],
       "season": "Summer resident",
       "records": 364,
-      "months": [4, 2, 7, 134, 64, 29, 60, 45, 12, 28, 9, 9]
+      "months": [4, 2, 7, 134, 64, 29, 60, 45, 12, 28, 9, 9],
+      "taxonId": 519,
+      "ebird": "purgal2",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American purple gallinule",
+        "url": "https://en.wikipedia.org/wiki/American_purple_gallinule",
+        "summary": "The purple gallinule is a species of swamphen found in the Americas. It is in the order Gruiformes, meaning \"crane-like\", an order which also contains cranes, rails, and crakes. The purple gallinule is a rail species, placing it into the family Rallidae. It is also known locally as the yellow-legged gallinule."
+      }
     },
     "common_gallinule": {
       "name": "Common Gallinule",
@@ -424,7 +567,15 @@ window.GUIDE_DATA = {
       "groups": ["marsh"],
       "season": "Year-round resident",
       "records": 1121,
-      "months": [101, 88, 108, 156, 85, 80, 108, 97, 64, 134, 106, 96]
+      "months": [101, 88, 108, 156, 85, 80, 108, 97, 64, 134, 106, 96],
+      "taxonId": 144479,
+      "ebird": "comgal1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Common gallinule",
+        "url": "https://en.wikipedia.org/wiki/Common_gallinule",
+        "summary": "The common gallinule is a bird in the family Rallidae. It was split from the common moorhen by the American Ornithologists' Union in July 2011. It lives around well-vegetated marshes, ponds, canals, and other wetlands in the Americas."
+      }
     },
     "american_coot": {
       "name": "American Coot",
@@ -446,7 +597,15 @@ window.GUIDE_DATA = {
       "groups": ["marsh"],
       "season": "Winter resident",
       "records": 979,
-      "months": [144, 150, 182, 73, 13, 3, 7, 5, 6, 110, 182, 201]
+      "months": [144, 150, 182, 73, 13, 3, 7, 5, 6, 110, 182, 201],
+      "taxonId": 473,
+      "ebird": "y00475",
+      "status": {"louisiana": "S3S4B,S5N", "iucn": "LC"},
+      "wiki": {
+        "title": "American coot",
+        "url": "https://en.wikipedia.org/wiki/American_coot",
+        "summary": "The American coot, also known as a mud hen or pouldeau, is a bird of the family Rallidae. Though commonly mistaken for ducks, American coots are only distantly related to ducks, belonging to a separate order."
+      }
     },
     "killdeer": {
       "name": "Killdeer",
@@ -468,7 +627,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Year-round resident",
       "records": 0,
-      "months": [130, 95, 115, 237, 137, 100, 58, 74, 69, 85, 99, 103]
+      "months": [130, 95, 115, 237, 137, 100, 58, 74, 69, 85, 99, 103],
+      "taxonId": 4793,
+      "ebird": "killde",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Killdeer",
+        "url": "https://en.wikipedia.org/wiki/Killdeer",
+        "summary": "The killdeer is a large plover found in the Americas. Its shrill, two-syllable call is often heard, sounding like \"kill deer\". It was described and given its current scientific name in 1758 by Carl Linnaeus in the 10th edition of his Systema Naturae. Three subspecies are described."
+      }
     },
     "black_necked_stilt": {
       "name": "Black-necked Stilt",
@@ -490,7 +657,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Summer resident",
       "records": 717,
-      "months": [31, 17, 83, 204, 102, 45, 69, 56, 49, 51, 31, 29]
+      "months": [31, 17, 83, 204, 102, 45, 69, 56, 49, 51, 31, 29],
+      "taxonId": 4836,
+      "ebird": "bknsti",
+      "status": {"louisiana": "S3N, S5B"},
+      "wiki": {
+        "title": "Black-necked stilt",
+        "url": "https://en.wikipedia.org/wiki/Black-necked_stilt",
+        "summary": "The black-necked stilt, also called the pied stilt, is a locally abundant shorebird of North and South American wetlands and coastlines."
+      }
     },
     "american_avocet": {
       "name": "American Avocet",
@@ -512,7 +687,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Winter resident & migrant",
       "records": 290,
-      "months": [10, 10, 25, 105, 30, 10, 6, 12, 12, 33, 43, 20]
+      "months": [10, 10, 25, 105, 30, 10, 6, 12, 12, 33, 43, 20],
+      "taxonId": 4885,
+      "ebird": "ameavo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American avocet",
+        "url": "https://en.wikipedia.org/wiki/American_avocet",
+        "summary": "The American avocet is a large wader in the avocet and stilt family, Recurvirostridae, found in North America. It spends much of its time foraging in shallow water or on mud flats, often sweeping its bill from side to side in water as it seeks crustacean and insect prey."
+      }
     },
     "greater_yellowlegs": {
       "name": "Greater Yellowlegs",
@@ -534,7 +717,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant & winter resident",
       "records": 320,
-      "months": [43, 28, 58, 75, 6, 1, 8, 8, 12, 45, 40, 22]
+      "months": [43, 28, 58, 75, 6, 1, 8, 8, 12, 45, 40, 22],
+      "taxonId": 3892,
+      "ebird": "greyel",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Greater yellowlegs",
+        "url": "https://en.wikipedia.org/wiki/Greater_yellowlegs",
+        "summary": "The greater yellowlegs is a large shorebird in the family Scolopacidae. It breeds in central Canada and southern Alaska and winters in southern North America, Central America, the West Indies and South America."
+      }
     },
     "lesser_yellowlegs": {
       "name": "Lesser Yellowlegs",
@@ -556,7 +747,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall), some winter",
       "records": 272,
-      "months": [3, 4, 28, 162, 20, 2, 25, 15, 8, 17, 2, 6]
+      "months": [3, 4, 28, 162, 20, 2, 25, 15, 8, 17, 2, 6],
+      "taxonId": 3893,
+      "ebird": "lesyel",
+      "status": {"iucn": "VU"},
+      "wiki": {
+        "title": "Lesser yellowlegs",
+        "url": "https://en.wikipedia.org/wiki/Lesser_yellowlegs",
+        "summary": "The lesser yellowlegs is a medium-sized shorebird. It breeds in the boreal forest region of North America, and winters from the south of North America, to the far south of South America."
+      }
     },
     "spotted_sandpiper": {
       "name": "Spotted Sandpiper",
@@ -577,7 +776,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall), some winter",
       "records": 360,
-      "months": [26, 21, 10, 72, 55, 0, 29, 46, 42, 28, 32, 46]
+      "months": [26, 21, 10, 72, 55, 0, 29, 46, 42, 28, 32, 46],
+      "taxonId": 72458,
+      "ebird": "sposan",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Spotted sandpiper",
+        "url": "https://en.wikipedia.org/wiki/Spotted_sandpiper",
+        "summary": "The spotted sandpiper is a small shorebird. Together with its sister species the common sandpiper, it makes up the genus Actitis. They replace each other geographically; stray birds may settle down with breeders of the other species and hybridize."
+      }
     },
     "american_woodcock": {
       "name": "American Woodcock",
@@ -600,7 +807,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Winter resident, local breeder",
       "records": 91,
-      "months": [15, 12, 1, 1, 0, 1, 0, 1, 0, 4, 52, 32]
+      "months": [15, 12, 1, 1, 0, 1, 0, 1, 0, 4, 52, 32],
+      "taxonId": 3936,
+      "ebird": "amewoo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American woodcock",
+        "url": "https://en.wikipedia.org/wiki/American_woodcock",
+        "summary": "The American woodcock, sometimes colloquially referred to as the timberdoodle, mudbat, becasse, bogsucker, brush snipe, night partridge, or Labrador twister is a small shorebird species found primarily in the eastern half of North America."
+      }
     },
     "least_bittern": {
       "name": "Least Bittern",
@@ -622,7 +837,15 @@ window.GUIDE_DATA = {
       "groups": ["wading", "marsh"],
       "season": "Summer resident (some winter in south Louisiana)",
       "records": 157,
-      "months": [2, 2, 0, 54, 41, 18, 30, 11, 2, 4, 1, 0]
+      "months": [2, 2, 0, 54, 41, 18, 30, 11, 2, 4, 1, 0],
+      "taxonId": 1578960,
+      "ebird": "leabit",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Least bittern",
+        "url": "https://en.wikipedia.org/wiki/Least_bittern",
+        "summary": "The least bittern is a small heron, the smallest member of the family Ardeidae found in the Americas. This species was formerly placed in the genus Ixobrychus."
+      }
     },
     "american_bittern": {
       "name": "American Bittern",
@@ -644,7 +867,15 @@ window.GUIDE_DATA = {
       "groups": ["wading", "marsh"],
       "season": "Winter resident",
       "records": 90,
-      "months": [11, 7, 18, 19, 5, 0, 0, 0, 4, 14, 10, 9]
+      "months": [11, 7, 18, 19, 5, 0, 0, 0, 4, 14, 10, 9],
+      "taxonId": 5034,
+      "ebird": "amebit",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American bittern",
+        "url": "https://en.wikipedia.org/wiki/American_bittern",
+        "summary": "The American bittern is a species of wading bird in the heron family. It has a Nearctic distribution, breeding in Canada and the northern and central parts of the United States, and wintering in the U.S. Gulf Coast states, all of Florida into the Everglades, the Caribbean islands and parts of Central America."
+      }
     },
     "reddish_egret": {
       "name": "Reddish Egret",
@@ -667,7 +898,15 @@ window.GUIDE_DATA = {
       "groups": ["wading", "rare"],
       "season": "Summer resident (some winter in south)",
       "records": 189,
-      "months": [5, 1, 11, 42, 22, 27, 16, 22, 21, 22, 12, 2]
+      "months": [5, 1, 11, 42, 22, 27, 16, 22, 21, 22, 12, 2],
+      "taxonId": 4948,
+      "ebird": "redegr",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Reddish egret",
+        "url": "https://en.wikipedia.org/wiki/Reddish_egret",
+        "summary": "The reddish egret is a medium-sized heron that is a resident breeder in Central America, the Bahamas, the Caribbean, the Gulf Coast of the United States, and Mexico. The egret is known for its unusual foraging behavior compared to other herons as well as its association with mud flats, its habitat of choice."
+      }
     },
     "limpkin": {
       "name": "Limpkin",
@@ -690,7 +929,15 @@ window.GUIDE_DATA = {
       "groups": ["wading", "rare"],
       "season": "Year-round resident, rare/local",
       "records": 857,
-      "months": [102, 90, 126, 111, 37, 27, 37, 40, 65, 98, 124, 118]
+      "months": [102, 90, 126, 111, 37, 27, 37, 40, 65, 98, 124, 118],
+      "taxonId": 7,
+      "ebird": "limpki",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Limpkin",
+        "url": "https://en.wikipedia.org/wiki/Limpkin",
+        "summary": "The limpkin is a large wading bird related to rails and cranes, and the only extant species in the family Aramidae. It is found mostly in wetlands in warm parts of the Americas, from Florida to northern Argentina, but individuals have been reported as far north as Wisconsin, and Southern Ontario."
+      }
     },
     "virginia_rail": {
       "name": "Virginia Rail",
@@ -712,7 +959,15 @@ window.GUIDE_DATA = {
       "groups": ["marsh"],
       "season": "Winter resident",
       "records": 78,
-      "months": [4, 3, 1, 5, 1, 0, 0, 1, 11, 39, 17, 7]
+      "months": [4, 3, 1, 5, 1, 0, 0, 1, 11, 39, 17, 7],
+      "taxonId": 243,
+      "ebird": "virrai",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Virginia rail",
+        "url": "https://en.wikipedia.org/wiki/Virginia_rail",
+        "summary": "The Virginia rail is a small waterbird, of the family Rallidae. These birds remain fairly common despite continuing loss of habitat, but are secretive by nature and more often heard than seen. They are also considered a game species in some provinces and states, though rarely hunted."
+      }
     },
     "black_rail": {
       "name": "Black Rail",
@@ -735,7 +990,15 @@ window.GUIDE_DATA = {
       "groups": ["marsh", "rare"],
       "season": "Rare year-round resident, local",
       "records": 6,
-      "months": [0, 2, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0]
+      "months": [0, 2, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0],
+      "taxonId": 316,
+      "ebird": "blkrai",
+      "status": {"iucn": "EN"},
+      "wiki": {
+        "title": "Black rail",
+        "url": "https://en.wikipedia.org/wiki/Black_rail",
+        "summary": "The Black rail is a mouse-sized member of the rail family Rallidae, commonly found in marshes and wetlands over both North and South America. They typically range from 4.7 to 5.9 inches long, with a wingspan of 8.7-10.2 inches."
+      }
     },
     "wilsons_phalarope": {
       "name": "Wilson's Phalarope",
@@ -757,7 +1020,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall)",
       "records": 64,
-      "months": [0, 0, 0, 29, 27, 0, 0, 12, 3, 1, 1, 0]
+      "months": [0, 0, 0, 29, 27, 0, 0, 12, 3, 1, 1, 0],
+      "taxonId": 144497,
+      "ebird": "wilpha",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Wilson's phalarope",
+        "url": "https://en.wikipedia.org/wiki/Wilson's_phalarope",
+        "summary": "Wilson's phalarope is a small wader. This bird, the largest of the phalaropes, breeds in the prairies of North America in western Canada and the western United States. It is migratory, wintering in inland salt lakes near the Andes in Argentina."
+      }
     },
     "semipalmated_plover": {
       "name": "Semipalmated Plover",
@@ -779,7 +1050,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall)",
       "records": 267,
-      "months": [9, 6, 12, 82, 31, 15, 13, 42, 20, 29, 21, 12]
+      "months": [9, 6, 12, 82, 31, 15, 13, 42, 20, 29, 21, 12],
+      "taxonId": 4817,
+      "ebird": "semplo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Semipalmated plover",
+        "url": "https://en.wikipedia.org/wiki/Semipalmated_plover",
+        "summary": "The semipalmated plover is a small plover. Charadrius is a Late Latin word for a yellowish bird mentioned in the fourth-century Vulgate. It derives from Ancient Greek kharadrios a bird found in ravines and river valleys. The specific semipalmatus is Latin and comes from semi, \"half\" and palma, \"palm\"."
+      }
     },
     "semipalmated_sandpiper": {
       "name": "Semipalmated Sandpiper",
@@ -802,7 +1081,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall)",
       "records": 186,
-      "months": [0, 0, 1, 34, 108, 16, 13, 32, 4, 4, 0, 0]
+      "months": [0, 0, 1, 34, 108, 16, 13, 32, 4, 4, 0, 0],
+      "taxonId": 3862,
+      "ebird": "semsan",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Semipalmated sandpiper",
+        "url": "https://en.wikipedia.org/wiki/Semipalmated_sandpiper",
+        "summary": "The semipalmated sandpiper is a very small shorebird. The genus name is from Ancient Greek kalidris or skalidris, a term used by Aristotle for some grey-coloured waterside birds. The specific pusilla is Latin for \"very small\"."
+      }
     },
     "western_sandpiper": {
       "name": "Western Sandpiper",
@@ -825,7 +1112,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall), winters commonly along the coast",
       "records": 103,
-      "months": [5, 2, 4, 18, 7, 0, 11, 33, 17, 17, 5, 3]
+      "months": [5, 2, 4, 18, 7, 0, 11, 33, 17, 17, 5, 3],
+      "taxonId": 3855,
+      "ebird": "wessan",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Western sandpiper",
+        "url": "https://en.wikipedia.org/wiki/Western_sandpiper",
+        "summary": "The western sandpiper is a small migratory shorebird. The genus name is from Ancient Greek kalidris or skalidris, a term used by Aristotle for some grey-coloured waterside birds. The specific mauri commemorates Italian botanist Ernesto Mauri (1791–1836)."
+      }
     },
     "least_sandpiper": {
       "name": "Least Sandpiper",
@@ -848,7 +1143,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall), winters commonly",
       "records": 544,
-      "months": [33, 25, 26, 118, 37, 2, 53, 92, 83, 98, 37, 29]
+      "months": [33, 25, 26, 118, 37, 2, 53, 92, 83, 98, 37, 29],
+      "taxonId": 3864,
+      "ebird": "leasan",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Least sandpiper",
+        "url": "https://en.wikipedia.org/wiki/Least_sandpiper",
+        "summary": "The least sandpiper is the smallest shorebird. The genus name is from Ancient Greek kalidris or skalidris, a term used by Aristotle for some grey-coloured waterside birds. The specific minutilla is Medieval Latin for \"very small\"."
+      }
     },
     "dunlin": {
       "name": "Dunlin",
@@ -866,7 +1169,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Winter resident (also a migrant)",
       "records": 253,
-      "months": [19, 14, 14, 94, 43, 1, 0, 2, 0, 19, 32, 22]
+      "months": [19, 14, 14, 94, 43, 1, 0, 2, 0, 19, 32, 22],
+      "taxonId": 3857,
+      "ebird": "dunlin",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Dunlin",
+        "url": "https://en.wikipedia.org/wiki/Dunlin",
+        "summary": "The dunlin is a small wader in the genus Calidris. The English name is a dialect form of \"dunling\", first recorded in 1531–1532. It derives from dun, \"dull brown\", with the suffix -ling, meaning a person or thing with the given quality."
+      }
     },
     "short_billed_dowitcher": {
       "name": "Short-billed Dowitcher",
@@ -889,7 +1200,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall), some winter",
       "records": 93,
-      "months": [2, 0, 1, 64, 7, 3, 12, 2, 1, 1, 2, 0]
+      "months": [2, 0, 1, 64, 7, 3, 12, 2, 1, 1, 2, 0],
+      "taxonId": 3869,
+      "ebird": "shbdow",
+      "status": {"iucn": "VU"},
+      "wiki": {
+        "title": "Short-billed dowitcher",
+        "url": "https://en.wikipedia.org/wiki/Short-billed_dowitcher",
+        "summary": "The short-billed dowitcher, like its congener, the long-billed dowitcher, is a medium-sized, stocky, long-billed shorebird in the family Scolopacidae."
+      }
     },
     "willet": {
       "name": "Willet",
@@ -911,7 +1230,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Year-round resident (breeds locally on the coast, more numerous as migrant/winter)",
       "records": 677,
-      "months": [12, 7, 53, 294, 86, 62, 24, 35, 27, 88, 31, 17]
+      "months": [12, 7, 53, 294, 86, 62, 24, 35, 27, 88, 31, 17],
+      "taxonId": 144491,
+      "ebird": "willet2",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Willet",
+        "url": "https://en.wikipedia.org/wiki/Willet",
+        "summary": "The saltmarsh willet or willet is a large shorebird in the family Scolopacidae. It is a relatively large and robust sandpiper and is the largest of the species called \"shanks\" in the genus Tringa."
+      }
     },
     "black_bellied_plover": {
       "name": "Black-bellied Plover",
@@ -935,7 +1262,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Winter resident",
       "records": 381,
-      "months": [24, 11, 16, 122, 45, 9, 5, 32, 23, 67, 35, 16]
+      "months": [24, 11, 16, 122, 45, 9, 5, 32, 23, 67, 35, 16],
+      "taxonId": 4892,
+      "ebird": "bkbplo",
+      "status": {"iucn": "VU"},
+      "wiki": {
+        "title": "Grey plover",
+        "url": "https://en.wikipedia.org/wiki/Grey_plover",
+        "summary": "The grey plover or black-bellied plover is a large plover breeding in Arctic regions. It is a long-distance migrant, with a nearly worldwide coastal distribution when not breeding."
+      }
     },
     "american_golden_plover": {
       "name": "American Golden-Plover",
@@ -958,7 +1293,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall)",
       "records": 115,
-      "months": [0, 1, 69, 28, 7, 0, 0, 1, 8, 5, 1, 0]
+      "months": [0, 1, 69, 28, 7, 0, 0, 1, 8, 5, 1, 0],
+      "taxonId": 4893,
+      "ebird": "amgplo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American golden plover",
+        "url": "https://en.wikipedia.org/wiki/American_golden_plover",
+        "summary": "The American golden plover is a medium-sized plover. The genus name is Latin and means relating to rain, from pluvia, \"rain\". It was believed that golden plovers flocked when rain was imminent. The species name dominica refers to Santo Domingo, now Hispaniola, in the West Indies."
+      }
     },
     "whimbrel": {
       "name": "Whimbrel",
@@ -975,7 +1318,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall)",
       "records": 106,
-      "months": [0, 1, 1, 63, 33, 0, 1, 3, 2, 3, 1, 1]
+      "months": [0, 1, 1, 63, 33, 0, 1, 3, 2, 3, 1, 1],
+      "taxonId": 3901,
+      "ebird": "whimbr5",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eurasian whimbrel",
+        "url": "https://en.wikipedia.org/wiki/Eurasian_whimbrel",
+        "summary": "The Eurasian whimbrel, historically known as the white-rumped whimbrel in North America, is a wader in the large family Scolopacidae. It is one of the most widespread of the curlews, breeding across much of subarctic Palearctic region and Europe as far south as Scotland."
+      }
     },
     "marbled_godwit": {
       "name": "Marbled Godwit",
@@ -992,7 +1343,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird", "rare"],
       "season": "Migrant (spring & fall)",
       "records": 55,
-      "months": [2, 1, 2, 16, 4, 1, 4, 7, 6, 11, 2, 2]
+      "months": [2, 1, 2, 16, 4, 1, 4, 7, 6, 11, 2, 2],
+      "taxonId": 3954,
+      "ebird": "margod",
+      "status": {"iucn": "VU"},
+      "wiki": {
+        "title": "Marbled godwit",
+        "url": "https://en.wikipedia.org/wiki/Marbled_godwit",
+        "summary": "The marbled godwit is a large migratory shorebird in the family Scolopacidae. On average, it is the largest of the four species of godwit."
+      }
     },
     "ruddy_turnstone": {
       "name": "Ruddy Turnstone",
@@ -1009,7 +1368,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall)",
       "records": 313,
-      "months": [10, 5, 18, 123, 60, 16, 1, 25, 18, 38, 18, 9]
+      "months": [10, 5, 18, 123, 60, 16, 1, 25, 18, 38, 18, 9],
+      "taxonId": 3938,
+      "ebird": "rudtur",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Ruddy turnstone",
+        "url": "https://en.wikipedia.org/wiki/Ruddy_turnstone",
+        "summary": "The ruddy turnstone is a small cosmopolitan wading bird, one of two species of turnstone in the genus Arenaria."
+      }
     },
     "sanderling": {
       "name": "Sanderling",
@@ -1027,7 +1394,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Winter resident",
       "records": 650,
-      "months": [21, 7, 29, 257, 93, 25, 12, 39, 37, 102, 50, 27]
+      "months": [21, 7, 29, 257, 93, 25, 12, 39, 37, 102, 50, 27],
+      "taxonId": 3849,
+      "ebird": "sander",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Sanderling",
+        "url": "https://en.wikipedia.org/wiki/Sanderling",
+        "summary": "The sanderling is a small wading bird. It is a circumpolar Arctic breeder, being among the most extreme northern breeding birds in the world, nesting only on the coldest tundra, north of the 5°C July isotherm; in Europe, its southernmost breeding locality is Svalbard, where only a handful (5–15) pairs breed."
+      }
     },
     "stilt_sandpiper": {
       "name": "Stilt Sandpiper",
@@ -1045,7 +1420,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Winter resident",
       "records": 137,
-      "months": [1, 0, 1, 55, 38, 0, 14, 19, 2, 16, 5, 5]
+      "months": [1, 0, 1, 55, 38, 0, 14, 19, 2, 16, 5, 5],
+      "taxonId": 3850,
+      "ebird": "stisan",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Stilt sandpiper",
+        "url": "https://en.wikipedia.org/wiki/Stilt_sandpiper",
+        "summary": "The stilt sandpiper is a small shorebird. The scientific name is from Ancient Greek; the genus name kalidris or skalidris is a term used by Aristotle for a gray-colored waterside bird. The specific himantopus means \"strap foot\" or \"thong foot\", and also refers to the stilt."
+      }
     },
     "pectoral_sandpiper": {
       "name": "Pectoral Sandpiper",
@@ -1062,7 +1445,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Migrant (spring & fall)",
       "records": 266,
-      "months": [0, 8, 50, 76, 36, 0, 15, 69, 47, 6, 0, 1]
+      "months": [0, 8, 50, 76, 36, 0, 15, 69, 47, 6, 0, 1],
+      "taxonId": 3865,
+      "ebird": "pecsan",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Pectoral sandpiper",
+        "url": "https://en.wikipedia.org/wiki/Pectoral_sandpiper",
+        "summary": "The pectoral sandpiper, often abbreviated pec, is a small, migratory wader that breeds in arctic regions of North America and Asia, wintering in South America and Oceania. It eats small invertebrates."
+      }
     },
     "upland_sandpiper": {
       "name": "Upland Sandpiper",
@@ -1080,7 +1471,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird", "rare"],
       "season": "Migrant (spring & fall)",
       "records": 71,
-      "months": [0, 0, 3, 48, 8, 0, 1, 17, 11, 2, 0, 0]
+      "months": [0, 0, 3, 48, 8, 0, 1, 17, 11, 2, 0, 0],
+      "taxonId": 3962,
+      "ebird": "uplsan",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Upland sandpiper",
+        "url": "https://en.wikipedia.org/wiki/Upland_sandpiper",
+        "summary": "The upland sandpiper is a large sandpiper, closely related to the curlews. Older names are the upland plover and Bartram's sandpiper. In Louisiana, it is also colloquially known as the papabotte. It is the sole extant member of the genus Bartramia."
+      }
     },
     "long_billed_dowitcher": {
       "name": "Long-billed Dowitcher",
@@ -1098,7 +1497,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Winter resident",
       "records": 138,
-      "months": [5, 14, 14, 51, 10, 0, 6, 4, 1, 16, 12, 19]
+      "months": [5, 14, 14, 51, 10, 0, 6, 4, 1, 16, 12, 19],
+      "taxonId": 3873,
+      "ebird": "lobdow",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Long-billed dowitcher",
+        "url": "https://en.wikipedia.org/wiki/Long-billed_dowitcher",
+        "summary": "The long-billed dowitcher is a medium-sized shorebird with a relatively long bill belonging to the sandpiper family, Scolopacidae. In breeding plumage, adults are characterized by a rufous head and underparts with a darker mottled back and a large white upper rump only seen in flight."
+      }
     },
     "wilsons_snipe": {
       "name": "Wilson's Snipe",
@@ -1117,7 +1524,15 @@ window.GUIDE_DATA = {
       "groups": ["shorebird"],
       "season": "Winter resident",
       "records": 275,
-      "months": [67, 43, 26, 17, 0, 0, 0, 3, 4, 40, 52, 51]
+      "months": [67, 43, 26, 17, 0, 0, 0, 3, 4, 40, 52, 51],
+      "taxonId": 144496,
+      "ebird": "wilsni1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Wilson's snipe",
+        "url": "https://en.wikipedia.org/wiki/Wilson's_snipe",
+        "summary": "Wilson's snipe is a small, stocky shorebird. The generic name Gallinago is Neo-Latin for a woodcock or snipe from Latin gallina, \"hen\" and the suffix -ago, \"resembling\". The specific name delicata is Latin for \"dainty\"."
+      }
     }
   },
   "key": {

@@ -24,6 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 48511, "placeId": 27},
+  "resources": ["bugguide"],
   "card": {
     "title": "Velvet Ants",
     "description": "From the large, unmistakable Eastern Velvet Ant (&lsquo;cow killer&rsquo;) to several easily-confused look-alikes, identify 13 of Louisiana&rsquo;s velvet ants (Mutillidae) &mdash; wasps, not true ants.",
@@ -49,7 +50,13 @@ window.GUIDE_DATA = {
       "note": "Known as the ‘cow killer’ for a sting painful enough that folklore claimed it could kill a cow — it can’t, but the burning pain from this species is rated among the most intense of any U.S. insect sting and can last 30 minutes or more. It is purely a defensive sting; females don’t attack unless handled or stepped on. Females are thought to parasitize the underground nests of cicada killer wasps and other large ground-nesting wasps.",
       "groups": ["dasymutilla"],
       "records": 642,
-      "months": [0, 0, 1, 7, 15, 68, 207, 171, 144, 70, 9, 0]
+      "months": [0, 0, 1, 7, 15, 68, 207, 171, 144, 70, 9, 0],
+      "taxonId": 117221,
+      "wiki": {
+        "title": "Dasymutilla occidentalis",
+        "url": "https://en.wikipedia.org/wiki/Dasymutilla_occidentalis",
+        "summary": "Dasymutilla occidentalis is a species of parasitoid wasp native to the eastern United States. Adults are mostly seen in the summer months. It is the largest of the velvet ant species in the eastern United States, attaining an approximate length of 1.9 cm."
+      }
     },
     "quadriguttata": {
       "name": "Four-spotted Velvet Ant",
@@ -66,7 +73,13 @@ window.GUIDE_DATA = {
       "note": "May be a Müllerian mimic of a red-and-black checkered beetle (Enoclerus ichneumoneus) that shares its warning colors. Winged males show the same red-and-black scheme with reduced spotting.",
       "groups": ["dasymutilla"],
       "records": 66,
-      "months": [0, 0, 0, 3, 10, 15, 15, 14, 5, 4, 4, 0]
+      "months": [0, 0, 0, 3, 10, 15, 15, 14, 5, 4, 4, 0],
+      "taxonId": 322978,
+      "wiki": {
+        "title": "Dasymutilla quadriguttata",
+        "url": "https://en.wikipedia.org/wiki/Dasymutilla_quadriguttata",
+        "summary": "Dasymutilla quadriguttata is a species of wasp in the family Mutillidae."
+      }
     },
     "pensylvanica": {
       "name": "Glossy Velvet Ant",
@@ -83,7 +96,8 @@ window.GUIDE_DATA = {
       "note": "No standardized English common name is in wide use for this species — the name used here is descriptive, not official. During mating the male carries the much smaller, wingless female off the ground entirely, an unusual behavior called phoretic copulation.",
       "groups": ["sphaeropthalma"],
       "records": 53,
-      "months": [1, 1, 1, 9, 8, 5, 17, 7, 4, 4, 3, 2]
+      "months": [1, 1, 1, 9, 8, 5, 17, 7, 4, 4, 3, 2],
+      "taxonId": 325349
     },
     "simillima": {
       "name": "Fiery Velvet Ant",
@@ -100,7 +114,8 @@ window.GUIDE_DATA = {
       "note": "No standardized common name is in wide use for this species. Documented as a parasitoid of the mining bee Andrena macra, and may share its bright warning colors with the checkered beetle Enoclerus ichneumoneus.",
       "groups": ["pseudomethoca"],
       "records": 33,
-      "months": [1, 0, 11, 8, 10, 0, 0, 0, 0, 3, 1, 0]
+      "months": [1, 0, 11, 8, 10, 0, 0, 0, 0, 3, 1, 0],
+      "taxonId": 355527
     },
     "oceola": {
       "name": "White-patched Velvet Ant",
@@ -116,7 +131,8 @@ window.GUIDE_DATA = {
       "note": "No standardized common name is in wide use for this species. Take care not to confuse it with the similarly-spelled but distinct species Pseudomethoca oculata when researching further online.",
       "groups": ["pseudomethoca"],
       "records": 30,
-      "months": [0, 0, 0, 6, 6, 4, 4, 4, 4, 2, 3, 1]
+      "months": [0, 0, 0, 6, 6, 4, 4, 4, 4, 2, 3, 1],
+      "taxonId": 739634
     },
     "frigida": {
       "name": "Dusky Velvet Ant",
@@ -132,7 +148,8 @@ window.GUIDE_DATA = {
       "note": "No standardized common name is in wide use for this species.",
       "groups": ["pseudomethoca"],
       "records": 16,
-      "months": [0, 0, 2, 4, 4, 4, 1, 1, 0, 0, 0, 0]
+      "months": [0, 0, 2, 4, 4, 4, 1, 1, 0, 0, 0, 0],
+      "taxonId": 474852
     },
     "floridensis": {
       "name": "Florida Velvet Ant",
@@ -148,7 +165,8 @@ window.GUIDE_DATA = {
       "note": "No standardized common name is in wide use for this species, and its taxonomic status has been questioned — the name traces to an unpublished dissertation and may need future revision. Treat this identification with some caution.",
       "groups": ["timulla"],
       "records": 15,
-      "months": [0, 0, 5, 5, 4, 0, 2, 0, 1, 1, 0, 0]
+      "months": [0, 0, 5, 5, 4, 0, 2, 0, 1, 1, 0, 0],
+      "taxonId": 926903
     },
     "euterpe": {
       "name": "Red-collared Velvet Ant",
@@ -164,7 +182,8 @@ window.GUIDE_DATA = {
       "note": "One of the rarest species in this guide, with very few historical records anywhere. Extremely similar to the Wandering Velvet Ant (Timulla vagans); the two are best separated by leg color — vagans has reddish legs that match its body, while this species has dark, contrasting legs.",
       "groups": ["timulla"],
       "records": 13,
-      "months": [0, 0, 1, 1, 3, 2, 0, 4, 3, 2, 1, 0]
+      "months": [0, 0, 1, 1, 3, 2, 0, 4, 3, 2, 1, 0],
+      "taxonId": 629122
     },
     "scaevola": {
       "name": "Scarlet Velvet Ant",
@@ -180,7 +199,13 @@ window.GUIDE_DATA = {
       "note": "Described as widely distributed and common across the eastern half of North America generally, though only occasionally recorded in Louisiana. No standardized common name is confirmed, though ‘Scarlet Velvet Ant’ circulates informally.",
       "groups": ["dasymutilla"],
       "records": 11,
-      "months": [0, 0, 0, 1, 2, 4, 0, 2, 0, 1, 0, 1]
+      "months": [0, 0, 0, 1, 2, 4, 0, 2, 0, 1, 0, 1],
+      "taxonId": 555270,
+      "wiki": {
+        "title": "Dasymutilla scaevola",
+        "url": "https://en.wikipedia.org/wiki/Dasymutilla_scaevola",
+        "summary": "Dasymutilla scaevola is a species of velvet ant native to North America. This species is \"widely distributed and common,\" and is found on the eastern half of the continent."
+      }
     },
     "ursus": {
       "name": "Bear Velvet Ant",
@@ -195,7 +220,13 @@ window.GUIDE_DATA = {
       "note": "No standardized common name is confirmed, though ‘Bear Velvet Ant’ circulates informally (the species epithet ursus means ‘bear’). Winged males of this species, D. nigripes, and D. vesta are notoriously difficult to distinguish even for specialists; D. nigripes has also been recorded in Louisiana in very small numbers, and its wingless female may be effectively impossible to separate from this species without expert examination.",
       "groups": ["dasymutilla"],
       "records": 10,
-      "months": [0, 0, 0, 1, 0, 3, 2, 2, 0, 1, 1, 0]
+      "months": [0, 0, 0, 1, 0, 3, 2, 2, 0, 1, 1, 0],
+      "taxonId": 1414712,
+      "wiki": {
+        "title": "Dasymutilla ursus",
+        "url": "https://en.wikipedia.org/wiki/Dasymutilla_ursus",
+        "summary": "Dasymutilla ursus is a species of velvet ant. This species is widespread throughout North America."
+      }
     },
     "bioculata": {
       "name": "Two-spotted Velvet Ant",
@@ -210,7 +241,13 @@ window.GUIDE_DATA = {
       "note": "A 2010 taxonomic revision lumped 21 previously separate species and subspecies names into this one, so appearance varies more than in most other species here. The name ‘two-spotted’ actually refers to a pair of orange spots on the winged male’s abdomen — a trait not visible on the wingless female shown here. No standardized common name is confirmed.",
       "groups": ["dasymutilla"],
       "records": 8,
-      "months": [0, 0, 0, 0, 0, 1, 2, 2, 1, 1, 1, 0]
+      "months": [0, 0, 0, 0, 0, 1, 2, 2, 1, 1, 1, 0],
+      "taxonId": 122639,
+      "wiki": {
+        "title": "Dasymutilla bioculata",
+        "url": "https://en.wikipedia.org/wiki/Dasymutilla_bioculata",
+        "summary": "Dasymutilla bioculata is a species of velvet ant found in south-central North America, between roughly between the southern border of South Dakota and the northern border of Zacatecas. The specific name comes from the \"two orange spots\" on the second terga in males."
+      }
     },
     "leona": {
       "name": "Maroon-headed Velvet Ant",
@@ -226,7 +263,8 @@ window.GUIDE_DATA = {
       "note": "Very little has been published on this species; treat identification with caution and consider it alongside the other banded Timulla species in this key. No standardized common name is confirmed.",
       "groups": ["timulla"],
       "records": 8,
-      "months": [0, 0, 0, 1, 0, 0, 0, 4, 0, 1, 3, 0]
+      "months": [0, 0, 0, 1, 0, 0, 0, 4, 0, 1, 3, 0],
+      "taxonId": 300965
     },
     "vagans": {
       "name": "Wandering Velvet Ant",
@@ -242,7 +280,13 @@ window.GUIDE_DATA = {
       "note": "Documented entering the burrows of cicada killer wasps (Sphecius) to parasitize their larvae, the same host group used by the Eastern Velvet Ant. Extremely similar to the Red-collared Velvet Ant (Timulla euterpe); leg color is the most reliable field mark between them. No standardized common name is confirmed — ‘wandering’ is a literal translation of the epithet vagans.",
       "groups": ["timulla"],
       "records": 5,
-      "months": [0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 0]
+      "months": [0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 0],
+      "taxonId": 143142,
+      "wiki": {
+        "title": "Timulla vagans",
+        "url": "https://en.wikipedia.org/wiki/Timulla_vagans",
+        "summary": "Timulla vagans is a species of velvet ant, of the Timulla genus. The species lives in the United States, Mexico, and Canada."
+      }
     }
   },
   "key": {

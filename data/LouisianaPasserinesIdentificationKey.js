@@ -24,6 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
+  "resources": ["ebird", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Passerines (Songbirds)",
     "description": "Warblers, sparrows, blackbirds, flycatchers, and other perching birds — identify 134 Louisiana songbird species with expected season noted for each.",
@@ -53,7 +54,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 461,
-      "months": [0, 0, 1, 152, 121, 48, 32, 32, 36, 57, 11, 1]
+      "months": [0, 0, 1, 152, 121, 48, 32, 32, 36, 57, 11, 1],
+      "taxonId": 1965,
+      "ebird": "yebcuc",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Yellow-billed cuckoo",
+        "url": "https://en.wikipedia.org/wiki/Yellow-billed_cuckoo",
+        "summary": "The yellow-billed cuckoo is a member of the cuckoo family. Common folk names for this bird in the southern United States are rain crow and storm crow."
+      }
     },
     "chuck_wills_widow": {
       "name": "Chuck-will's-widow",
@@ -76,7 +85,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 62,
-      "months": [0, 0, 2, 21, 19, 7, 3, 2, 4, 1, 1, 4]
+      "months": [0, 0, 2, 21, 19, 7, 3, 2, 4, 1, 1, 4],
+      "taxonId": 199833,
+      "ebird": "chwwid",
+      "status": {"iucn": "NT", "louisiana": "S4B"},
+      "wiki": {
+        "title": "Chuck-will's-widow",
+        "url": "https://en.wikipedia.org/wiki/Chuck-will's-widow",
+        "summary": "The chuck-will's-widow is a nocturnal bird of the nightjar family Caprimulgidae. It is mostly found in the southeastern United States near swamps, rocky uplands, and pine woods. It migrates to the West Indies, Central America, and northwestern South America."
+      }
     },
     "common_nighthawk": {
       "name": "Common Nighthawk",
@@ -99,7 +116,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident, migrant",
       "records": 281,
-      "months": [0, 0, 0, 81, 78, 51, 48, 27, 10, 5, 1, 1]
+      "months": [0, 0, 0, 81, 78, 51, 48, 27, 10, 5, 1, 1],
+      "taxonId": 19577,
+      "ebird": "comnig",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Common nighthawk",
+        "url": "https://en.wikipedia.org/wiki/Common_nighthawk",
+        "summary": "The common nighthawk or bullbat is a medium-sized crepuscular or nocturnal bird of the Americas within the nightjar (Caprimulgidae) family, whose presence and identity are best revealed by its vocalization."
+      }
     },
     "ruby_throated_hummingbird": {
       "name": "Ruby-throated Hummingbird",
@@ -121,7 +146,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 1437,
-      "months": [36, 30, 80, 458, 126, 54, 87, 145, 380, 90, 21, 34]
+      "months": [36, 30, 80, 458, 126, 54, 87, 145, 380, 90, 21, 34],
+      "taxonId": 6432,
+      "ebird": "rthhum",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Ruby-throated hummingbird",
+        "url": "https://en.wikipedia.org/wiki/Ruby-throated_hummingbird",
+        "summary": "The ruby-throated hummingbird is a species of hummingbird that generally spends the winter in Central America, Mexico, and Florida, and migrates to Canada and other parts of Eastern North America for the summer to breed."
+      }
     },
     "belted_kingfisher": {
       "name": "Belted Kingfisher",
@@ -143,7 +176,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident (more in winter)",
       "records": 610,
-      "months": [82, 62, 56, 23, 6, 5, 14, 25, 43, 138, 127, 116]
+      "months": [82, 62, 56, 23, 6, 5, 14, 25, 43, 138, 127, 116],
+      "taxonId": 2548,
+      "ebird": "belkin1",
+      "status": {"louisiana": "S4", "iucn": "LC"},
+      "wiki": {
+        "title": "Belted kingfisher",
+        "url": "https://en.wikipedia.org/wiki/Belted_kingfisher",
+        "summary": "The belted kingfisher is a large, conspicuous water kingfisher, native to North America."
+      }
     },
     "pileated_woodpecker": {
       "name": "Pileated Woodpecker",
@@ -165,7 +206,15 @@ window.GUIDE_DATA = {
       "groups": ["woodpecker"],
       "season": "Year-round resident",
       "records": 467,
-      "months": [26, 40, 60, 90, 41, 21, 23, 34, 31, 50, 46, 46]
+      "months": [26, 40, 60, 90, 41, 21, 23, 34, 31, 50, 46, 46],
+      "taxonId": 17855,
+      "ebird": "pilwoo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Pileated woodpecker",
+        "url": "https://en.wikipedia.org/wiki/Pileated_woodpecker",
+        "summary": "The pileated woodpecker is a large, crow-sized woodpecker with a prominent red crest, white neck stripe, and a mostly black body."
+      }
     },
     "red_bellied_woodpecker": {
       "name": "Red-bellied Woodpecker",
@@ -188,7 +237,15 @@ window.GUIDE_DATA = {
       "groups": ["woodpecker"],
       "season": "Year-round resident",
       "records": 1574,
-      "months": [171, 104, 127, 386, 189, 107, 92, 52, 65, 105, 127, 151]
+      "months": [171, 104, 127, 386, 189, 107, 92, 52, 65, 105, 127, 151],
+      "taxonId": 18205,
+      "ebird": "rebwoo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Red-bellied woodpecker",
+        "url": "https://en.wikipedia.org/wiki/Red-bellied_woodpecker",
+        "summary": "The red-bellied woodpecker is a medium-sized woodpecker of the family Picidae. It breeds mainly in the eastern United States, ranging as far south as Florida and as far north as Canada."
+      }
     },
     "red_headed_woodpecker": {
       "name": "Red-headed Woodpecker",
@@ -211,7 +268,15 @@ window.GUIDE_DATA = {
       "groups": ["woodpecker"],
       "season": "Year-round resident",
       "records": 575,
-      "months": [22, 25, 36, 139, 101, 48, 59, 52, 48, 33, 29, 41]
+      "months": [22, 25, 36, 139, 101, 48, 59, 52, 48, 33, 29, 41],
+      "taxonId": 18204,
+      "ebird": "rehwoo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Red-headed woodpecker",
+        "url": "https://en.wikipedia.org/wiki/Red-headed_woodpecker",
+        "summary": "The red-headed woodpecker is a mid-sized woodpecker found in temperate North America. Its breeding habitat is open country across southern Canada and the east-central United States."
+      }
     },
     "downy_woodpecker": {
       "name": "Downy Woodpecker",
@@ -234,7 +299,15 @@ window.GUIDE_DATA = {
       "groups": ["woodpecker"],
       "season": "Year-round resident",
       "records": 1259,
-      "months": [142, 107, 128, 249, 151, 50, 47, 55, 77, 91, 93, 128]
+      "months": [142, 107, 128, 249, 151, 50, 47, 55, 77, 91, 93, 128],
+      "taxonId": 792988,
+      "ebird": "dowwoo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Downy woodpecker",
+        "url": "https://en.wikipedia.org/wiki/Downy_woodpecker",
+        "summary": "The downy woodpecker is a species of woodpecker, the smallest in North America. Its length ranges from 14 to 18 cm. Downy woodpeckers primarily live in forested areas throughout the United States and Canada, with the exception of deserts in the southwest and the northern tundra."
+      }
     },
     "hairy_woodpecker": {
       "name": "Hairy Woodpecker",
@@ -257,7 +330,15 @@ window.GUIDE_DATA = {
       "groups": ["woodpecker"],
       "season": "Year-round resident",
       "records": 69,
-      "months": [7, 1, 7, 14, 9, 3, 2, 3, 3, 9, 9, 9]
+      "months": [7, 1, 7, 14, 9, 3, 2, 3, 3, 9, 9, 9],
+      "taxonId": 1651487,
+      "ebird": "haiwoo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Hairy woodpecker",
+        "url": "https://en.wikipedia.org/wiki/Hairy_woodpecker",
+        "summary": "The hairy woodpecker is a medium-sized woodpecker that is found over a large area of North America. It is approximately 250 mm (9.8 in) in length with a 380 mm (15 in) wingspan."
+      }
     },
     "northern_flicker": {
       "name": "Northern Flicker",
@@ -279,7 +360,15 @@ window.GUIDE_DATA = {
       "groups": ["woodpecker"],
       "season": "Year-round resident (more in winter)",
       "records": 363,
-      "months": [38, 37, 30, 46, 35, 28, 17, 15, 20, 51, 52, 30]
+      "months": [38, 37, 30, 46, 35, 28, 17, 15, 20, 51, 52, 30],
+      "taxonId": 18236,
+      "ebird": "norfli",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern flicker",
+        "url": "https://en.wikipedia.org/wiki/Northern_flicker",
+        "summary": "The northern flicker or common flicker is a medium-sized bird of the woodpecker family. It is native to most of North America, parts of Central America, Cuba, and the Cayman Islands, and is one of the few woodpecker species that migrate."
+      }
     },
     "yellow_bellied_sapsucker": {
       "name": "Yellow-bellied Sapsucker",
@@ -302,7 +391,15 @@ window.GUIDE_DATA = {
       "groups": ["woodpecker"],
       "season": "Winter resident",
       "records": 586,
-      "months": [113, 67, 64, 31, 4, 1, 3, 3, 5, 108, 110, 122]
+      "months": [113, 67, 64, 31, 4, 1, 3, 3, 5, 108, 110, 122],
+      "taxonId": 18463,
+      "ebird": "yebsap",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Yellow-bellied sapsucker",
+        "url": "https://en.wikipedia.org/wiki/Yellow-bellied_sapsucker",
+        "summary": "The yellow-bellied sapsucker is a medium-sized woodpecker that breeds in Canada and the northeastern United States."
+      }
     },
     "eastern_phoebe": {
       "name": "Eastern Phoebe",
@@ -324,7 +421,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 1153,
-      "months": [232, 149, 45, 23, 23, 14, 5, 6, 22, 247, 291, 229]
+      "months": [232, 149, 45, 23, 23, 14, 5, 6, 22, 247, 291, 229],
+      "taxonId": 17008,
+      "ebird": "easpho",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern phoebe",
+        "url": "https://en.wikipedia.org/wiki/Eastern_phoebe",
+        "summary": "The eastern phoebe is a small passerine bird. The genus name Sayornis is constructed from the specific part of Charles Lucien Bonaparte's name for Say's phoebe, Muscicapa saya, and Ancient Greek ornis, \"bird\"."
+      }
     },
     "great_crested_flycatcher": {
       "name": "Great Crested Flycatcher",
@@ -346,7 +451,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 646,
-      "months": [1, 0, 12, 267, 181, 92, 37, 41, 37, 1, 0, 0]
+      "months": [1, 0, 12, 267, 181, 92, 37, 41, 37, 1, 0, 0],
+      "taxonId": 16028,
+      "ebird": "grcfly",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Great crested flycatcher",
+        "url": "https://en.wikipedia.org/wiki/Great_crested_flycatcher",
+        "summary": "The great crested flycatcher is a large insect-eating bird of the tyrant flycatcher family. It is the most widespread member of the genus Myiarchus in North America, and is found over most of the eastern and mid-western portions of the continent. It dwells mostly in the treetops and rarely is found on the ground."
+      }
     },
     "eastern_kingbird": {
       "name": "Eastern Kingbird",
@@ -367,7 +480,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 1767,
-      "months": [48, 25, 51, 562, 379, 218, 224, 142, 88, 126, 71, 56]
+      "months": [48, 25, 51, 562, 379, 218, 224, 142, 88, 126, 71, 56],
+      "taxonId": 16782,
+      "ebird": "easkin",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern kingbird",
+        "url": "https://en.wikipedia.org/wiki/Eastern_kingbird",
+        "summary": "The eastern kingbird is a large tyrant flycatcher native to the Americas. The bird is predominantly dark gray with white underbelly and pointed wings. Eastern kingbirds are conspicuous and are commonly found in open areas with scattered trees and bushes, where they perch while foraging for insects."
+      }
     },
     "scissor_tailed_flycatcher": {
       "name": "Scissor-tailed Flycatcher",
@@ -388,7 +509,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 412,
-      "months": [5, 12, 13, 53, 99, 65, 76, 48, 15, 104, 34, 9]
+      "months": [5, 12, 13, 53, 99, 65, 76, 48, 15, 104, 34, 9],
+      "taxonId": 16783,
+      "ebird": "sctfly",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Scissor-tailed flycatcher",
+        "url": "https://en.wikipedia.org/wiki/Scissor-tailed_flycatcher",
+        "summary": "The scissor-tailed flycatcher, known as swallow-tailed flycatcher or scissorstail, is a long-tailed insectivorous bird of the genus Tyrannus, whose members are collectively referred to as kingbirds. It is found in North and Central America, and is the state bird of Oklahoma."
+      }
     },
     "loggerhead_shrike": {
       "name": "Loggerhead Shrike",
@@ -410,7 +539,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 742,
-      "months": [105, 67, 58, 97, 63, 47, 40, 33, 34, 75, 92, 81]
+      "months": [105, 67, 58, 97, 63, 47, 40, 33, 34, 75, 92, 81],
+      "taxonId": 12024,
+      "ebird": "logshr",
+      "status": {"louisiana": "S4", "iucn": "NT"},
+      "wiki": {
+        "title": "Loggerhead shrike",
+        "url": "https://en.wikipedia.org/wiki/Loggerhead_shrike",
+        "summary": "The loggerhead shrike is a passerine bird in the family Laniidae. It is the only member of the shrike family endemic to North America; the related northern shrike occurs north of its range; however, it is also found in Siberia."
+      }
     },
     "white_eyed_vireo": {
       "name": "White-eyed Vireo",
@@ -432,7 +569,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident (summer breeder, some winter)",
       "records": 783,
-      "months": [19, 19, 102, 293, 99, 34, 32, 32, 66, 74, 24, 17]
+      "months": [19, 19, 102, 293, 99, 34, 32, 32, 66, 74, 24, 17],
+      "taxonId": 17408,
+      "ebird": "whevir",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "White-eyed vireo",
+        "url": "https://en.wikipedia.org/wiki/White-eyed_vireo",
+        "summary": "The white-eyed vireo is a small songbird of the family Vireonidae."
+      }
     },
     "red_eyed_vireo": {
       "name": "Red-eyed Vireo",
@@ -451,7 +596,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 324,
-      "months": [0, 0, 3, 180, 69, 13, 11, 9, 41, 17, 1, 0]
+      "months": [0, 0, 3, 180, 69, 13, 11, 9, 41, 17, 1, 0],
+      "taxonId": 891704,
+      "ebird": "reevir1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Red-eyed vireo",
+        "url": "https://en.wikipedia.org/wiki/Red-eyed_vireo",
+        "summary": "The red-eyed vireo is a small American songbird. It is somewhat warbler-like but not closely related to the New World warblers (Parulidae). Common across its vast range, this species is not considered threatened by the IUCN."
+      }
     },
     "blue_jay": {
       "name": "Blue Jay",
@@ -472,7 +625,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 1833,
-      "months": [100, 112, 168, 503, 279, 140, 125, 114, 86, 118, 97, 109]
+      "months": [100, 112, 168, 503, 279, 140, 125, 114, 86, 118, 97, 109],
+      "taxonId": 8229,
+      "ebird": "blujay",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Blue jay",
+        "url": "https://en.wikipedia.org/wiki/Blue_jay",
+        "summary": "The blue jay is a passerine bird in the family Corvidae, native to eastern North America. It lives in most of the eastern and central United States; some eastern populations may be migratory. Resident populations are also in Newfoundland, Canada; breeding populations are found across southern Canada."
+      }
     },
     "american_crow": {
       "name": "American Crow",
@@ -490,7 +651,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 394,
-      "months": [31, 27, 51, 81, 42, 13, 20, 14, 19, 41, 28, 40]
+      "months": [31, 27, 51, 81, 42, 13, 20, 14, 19, 41, 28, 40],
+      "taxonId": 8021,
+      "ebird": "amecro",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American crow",
+        "url": "https://en.wikipedia.org/wiki/American_crow",
+        "summary": "The American crow is a large passerine bird species of the family Corvidae. It is a common bird found throughout much of North America, only absent from the tundra biome. The American crow is the New World counterpart to the carrion crow and the hooded crow of Eurasia, occupying similar ecological niches."
+      }
     },
     "purple_martin": {
       "name": "Purple Martin",
@@ -511,7 +680,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 575,
-      "months": [4, 32, 75, 196, 111, 87, 64, 17, 12, 1, 0, 0]
+      "months": [4, 32, 75, 196, 111, 87, 64, 17, 12, 1, 0, 0],
+      "taxonId": 11867,
+      "ebird": "purmar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Purple martin",
+        "url": "https://en.wikipedia.org/wiki/Purple_martin",
+        "summary": "The purple martin is a passerine bird in the swallow family Hirundinidae. It is the largest swallow in North America. They breed across the eastern United States and southeastern Canada, as well as the coastal Pacific Northwest, Baja California, Arizona, and New Mexico."
+      }
     },
     "barn_swallow": {
       "name": "Barn Swallow",
@@ -533,7 +710,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 754,
-      "months": [0, 5, 61, 260, 170, 115, 97, 48, 40, 18, 5, 4]
+      "months": [0, 5, 61, 260, 170, 115, 97, 48, 40, 18, 5, 4],
+      "taxonId": 11901,
+      "ebird": "barswa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Barn swallow",
+        "url": "https://en.wikipedia.org/wiki/Barn_swallow",
+        "summary": "The barn swallow is the most widespread species of swallow in the world, occurring on all continents, with vagrants reported even in Antarctica. It is a distinctive passerine bird with blue upperparts and a long, deeply forked tail."
+      }
     },
     "carolina_chickadee": {
       "name": "Carolina Chickadee",
@@ -551,7 +736,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 1604,
-      "months": [196, 175, 159, 356, 172, 66, 56, 47, 84, 83, 133, 152]
+      "months": [196, 175, 159, 356, 172, 66, 56, 47, 84, 83, 133, 152],
+      "taxonId": 144814,
+      "ebird": "carchi",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Carolina chickadee",
+        "url": "https://en.wikipedia.org/wiki/Carolina_chickadee",
+        "summary": "The Carolina chickadee is a small, non-migratory passerine bird in the tit family Paridae. It has a black cap and bib, and distinctive white cheeks. The bird looks extremely similar to the black-capped chickadee. It is largely found in the southeastern and central United States."
+      }
     },
     "tufted_titmouse": {
       "name": "Tufted Titmouse",
@@ -568,7 +761,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 861,
-      "months": [89, 84, 91, 201, 92, 48, 32, 21, 32, 48, 66, 86]
+      "months": [89, 84, 91, 201, 92, 48, 32, 21, 32, 48, 66, 86],
+      "taxonId": 13632,
+      "ebird": "tuftit",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Tufted titmouse",
+        "url": "https://en.wikipedia.org/wiki/Tufted_titmouse",
+        "summary": "The tufted titmouse is a small songbird native to eastern North America. The species belongs to the tit and chickadee family (Paridae). The black-crested titmouse, found from central and southern Texas southward, was originally included as a subspecies but now is considered a separate species, Baeolophus atricristatus."
+      }
     },
     "white_breasted_nuthatch": {
       "name": "White-breasted Nuthatch",
@@ -589,7 +790,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 89,
-      "months": [13, 15, 12, 5, 7, 3, 5, 5, 4, 6, 5, 18]
+      "months": [13, 15, 12, 5, 7, 3, 5, 5, 4, 6, 5, 18],
+      "taxonId": 14801,
+      "ebird": "whbnut",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "White-breasted nuthatch",
+        "url": "https://en.wikipedia.org/wiki/White-breasted_nuthatch",
+        "summary": "The white-breasted nuthatch is a species of bird in the nuthatch family Sittidae. It is a medium-sized nuthatch, measuring approximately 15.5 cm (6.1 in) in length."
+      }
     },
     "brown_headed_nuthatch": {
       "name": "Brown-headed Nuthatch",
@@ -608,7 +817,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 207,
-      "months": [21, 24, 20, 49, 14, 10, 5, 6, 9, 19, 25, 18]
+      "months": [21, 24, 20, 49, 14, 10, 5, 6, 9, 19, 25, 18],
+      "taxonId": 14825,
+      "ebird": "bnhnut",
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Brown-headed nuthatch",
+        "url": "https://en.wikipedia.org/wiki/Brown-headed_nuthatch",
+        "summary": "The brown-headed nuthatch is a small songbird endemic to pine forests throughout the Southeastern United States."
+      }
     },
     "carolina_wren": {
       "name": "Carolina Wren",
@@ -629,7 +846,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 1999,
-      "months": [141, 157, 218, 526, 250, 120, 120, 103, 100, 105, 131, 117]
+      "months": [141, 157, 218, 526, 250, 120, 120, 103, 100, 105, 131, 117],
+      "taxonId": 7513,
+      "ebird": "carwre",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Carolina wren",
+        "url": "https://en.wikipedia.org/wiki/Carolina_wren",
+        "summary": "The Carolina wren is a species of wren common in the eastern United States, the extreme south of Ontario, Canada, the northeast and southeast of Mexico, and into northern Central America."
+      }
     },
     "eastern_bluebird": {
       "name": "Eastern Bluebird",
@@ -651,7 +876,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 1826,
-      "months": [199, 189, 174, 436, 244, 107, 76, 44, 82, 96, 139, 138]
+      "months": [199, 189, 174, 436, 244, 107, 76, 44, 82, 96, 139, 138],
+      "taxonId": 12942,
+      "ebird": "easblu",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern bluebird",
+        "url": "https://en.wikipedia.org/wiki/Eastern_bluebird",
+        "summary": "The eastern bluebird is a small North American migratory thrush found in open woodlands, farmlands, and orchards."
+      }
     },
     "american_robin": {
       "name": "American Robin",
@@ -674,7 +907,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident, local breeder",
       "records": 1423,
-      "months": [170, 235, 222, 329, 181, 46, 52, 32, 17, 33, 57, 101]
+      "months": [170, 235, 222, 329, 181, 46, 52, 32, 17, 33, 57, 101],
+      "taxonId": 12727,
+      "ebird": "amerob",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American robin",
+        "url": "https://en.wikipedia.org/wiki/American_robin",
+        "summary": "The American robin is a migratory bird of the true thrush genus and Turdidae, the wider thrush family. It is named after the European robin because of its reddish-orange breast, though the two species are not closely related, with the European robin belonging to the Old World flycatcher family."
+      }
     },
     "northern_mockingbird": {
       "name": "Northern Mockingbird",
@@ -696,7 +937,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 3364,
-      "months": [310, 319, 362, 797, 382, 197, 148, 132, 122, 240, 257, 278]
+      "months": [310, 319, 362, 797, 382, 197, 148, 132, 122, 240, 257, 278],
+      "taxonId": 14886,
+      "ebird": "normoc",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern mockingbird",
+        "url": "https://en.wikipedia.org/wiki/Northern_mockingbird",
+        "summary": "The northern mockingbird is a mockingbird commonly found in North America, of the family Mimidae. The species is also found in some parts of the Caribbean, as well as on the Hawaiian Islands."
+      }
     },
     "gray_catbird": {
       "name": "Gray Catbird",
@@ -719,7 +968,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident, some winter",
       "records": 566,
-      "months": [42, 26, 27, 224, 60, 6, 12, 5, 16, 103, 35, 39]
+      "months": [42, 26, 27, 224, 60, 6, 12, 5, 16, 103, 35, 39],
+      "taxonId": 14995,
+      "ebird": "grycat",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Gray catbird",
+        "url": "https://en.wikipedia.org/wiki/Gray_catbird",
+        "summary": "The gray catbird, also spelled grey catbird, is a medium-sized North American and Central American perching bird of the mimid family. It is the only member of the \"catbird\" genus Dumetella."
+      }
     },
     "brown_thrasher": {
       "name": "Brown Thrasher",
@@ -742,7 +999,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 1035,
-      "months": [55, 69, 98, 320, 171, 85, 57, 28, 50, 69, 38, 32]
+      "months": [55, 69, 98, 320, 171, 85, 57, 28, 50, 69, 38, 32],
+      "taxonId": 14898,
+      "ebird": "brnthr",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Brown thrasher",
+        "url": "https://en.wikipedia.org/wiki/Brown_thrasher",
+        "summary": "The brown thrasher, sometimes erroneously called the brown thrush or fox-coloured thrush, is a bird in the family Mimidae, which also includes the New World catbirds and mockingbirds."
+      }
     },
     "yellow_rumped_warbler": {
       "name": "Yellow-rumped Warbler",
@@ -765,7 +1030,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 1887,
-      "months": [483, 349, 250, 111, 2, 0, 0, 1, 0, 88, 302, 413]
+      "months": [483, 349, 250, 111, 2, 0, 0, 1, 0, 88, 302, 413],
+      "taxonId": 145245,
+      "ebird": "yerwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Yellow-rumped warbler",
+        "url": "https://en.wikipedia.org/wiki/Yellow-rumped_warbler",
+        "summary": "The yellow-rumped warbler is a North American bird species that can be commonly observed all across the continent."
+      }
     },
     "common_yellowthroat": {
       "name": "Common Yellowthroat",
@@ -788,7 +1061,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident (summer breeder, winters in south)",
       "records": 700,
-      "months": [30, 19, 19, 96, 46, 5, 18, 6, 161, 302, 28, 23]
+      "months": [30, 19, 19, 96, 46, 5, 18, 6, 161, 302, 28, 23],
+      "taxonId": 9721,
+      "ebird": "comyel",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Common yellowthroat",
+        "url": "https://en.wikipedia.org/wiki/Common_yellowthroat",
+        "summary": "The common yellowthroat is a New World warbler. It is an abundant breeder in North America, ranging from southern Canada to central Mexico. In the northern parts of its range the birds are migratory, wintering in the southern parts of the breeding range, Central America and the West Indies."
+      }
     },
     "pine_warbler": {
       "name": "Pine Warbler",
@@ -811,7 +1092,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 949,
-      "months": [221, 133, 42, 71, 52, 24, 12, 18, 46, 83, 132, 186]
+      "months": [221, 133, 42, 71, 52, 24, 12, 18, 46, 83, 132, 186],
+      "taxonId": 145244,
+      "ebird": "pinwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Pine warbler",
+        "url": "https://en.wikipedia.org/wiki/Pine_warbler",
+        "summary": "The pine warbler is a small songbird of the New World warbler family Parulidae. It is a permanent resident in the southeastern United States and also breeds in southeastern Canada and the northeastern United States, where it is migratory."
+      }
     },
     "prothonotary_warbler": {
       "name": "Prothonotary Warbler",
@@ -834,7 +1123,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 1169,
-      "months": [2, 0, 141, 524, 259, 141, 50, 42, 33, 2, 0, 0]
+      "months": [2, 0, 141, 524, 259, 141, 50, 42, 33, 2, 0, 0],
+      "taxonId": 10729,
+      "ebird": "prowar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Prothonotary warbler",
+        "url": "https://en.wikipedia.org/wiki/Prothonotary_warbler",
+        "summary": "The prothonotary warbler is a small songbird of the New World warbler family. It is named for its plumage, which resembles the yellow robes once worn by papal clerks in the Roman Catholic Church."
+      }
     },
     "yellow_throated_warbler": {
       "name": "Yellow-throated Warbler",
@@ -857,7 +1154,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 221,
-      "months": [21, 18, 53, 51, 16, 2, 1, 14, 28, 19, 11, 18]
+      "months": [21, 18, 53, 51, 16, 2, 1, 14, 28, 19, 11, 18],
+      "taxonId": 145246,
+      "ebird": "yetwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Yellow-throated warbler",
+        "url": "https://en.wikipedia.org/wiki/Yellow-throated_warbler",
+        "summary": "The yellow-throated warbler is a small migratory songbird species in the New World warbler family (Parulidae) found in temperate North America."
+      }
     },
     "northern_parula": {
       "name": "Northern Parula",
@@ -880,7 +1185,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 555,
-      "months": [3, 3, 180, 187, 73, 27, 9, 10, 30, 54, 8, 2]
+      "months": [3, 3, 180, 187, 73, 27, 9, 10, 30, 54, 8, 2],
+      "taxonId": 145233,
+      "ebird": "norpar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern parula",
+        "url": "https://en.wikipedia.org/wiki/Northern_parula",
+        "summary": "The northern parula is a small New World warbler. It is migratory and breeds in eastern North America from southern Canada to Florida."
+      }
     },
     "american_redstart": {
       "name": "American Redstart",
@@ -903,7 +1216,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 262,
-      "months": [1, 1, 0, 63, 56, 1, 0, 4, 52, 124, 4, 0]
+      "months": [1, 1, 0, 63, 56, 1, 0, 4, 52, 124, 4, 0],
+      "taxonId": 10247,
+      "ebird": "amered",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American redstart",
+        "url": "https://en.wikipedia.org/wiki/American_redstart",
+        "summary": "The American redstart is a New World warbler. It is only distantly related to the Old World (common) redstart, with both belonging to the order Passeriformes."
+      }
     },
     "chipping_sparrow": {
       "name": "Chipping Sparrow",
@@ -926,7 +1247,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 526,
-      "months": [116, 91, 72, 24, 13, 5, 2, 3, 8, 14, 86, 110]
+      "months": [116, 91, 72, 24, 13, 5, 2, 3, 8, 14, 86, 110],
+      "taxonId": 9135,
+      "ebird": "chispa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Chipping sparrow",
+        "url": "https://en.wikipedia.org/wiki/Chipping_sparrow",
+        "summary": "The chipping sparrow is a species of New World sparrow, a passerine bird in the family Passerellidae. It is widespread, fairly tame, and common across most of its North American range."
+      }
     },
     "song_sparrow": {
       "name": "Song Sparrow",
@@ -949,7 +1278,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 343,
-      "months": [80, 55, 30, 0, 0, 0, 0, 0, 0, 20, 87, 88]
+      "months": [80, 55, 30, 0, 0, 0, 0, 0, 0, 20, 87, 88],
+      "taxonId": 9100,
+      "ebird": "sonspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Song sparrow",
+        "url": "https://en.wikipedia.org/wiki/Song_sparrow",
+        "summary": "The song sparrow is a medium-sized New World sparrow. Among the native sparrows in North America, it is easily one of the most abundant, variable, and adaptable species."
+      }
     },
     "white_throated_sparrow": {
       "name": "White-throated Sparrow",
@@ -972,7 +1309,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 721,
-      "months": [176, 124, 85, 77, 3, 0, 0, 0, 0, 16, 118, 154]
+      "months": [176, 124, 85, 77, 3, 0, 0, 0, 0, 16, 118, 154],
+      "taxonId": 9184,
+      "ebird": "whtspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "White-throated sparrow",
+        "url": "https://en.wikipedia.org/wiki/White-throated_sparrow",
+        "summary": "The white-throated sparrow is a passerine bird of the New World sparrow family Passerellidae. It breeds in northern North America and winters in the southern United States."
+      }
     },
     "savannah_sparrow": {
       "name": "Savannah Sparrow",
@@ -995,7 +1340,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 1118,
-      "months": [222, 134, 123, 114, 8, 0, 0, 0, 1, 141, 207, 219]
+      "months": [222, 134, 123, 114, 8, 0, 0, 0, 1, 141, 207, 219],
+      "taxonId": 9981,
+      "ebird": "savspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Savannah sparrow",
+        "url": "https://en.wikipedia.org/wiki/Savannah_sparrow",
+        "summary": "The Savannah sparrow is a small New World sparrow that is the only member of the genus Passerculus. It is a widespread and abundant species that occupies open grassland habitats in North America."
+      }
     },
     "eastern_towhee": {
       "name": "Eastern Towhee",
@@ -1018,7 +1371,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 269,
-      "months": [23, 37, 31, 57, 32, 18, 18, 6, 2, 5, 19, 26]
+      "months": [23, 37, 31, 57, 32, 18, 18, 6, 2, 5, 19, 26],
+      "taxonId": 9424,
+      "ebird": "eastow",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern towhee",
+        "url": "https://en.wikipedia.org/wiki/Eastern_towhee",
+        "summary": "The eastern towhee, also known as chewink, joree, or joree bird, is a large New World sparrow. The taxonomy of the towhees has been under debate in recent decades, and formerly this bird and the spotted towhee were considered a single species, the rufous-sided towhee."
+      }
     },
     "northern_cardinal": {
       "name": "Northern Cardinal",
@@ -1040,7 +1401,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 4368,
-      "months": [392, 319, 458, 991, 500, 254, 229, 231, 371, 378, 184, 272]
+      "months": [392, 319, 458, 991, 500, 254, 229, 231, 371, 378, 184, 272],
+      "taxonId": 9083,
+      "ebird": "norcar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern cardinal",
+        "url": "https://en.wikipedia.org/wiki/Northern_cardinal",
+        "summary": "The northern cardinal, also commonly known as the common cardinal, red cardinal, or simply cardinal, is a bird in the genus Cardinalis."
+      }
     },
     "blue_grosbeak": {
       "name": "Blue Grosbeak",
@@ -1058,7 +1427,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 376,
-      "months": [3, 0, 0, 200, 37, 23, 28, 9, 46, 43, 11, 1]
+      "months": [3, 0, 0, 200, 37, 23, 28, 9, 46, 43, 11, 1],
+      "taxonId": 73155,
+      "ebird": "blugrb1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Blue grosbeak",
+        "url": "https://en.wikipedia.org/wiki/Blue_grosbeak",
+        "summary": "The blue grosbeak is a medium-sized North American passerine bird in the cardinal family Cardinalidae. It is mainly migratory, wintering in Central America and breeding in northern Mexico and the southern United States. The male is blue with two brown wing bars."
+      }
     },
     "painted_bunting": {
       "name": "Painted Bunting",
@@ -1076,7 +1453,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 625,
-      "months": [16, 4, 8, 266, 162, 62, 55, 28, 21, 16, 4, 13]
+      "months": [16, 4, 8, 266, 162, 62, 55, 28, 21, 16, 4, 13],
+      "taxonId": 10224,
+      "ebird": "paibun",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Painted bunting",
+        "url": "https://en.wikipedia.org/wiki/Painted_bunting",
+        "summary": "The painted bunting is a species of bird in the cardinal family, Cardinalidae. It is native to North America. The bright plumage of the male develops beginning in the second year of life; in the first year, they can be distinguished from the female only by close inspection."
+      }
     },
     "indigo_bunting": {
       "name": "Indigo Bunting",
@@ -1098,7 +1483,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 955,
-      "months": [3, 3, 9, 478, 131, 56, 47, 18, 35, 194, 34, 3]
+      "months": [3, 3, 9, 478, 131, 56, 47, 18, 35, 194, 34, 3],
+      "taxonId": 10227,
+      "ebird": "indbun",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Indigo bunting",
+        "url": "https://en.wikipedia.org/wiki/Indigo_bunting",
+        "summary": "The indigo bunting is a small seed-eating bird in the cardinal family, Cardinalidae. It is migratory, ranging from southern Canada to northern Florida during the breeding season, and from southern Florida to northern South America during the winter. It often migrates by night, using the stars to navigate."
+      }
     },
     "summer_tanager": {
       "name": "Summer Tanager",
@@ -1120,7 +1513,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 953,
-      "months": [20, 11, 7, 483, 178, 46, 33, 35, 79, 86, 19, 9]
+      "months": [20, 11, 7, 483, 178, 46, 33, 35, 79, 86, 19, 9],
+      "taxonId": 9915,
+      "ebird": "sumtan",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Summer tanager",
+        "url": "https://en.wikipedia.org/wiki/Summer_tanager",
+        "summary": "The summer tanager is a medium-sized American songbird. Formerly placed in the tanager family (Thraupidae), it and other members of its genus are now classified in the cardinal family (Cardinalidae). The species's plumage and vocalizations are similar to other members of the cardinal family."
+      }
     },
     "red_winged_blackbird": {
       "name": "Red-winged Blackbird",
@@ -1142,7 +1543,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 2399,
-      "months": [186, 247, 309, 708, 331, 175, 155, 44, 12, 82, 106, 131]
+      "months": [186, 247, 309, 708, 331, 175, 155, 44, 12, 82, 106, 131],
+      "taxonId": 9744,
+      "ebird": "rewbla",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Red-winged blackbird",
+        "url": "https://en.wikipedia.org/wiki/Red-winged_blackbird",
+        "summary": "The red-winged blackbird is a passerine bird of the family Icteridae found in most of North America and much of Central America."
+      }
     },
     "common_grackle": {
       "name": "Common Grackle",
@@ -1164,7 +1573,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 600,
-      "months": [51, 52, 78, 186, 113, 43, 19, 12, 10, 21, 17, 18]
+      "months": [51, 52, 78, 186, 113, 43, 19, 12, 10, 21, 17, 18],
+      "taxonId": 9602,
+      "ebird": "comgra",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Common grackle",
+        "url": "https://en.wikipedia.org/wiki/Common_grackle",
+        "summary": "The common grackle is an icterid bird found in large numbers through much of North America. It was first described in 1758 by Carl Linnaeus and has three officially recognized subspecies. Adult common grackles have a long and dark bill, pale yellow eyes, and a long tail."
+      }
     },
     "boat_tailed_grackle": {
       "name": "Boat-tailed Grackle",
@@ -1186,7 +1603,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 767,
-      "months": [49, 52, 114, 210, 78, 41, 26, 15, 32, 86, 61, 56]
+      "months": [49, 52, 114, 210, 78, 41, 26, 15, 32, 86, 61, 56],
+      "taxonId": 9601,
+      "ebird": "botgra",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Boat-tailed grackle",
+        "url": "https://en.wikipedia.org/wiki/Boat-tailed_grackle",
+        "summary": "The boat-tailed grackle is a passerine bird of the family Icteridae found as a permanent resident on the coasts of the Southeastern and Mid-Atlantic United States."
+      }
     },
     "brown_headed_cowbird": {
       "name": "Brown-headed Cowbird",
@@ -1208,7 +1633,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident (more in winter)",
       "records": 907,
-      "months": [61, 103, 116, 310, 140, 74, 55, 12, 3, 21, 27, 23]
+      "months": [61, 103, 116, 310, 140, 74, 55, 12, 3, 21, 27, 23],
+      "taxonId": 10373,
+      "ebird": "bnhcow",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Brown-headed cowbird",
+        "url": "https://en.wikipedia.org/wiki/Brown-headed_cowbird",
+        "summary": "The brown-headed cowbird is a small, obligate brood parasitic icterid native to temperate and subtropical North America. It is a permanent resident in the southern parts of its range; northern birds migrate to the southern United States and Mexico in winter, returning to their summer habitat around March or April."
+      }
     },
     "eastern_meadowlark": {
       "name": "Eastern Meadowlark",
@@ -1225,7 +1658,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 375,
-      "months": [60, 37, 41, 61, 40, 20, 12, 7, 3, 23, 39, 42]
+      "months": [60, 37, 41, 61, 40, 20, 12, 7, 3, 23, 39, 42],
+      "taxonId": 9528,
+      "ebird": "easmea",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Eastern meadowlark",
+        "url": "https://en.wikipedia.org/wiki/Eastern_meadowlark",
+        "summary": "The eastern meadowlark is a medium-sized icterid bird, very similar in appearance to its sister species, the western meadowlark. It occurs from eastern North America to northern South America, where it is also most widespread in the east."
+      }
     },
     "baltimore_oriole": {
       "name": "Baltimore Oriole",
@@ -1246,7 +1687,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 329,
-      "months": [13, 12, 6, 185, 46, 9, 8, 11, 29, 9, 1, 13]
+      "months": [13, 12, 6, 185, 46, 9, 8, 11, 29, 9, 1, 13],
+      "taxonId": 9346,
+      "ebird": "balori",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Baltimore oriole",
+        "url": "https://en.wikipedia.org/wiki/Baltimore_oriole",
+        "summary": "The Baltimore oriole is a small icterid blackbird common in eastern North America as a migratory breeding bird. It received its common name from the resemblance of the male's colors to those on the coat-of-arms of 17th-century Lord Baltimore."
+      }
     },
     "american_goldfinch": {
       "name": "American Goldfinch",
@@ -1267,7 +1716,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 669,
-      "months": [290, 146, 44, 32, 1, 0, 0, 0, 1, 0, 47, 123]
+      "months": [290, 146, 44, 32, 1, 0, 0, 0, 1, 0, 47, 123],
+      "taxonId": 145310,
+      "ebird": "amegfi",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American goldfinch",
+        "url": "https://en.wikipedia.org/wiki/American_goldfinch",
+        "summary": "The American goldfinch is a small North American bird in the finch family. It is migratory, ranging from mid-Alberta to North Carolina during the breeding season, and from just south of the Canada–United States border to Mexico during the winter."
+      }
     },
     "european_starling": {
       "name": "European Starling",
@@ -1290,7 +1747,15 @@ window.GUIDE_DATA = {
       "introduced": true,
       "season": "Year-round resident",
       "records": 859,
-      "months": [57, 77, 90, 242, 147, 40, 28, 32, 31, 63, 49, 58]
+      "months": [57, 77, 90, 242, 147, 40, 28, 32, 31, 63, 49, 58],
+      "taxonId": 14850,
+      "ebird": "eursta",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Common starling",
+        "url": "https://en.wikipedia.org/wiki/Common_starling",
+        "summary": "The common starling, also known simply as the starling in Great Britain and Ireland, and as the European starling in North America, is a medium-sized passerine bird in the starling family, Sturnidae."
+      }
     },
     "house_sparrow": {
       "name": "House Sparrow",
@@ -1313,7 +1778,15 @@ window.GUIDE_DATA = {
       "introduced": true,
       "season": "Year-round resident",
       "records": 2019,
-      "months": [170, 173, 227, 463, 264, 143, 130, 89, 78, 105, 119, 113]
+      "months": [170, 173, 227, 463, 264, 143, 130, 89, 78, 105, 119, 113],
+      "taxonId": 13858,
+      "ebird": "houspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "House sparrow",
+        "url": "https://en.wikipedia.org/wiki/House_sparrow",
+        "summary": "The house sparrow is a bird of the sparrow family Passeridae, found in most parts of the world. It is a small bird that has a typical length of 16 cm (6.3 in) and a mass of 24–39.5 g (0.85–1.39 oz). Females and young birds are coloured pale brown and grey, and males have brighter black, white, and brown markings."
+      }
     },
     "black_and_white_warbler": {
       "name": "Black-and-white Warbler",
@@ -1331,7 +1804,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 343,
-      "months": [7, 9, 43, 119, 32, 2, 6, 13, 44, 50, 21, 20]
+      "months": [7, 9, 43, 119, 32, 2, 6, 13, 44, 50, 21, 20],
+      "taxonId": 10286,
+      "ebird": "bawwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Black-and-white warbler",
+        "url": "https://en.wikipedia.org/wiki/Black-and-white_warbler",
+        "summary": "The black-and-white warbler is a species of New World warbler, and the only member of its genus, Mniotilta. It breeds in northern and eastern North America and winters in Florida, Central America, and the West Indies down to Peru. It has been recorded as a vagrant in Northern Europe, especially Britain and Ireland."
+      }
     },
     "hooded_warbler": {
       "name": "Hooded Warbler",
@@ -1348,7 +1829,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 495,
-      "months": [0, 0, 63, 268, 59, 25, 23, 17, 30, 21, 3, 0]
+      "months": [0, 0, 63, 268, 59, 25, 23, 17, 30, 21, 3, 0],
+      "taxonId": 145229,
+      "ebird": "hoowar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Hooded warbler",
+        "url": "https://en.wikipedia.org/wiki/Hooded_warbler",
+        "summary": "The hooded warbler is a New World warbler. It breeds in eastern North America across the eastern United States and into southernmost Canada (Ontario). It is migratory, wintering in Central America and the West Indies. Hooded warblers are very rare vagrants to western Europe."
+      }
     },
     "worm_eating_warbler": {
       "name": "Worm-eating Warbler",
@@ -1366,7 +1855,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 92,
-      "months": [0, 0, 16, 63, 3, 2, 0, 2, 5, 3, 0, 0]
+      "months": [0, 0, 16, 63, 3, 2, 0, 2, 5, 3, 0, 0],
+      "taxonId": 72912,
+      "ebird": "woewar1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Worm-eating warbler",
+        "url": "https://en.wikipedia.org/wiki/Worm-eating_warbler",
+        "summary": "The worm-eating warbler is a small New World warbler that breeds in the Eastern United States and migrates to southern Mexico, the Caribbean, and Central America for the winter. It is the only species in the genus Helmitheros."
+      }
     },
     "swainsons_warbler": {
       "name": "Swainson's Warbler",
@@ -1384,7 +1881,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "rare"],
       "season": "Summer resident",
       "records": 126,
-      "months": [0, 0, 1, 59, 35, 18, 6, 5, 4, 1, 0, 0]
+      "months": [0, 0, 1, 59, 35, 18, 6, 5, 4, 1, 0, 0],
+      "taxonId": 10442,
+      "ebird": "swawar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Swainson's warbler",
+        "url": "https://en.wikipedia.org/wiki/Swainson's_warbler",
+        "summary": "Swainson's warbler is a small species of New World warbler. It is monotypic, the only member of the genus Limnothlypis. Swainson's warbler was named after William Swainson, an English ornithologist."
+      }
     },
     "kentucky_warbler": {
       "name": "Kentucky Warbler",
@@ -1401,7 +1906,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 155,
-      "months": [0, 0, 3, 91, 26, 9, 8, 6, 20, 0, 0, 0]
+      "months": [0, 0, 3, 91, 26, 9, 8, 6, 20, 0, 0, 0],
+      "taxonId": 145225,
+      "ebird": "kenwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Kentucky warbler",
+        "url": "https://en.wikipedia.org/wiki/Kentucky_warbler",
+        "summary": "The Kentucky warbler is a small species of New World warbler. It is a sluggish and heavy warbler with a short tail, preferring to spend most of its time on or near the ground, except when singing."
+      }
     },
     "louisiana_waterthrush": {
       "name": "Louisiana Waterthrush",
@@ -1419,7 +1932,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 72,
-      "months": [0, 0, 28, 24, 4, 3, 10, 3, 3, 1, 0, 0]
+      "months": [0, 0, 28, 24, 4, 3, 10, 3, 3, 1, 0, 0],
+      "taxonId": 73148,
+      "ebird": "louwat",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Louisiana waterthrush",
+        "url": "https://en.wikipedia.org/wiki/Louisiana_waterthrush",
+        "summary": "The Louisiana waterthrush is a New World warbler, that breeds in eastern North America and winters in the West Indies and Central America. Plain brown above, it is white below, with black streaks and with buff flanks and undertail, distinguishing it from the closely related northern waterthrush."
+      }
     },
     "northern_waterthrush": {
       "name": "Northern Waterthrush",
@@ -1440,7 +1961,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 189,
-      "months": [0, 2, 1, 61, 14, 0, 0, 27, 69, 30, 2, 4]
+      "months": [0, 2, 1, 61, 14, 0, 0, 27, 69, 30, 2, 4],
+      "taxonId": 73149,
+      "ebird": "norwat",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern waterthrush",
+        "url": "https://en.wikipedia.org/wiki/Northern_waterthrush",
+        "summary": "The northern waterthrush is a species of ground-feeding migratory New World warbler of the genus Parkesia. It breeds in the northern part of North America, in Alaska, Canada, and the northern United States; it winters in Florida, Central America, the West Indies, Venezuela, Colombia, and Ecuador."
+      }
     },
     "yellow_warbler": {
       "name": "Yellow Warbler",
@@ -1457,7 +1986,14 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 317,
-      "months": [2, 0, 0, 70, 41, 0, 3, 88, 72, 38, 2, 1]
+      "months": [2, 0, 0, 70, 41, 0, 3, 88, 72, 38, 2, 1],
+      "taxonId": 1188207,
+      "ebird": "yelwar1",
+      "wiki": {
+        "title": "American yellow warbler",
+        "url": "https://en.wikipedia.org/wiki/American_yellow_warbler",
+        "summary": "The American yellow warbler, also known as the northern yellow warbler, is a New World warbler. It is a widespread migratory species in the diverse genus Setophaga, that breeds in most parts of North America. It was formerly considered to be conspecific with the non-migratory mangrove warbler."
+      }
     },
     "magnolia_warbler": {
       "name": "Magnolia Warbler",
@@ -1474,7 +2010,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 307,
-      "months": [0, 0, 0, 43, 99, 0, 0, 1, 57, 121, 25, 0]
+      "months": [0, 0, 0, 43, 99, 0, 0, 1, 57, 121, 25, 0],
+      "taxonId": 145235,
+      "ebird": "magwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Magnolia warbler",
+        "url": "https://en.wikipedia.org/wiki/Magnolia_warbler",
+        "summary": "The magnolia warbler is a member of the wood warbler family Parulidae."
+      }
     },
     "blackburnian_warbler": {
       "name": "Blackburnian Warbler",
@@ -1491,7 +2035,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 109,
-      "months": [0, 0, 0, 53, 40, 0, 0, 1, 8, 6, 3, 0]
+      "months": [0, 0, 0, 53, 40, 0, 0, 1, 8, 6, 3, 0],
+      "taxonId": 145237,
+      "ebird": "bkbwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Blackburnian warbler",
+        "url": "https://en.wikipedia.org/wiki/Blackburnian_warbler",
+        "summary": "The Blackburnian warbler is a small New World warbler. They breed in eastern North America, from southern Canada, westwards to the southern Canadian Prairies, the Great Lakes region and New England, to North Carolina."
+      }
     },
     "blackpoll_warbler": {
       "name": "Blackpoll Warbler",
@@ -1509,7 +2061,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 54,
-      "months": [0, 0, 0, 48, 4, 0, 0, 0, 0, 1, 0, 1]
+      "months": [0, 0, 0, 48, 4, 0, 0, 0, 0, 1, 0, 1],
+      "taxonId": 145240,
+      "ebird": "bkpwar",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Blackpoll warbler",
+        "url": "https://en.wikipedia.org/wiki/Blackpoll_warbler",
+        "summary": "The blackpoll warbler is a New World warbler. Breeding males are mostly black and white. They have a prominent black cap, white cheeks, and white wing bars."
+      }
     },
     "bay_breasted_warbler": {
       "name": "Bay-breasted Warbler",
@@ -1527,7 +2087,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 0,
-      "months": [0, 0, 0, 55, 98, 0, 0, 0, 1, 14, 6, 2]
+      "months": [0, 0, 0, 55, 98, 0, 0, 0, 1, 14, 6, 2],
+      "taxonId": 145236,
+      "ebird": "babwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Bay-breasted warbler",
+        "url": "https://en.wikipedia.org/wiki/Bay-breasted_warbler",
+        "summary": "The bay-breasted warbler is a small species of songbird in the New World warbler family, Parulidae. It is one of 35 species in the diverse genus Setophaga. Like all songbirds, or passerines, the species is classified in the order Passeriformes."
+      }
     },
     "tennessee_warbler": {
       "name": "Tennessee Warbler",
@@ -1545,7 +2113,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 351,
-      "months": [0, 0, 0, 191, 40, 0, 0, 0, 24, 80, 50, 1]
+      "months": [0, 0, 0, 191, 40, 0, 0, 0, 24, 80, 50, 1],
+      "taxonId": 979756,
+      "ebird": "tenwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Tennessee warbler",
+        "url": "https://en.wikipedia.org/wiki/Tennessee_warbler",
+        "summary": "The Tennessee warbler is a New World warbler that breeds in eastern North America and winters in southern Central America, the Caribbean, and northern South America. The specific name peregrina is from Latin  peregrinus \"wanderer\"."
+      }
     },
     "orange_crowned_warbler": {
       "name": "Orange-crowned Warbler",
@@ -1562,7 +2138,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 607,
-      "months": [147, 105, 70, 17, 0, 0, 0, 0, 0, 30, 102, 165]
+      "months": [147, 105, 70, 17, 0, 0, 0, 0, 0, 30, 102, 165],
+      "taxonId": 979757,
+      "ebird": "orcwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Orange-crowned warbler",
+        "url": "https://en.wikipedia.org/wiki/Orange-crowned_warbler",
+        "summary": "The orange-crowned warbler is a small songbird of the New World warbler family."
+      }
     },
     "yellow_breasted_chat": {
       "name": "Yellow-breasted Chat",
@@ -1581,7 +2165,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 200,
-      "months": [0, 1, 0, 81, 58, 25, 7, 12, 20, 2, 1, 0]
+      "months": [0, 1, 0, 81, 58, 25, 7, 12, 20, 2, 1, 0],
+      "taxonId": 10243,
+      "ebird": "yebcha",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Yellow-breasted chat",
+        "url": "https://en.wikipedia.org/wiki/Yellow-breasted_chat",
+        "summary": "The yellow-breasted chat is a large songbird found in North and Central America. It is the sole species of the genus Icteria and is placed either in its own subfamily, Icteriinae, within the New World blackbird family Icteridae, or in its own family, Icteriidae."
+      }
     },
     "blue_headed_vireo": {
       "name": "Blue-headed Vireo",
@@ -1600,7 +2192,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident, some winter",
       "records": 270,
-      "months": [65, 37, 34, 28, 9, 0, 0, 0, 0, 9, 44, 59]
+      "months": [65, 37, 34, 28, 9, 0, 0, 0, 0, 9, 44, 59],
+      "taxonId": 17402,
+      "ebird": "buhvir",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Blue-headed vireo",
+        "url": "https://en.wikipedia.org/wiki/Blue-headed_vireo",
+        "summary": "The blue-headed vireo is a migratory songbird found in North and Central America. There are currently two recognized subspecies that belong to the blue-headed vireo. It has a range that extends across Canada and the eastern coast of the United States, Mexico, and some of Central America."
+      }
     },
     "wood_thrush": {
       "name": "Wood Thrush",
@@ -1622,7 +2222,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 226,
-      "months": [1, 1, 2, 126, 25, 5, 5, 2, 10, 53, 9, 0]
+      "months": [1, 1, 2, 126, 25, 5, 5, 2, 10, 53, 9, 0],
+      "taxonId": 13270,
+      "ebird": "woothr",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Wood thrush",
+        "url": "https://en.wikipedia.org/wiki/Wood_thrush",
+        "summary": "The wood thrush is a North American passerine bird in the family Turdidae and is the only species placed in the genus Hylocichla. It is closely related to other thrushes such as the American robin and is widely distributed across North America, wintering in Central America and southern Mexico."
+      }
     },
     "veery": {
       "name": "Veery",
@@ -1645,7 +2253,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 74,
-      "months": [0, 0, 0, 45, 20, 0, 0, 0, 6, 4, 0, 0]
+      "months": [0, 0, 0, 45, 20, 0, 0, 0, 6, 4, 0, 0],
+      "taxonId": 12901,
+      "ebird": "veery",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Veery",
+        "url": "https://en.wikipedia.org/wiki/Veery",
+        "summary": "The veery is a small North American thrush species, a member of a group of closely related and similar species in the genus Catharus, also including the gray-cheeked thrush, Bicknell's thrush, Swainson's thrush, and hermit thrush. Alternate names for this species include Wilson's thrush and tawny thrush."
+      }
     },
     "swainsons_thrush": {
       "name": "Swainson's Thrush",
@@ -1668,7 +2284,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 177,
-      "months": [0, 0, 0, 99, 63, 0, 0, 0, 2, 18, 2, 0]
+      "months": [0, 0, 0, 99, 63, 0, 0, 0, 2, 18, 2, 0],
+      "taxonId": 12878,
+      "ebird": "swathr",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Swainson's thrush",
+        "url": "https://en.wikipedia.org/wiki/Swainson's_thrush",
+        "summary": "Swainson's thrush, also called olive-backed thrush, russet-backed thrush, and salmonberry bird is a medium-sized thrush. It is a member of genus Catharus and is typical of it in terms of its subdued coloration and beautiful, ascending flute-like voice."
+      }
     },
     "hermit_thrush": {
       "name": "Hermit Thrush",
@@ -1691,7 +2315,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 399,
-      "months": [78, 55, 55, 31, 0, 0, 0, 0, 0, 25, 118, 69]
+      "months": [78, 55, 55, 31, 0, 0, 0, 0, 0, 25, 118, 69],
+      "taxonId": 12890,
+      "ebird": "herthr",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Hermit thrush",
+        "url": "https://en.wikipedia.org/wiki/Hermit_thrush",
+        "summary": "The hermit thrush is a medium-sized North American thrush."
+      }
     },
     "blue_gray_gnatcatcher": {
       "name": "Blue-gray Gnatcatcher",
@@ -1709,7 +2341,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident, some winter",
       "records": 595,
-      "months": [90, 40, 36, 64, 34, 14, 15, 36, 57, 58, 81, 112]
+      "months": [90, 40, 36, 64, 34, 14, 15, 36, 57, 58, 81, 112],
+      "taxonId": 7493,
+      "ebird": "buggna",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Blue-gray gnatcatcher",
+        "url": "https://en.wikipedia.org/wiki/Blue-gray_gnatcatcher",
+        "summary": "The blue-gray gnatcatcher is a very small gnatcatcher native to North America."
+      }
     },
     "ruby_crowned_kinglet": {
       "name": "Ruby-crowned Kinglet",
@@ -1728,7 +2368,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 953,
-      "months": [239, 134, 91, 47, 4, 0, 0, 0, 1, 68, 211, 238]
+      "months": [239, 134, 91, 47, 4, 0, 0, 0, 1, 68, 211, 238],
+      "taxonId": 1289388,
+      "ebird": "ruckin",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Ruby-crowned kinglet",
+        "url": "https://en.wikipedia.org/wiki/Ruby-crowned_kinglet",
+        "summary": "The ruby-crowned kinglet is a very small passerine bird found throughout North America. It is a member of the kinglet family. The bird has olive-green plumage with two white wing bars and a white eye-ring. Males have a red crown patch, which is often concealed."
+      }
     },
     "golden_crowned_kinglet": {
       "name": "Golden-crowned Kinglet",
@@ -1747,7 +2395,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 179,
-      "months": [54, 16, 7, 0, 0, 0, 0, 0, 0, 11, 68, 49]
+      "months": [54, 16, 7, 0, 0, 0, 0, 0, 0, 11, 68, 49],
+      "taxonId": 117100,
+      "ebird": "gockin",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Golden-crowned kinglet",
+        "url": "https://en.wikipedia.org/wiki/Golden-crowned_kinglet",
+        "summary": "The golden-crowned kinglet is a very small songbird in the family Regulidae that lives throughout much of North America."
+      }
     },
     "acadian_flycatcher": {
       "name": "Acadian Flycatcher",
@@ -1770,7 +2426,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 157,
-      "months": [0, 0, 0, 40, 35, 11, 13, 19, 53, 10, 1, 0]
+      "months": [0, 0, 0, 40, 35, 11, 13, 19, 53, 10, 1, 0],
+      "taxonId": 16638,
+      "ebird": "acafly",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Acadian flycatcher",
+        "url": "https://en.wikipedia.org/wiki/Acadian_flycatcher",
+        "summary": "The Acadian flycatcher is a small insect-eating bird of the tyrant flycatcher family."
+      }
     },
     "willow_flycatcher": {
       "name": "Willow Flycatcher",
@@ -1793,7 +2457,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 6,
-      "months": [0, 0, 0, 0, 5, 0, 0, 1, 1, 0, 0, 0]
+      "months": [0, 0, 0, 0, 5, 0, 0, 1, 1, 0, 0, 0],
+      "taxonId": 16611,
+      "ebird": "wilfly",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Willow flycatcher",
+        "url": "https://en.wikipedia.org/wiki/Willow_flycatcher",
+        "summary": "The willow flycatcher is a small insect-eating, migrant bird of the tyrant flycatcher family native to North America."
+      }
     },
     "eastern_wood_pewee": {
       "name": "Eastern Wood-Pewee",
@@ -1811,7 +2483,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 475,
-      "months": [0, 0, 0, 123, 136, 17, 16, 23, 102, 80, 10, 0]
+      "months": [0, 0, 0, 123, 136, 17, 16, 23, 102, 80, 10, 0],
+      "taxonId": 16100,
+      "ebird": "eawpew",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern wood pewee",
+        "url": "https://en.wikipedia.org/wiki/Eastern_wood_pewee",
+        "summary": "The eastern wood pewee is a small tyrant flycatcher from North, Central and South America. This bird and the western wood pewee were formerly considered a single species. The two species are virtually identical in appearance, and can be distinguished most easily by their calls."
+      }
     },
     "vesper_sparrow": {
       "name": "Vesper Sparrow",
@@ -1830,7 +2510,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "rare"],
       "season": "Winter resident",
       "records": 108,
-      "months": [29, 10, 8, 2, 0, 0, 0, 0, 0, 4, 28, 29]
+      "months": [29, 10, 8, 2, 0, 0, 0, 0, 0, 4, 28, 29],
+      "taxonId": 10168,
+      "ebird": "vesspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Vesper sparrow",
+        "url": "https://en.wikipedia.org/wiki/Vesper_sparrow",
+        "summary": "The vesper sparrow is a medium-sized New World sparrow. The only member of the genus Pooecetes, it is a pale sparrow with brown streaks that breeds across the grasslands of northern North America. It migrates to winter in the southern United States and Mexico."
+      }
     },
     "field_sparrow": {
       "name": "Field Sparrow",
@@ -1848,7 +2536,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 94,
-      "months": [23, 9, 9, 3, 5, 0, 3, 0, 0, 4, 34, 14]
+      "months": [23, 9, 9, 3, 5, 0, 3, 0, 0, 4, 34, 14],
+      "taxonId": 9152,
+      "ebird": "fiespa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Field sparrow",
+        "url": "https://en.wikipedia.org/wiki/Field_sparrow",
+        "summary": "The field sparrow is a small New World sparrow in the family Passerellidae. It is about 140 mm (6 in) long and weighs about 12.5 g (0.4 oz). The head is grey with a rust-coloured crown, white eye-ring and pink bill."
+      }
     },
     "lincolns_sparrow": {
       "name": "Lincoln's Sparrow",
@@ -1867,7 +2563,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 144,
-      "months": [7, 11, 2, 43, 11, 0, 0, 0, 1, 45, 26, 7]
+      "months": [7, 11, 2, 43, 11, 0, 0, 0, 1, 45, 26, 7],
+      "taxonId": 9092,
+      "ebird": "linspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Lincoln's sparrow",
+        "url": "https://en.wikipedia.org/wiki/Lincoln's_sparrow",
+        "summary": "Lincoln's sparrow is a small sparrow native to North America. It is a less common passerine bird that often stays hidden under thick ground cover, but can be distinguished by its sweet, wrenlike song."
+      }
     },
     "swamp_sparrow": {
       "name": "Swamp Sparrow",
@@ -1886,7 +2590,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 688,
-      "months": [110, 86, 69, 69, 1, 0, 0, 0, 0, 124, 141, 126]
+      "months": [110, 86, 69, 69, 1, 0, 0, 0, 0, 124, 141, 126],
+      "taxonId": 9096,
+      "ebird": "swaspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Swamp sparrow",
+        "url": "https://en.wikipedia.org/wiki/Swamp_sparrow",
+        "summary": "The swamp sparrow is a medium-sized New World sparrow related to the song sparrow."
+      }
     },
     "house_finch": {
       "name": "House Finch",
@@ -1910,7 +2622,15 @@ window.GUIDE_DATA = {
       "introduced": true,
       "season": "Year-round resident",
       "records": 1092,
-      "months": [140, 99, 67, 239, 170, 77, 55, 49, 58, 53, 61, 90]
+      "months": [140, 99, 67, 239, 170, 77, 55, 49, 58, 53, 61, 90],
+      "taxonId": 199840,
+      "ebird": "houfin",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "House finch",
+        "url": "https://en.wikipedia.org/wiki/House_finch",
+        "summary": "The house finch is a North American bird in the finch family."
+      }
     },
     "rose_breasted_grosbeak": {
       "name": "Rose-breasted Grosbeak",
@@ -1932,7 +2652,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 571,
-      "months": [2, 2, 4, 429, 73, 1, 2, 1, 1, 49, 10, 3]
+      "months": [2, 2, 4, 429, 73, 1, 2, 1, 1, 49, 10, 3],
+      "taxonId": 10271,
+      "ebird": "robgro",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Rose-breasted grosbeak",
+        "url": "https://en.wikipedia.org/wiki/Rose-breasted_grosbeak",
+        "summary": "The rose-breasted grosbeak, colloquially called \"cut-throat\" due to its coloration, is a large, seed-eating grosbeak in the cardinal family (Cardinalidae). It is primarily a foliage gleaner. Males have black heads, wings, backs, and tails, and a bright rose colored patch on their white breast."
+      }
     },
     "dickcissel": {
       "name": "Dickcissel",
@@ -1951,7 +2679,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "rare"],
       "season": "Migrant (spring & fall), rare summer breeder",
       "records": 268,
-      "months": [2, 2, 0, 93, 111, 24, 13, 9, 14, 14, 3, 3]
+      "months": [2, 2, 0, 93, 111, 24, 13, 9, 14, 14, 3, 3],
+      "taxonId": 10676,
+      "ebird": "dickci",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Dickcissel",
+        "url": "https://en.wikipedia.org/wiki/Dickcissel",
+        "summary": "The dickcissel is a small seed-eating migratory bird in the family Cardinalidae. It breeds on the prairie grasslands of the Midwestern United States and winters in Central America, northern Colombia, and northern Venezuela."
+      }
     },
     "eastern_whip_poor_will": {
       "name": "Eastern Whip-poor-will",
@@ -1969,7 +2705,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 8,
-      "months": [0, 1, 3, 2, 0, 0, 0, 0, 0, 2, 0, 0]
+      "months": [0, 1, 3, 2, 0, 0, 0, 0, 0, 2, 0, 0],
+      "taxonId": 199837,
+      "ebird": "easwpw1",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Eastern whip-poor-will",
+        "url": "https://en.wikipedia.org/wiki/Eastern_whip-poor-will",
+        "summary": "The eastern whip-poor-will is a medium-sized bird within the nightjar family, Caprimulgidae, from North America. The whip-poor-will is commonly heard within its range, but less often seen due to its disruptive camouflage. It is named onomatopoeically after its song."
+      }
     },
     "rufous_hummingbird": {
       "name": "Rufous Hummingbird",
@@ -1987,7 +2731,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 293,
-      "months": [80, 49, 25, 3, 0, 0, 1, 3, 15, 9, 49, 66]
+      "months": [80, 49, 25, 3, 0, 0, 1, 3, 15, 9, 49, 66],
+      "taxonId": 6363,
+      "ebird": "rufhum",
+      "status": {"iucn": "NT", "louisiana": "S2N"},
+      "wiki": {
+        "title": "Rufous hummingbird",
+        "url": "https://en.wikipedia.org/wiki/Rufous_hummingbird",
+        "summary": "The rufous hummingbird is a small hummingbird, about 8 cm (3 in) long with a long, straight and slender bill. These birds are known for their extraordinary flight skills, flying 3,200 kilometres during their migratory transits. It is one of nine species in the genus Selasphorus."
+      }
     },
     "vermilion_flycatcher": {
       "name": "Vermilion Flycatcher",
@@ -2005,7 +2757,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Rare visitor",
       "records": 279,
-      "months": [39, 23, 5, 1, 0, 0, 0, 1, 4, 82, 70, 80]
+      "months": [39, 23, 5, 1, 0, 0, 0, 1, 4, 82, 70, 80],
+      "taxonId": 16447,
+      "ebird": "verfly",
+      "status": {"louisiana": "S2S3N", "iucn": "LC"},
+      "wiki": {
+        "title": "Scarlet flycatcher",
+        "url": "https://en.wikipedia.org/wiki/Scarlet_flycatcher",
+        "summary": "The scarlet flycatcher or austral vermilion flycatcher is a passerine bird in the family Tyrannidae, the tyrant flycatchers. It is found in Argentina, Bolivia, Brazil, Colombia, Ecuador, Paraguay, Peru, and Uruguay."
+      }
     },
     "says_phoebe": {
       "name": "Say's Phoebe",
@@ -2023,7 +2783,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Rare visitor",
       "records": 50,
-      "months": [10, 3, 2, 1, 0, 0, 0, 1, 1, 13, 16, 6]
+      "months": [10, 3, 2, 1, 0, 0, 0, 1, 1, 13, 16, 6],
+      "taxonId": 17009,
+      "ebird": "saypho",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Say's phoebe",
+        "url": "https://en.wikipedia.org/wiki/Say's_phoebe",
+        "summary": "Say's phoebe is a passerine bird in the tyrant flycatcher family, Tyrannidae. A common bird across western North America, it prefers dry, desolate areas. It was named for Thomas Say, an American naturalist."
+      }
     },
     "fish_crow": {
       "name": "Fish Crow",
@@ -2041,7 +2809,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 292,
-      "months": [8, 16, 60, 79, 37, 23, 17, 10, 9, 21, 11, 17]
+      "months": [8, 16, 60, 79, 37, 23, 17, 10, 9, 21, 11, 17],
+      "taxonId": 8001,
+      "ebird": "fiscro",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Fish crow",
+        "url": "https://en.wikipedia.org/wiki/Fish_crow",
+        "summary": "The fish crow is a species of crow associated with wetland habitats in the eastern and southeastern United States."
+      }
     },
     "tree_swallow": {
       "name": "Tree Swallow",
@@ -2059,7 +2835,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 279,
-      "months": [25, 25, 35, 71, 10, 13, 3, 2, 14, 53, 24, 40]
+      "months": [25, 25, 35, 71, 10, 13, 3, 2, 14, 53, 24, 40],
+      "taxonId": 11935,
+      "ebird": "treswa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Tree swallow",
+        "url": "https://en.wikipedia.org/wiki/Tree_swallow",
+        "summary": "The tree swallow is a migratory bird of the family Hirundinidae. Found in the Americas, the tree swallow was first described in 1807 by French ornithologist Louis Vieillot as Hirundo bicolor. It has since been moved to its current genus, Tachycineta, within which its phylogenetic placement is debated."
+      }
     },
     "northern_rough_winged_swallow": {
       "name": "Northern Rough-winged Swallow",
@@ -2077,7 +2861,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 191,
-      "months": [1, 1, 24, 41, 21, 23, 18, 27, 43, 39, 4, 1]
+      "months": [1, 1, 24, 41, 21, 23, 18, 27, 43, 39, 4, 1],
+      "taxonId": 11970,
+      "ebird": "nrwswa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern rough-winged swallow",
+        "url": "https://en.wikipedia.org/wiki/Northern_rough-winged_swallow",
+        "summary": "The northern rough-winged swallow is a small, migratory swallow. It is very similar to the southern rough-winged swallow, Stelgidopteryx ruficollis."
+      }
     },
     "bank_swallow": {
       "name": "Bank Swallow",
@@ -2099,7 +2891,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 202,
-      "months": [9, 8, 7, 17, 36, 12, 29, 43, 52, 17, 15, 16]
+      "months": [9, 8, 7, 17, 36, 12, 29, 43, 52, 17, 15, 16],
+      "taxonId": 11941,
+      "ebird": "banswa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Sand martin",
+        "url": "https://en.wikipedia.org/wiki/Sand_martin",
+        "summary": "The sand martin, also known as the collared sand martin or common sand martin, and in the Americas as the bank swallow, is a migratory passerine bird in the swallow family Hirundinidae."
+      }
     },
     "cliff_swallow": {
       "name": "Cliff Swallow",
@@ -2121,7 +2921,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 257,
-      "months": [1, 0, 21, 84, 74, 49, 23, 16, 19, 7, 3, 1]
+      "months": [1, 0, 21, 84, 74, 49, 23, 16, 19, 7, 3, 1],
+      "taxonId": 11858,
+      "ebird": "cliswa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Cliff swallow",
+        "url": "https://en.wikipedia.org/wiki/Cliff_swallow",
+        "summary": "The cliff swallow or  American cliff swallow is a member of the passerine bird family Hirundinidae, the swallows and martins."
+      }
     },
     "house_wren": {
       "name": "House Wren",
@@ -2138,7 +2946,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident, uncommon summer breeder",
       "records": 209,
-      "months": [24, 21, 8, 12, 0, 0, 0, 0, 1, 84, 40, 36]
+      "months": [24, 21, 8, 12, 0, 0, 0, 0, 1, 84, 40, 36],
+      "taxonId": 7562,
+      "ebird": "houwre",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern house wren",
+        "url": "https://en.wikipedia.org/wiki/Northern_house_wren",
+        "summary": "The northern house wren is a very small passerine in the wren family Troglodytidae. It is found in southern Canada, the USA and Mexico. It occurs in most suburban areas in its range. It formerly included many subspecies resident in South America and in the Caribbean that are now considered as separate species."
+      }
     },
     "winter_wren": {
       "name": "Winter Wren",
@@ -2156,7 +2972,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 125,
-      "months": [20, 20, 17, 1, 0, 0, 0, 0, 0, 9, 30, 36]
+      "months": [20, 20, 17, 1, 0, 0, 0, 0, 0, 9, 30, 36],
+      "taxonId": 1720022,
+      "ebird": "winwre3",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Winter wren",
+        "url": "https://en.wikipedia.org/wiki/Winter_wren",
+        "summary": "The winter wren is a very small North American bird and a member of the mainly New World wren family Troglodytidae. The species was formerly often lumped together with Eurasian wren of Eurasia and Pacific wren of western North America under the merged name of northern wren, until they were split in 2010."
+      }
     },
     "sedge_wren": {
       "name": "Sedge Wren",
@@ -2174,7 +2998,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "rare"],
       "season": "Migrant (spring & fall), also winters",
       "records": 167,
-      "months": [9, 21, 9, 11, 0, 0, 0, 0, 0, 42, 60, 19]
+      "months": [9, 21, 9, 11, 0, 0, 0, 0, 0, 42, 60, 19],
+      "taxonId": 1286843,
+      "ebird": "sedwre1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Sedge wren",
+        "url": "https://en.wikipedia.org/wiki/Sedge_wren",
+        "summary": "The sedge wren is a small and secretive passerine bird in the family Troglodytidae. It is widely distributed in North America. It is often found in wet grasslands and meadows where it nests in the tall grasses and sedges and feeds on insects."
+      }
     },
     "marsh_wren": {
       "name": "Marsh Wren",
@@ -2192,7 +3024,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 192,
-      "months": [14, 5, 10, 27, 1, 3, 0, 0, 8, 86, 43, 11]
+      "months": [14, 5, 10, 27, 1, 3, 0, 0, 8, 86, 43, 11],
+      "taxonId": 7601,
+      "ebird": "eamwre1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Marsh wren",
+        "url": "https://en.wikipedia.org/wiki/Marsh_wren",
+        "summary": "The eastern marsh wren or marsh wren is a small North American songbird of the wren family. It was formerly called the long-billed marsh wren to distinguish it from the sedge wren, then known as the short-billed marsh wren."
+      }
     },
     "brown_creeper": {
       "name": "Brown Creeper",
@@ -2210,7 +3050,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 66,
-      "months": [13, 7, 10, 0, 0, 0, 0, 0, 0, 5, 16, 23]
+      "months": [13, 7, 10, 0, 0, 0, 0, 0, 0, 5, 16, 23],
+      "taxonId": 7458,
+      "ebird": "brncre",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Brown creeper",
+        "url": "https://en.wikipedia.org/wiki/Brown_creeper",
+        "summary": "The brown creeper, also known as the American treecreeper, is a small songbird, the only North American member of the treecreeper family Certhiidae."
+      }
     },
     "cedar_waxwing": {
       "name": "Cedar Waxwing",
@@ -2228,7 +3076,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident (irregular)",
       "records": 695,
-      "months": [101, 118, 188, 199, 29, 0, 0, 0, 0, 2, 9, 53]
+      "months": [101, 118, 188, 199, 29, 0, 0, 0, 0, 2, 9, 53],
+      "taxonId": 7428,
+      "ebird": "cedwax",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Cedar waxwing",
+        "url": "https://en.wikipedia.org/wiki/Cedar_waxwing",
+        "summary": "The cedar waxwing is a member of the family Bombycillidae or waxwing family of passerine birds. It is a medium-sized bird that is mainly brown, gray, and yellow. Some of the wing feathers have red tips, which resemble sealing wax, giving the bird its common name."
+      }
     },
     "american_pipit": {
       "name": "American Pipit",
@@ -2246,7 +3102,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 164,
-      "months": [67, 30, 6, 1, 0, 0, 0, 0, 0, 1, 17, 48]
+      "months": [67, 30, 6, 1, 0, 0, 0, 0, 0, 1, 17, 48],
+      "taxonId": 13732,
+      "ebird": "amepip",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American pipit",
+        "url": "https://en.wikipedia.org/wiki/American_pipit",
+        "summary": "The American pipit, formerly known as the buff-bellied pipit, is a small songbird native to North America. It was first described by Marmaduke Tunstall in his 1771 Ornithologia Britannica. It was formerly classified as a form of the water pipit."
+      }
     },
     "horned_lark": {
       "name": "Horned Lark",
@@ -2264,7 +3128,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "rare"],
       "season": "Winter resident",
       "records": 34,
-      "months": [3, 15, 6, 2, 3, 1, 0, 0, 0, 3, 0, 1]
+      "months": [3, 15, 6, 2, 3, 1, 0, 0, 0, 3, 0, 1],
+      "taxonId": 7294,
+      "ebird": "horlar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Horned lark",
+        "url": "https://en.wikipedia.org/wiki/Horned_lark",
+        "summary": "The horned lark or shore lark is a species of lark in the family Alaudidae found across the northern hemisphere. It is known as \"horned lark\" in North America for distinctive feathers on the heads of the male birds in summer, and as \"shore lark\" in Europe because it can be found on shorelines in the winter."
+      }
     },
     "nashville_warbler": {
       "name": "Nashville Warbler",
@@ -2282,7 +3154,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 58,
-      "months": [0, 3, 0, 24, 5, 0, 0, 0, 6, 34, 1, 0]
+      "months": [0, 3, 0, 24, 5, 0, 0, 0, 6, 34, 1, 0],
+      "taxonId": 979753,
+      "ebird": "naswar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Nashville warbler",
+        "url": "https://en.wikipedia.org/wiki/Nashville_warbler",
+        "summary": "The Nashville warbler is a small songbird in the New World warbler family, found in North and Central America. It breeds in parts of the northern and western United States and southern Canada, and migrates to winter in southern California and Texas, Mexico, and the north of Central America."
+      }
     },
     "blue_winged_warbler": {
       "name": "Blue-winged Warbler",
@@ -2299,7 +3179,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 74,
-      "months": [0, 0, 0, 64, 2, 0, 0, 4, 6, 1, 0, 0]
+      "months": [0, 0, 0, 64, 2, 0, 0, 4, 6, 1, 0, 0],
+      "taxonId": 73553,
+      "ebird": "buwwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Blue-winged warbler",
+        "url": "https://en.wikipedia.org/wiki/Blue-winged_warbler",
+        "summary": "The blue-winged warbler is a fairly common migratory New World warbler, 11.5 cm (4.5 in) long and weighing 8.5 g (0.30 oz). It breeds in eastern North America in southern Ontario and the eastern United States and winters in southern Central America."
+      }
     },
     "chestnut_sided_warbler": {
       "name": "Chestnut-sided Warbler",
@@ -2317,7 +3205,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 126,
-      "months": [0, 0, 0, 61, 44, 0, 0, 0, 8, 20, 2, 0]
+      "months": [0, 0, 0, 61, 44, 0, 0, 0, 8, 20, 2, 0],
+      "taxonId": 145239,
+      "ebird": "chswar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Chestnut-sided warbler",
+        "url": "https://en.wikipedia.org/wiki/Chestnut-sided_warbler",
+        "summary": "The chestnut-sided warbler is a New World warbler. They breed in eastern North America and in southern Canada westwards to the Canadian Prairies. They also breed in the Great Lakes region and in the eastern United States."
+      }
     },
     "cape_may_warbler": {
       "name": "Cape May Warbler",
@@ -2337,7 +3233,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 34,
-      "months": [2, 0, 0, 29, 1, 0, 0, 0, 0, 1, 0, 1]
+      "months": [2, 0, 0, 29, 1, 0, 0, 0, 0, 1, 0, 1],
+      "taxonId": 145231,
+      "ebird": "camwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Cape May warbler",
+        "url": "https://en.wikipedia.org/wiki/Cape_May_warbler",
+        "summary": "The Cape May warbler is a species of New World warbler. It breeds in northern North America. Its breeding range spans all but the westernmost parts of southern Canada, the Great Lakes region, and New England. It is migratory, wintering in the West Indies."
+      }
     },
     "prairie_warbler": {
       "name": "Prairie Warbler",
@@ -2359,7 +3263,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "rare"],
       "season": "Summer resident, local",
       "records": 113,
-      "months": [9, 0, 2, 33, 18, 10, 6, 12, 9, 7, 11, 3]
+      "months": [9, 0, 2, 33, 18, 10, 6, 12, 9, 7, 11, 3],
+      "taxonId": 145249,
+      "ebird": "prawar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Prairie warbler",
+        "url": "https://en.wikipedia.org/wiki/Prairie_warbler",
+        "summary": "The prairie warbler is a small songbird of the New World warbler family."
+      }
     },
     "palm_warbler": {
       "name": "Palm Warbler",
@@ -2378,7 +3290,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 234,
-      "months": [38, 17, 26, 25, 2, 0, 0, 0, 8, 48, 44, 44]
+      "months": [38, 17, 26, 25, 2, 0, 0, 0, 8, 48, 44, 44],
+      "taxonId": 145242,
+      "ebird": "palwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Palm warbler",
+        "url": "https://en.wikipedia.org/wiki/Palm_warbler",
+        "summary": "The palm warbler is a small songbird in the New World warbler family."
+      }
     },
     "wilsons_warbler": {
       "name": "Wilson's Warbler",
@@ -2396,7 +3316,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 84,
-      "months": [18, 7, 5, 2, 3, 0, 0, 0, 18, 30, 6, 13]
+      "months": [18, 7, 5, 2, 3, 0, 0, 0, 18, 30, 6, 13],
+      "taxonId": 145276,
+      "ebird": "wlswar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Wilson's warbler",
+        "url": "https://en.wikipedia.org/wiki/Wilson's_warbler",
+        "summary": "Wilson's warbler is a small New World warbler. It is greenish above and yellow below, with rounded wings and a long, slim tail. The male has a black crown patch; depending on the subspecies, that mark is reduced or absent in the female."
+      }
     },
     "canada_warbler": {
       "name": "Canada Warbler",
@@ -2414,7 +3342,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 29,
-      "months": [1, 0, 0, 0, 8, 0, 0, 6, 21, 0, 0, 0]
+      "months": [1, 0, 0, 0, 8, 0, 0, 6, 21, 0, 0, 0],
+      "taxonId": 145275,
+      "ebird": "canwar",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Canada warbler",
+        "url": "https://en.wikipedia.org/wiki/Canada_warbler",
+        "summary": "The Canada warbler is a small boreal songbird of the New World warbler family (Parulidae). It summers in Canada and northeastern United States and winters in northern South America."
+      }
     },
     "cerulean_warbler": {
       "name": "Cerulean Warbler",
@@ -2432,7 +3368,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "rare"],
       "season": "Migrant (spring & fall)",
       "records": 37,
-      "months": [0, 0, 0, 31, 6, 0, 0, 1, 0, 0, 0, 0]
+      "months": [0, 0, 0, 31, 6, 0, 0, 1, 0, 0, 0, 0],
+      "taxonId": 145232,
+      "ebird": "cerwar",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Cerulean warbler",
+        "url": "https://en.wikipedia.org/wiki/Cerulean_warbler",
+        "summary": "The cerulean warbler is a small songbird in the family Parulidae. It is a long-distance migrant, breeding in eastern North American hardwood forests and wintering on the Eastern slope of the Andes in South America during non-breeding season, preferring subtropical forests."
+      }
     },
     "scarlet_tanager": {
       "name": "Scarlet Tanager",
@@ -2450,7 +3394,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 357,
-      "months": [0, 0, 1, 292, 47, 0, 0, 0, 3, 16, 1, 1]
+      "months": [0, 0, 1, 292, 47, 0, 0, 0, 3, 16, 1, 1],
+      "taxonId": 9921,
+      "ebird": "scatan",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Scarlet tanager",
+        "url": "https://en.wikipedia.org/wiki/Scarlet_tanager",
+        "summary": "The scarlet tanager is a medium-sized American songbird in the cardinal family (Cardinalidae). It was placed in the tanager family (Thraupidae) until 2009, but was moved to Cardinalidae following several genetic studies indicating the Piranga tanagers are more closely related to cardinals and their allies."
+      }
     },
     "yellow_throated_vireo": {
       "name": "Yellow-throated Vireo",
@@ -2468,7 +3420,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 145,
-      "months": [0, 0, 25, 65, 27, 8, 4, 1, 15, 9, 0, 0]
+      "months": [0, 0, 25, 65, 27, 8, 4, 1, 15, 9, 0, 0],
+      "taxonId": 17365,
+      "ebird": "yetvir",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Yellow-throated vireo",
+        "url": "https://en.wikipedia.org/wiki/Yellow-throated_vireo",
+        "summary": "The yellow-throated vireo is a small American songbird."
+      }
     },
     "warbling_vireo": {
       "name": "Warbling Vireo",
@@ -2487,7 +3447,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 34,
-      "months": [0, 0, 0, 31, 4, 0, 0, 0, 2, 1, 0, 0]
+      "months": [0, 0, 0, 31, 4, 0, 0, 0, 2, 1, 0, 0],
+      "taxonId": 17394,
+      "ebird": "eawvir1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern warbling vireo",
+        "url": "https://en.wikipedia.org/wiki/Eastern_warbling_vireo",
+        "summary": "The eastern warbling vireo is a small North American songbird. Its breeding habitat is open deciduous and mixed woods from Alaska to Mexico. It often nests in widely spaced trees, often cottonwood or aspen, along streams or rivers. It migrates to Mexico and Central America."
+      }
     },
     "grasshopper_sparrow": {
       "name": "Grasshopper Sparrow",
@@ -2506,7 +3474,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 34,
-      "months": [11, 1, 0, 4, 0, 0, 0, 0, 0, 5, 10, 4]
+      "months": [11, 1, 0, 4, 0, 0, 0, 0, 0, 5, 10, 4],
+      "taxonId": 10139,
+      "ebird": "graspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Grasshopper sparrow",
+        "url": "https://en.wikipedia.org/wiki/Grasshopper_sparrow",
+        "summary": "The grasshopper sparrow is a small New World sparrow. It belongs to the genus Ammodramus, which contains three species that inhabit grasslands and prairies. Grasshopper sparrows are sometimes found in crop fields and they will readily colonize reclaimed grassland."
+      }
     },
     "henslows_sparrow": {
       "name": "Henslow's Sparrow",
@@ -2525,7 +3501,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "rare"],
       "season": "Winter resident",
       "records": 39,
-      "months": [9, 12, 8, 1, 0, 0, 0, 0, 0, 1, 4, 8]
+      "months": [9, 12, 8, 1, 0, 0, 0, 0, 0, 1, 4, 8],
+      "taxonId": 793285,
+      "ebird": "henspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Henslow's sparrow",
+        "url": "https://en.wikipedia.org/wiki/Henslow's_sparrow",
+        "summary": "Henslow's sparrow is a North American passerine bird in the family Passerellidae. It was named by John James Audubon in honor of John Stevens Henslow. It was originally classified in the genus Emberiza and called Henslow's bunting."
+      }
     },
     "seaside_sparrow": {
       "name": "Seaside Sparrow",
@@ -2543,7 +3527,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident",
       "records": 109,
-      "months": [3, 0, 3, 27, 11, 5, 15, 6, 7, 28, 9, 4]
+      "months": [3, 0, 3, 27, 11, 5, 15, 6, 7, 28, 9, 4],
+      "taxonId": 793292,
+      "ebird": "seaspa",
+      "status": {"louisiana": "S4", "iucn": "LC"},
+      "wiki": {
+        "title": "Seaside sparrow",
+        "url": "https://en.wikipedia.org/wiki/Seaside_sparrow",
+        "summary": "The seaside sparrow is a species of American sparrow."
+      }
     },
     "nelsons_sparrow": {
       "name": "Nelson's Sparrow",
@@ -2561,7 +3553,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 75,
-      "months": [1, 3, 3, 3, 6, 0, 0, 0, 1, 31, 30, 7]
+      "months": [1, 3, 3, 3, 6, 0, 0, 0, 1, 31, 30, 7],
+      "taxonId": 793286,
+      "ebird": "nstspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Nelson's sparrow",
+        "url": "https://en.wikipedia.org/wiki/Nelson's_sparrow",
+        "summary": "Nelson's sparrow is a small New World sparrow."
+      }
     },
     "leconte_sparrow": {
       "name": "LeConte's Sparrow",
@@ -2579,7 +3579,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 108,
-      "months": [15, 8, 4, 0, 0, 0, 0, 0, 0, 14, 44, 24]
+      "months": [15, 8, 4, 0, 0, 0, 0, 0, 0, 14, 44, 24],
+      "taxonId": 437602,
+      "ebird": "lecspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "LeConte's sparrow",
+        "url": "https://en.wikipedia.org/wiki/LeConte's_sparrow",
+        "summary": "LeConte's sparrow, also known as LeConte's bunting, is one of the smallest New World sparrow species in North America."
+      }
     },
     "fox_sparrow": {
       "name": "Fox Sparrow",
@@ -2596,7 +3604,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident",
       "records": 103,
-      "months": [35, 42, 0, 0, 0, 0, 0, 0, 0, 0, 6, 20]
+      "months": [35, 42, 0, 0, 0, 0, 0, 0, 0, 0, 6, 20],
+      "taxonId": 9156,
+      "ebird": "foxspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Fox sparrow",
+        "url": "https://en.wikipedia.org/wiki/Fox_sparrow",
+        "summary": "The fox sparrow is a large New World sparrow. It is the only member of the genus Passerella, although some authors split the species into four."
+      }
     },
     "clay_colored_sparrow": {
       "name": "Clay-colored Sparrow",
@@ -2614,7 +3630,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 28,
-      "months": [0, 2, 2, 2, 1, 0, 0, 0, 0, 13, 5, 5]
+      "months": [0, 2, 2, 2, 1, 0, 0, 0, 0, 13, 5, 5],
+      "taxonId": 9148,
+      "ebird": "clcspa",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Clay-colored sparrow",
+        "url": "https://en.wikipedia.org/wiki/Clay-colored_sparrow",
+        "summary": "The clay-colored sparrow or clay-coloured sparrow is a small New World sparrow of North America."
+      }
     },
     "orchard_oriole": {
       "name": "Orchard Oriole",
@@ -2632,7 +3656,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 583,
-      "months": [2, 1, 6, 368, 113, 45, 34, 24, 5, 1, 0, 1]
+      "months": [2, 1, 6, 368, 113, 45, 34, 24, 5, 1, 0, 1],
+      "taxonId": 9325,
+      "ebird": "orcori",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Orchard oriole",
+        "url": "https://en.wikipedia.org/wiki/Orchard_oriole",
+        "summary": "The orchard oriole is the smallest species of icterid. The subspecies of the Caribbean coast of Mexico, I. s. fuertesi, is sometimes considered a separate species, the ochre oriole or Fuertes's oriole."
+      }
     },
     "bobolink": {
       "name": "Bobolink",
@@ -2650,7 +3682,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Migrant (spring & fall)",
       "records": 97,
-      "months": [0, 0, 0, 30, 66, 1, 0, 0, 1, 1, 1, 0]
+      "months": [0, 0, 0, 30, 66, 1, 0, 0, 1, 1, 1, 0],
+      "taxonId": 10487,
+      "ebird": "boboli",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Bobolink",
+        "url": "https://en.wikipedia.org/wiki/Bobolink",
+        "summary": "The bobolink is a small New World blackbird and the only member of the genus Dolichonyx. An old name for this species is the \"rice bird\", from its tendency to feed on cultivated grains during winter and migration."
+      }
     },
     "rusty_blackbird": {
       "name": "Rusty Blackbird",
@@ -2668,7 +3708,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird", "rare"],
       "season": "Winter resident",
       "records": 86,
-      "months": [46, 25, 5, 0, 0, 0, 0, 0, 0, 1, 3, 9]
+      "months": [46, 25, 5, 0, 0, 0, 0, 0, 0, 1, 3, 9],
+      "taxonId": 10322,
+      "ebird": "rusbla",
+      "status": {"iucn": "VU"},
+      "wiki": {
+        "title": "Rusty blackbird",
+        "url": "https://en.wikipedia.org/wiki/Rusty_blackbird",
+        "summary": "The rusty blackbird is a medium-sized New World blackbird, closely related to grackles. It is a bird that prefers wet forested areas, breeding in the boreal forest and muskeg across northern Canada, and migrating southeast to the United States during winter."
+      }
     },
     "great_tailed_grackle": {
       "name": "Great-tailed Grackle",
@@ -2686,7 +3734,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Year-round resident (expanding)",
       "records": 429,
-      "months": [13, 16, 46, 122, 46, 36, 43, 27, 26, 52, 40, 18]
+      "months": [13, 16, 46, 122, 46, 36, 43, 27, 26, 52, 40, 18],
+      "taxonId": 9607,
+      "ebird": "grtgra",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Great-tailed grackle",
+        "url": "https://en.wikipedia.org/wiki/Great-tailed_grackle",
+        "summary": "The great-tailed grackle or Mexican grackle is a medium-sized, highly social passerine bird native to North and South America. A member of the family Icteridae, it is one of 10 extant species of grackle and is closely related to the boat-tailed grackle and the extinct slender-billed grackle."
+      }
     },
     "purple_finch": {
       "name": "Purple Finch",
@@ -2704,7 +3760,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Winter resident (irregular/irruptive)",
       "records": 215,
-      "months": [85, 58, 16, 2, 0, 0, 0, 0, 0, 0, 4, 53]
+      "months": [85, 58, 16, 2, 0, 0, 0, 0, 0, 0, 4, 53],
+      "taxonId": 199841,
+      "ebird": "purfin",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Purple finch",
+        "url": "https://en.wikipedia.org/wiki/Purple_finch",
+        "summary": "The purple finch is a bird in the finch family, Fringillidae. It breeds in the northern United States, southern Canada, and the west coast of North America."
+      }
     },
     "chimney_swift": {
       "name": "Chimney Swift",
@@ -2726,7 +3790,15 @@ window.GUIDE_DATA = {
       "groups": ["songbird"],
       "season": "Summer resident",
       "records": 184,
-      "months": [0, 0, 5, 74, 32, 14, 23, 18, 65, 23, 3, 0]
+      "months": [0, 0, 5, 74, 32, 14, 23, 18, 65, 23, 3, 0],
+      "taxonId": 6571,
+      "ebird": "chiswi",
+      "status": {"iucn": "VU"},
+      "wiki": {
+        "title": "Chimney swift",
+        "url": "https://en.wikipedia.org/wiki/Chimney_swift",
+        "summary": "The chimney swift is a bird belonging to the swift family Apodidae. A member of the genus Chaetura, it is closely related to both Vaux's swift and Chapman's swift; in the past, the three were sometimes considered to be conspecific. It has no subspecies."
+      }
     }
   },
   "key": {

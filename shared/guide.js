@@ -753,11 +753,7 @@
       fill(slot(kp, 'steps'), path.map(function (s) { return one('t-keypath-step', { code: NUM[s.node] + s.choice, text: plain(NK[s.node][s.choice].text) }); }));
       frag.appendChild(kp);
     }
-    frag.appendChild(one('t-sp-links', {
-      sp: k, chart: path.length > 0,
-      taxonUrl: 'https://www.inaturalist.org/taxa/search?q=' + encodeURIComponent(sciOf(k)),
-      mapUrl: 'https://www.inaturalist.org/observations?taxon_name=' + encodeURIComponent(sciOf(k)) + '&place_id=' + PLACE + '&subview=map'
-    }));
+    if (path.length) frag.appendChild(one('t-sp-links', { sp: k }));
     return frag;
   }
   if (typeof window.buildResult === 'function') {
@@ -769,7 +765,7 @@
       var line = $('.result-credit', card), c = PHOTOS[k] ? credit(k) : document.createDocumentFragment();
       if (line && c) fill(line, [c]);
       var actions = $('.result-actions', card);
-      if (actions && !$('.nd-sp-links', card)) actions.parentNode.insertBefore(speciesExtras(k), actions);
+      if (actions && !$('.nd-similar, .nd-keypath', card)) actions.parentNode.insertBefore(speciesExtras(k), actions);
       return card;
     };
   }
@@ -1127,6 +1123,20 @@
     var tree = one('t-fc-tree');
     var vis = $('#fc-visual');
     vis.parentNode.insertBefore(tree, vis);
+    // Views go in a main column; wide screens also get the species panel beside them.
+    var layout = one('t-fc-layout'), main = $('.fc-main', layout);
+    vis.parentNode.insertBefore(layout, tree);
+    [tree, vis, $('#fc-numbered')].forEach(function (s) { if (s) main.appendChild(s); });
+    fill($('#fc-aside', layout), [one('t-fc-aside-empty')]);
+    var full = $('#nd-fc-full'), fcPanel = $('#flowchart');
+    if (!fcPanel.requestFullscreen) full.remove();
+    else full.addEventListener('click', function () {
+      if (document.fullscreenElement) document.exitFullscreen(); else fcPanel.requestFullscreen();
+    });
+    document.addEventListener('fullscreenchange', function () {
+      full.textContent = document.fullscreenElement ? '✕ Exit full screen' : '⛶ Full screen';
+      if (fc.view === 'visual') requestAnimationFrame(updateMini);
+    });
     var find = $('#nd-fc-find');
     function go() {
       var v = find.value.trim().toLowerCase();
@@ -1141,7 +1151,7 @@
   }
   var HINTS = {
     tree: 'Open a branch to follow the key. Each answer shows how many species it leads to; tap a species for details, or “Key from here” to continue in the interactive key.',
-    visual: 'Read left to right. Drag to move around, use − / + / Fit to zoom. Tap a question to key from there, or a species for details.',
+    visual: 'Read left to right. Drag to move around (or use the overview in the corner); − / + or Ctrl + scroll to zoom. Tap a question to key from there, or a species for details.',
     numbered: 'A traditional printed key: at each couplet choose a or b, then follow “→” to the next couplet. Tap numbers and names to jump.',
   };
   window.fcShow = function (view) {
@@ -1153,8 +1163,16 @@
     $$('.nd-fc-only').forEach(function (s) { s.style.display = s.dataset.for === view ? '' : 'none'; });
     var hint = $('#fc-hint');
     if (hint) { hint.style.display = 'block'; hint.textContent = HINTS[view]; }
-    if (view === 'visual' && fc.zoom == null) requestAnimationFrame(function () { zoom('fit'); });
+    if (view === 'visual') requestAnimationFrame(function () { if (fc.zoom == null) zoom('read'); else updateMini(); });
   };
+  // Wide screens: a tapped species shows in the panel beside the chart, and its path lights up.
+  function asideOn() { var a = $('#fc-aside'); return !!(a && a.getClientRects().length); }
+  function showInAside(k) {
+    var a = $('#fc-aside');
+    fill(a, [one('t-fc-aside-head', { sp: k }), buildResult(k)]);
+    a.scrollTop = 0;
+    highlight(k, false);
+  }
 
   function leaf(k) {
     var b = one('t-fct-leaf', { sp: k, photo: PHOTOS[k], name: nameOf(k), sci: sciOf(k) });
@@ -1247,7 +1265,7 @@
     lay(ROOT, 0);
     var W = (maxDepth + 1) * COL + RW + 20, H = y + 20;
     Object.keys(nodes).forEach(function (id) { H = Math.max(H, nodes[id].y + nodes[id].h + 20); });
-    var svg = svgEl('svg', { class: 'fcv', viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, 'data-w': W, 'data-h': H, 'font-family': 'Trebuchet MS, Arial, sans-serif' });
+    var svg = svgEl('svg', { class: 'fcv', viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, 'data-w': W, 'data-h': H, 'data-root-y': nodes[ROOT].cy, 'font-family': 'Trebuchet MS, Arial, sans-serif' });
     var add = function (parent, tag, attrs, text) { return parent.appendChild(svgEl(tag, attrs, text)); };
     edges.forEach(function (e) {
       var p = nodes[e.from], x1 = p.x + QW, y1 = p.cy, x2 = e.to.x, y2 = e.to.cy;
@@ -1281,21 +1299,71 @@
     wrapEl.className = 'fcv-wrap';
     wrapEl.id = 'fcv-wrap';
     wrapEl.appendChild(svg);
-    fill(box, [wrapEl]);
+    var stage = document.createElement('div');
+    stage.className = 'fcv-stage';
+    stage.appendChild(wrapEl);
+    var mini = one('t-fcv-mini');
+    mini.insertBefore(svg.cloneNode(true), mini.firstChild);
+    stage.appendChild(mini);
+    fill(box, [stage]);
     fc.zoom = null;
-    dragScroll($('#fcv-wrap'));
+    dragScroll(wrapEl);
+    wrapEl.addEventListener('scroll', updateMini, { passive: true });
+    window.addEventListener('resize', updateMini);
+    // Ctrl/⌘ + wheel zooms around the pointer; a plain wheel scrolls as usual.
+    wrapEl.addEventListener('wheel', function (e) {
+      if (!e.ctrlKey && !e.metaKey) return;
+      e.preventDefault();
+      var r = wrapEl.getBoundingClientRect();
+      zoom(e.deltaY < 0 ? 1 : -1, { x: e.clientX - r.left, y: e.clientY - r.top }, e.deltaY < 0 ? 1.1 : 1 / 1.1);
+    }, { passive: false });
+    var drag = false;
+    function jump(e) {
+      var m = mini.getBoundingClientRect(), s = +mini.dataset.scale || 1, z = fc.zoom || 1;
+      wrapEl.scrollLeft = (e.clientX - m.left) / s * z - wrapEl.clientWidth / 2;
+      wrapEl.scrollTop = (e.clientY - m.top) / s * z - wrapEl.clientHeight / 2;
+    }
+    mini.addEventListener('pointerdown', function (e) { drag = true; mini.setPointerCapture(e.pointerId); jump(e); });
+    mini.addEventListener('pointermove', function (e) { if (drag) jump(e); });
+    mini.addEventListener('pointerup', function () { drag = false; });
   }
-  function zoom(dir) {
-    var svg = $('#fc-visual svg'), wrap = $('#fcv-wrap');
-    if (!svg || !wrap) return;
+  // dir: 'fit' (whole chart), 'read' (readable size, from the top left), or ±1 (step).
+  // A step keeps the point under `at` (or the middle of the view) in place.
+  function zoom(dir, at, step) {
+    var svg = $('#fcv-wrap svg'), wrap = $('#fcv-wrap');
+    if (!svg || !wrap || !wrap.clientWidth) return;
     var W = +svg.dataset.w, H = +svg.dataset.h;
-    var fit = Math.min(1, Math.max(0.2, (wrap.clientWidth - 8) / W));
-    var z = fc.zoom == null ? fit : fc.zoom;
-    if (dir === 'fit') z = fit; else z = Math.min(2, Math.max(0.2, z * (dir > 0 ? 1.25 : 0.8)));
+    var fit = Math.min(1, Math.max(0.1, Math.min((wrap.clientWidth - 8) / W, (wrap.clientHeight - 8) / H)));
+    var old = fc.zoom == null ? fit : fc.zoom, z;
+    if (dir === 'fit') z = fit;
+    else if (dir === 'read') z = Math.max(fit, Math.min(1, wrap.clientWidth / 1500));
+    else z = Math.min(2, Math.max(0.1, old * (step || (dir > 0 ? 1.25 : 0.8))));
+    at = at || { x: wrap.clientWidth / 2, y: wrap.clientHeight / 2 };
+    var cx = (wrap.scrollLeft + at.x) / old, cy = (wrap.scrollTop + at.y) / old;
     fc.zoom = z;
     svg.setAttribute('width', Math.round(W * z));
     svg.setAttribute('height', Math.round(H * z));
+    if (dir === 'read') { wrap.scrollLeft = 0; wrap.scrollTop = Math.max(0, (+svg.dataset.rootY || 0) * z - wrap.clientHeight / 2); }
+    else if (dir !== 'fit') { wrap.scrollLeft = cx * z - at.x; wrap.scrollTop = cy * z - at.y; }
     var pct = $('#nd-zoom-pct'); if (pct) pct.textContent = Math.round(z * 100) + '%';
+    updateMini();
+  }
+  // Size the overview to the chart's shape and move its box to what is in view.
+  function updateMini() {
+    var mini = $('#fcv-mini'), wrap = $('#fcv-wrap'), svg = $('#fcv-wrap svg');
+    if (!mini || !wrap || !svg || !wrap.clientWidth) return;
+    var W = +svg.dataset.w, H = +svg.dataset.h, z = fc.zoom || 1;
+    var s = Math.min(230 / W, Math.min(260, wrap.clientHeight * 0.45) / H);
+    mini.dataset.scale = s;
+    mini.style.width = Math.round(W * s) + 'px';
+    mini.style.height = Math.round(H * s) + 'px';
+    var all = wrap.scrollWidth <= wrap.clientWidth + 2 && wrap.scrollHeight <= wrap.clientHeight + 2;
+    mini.classList.toggle('fcv-mini-off', all);
+    var v = $('#fcv-mini-view').style;
+    v.left = wrap.scrollLeft / z * s + 'px';
+    v.top = wrap.scrollTop / z * s + 'px';
+    v.width = Math.min(W, wrap.clientWidth / z) * s + 'px';
+    v.height = Math.min(H, wrap.clientHeight / z) * s + 'px';
   }
   function dragScroll(el) {
     if (!el) return;
@@ -1342,11 +1410,21 @@
   }
 
   // Marks one species' path in all three views and brings it into view.
+  // The overview is a copy of the chart, so copy the highlighted path onto it too.
+  function syncMiniHighlight() {
+    var mini = $('#fcv-mini svg');
+    if (!mini) return;
+    $$('.nd-on-path', mini).forEach(function (el) { el.classList.remove('nd-on-path'); });
+    $$('#fcv-wrap .nd-on-path').forEach(function (el) {
+      var sel = el.dataset.leaf ? '[data-leaf="' + el.dataset.leaf + '"]' : '[data-node="' + el.dataset.node + '"]' + (el.dataset.choice ? '[data-choice="' + el.dataset.choice + '"]' : ':not([data-choice])');
+      $$(el.tagName + sel, mini).forEach(function (m) { m.classList.add('nd-on-path'); });
+    });
+  }
   function highlight(k, scroll) {
     fc.hl = k;
     $$('.nd-on-path').forEach(function (el) { el.classList.remove('nd-on-path'); });
     var clear = $('#nd-fc-clear'); if (clear) clear.hidden = !k;
-    if (!k) return;
+    if (!k) { syncMiniHighlight(); return; }
     var path = pathToSpecies(k);
     path.forEach(function (s) {
       $$('[data-node="' + s.node + '"][data-choice="' + s.choice + '"]').forEach(function (el) {
@@ -1357,6 +1435,7 @@
     });
     $$('[data-leaf="' + k + '"]').forEach(function (el) { el.classList.add('nd-on-path'); });
     var find = $('#nd-fc-find'); if (find && find.value !== nameOf(k)) find.value = nameOf(k);
+    syncMiniHighlight();
     if (!scroll) return;
     requestAnimationFrame(function () {
       var target = $('#fc-' + fc.view + ' [data-leaf="' + k + '"]');
@@ -1405,11 +1484,14 @@
     var wrap = t.closest('#fcv-wrap');
     if (wrap && wrap.dataset.justDragged) return;
     if (t.dataset.chartSp) { e.preventDefault(); window.ndShowInChart(t.dataset.chartSp); }
-    else if (t.dataset.sp) { e.preventDefault(); e.stopPropagation(); window.ndOpenSpecies(t.dataset.sp); }
+    else if (t.dataset.sp) {
+      e.preventDefault(); e.stopPropagation();
+      if (t.closest('.fc-main') && asideOn()) showInAside(t.dataset.sp); else window.ndOpenSpecies(t.dataset.sp);
+    }
     else if (t.dataset.start) { e.preventDefault(); startKeyAt(t.dataset.start); }
     else if (t.dataset.jump != null) { e.preventDefault(); jumpTo(+t.dataset.jump); }
     else if (t.dataset.fcView) window.fcShow(t.dataset.fcView);
-    else if (t.dataset.zoom) zoom(t.dataset.zoom === 'fit' ? 'fit' : +t.dataset.zoom);
+    else if (t.dataset.zoom) zoom(/^(fit|read)$/.test(t.dataset.zoom) ? t.dataset.zoom : +t.dataset.zoom);
     else if (t.dataset.tree) $$('#fc-tree details.fct-br').forEach(function (d) { d.open = t.dataset.tree === 'open'; });
     else if (t.dataset.goto) {
       e.preventDefault();

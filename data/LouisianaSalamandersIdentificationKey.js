@@ -24,6 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 26718, "placeId": 27},
+  "resources": ["amphibiaweb"],
   "card": {
     "title": "Salamanders",
     "description": "Browse and identify the 24 salamander species of Louisiana with habitat, feature, and iNaturalist data.",
@@ -50,7 +51,13 @@ window.GUIDE_DATA = {
       ],
       "note": "Louisiana's only siren species. Can survive months of drought by secreting a mucus cocoon and aestivating buried in mud. Often mistaken for an eel by fishermen.",
       "groups": ["aquatic"],
-      "records": 99
+      "records": 99,
+      "taxonId": 1462598,
+      "wiki": {
+        "title": "Lesser siren",
+        "url": "https://en.wikipedia.org/wiki/Lesser_siren",
+        "summary": "The lesser siren is a species of aquatic salamander native to the eastern United States and northern Mexico. They are referred to by numerous common names, including two-legged eel, dwarf siren, and mud eel."
+      }
     },
     "three_amphiuma": {
       "name": "Three-toed Amphiuma",
@@ -72,7 +79,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Commonly encountered by crawfish trappers and catfish fishermen. The bite is strong and should be respected. A Louisiana ecological icon.",
       "groups": ["aquatic"],
-      "records": 251
+      "records": 251,
+      "taxonId": 26799,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Amphiuma tridactylum",
+        "url": "https://en.wikipedia.org/wiki/Amphiuma_tridactylum",
+        "summary": "Amphiuma tridactylum, the three-toed amphiuma, is a species of aquatic salamander native to the Southeastern United States."
+      }
     },
     "two_amphiuma": {
       "name": "Two-toed Amphiuma",
@@ -93,7 +107,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Louisiana populations are largely confined to the Florida parishes (southeastern Louisiana). Far less frequently observed than the Three-toed Amphiuma.",
       "groups": ["aquatic", "rare"],
-      "records": 11
+      "records": 11,
+      "taxonId": 26796,
+      "status": {"louisiana": "S3S4", "iucn": "LC"},
+      "wiki": {
+        "title": "Two-toed amphiuma",
+        "url": "https://en.wikipedia.org/wiki/Two-toed_amphiuma",
+        "summary": "The two-toed amphiuma is an aquatic salamander widely distributed in the southeastern United States. It is commonly, but incorrectly, called \"congo snake\", \"conger eel\" or the \"blind eel\"."
+      }
     },
     "gulf_waterdog": {
       "name": "Gulf Coast Waterdog",
@@ -114,7 +135,14 @@ window.GUIDE_DATA = {
       ],
       "note": "A sensitive species and indicator of water quality. Found in streams with clean, well-oxygenated water. Report sightings — few iNaturalist records exist for Louisiana.",
       "groups": ["aquatic", "rare"],
-      "records": 15
+      "records": 15,
+      "taxonId": 27690,
+      "status": {"louisiana": "S3", "iucn": "LC"},
+      "wiki": {
+        "title": "Western waterdog",
+        "url": "https://en.wikipedia.org/wiki/Western_waterdog",
+        "summary": "The western waterdog is a species of aquatic salamander in the family Proteidae. It is endemic to the deep South, where it occurs in Alabama, Louisiana, Mississippi, and Texas."
+      }
     },
     "red_river_mudpuppy": {
       "name": "Red River Mudpuppy",
@@ -135,7 +163,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Restricted to the Red River drainage in Louisiana. Sometimes treated as a subspecies of the Common Mudpuppy (N. maculosus). Any sighting should be photographed and reported.",
       "groups": ["aquatic", "rare"],
-      "records": 10
+      "records": 10,
+      "taxonId": 476947,
+      "status": {"louisiana": "S3", "iucn": "LC"},
+      "wiki": {
+        "title": "Red River waterdog",
+        "url": "https://en.wikipedia.org/wiki/Red_River_waterdog",
+        "summary": "The Red River mudpuppy, also called Louisiana waterdog or Red River waterdog, is a subspecies of aquatic salamander in the family Proteidae."
+      }
     },
     "eastern_newt": {
       "name": "Eastern Newt",
@@ -156,7 +191,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Louisiana's only salamander with rough skin. The bright red eft coloration is aposematic — a warning to predators of toxic skin secretions. Central Newt subspecies (N. v. louisianensis) occurs in Louisiana.",
       "groups": ["aquatic"],
-      "records": 381
+      "records": 381,
+      "taxonId": 27805,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Eastern newt",
+        "url": "https://en.wikipedia.org/wiki/Eastern_newt",
+        "summary": "The eastern newt is a common newt of eastern North America. It frequents small lakes, ponds, vernal ponds and streams or nearby wooded areas. The eastern newt produces tetrodotoxin, which makes the species unpalatable to predatory fish and crayfish."
+      }
     },
     "marbled_sal": {
       "name": "Marbled Salamander",
@@ -177,7 +219,14 @@ window.GUIDE_DATA = {
       ],
       "note": "One of Louisiana's most recognizable salamanders. Breeds in autumn (October–November), earlier than all other Ambystoma. Eggs hatch when winter rains arrive and flood the nest site.",
       "groups": ["mole"],
-      "records": 203
+      "records": 203,
+      "taxonId": 26736,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Marbled salamander",
+        "url": "https://en.wikipedia.org/wiki/Marbled_salamander",
+        "summary": "The marbled salamander is a species of mole salamander found in the eastern United States."
+      }
     },
     "spotted_sal": {
       "name": "Spotted Salamander",
@@ -198,7 +247,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Spotted Salamanders often breed in mass aggregations at temporary woodland pools during the first warm rains of late winter. Egg masses may contain symbiotic green algae.",
       "groups": ["mole"],
-      "records": 121
+      "records": 121,
+      "taxonId": 26790,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Spotted salamander",
+        "url": "https://en.wikipedia.org/wiki/Spotted_salamander",
+        "summary": "The spotted salamander, also known commonly as the yellow-spotted salamander, is a species of mole salamander in the family Ambystomatidae. The species is native to the eastern United States and Canada. It is the state amphibian of Ohio and South Carolina."
+      }
     },
     "mole_sal": {
       "name": "Mole Salamander",
@@ -219,7 +275,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Louisiana populations often include neotenic adults — sexually mature individuals that retain larval external gills. Commonly confused with Small-mouthed Salamander; check snout shape.",
       "groups": ["mole"],
-      "records": 35
+      "records": 35,
+      "taxonId": 26737,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Ambystoma talpoideum",
+        "url": "https://en.wikipedia.org/wiki/Ambystoma_talpoideum",
+        "summary": "Ambystoma talpoideum, the mole salamander, is a species of salamander found in much of the eastern and central United States, from Florida to Texas, north to Illinois, east to Kentucky, with isolated populations in Virginia and Indiana."
+      }
     },
     "smallmouth_sal": {
       "name": "Small-mouthed Salamander",
@@ -240,7 +303,14 @@ window.GUIDE_DATA = {
       ],
       "note": "The blunt snout and conspicuously undersized mouth are the definitive field marks. Can hybridize with other Ambystoma. Mainly found in western Louisiana.",
       "groups": ["mole"],
-      "records": 16
+      "records": 16,
+      "taxonId": 26745,
+      "status": {"iucn": "LC", "louisiana": "S3"},
+      "wiki": {
+        "title": "Small-mouth salamander",
+        "url": "https://en.wikipedia.org/wiki/Small-mouth_salamander",
+        "summary": "The small-mouth salamander is a species of mole salamander found in the central United States, from the Great Lakes region in Michigan to Nebraska, south to Texas, and east to Tennessee, with a population in Canada, in Pelee, Ontario."
+      }
     },
     "tiger_sal": {
       "name": "Eastern Tiger Salamander",
@@ -261,7 +331,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Extremely rare in Louisiana — only 1 research-grade iNaturalist record for the state. Could be confused with a large Spotted Salamander. Document with photos if found.",
       "groups": ["mole", "rare"],
-      "records": 1
+      "records": 1,
+      "taxonId": 26749,
+      "status": {"louisiana": "S1", "iucn": "LC"},
+      "wiki": {
+        "title": "Tiger salamander",
+        "url": "https://en.wikipedia.org/wiki/Tiger_salamander",
+        "summary": "The tiger salamander, or eastern tiger salamander, is a species of mole salamander and one of the largest terrestrial salamanders in North America."
+      }
     },
     "ms_slimy": {
       "name": "Mississippi Slimy Salamander",
@@ -282,7 +359,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Louisiana's most frequently observed plethodontid. Restricted to east of the Mississippi River. The sticky slime is both defensive and used in chemical communication.",
       "groups": ["pleth"],
-      "records": 175
+      "records": 175,
+      "taxonId": 27160,
+      "status": {"louisiana": "SNR"},
+      "wiki": {
+        "title": "Mississippi slimy salamander",
+        "url": "https://en.wikipedia.org/wiki/Mississippi_slimy_salamander",
+        "summary": "The Mississippi slimy salamander is a species of terrestrial plethodontid salamander found throughout most of the U.S. state of Mississippi, western Alabama, western Tennessee, far western Kentucky, and eastern Louisiana. The Mississippi slimy salamander is part of the larger slimy salamander complex."
+      }
     },
     "la_slimy": {
       "name": "Louisiana Slimy Salamander",
@@ -303,7 +387,14 @@ window.GUIDE_DATA = {
       ],
       "note": "A Louisiana endemic first described from Kisatchie National Forest. Nearly identical to P. mississippi but geographically isolated west of the Mississippi River in central Louisiana uplands.",
       "groups": ["pleth"],
-      "records": 13
+      "records": 13,
+      "taxonId": 27155,
+      "status": {"louisiana": "S1", "iucn": "LC"},
+      "wiki": {
+        "title": "Louisiana slimy salamander",
+        "url": "https://en.wikipedia.org/wiki/Louisiana_slimy_salamander",
+        "summary": "The Louisiana slimy salamander is a species of salamander in the family Plethodontidae. It is endemic to the United States where it is only known from northern Louisiana and southern Arkansas. Its natural habitat is hardwood forests."
+      }
     },
     "redbacked": {
       "name": "Southern Red-backed Salamander",
@@ -320,7 +411,14 @@ window.GUIDE_DATA = {
       "habitats": ["Pine and mixed upland forest", "Shaded hillsides and ravines", "Northern and central Louisiana"],
       "note": "The red dorsal stripe is diagnostic for the red-backed morph. The 'leadback' morph is uniformly dark gray and resembles small slimy salamanders — count costal grooves (18–20) if uncertain.",
       "groups": ["pleth"],
-      "records": 33
+      "records": 33,
+      "taxonId": 27166,
+      "status": {"louisiana": "S1", "iucn": "LC"},
+      "wiki": {
+        "title": "Southern red-backed salamander",
+        "url": "https://en.wikipedia.org/wiki/Southern_red-backed_salamander",
+        "summary": "The southern red-backed salamander is a species of salamander endemic to the United States."
+      }
     },
     "websters": {
       "name": "Webster's Salamander",
@@ -341,7 +439,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Rare in Louisiana with only 1 iNaturalist research-grade record. Found in the western Florida parishes in moist forested uplands. Any confirmed record is significant — document carefully.",
       "groups": ["pleth", "rare"],
-      "records": 1
+      "records": 1,
+      "taxonId": 27142,
+      "status": {"iucn": "LC", "louisiana": "S1"},
+      "wiki": {
+        "title": "Webster's salamander",
+        "url": "https://en.wikipedia.org/wiki/Webster's_salamander",
+        "summary": "The Webster's salamander is a species of salamander in the family Plethodontidae. It is endemic to the southeast United States, in patchy and disjunct lowland subpopulations ranging from South Carolina to Louisiana."
+      }
     },
     "dwarf_sal": {
       "name": "Western Dwarf Salamander",
@@ -363,7 +468,14 @@ window.GUIDE_DATA = {
       ],
       "note": "The 4-toed hind foot is the definitive field mark — count carefully. Despite its small size, one of the most frequently observed salamanders in Louisiana, particularly in swampy southern parishes.",
       "groups": ["pleth"],
-      "records": 322
+      "records": 322,
+      "taxonId": 555245,
+      "status": {"louisiana": "SNR", "iucn": "LC"},
+      "wiki": {
+        "title": "Western dwarf salamander",
+        "url": "https://en.wikipedia.org/wiki/Western_dwarf_salamander",
+        "summary": "The western dwarf salamander is species of salamander native to the southern United States."
+      }
     },
     "threeline": {
       "name": "Three-lined Salamander",
@@ -384,7 +496,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Look for it under logs and debris near streams and seeps in forested northern Louisiana. The three pale stripes are the definitive field mark.",
       "groups": ["pleth"],
-      "records": 132
+      "records": 132,
+      "taxonId": 27107,
+      "status": {"louisiana": "S4", "iucn": "LC"},
+      "wiki": {
+        "title": "Three-lined salamander",
+        "url": "https://en.wikipedia.org/wiki/Three-lined_salamander",
+        "summary": "The three-lined salamander is a species of salamander in the family Plethodontidae. It is endemic to the south-eastern United States. This species was classified as a sub-species of long tailed salamanders until DNA sequencing revealed that there was no hybridization between the two species."
+      }
     },
     "twoline": {
       "name": "Southern Two-lined Salamander",
@@ -405,7 +524,14 @@ window.GUIDE_DATA = {
       ],
       "note": "The two vivid yellow lateral stripes are immediately distinctive. Most Louisiana records are from northern and central parishes in stream seepage habitats.",
       "groups": ["pleth"],
-      "records": 24
+      "records": 24,
+      "taxonId": 27093,
+      "status": {"louisiana": "S4", "iucn": "LC"},
+      "wiki": {
+        "title": "Southern two-lined salamander",
+        "url": "https://en.wikipedia.org/wiki/Southern_two-lined_salamander",
+        "summary": "The southern two-lined salamander is a species of salamander in the family Plethodontidae, endemic to the United States. Its natural habitats are temperate forests, rivers, intermittent rivers, swamps, and freshwater springs."
+      }
     },
     "catahoula_dusky": {
       "name": "Catahoula Spotted Dusky Salamander",
@@ -426,7 +552,8 @@ window.GUIDE_DATA = {
       ],
       "note": "Described as a new species in 2022 from the Catahoula Lake drainage basin. Previously lumped with D. conanti. A genuine Louisiana endemic — document any sightings with photos.",
       "groups": ["pleth"],
-      "records": 83
+      "records": 83,
+      "taxonId": 1530484
     },
     "spotted_dusky": {
       "name": "Spotted Dusky Salamander",
@@ -447,7 +574,14 @@ window.GUIDE_DATA = {
       ],
       "note": "The most widespread dusky salamander in Louisiana, found in forested stream seeps across northern and eastern parishes. The pale eye-to-jaw stripe is a reliable field mark.",
       "groups": ["pleth"],
-      "records": 60
+      "records": 60,
+      "taxonId": 27392,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Spotted dusky salamander",
+        "url": "https://en.wikipedia.org/wiki/Spotted_dusky_salamander",
+        "summary": "The spotted dusky salamander is a species of salamander in the family Plethodontidae. It is endemic to the United States."
+      }
     },
     "valentine_dusky": {
       "name": "Valentine's Dusky Salamander",
@@ -468,7 +602,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Described as a new species in 2020 from coastal Louisiana. Extremely similar to D. auriculatus and D. conanti. Very few confirmed records — any find should be photographed and reported.",
       "groups": ["pleth", "rare"],
-      "records": 3
+      "records": 3,
+      "taxonId": 1145918,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Valentine's southern dusky salamander",
+        "url": "https://en.wikipedia.org/wiki/Valentine's_southern_dusky_salamander",
+        "summary": "Valentine's southern dusky salamander is a species of salamander in the family Plethodontidae. It is endemic to the southeastern United States."
+      }
     },
     "red_sal": {
       "name": "Red Salamander",
@@ -489,7 +630,14 @@ window.GUIDE_DATA = {
       ],
       "note": "The vivid red coloration may serve as Batesian mimicry — resembling the toxic Eastern Newt eft. One of Louisiana's most beautiful native salamanders.",
       "groups": ["pleth"],
-      "records": 34
+      "records": 34,
+      "taxonId": 27486,
+      "status": {"iucn": "LC", "louisiana": "SNR"},
+      "wiki": {
+        "title": "Red salamander",
+        "url": "https://en.wikipedia.org/wiki/Red_salamander",
+        "summary": "The red salamander is a species of salamander in the family Plethodontidae endemic to the Eastern United States. Its skin is brown, orange or red with random black spots. Semiaquatic adults and aquatic larvae live in temperate forests, small creeks, bogs, ponds, intermittent streams, and freshwater springs."
+      }
     },
     "mud_sal": {
       "name": "Gulf Coast Mud Salamander",
@@ -510,7 +658,9 @@ window.GUIDE_DATA = {
       ],
       "note": "Gulf Coast endemic. Distinguished from Red Salamander by its yellower coloration, fewer spots, and preference for muddier lowland habitats rather than clear spring runs.",
       "groups": ["pleth"],
-      "records": 7
+      "records": 7,
+      "taxonId": 1462589,
+      "status": {"louisiana": "S1"}
     },
     "four_toed": {
       "name": "Four-toed Salamander",
@@ -531,7 +681,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Extremely rare in Louisiana with only 1 research-grade iNaturalist record. Named for its 4-toed hands and feet. The white belly with black spots and tail constriction are unmistakable if seen.",
       "groups": ["pleth", "rare"],
-      "records": 1
+      "records": 1,
+      "taxonId": 27652,
+      "status": {"louisiana": "S1", "iucn": "LC"},
+      "wiki": {
+        "title": "Four-toed salamander",
+        "url": "https://en.wikipedia.org/wiki/Four-toed_salamander",
+        "summary": "The four-toed salamander is a lungless salamander native to eastern North America. It is the only species of the monotypic genus Hemidactylium."
+      }
     }
   },
   "key": {

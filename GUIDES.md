@@ -6,7 +6,8 @@ two guides is the dataset it reads. To change a guide, edit its dataset. To add 
 ```
 data/<GuideId>.js          the guide: text, species, key      ← edit this
 photos/<GuideId>/          one photo per species + photos.js  ← tools/update_photos.py
-shared/guide-templates.html the page's markup, as <template>s (copied into every guide page)
+shared/guide-templates.html the page's markup, as <template>s
+shared/guide-templates.js  generated from it by tools/sync_shared.py, loaded by every guide
 shared/guide-app.js        fills the templates from the dataset (same for every guide)
 shared/guide.js            search, live photos/counts/sounds, interactive flow chart
 shared/guide-base.css      the look of every guide
@@ -81,6 +82,7 @@ as written.
 | `headerPattern` | Header background: `waves` (default), `circles` or `snake`. |
 | `soundLabel` | Sound button text: "Play Call" or "Play Sound". |
 | `inaturalist` | `{"ancestor": <taxon id>, "placeId": 27}`. The live Louisiana record counts and photo look-ups are limited to this taxon. 27 is Louisiana. |
+| `resources` | Optional. Extra identification links on every species card, beyond iNaturalist and Wikipedia (see [Species information and links](#species-information-and-links)). |
 | `card` | Home-page card: `{"title", "description" (HTML), "cover": <species key whose photo is shown>}`. |
 | `seasonal` | `true` turns on the month-by-month charts (see [Seasonality](#seasonality)). |
 | `monthBaseline`, `seasonUpdated` | Written by `tools/update_seasonality.py`: all Louisiana records per month (any species, a measure of how many people are out observing), and the date they were fetched. |
@@ -123,6 +125,37 @@ photo file (`photos/<id>/<key>.jpg`), so don't rename it casually.
 | `aka` | Optional "Also called: …" line. |
 | `records` | Research-grade Louisiana iNaturalist records, used offline. Online, the page updates it live. It drives the "Common / Rare" labels and the likelihood shown on each key choice. |
 | `months` | Written by `tools/update_seasonality.py`: research-grade Louisiana records in each month, January first, e.g. `[11, 43, 88, 168, 91, 60, 35, 37, 50, 53, 12, 11]`. |
+| `taxonId`, `status`, `wiki`, `ebird` | Written by `tools/update_species_info.py` (see below). |
+
+## Species information and links
+
+`python tools/update_species_info.py` fills in, for each species:
+- `taxonId`: its iNaturalist taxon, so the card links straight to the species page;
+- `status`: conservation listings from iNaturalist: `iucn` (global Red List code, e.g. `NT`),
+  `louisiana` (the state rank, e.g. `S2B`), `us` (a federal listing, e.g. `Threatened`);
+- `wiki`: `{"title", "url", "summary"}`, the first sentences of the English Wikipedia article;
+- `ebird`: the eBird species code (birds only).
+
+Add `--only <id>` for one guide and `--refresh` to look species up again. Then run
+`tools/sync_shared.py`.
+
+The card shows the listings as coloured chips, the Wikipedia summary, and a row of links. Every
+guide links to iNaturalist and Wikipedia. A dataset's `resources` adds the sites that suit its
+group, in the order listed:
+
+| id | Site | Good for |
+|---|---|---|
+| `ebird` | eBird (Louisiana map and bar chart) | birds; needs `ebird` |
+| `allaboutbirds` | All About Birds | birds (built from the common name) |
+| `macaulay` | Macaulay Library photos and sounds | birds; needs `ebird` |
+| `bugguide` | BugGuide | insects and spiders |
+| `bamona` | Butterflies and Moths of North America | butterflies and moths |
+| `amphibiaweb` | AmphibiaWeb | frogs and salamanders |
+| `reptiledb` | The Reptile Database | snakes, lizards, turtles |
+| `adw` | Animal Diversity Web | mammals and anything else |
+
+To add a site, add it to `RESOURCES` in `shared/guide-app.js` and to `RESOURCE_IDS` in
+`tools/guide_data.py`.
 
 ### Key
 
@@ -206,11 +239,13 @@ their browser.
 - What goes into the templates (which values, likelihoods, season levels, sorting):
   `shared/guide-app.js`
 - Colours and styles: `shared/guide-base.css` (the guide theme is at the end of the file)
-- Search, sorting, live counts, sounds, keyboard shortcuts, interactive chart: `shared/guide.js`
+- Search, sorting, live counts, sounds, keyboard shortcuts, the flow chart (tree, chart with
+  overview and zoom, numbered key, side panel on wide screens): `shared/guide.js`
 
-Then run `python tools/sync_shared.py`. It copies the templates into every guide page (a page
-opened straight from disk can't load them from another file) and makes browsers pick up the new
-files instead of cached ones.
+Then run `python tools/sync_shared.py`. It turns the templates into `shared/guide-templates.js`,
+which every guide page loads. (A page opened straight from disk can't fetch an HTML file, but it
+can load a script.) It also makes browsers pick up the new files instead of cached ones. Never
+edit `shared/guide-templates.js` by hand.
 
 ## iNaturalist Highlights starter data
 

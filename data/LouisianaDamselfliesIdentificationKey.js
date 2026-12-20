@@ -27,6 +27,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 47928, "placeId": 27},
+  "resources": ["bugguide"],
   "card": {
     "title": "Damselflies",
     "description": "Identify 32 species of Louisiana damselflies with a step-by-step key, photo gallery, and iNaturalist records.",
@@ -52,7 +53,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Year-round",
       "records": 1054,
-      "months": [17, 89, 228, 183, 161, 127, 79, 57, 44, 39, 20, 10]
+      "months": [17, 89, 228, 183, 161, 127, 79, 57, 44, 39, 20, 10],
+      "taxonId": 103498,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Ischnura posita",
+        "url": "https://en.wikipedia.org/wiki/Ischnura_posita",
+        "summary": "Ischnura posita, the fragile forktail, is a species of damselfly in the genus Ischnura. It is 21 to 29 millimetres long. It is native to most all of eastern North America."
+      }
     },
     "rambur_s_forktail": {
       "name": "Rambur's Forktail",
@@ -70,7 +78,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Year-round",
       "records": 981,
-      "months": [3, 12, 69, 136, 188, 187, 108, 76, 67, 89, 40, 6]
+      "months": [3, 12, 69, 136, 188, 187, 108, 76, 67, 89, 40, 6],
+      "taxonId": 70191,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Rambur's forktail",
+        "url": "https://en.wikipedia.org/wiki/Rambur's_forktail",
+        "summary": "Rambur's forktail is a member of the damselfly family Coenagrionidae. Males are green with blue on abdominal segments 8 and 9. Females are orange-red, olive green, or similar to males in coloration."
+      }
     },
     "ebony_jewelwing": {
       "name": "Ebony Jewelwing",
@@ -84,7 +99,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 481,
-      "months": [1, 0, 34, 155, 116, 64, 56, 30, 20, 5, 0, 0]
+      "months": [1, 0, 34, 155, 116, 64, 56, 30, 20, 5, 0, 0],
+      "taxonId": 84481,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Ebony jewelwing",
+        "url": "https://en.wikipedia.org/wiki/Ebony_jewelwing",
+        "summary": "The ebony jewelwing is a species of broad-winged damselfly. One of about 150 species of Calopterygidae, it is found in the eastern U.S. and southeastern Canada, ranging west to the Great Plains. Other common names include black-winged damselfly."
+      }
     },
     "citrine_forktail": {
       "name": "Citrine Forktail",
@@ -98,7 +120,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Year-round",
       "records": 382,
-      "months": [3, 13, 43, 81, 61, 58, 44, 23, 20, 25, 6, 5]
+      "months": [3, 13, 43, 81, 61, 58, 44, 23, 20, 25, 6, 5],
+      "taxonId": 103494,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Citrine forktail",
+        "url": "https://en.wikipedia.org/wiki/Citrine_forktail",
+        "summary": "The citrine forktail is a damselfly of the family Coenagrionidae."
+      }
     },
     "blue_tipped_dancer": {
       "name": "Blue-tipped Dancer",
@@ -112,7 +141,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 328,
-      "months": [0, 0, 10, 75, 89, 56, 48, 27, 19, 4, 0, 0]
+      "months": [0, 0, 10, 75, 89, 56, 48, 27, 19, 4, 0, 0],
+      "taxonId": 94575,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Argia tibialis",
+        "url": "https://en.wikipedia.org/wiki/Argia_tibialis",
+        "summary": "Argia tibialis, the blue-tipped dancer, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in Central America and North America."
+      }
     },
     "blue_fronted_dancer": {
       "name": "Blue-fronted Dancer",
@@ -126,7 +162,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 184,
-      "months": [0, 0, 0, 24, 34, 43, 34, 21, 20, 6, 2, 0]
+      "months": [0, 0, 0, 24, 34, 43, 34, 21, 20, 6, 2, 0],
+      "taxonId": 47975,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Blue-fronted dancer",
+        "url": "https://en.wikipedia.org/wiki/Blue-fronted_dancer",
+        "summary": "The blue-fronted dancer is a species of damselfly in the family Coenagrionidae, native to parts of North America. It was first described by the American zoologist Thomas Say in 1840."
+      }
     },
     "orange_bluet": {
       "name": "Orange Bluet",
@@ -140,7 +183,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 140,
-      "months": [0, 3, 33, 40, 18, 10, 7, 6, 9, 11, 3, 0]
+      "months": [0, 3, 33, 40, 18, 10, 7, 6, 9, 11, 3, 0],
+      "taxonId": 99924,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Orange bluet",
+        "url": "https://en.wikipedia.org/wiki/Orange_bluet",
+        "summary": "The orange bluet is a species of damselfly in the family Coenagrionidae."
+      }
     },
     "smoky_rubyspot": {
       "name": "Smoky Rubyspot",
@@ -158,7 +208,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Nov",
       "records": 111,
-      "months": [0, 0, 0, 0, 4, 8, 74, 8, 3, 10, 3, 1]
+      "months": [0, 0, 0, 0, 4, 8, 74, 8, 3, 10, 3, 1],
+      "taxonId": 102672,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Hetaerina titia",
+        "url": "https://en.wikipedia.org/wiki/Hetaerina_titia",
+        "summary": "Hetaerina titia, the smoky rubyspot, is a species of broad-winged damselfly in the family Calopterygidae. It is found in Central America and North America."
+      }
     },
     "powdered_dancer": {
       "name": "Powdered Dancer",
@@ -172,7 +229,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 95,
-      "months": [0, 0, 0, 5, 8, 18, 26, 21, 15, 1, 1, 0]
+      "months": [0, 0, 0, 5, 8, 18, 26, 21, 15, 1, 1, 0],
+      "taxonId": 94557,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Powdered dancer",
+        "url": "https://en.wikipedia.org/wiki/Powdered_dancer",
+        "summary": "The powdered dancer is a damselfly of the family Coenagrionidae. It is native to North America. It may be seen year-round in at least some of its range."
+      }
     },
     "familiar_bluet": {
       "name": "Familiar Bluet",
@@ -186,7 +250,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Year-round",
       "records": 70,
-      "months": [0, 1, 4, 3, 9, 8, 15, 10, 3, 10, 4, 3]
+      "months": [0, 1, 4, 3, 9, 8, 15, 10, 3, 10, 4, 3],
+      "taxonId": 99897,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Familiar bluet",
+        "url": "https://en.wikipedia.org/wiki/Familiar_bluet",
+        "summary": "The familiar bluet is a narrow-winged damselfly of the family Coenagrionidae, which is native to much of the United States and southern Canada. In a broader sense, it is a part of the order Odonata. It is an order that consists of predatory flying insects, such as dragonflies and damselflies."
+      }
     },
     "southern_spreadwing": {
       "name": "Southern Spreadwing",
@@ -200,7 +271,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Feb–Jun",
       "records": 69,
-      "months": [0, 1, 13, 13, 8, 1, 8, 4, 7, 7, 6, 1]
+      "months": [0, 1, 13, 13, 8, 1, 8, 4, 7, 7, 6, 1],
+      "taxonId": 104419,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Lestes australis",
+        "url": "https://en.wikipedia.org/wiki/Lestes_australis",
+        "summary": "Lestes australis, the southern spreadwing, is a species of spreadwing in the damselfly family Lestidae. It is found in North America."
+      }
     },
     "seepage_dancer": {
       "name": "Seepage Dancer",
@@ -214,7 +292,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 54,
-      "months": [0, 0, 2, 24, 5, 10, 4, 3, 3, 3, 0, 0]
+      "months": [0, 0, 2, 24, 5, 10, 4, 3, 3, 3, 0, 0],
+      "taxonId": 94538,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Argia bipunctulata",
+        "url": "https://en.wikipedia.org/wiki/Argia_bipunctulata",
+        "summary": "Argia bipunctulata, the seepage dancer, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in North America."
+      }
     },
     "sparkling_jewelwing": {
       "name": "Sparkling Jewelwing",
@@ -228,7 +313,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 51,
-      "months": [0, 0, 8, 26, 6, 3, 2, 5, 1, 0, 0, 0]
+      "months": [0, 0, 8, 26, 6, 3, 2, 5, 1, 0, 0, 0],
+      "taxonId": 96485,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Calopteryx dimidiata",
+        "url": "https://en.wikipedia.org/wiki/Calopteryx_dimidiata",
+        "summary": "Calopteryx dimidiata, the sparkling jewelwing, is a species of damselfly in the family Calopterygidae. It is endemic to the eastern and southeastern United States. Its natural habitat is woodland and open areas near forest rivers and streams."
+      }
     },
     "big_bluet": {
       "name": "Big Bluet",
@@ -242,7 +334,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 48,
-      "months": [0, 0, 6, 13, 12, 8, 2, 1, 1, 5, 0, 0]
+      "months": [0, 0, 6, 13, 12, 8, 2, 1, 1, 5, 0, 0],
+      "taxonId": 99908,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Enallagma durum",
+        "url": "https://en.wikipedia.org/wiki/Enallagma_durum",
+        "summary": "Enallagma durum, the big bluet, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in northern Mexico and southern and eastern United States."
+      }
     },
     "duckweed_firetail": {
       "name": "Duckweed Firetail",
@@ -256,7 +355,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 47,
-      "months": [1, 0, 1, 4, 20, 10, 2, 4, 5, 0, 0, 0]
+      "months": [1, 0, 1, 4, 20, 10, 2, 4, 5, 0, 0, 0],
+      "taxonId": 113832,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Duckweed firetail",
+        "url": "https://en.wikipedia.org/wiki/Duckweed_firetail",
+        "summary": "The duckweed firetail is a small species of damselfly in the family Coenagrionidae. It occurs only in the United States, primarily the southeast."
+      }
     },
     "blue_ringed_dancer": {
       "name": "Blue-ringed Dancer",
@@ -270,7 +376,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 32,
-      "months": [0, 1, 0, 8, 6, 7, 3, 5, 1, 1, 0, 0]
+      "months": [0, 1, 0, 8, 6, 7, 3, 5, 1, 1, 0, 0],
+      "taxonId": 94571,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Argia sedula",
+        "url": "https://en.wikipedia.org/wiki/Argia_sedula",
+        "summary": "Argia sedula, the blue-ringed dancer, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in Central America and North America."
+      }
     },
     "rainpool_spreadwing": {
       "name": "Rainpool Spreadwing",
@@ -284,7 +397,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 31,
-      "months": [0, 1, 0, 3, 2, 4, 5, 5, 4, 3, 4, 0]
+      "months": [0, 1, 0, 3, 2, 4, 5, 5, 4, 3, 4, 0],
+      "taxonId": 104432,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Lestes forficula",
+        "url": "https://en.wikipedia.org/wiki/Lestes_forficula",
+        "summary": "Lestes forficula, the rainpool spreadwing, is a species of spreadwing in the damselfly family Lestidae. It is found in the Caribbean Sea, Central America, North America, and South America."
+      }
     },
     "variable_dancer": {
       "name": "Variable Dancer",
@@ -298,7 +418,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 29,
-      "months": [0, 0, 4, 6, 7, 4, 3, 4, 1, 0, 0, 0]
+      "months": [0, 0, 4, 6, 7, 4, 3, 4, 1, 0, 0, 0],
+      "taxonId": 94545,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Variable dancer",
+        "url": "https://en.wikipedia.org/wiki/Variable_dancer",
+        "summary": "The variable dancer is a damselfly of the family Coenagrionidae. It is native to North America, where it is widespread throughout the east and present in the interior western United States."
+      }
     },
     "american_rubyspot": {
       "name": "American Rubyspot",
@@ -312,7 +439,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Oct",
       "records": 28,
-      "months": [0, 0, 1, 5, 0, 6, 5, 3, 2, 6, 0, 0]
+      "months": [0, 0, 1, 5, 0, 6, 5, 3, 2, 6, 0, 0],
+      "taxonId": 51761,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American rubyspot",
+        "url": "https://en.wikipedia.org/wiki/American_rubyspot",
+        "summary": "The American rubyspot is a damselfly of the family Calopterygidae. Males have a lustrous red head and thorax and a large red spot at the base of each wing. The abdomen of both genders is brilliant green."
+      }
     },
     "lilypad_forktail": {
       "name": "Lilypad Forktail",
@@ -326,7 +460,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 26,
-      "months": [0, 0, 0, 3, 1, 10, 5, 3, 4, 0, 0, 0]
+      "months": [0, 0, 0, 3, 1, 10, 5, 3, 4, 0, 0, 0],
+      "taxonId": 103495,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Ischnura kellicotti",
+        "url": "https://en.wikipedia.org/wiki/Ischnura_kellicotti",
+        "summary": "Ischnura kellicotti, the lilypad forktail, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in North America."
+      }
     },
     "southern_sprite": {
       "name": "Southern Sprite",
@@ -340,7 +481,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Nov",
       "records": 26,
-      "months": [0, 0, 0, 4, 13, 4, 1, 3, 1, 0, 0, 0]
+      "months": [0, 0, 0, 4, 13, 4, 1, 3, 1, 0, 0, 0],
+      "taxonId": 106652,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Nehalennia integricollis",
+        "url": "https://en.wikipedia.org/wiki/Nehalennia_integricollis",
+        "summary": "Nehalennia integricollis, the southern sprite, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in North America."
+      }
     },
     "turquoise_bluet": {
       "name": "Turquoise Bluet",
@@ -354,7 +502,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 23,
-      "months": [0, 0, 3, 16, 4, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 3, 16, 4, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 99905,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Enallagma divagans",
+        "url": "https://en.wikipedia.org/wiki/Enallagma_divagans",
+        "summary": "Enallagma divagans, the turquoise bluet, is a species of narrow-winged damselfly in the family Coenagrionidae. It is endemic to the United States."
+      }
     },
     "swamp_spreadwing": {
       "name": "Swamp Spreadwing",
@@ -368,7 +523,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 21,
-      "months": [0, 0, 0, 1, 6, 2, 3, 2, 2, 5, 0, 0]
+      "months": [0, 0, 0, 1, 6, 2, 3, 2, 2, 5, 0, 0],
+      "taxonId": 104464,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Lestes vigilax",
+        "url": "https://en.wikipedia.org/wiki/Lestes_vigilax",
+        "summary": "Lestes vigilax, the swamp spreadwing, is a damselfly of the genus Lestes. It grows between 42 and 55 mm long. It ranges from eastern North America west to Minnesota, Oklahoma, and Texas, south to Georgia and South Carolina, and north through southern Ontario. It is most commonly seen between May and October."
+      }
     },
     "furtive_forktail": {
       "name": "Furtive Forktail",
@@ -382,7 +544,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 17,
-      "months": [0, 1, 6, 5, 1, 1, 3, 0, 0, 0, 0, 0]
+      "months": [0, 1, 6, 5, 1, 1, 3, 0, 0, 0, 0, 0],
+      "taxonId": 103499,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Ischnura prognata",
+        "url": "https://en.wikipedia.org/wiki/Ischnura_prognata",
+        "summary": "Ischnura prognata, the furtive forktail, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in North America."
+      }
     },
     "vesper_bluet": {
       "name": "Vesper Bluet",
@@ -396,7 +565,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Sep",
       "records": 14,
-      "months": [0, 0, 4, 4, 2, 1, 2, 0, 1, 0, 0, 0]
+      "months": [0, 0, 4, 4, 2, 1, 2, 0, 1, 0, 0, 0],
+      "taxonId": 50176,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Enallagma vesperum",
+        "url": "https://en.wikipedia.org/wiki/Enallagma_vesperum",
+        "summary": "Enallagma vesperum, the vesper bluet, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in southern Canada and central and eastern United States."
+      }
     },
     "atlantic_bluet": {
       "name": "Atlantic Bluet",
@@ -410,7 +586,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Sep",
       "records": 14,
-      "months": [0, 0, 0, 2, 7, 0, 3, 1, 0, 1, 0, 0]
+      "months": [0, 0, 0, 2, 7, 0, 3, 1, 0, 1, 0, 0],
+      "taxonId": 99906,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Enallagma doubledayi",
+        "url": "https://en.wikipedia.org/wiki/Enallagma_doubledayi",
+        "summary": "Enallagma doubledayi, the Atlantic bluet, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in the Caribbean and North America."
+      }
     },
     "skimming_bluet": {
       "name": "Skimming Bluet",
@@ -424,7 +607,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 14,
-      "months": [0, 0, 1, 9, 3, 0, 1, 0, 0, 0, 0, 0]
+      "months": [0, 0, 1, 9, 3, 0, 1, 0, 0, 0, 0, 0],
+      "taxonId": 99912,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Enallagma geminatum",
+        "url": "https://en.wikipedia.org/wiki/Enallagma_geminatum",
+        "summary": "Enallagma geminatum, the skimming bluet, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in North America."
+      }
     },
     "burgundy_bluet": {
       "name": "Burgundy Bluet",
@@ -438,7 +628,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 12,
-      "months": [0, 0, 0, 5, 1, 2, 2, 2, 0, 0, 0, 0]
+      "months": [0, 0, 0, 5, 1, 2, 2, 2, 0, 0, 0, 0],
+      "taxonId": 99907,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Enallagma dubium",
+        "url": "https://en.wikipedia.org/wiki/Enallagma_dubium",
+        "summary": "Enallagma dubium is a damselfly in the Coenagrionidae family. It occurs across twelve U.S. states, and is classified as Least Concern on the IUCN Red List. E. dubium was first described in 1924 by Francis Metcalf Root."
+      }
     },
     "attenuated_bluet": {
       "name": "Attenuated Bluet",
@@ -452,7 +649,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 9,
-      "months": [0, 0, 0, 4, 5, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 4, 5, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 99902,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Enallagma daeckii",
+        "url": "https://en.wikipedia.org/wiki/Enallagma_daeckii",
+        "summary": "Enallagma daeckii, the attenuated bluet, is a species of narrow-winged damselfly in the family Coenagrionidae. It is endemic to the Eastern United States."
+      }
     },
     "stream_bluet": {
       "name": "Stream Bluet",
@@ -466,7 +670,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 9,
-      "months": [0, 0, 0, 0, 1, 0, 0, 7, 1, 0, 0, 0]
+      "months": [0, 0, 0, 0, 1, 0, 0, 7, 1, 0, 0, 0],
+      "taxonId": 99911,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Stream bluet",
+        "url": "https://en.wikipedia.org/wiki/Stream_bluet",
+        "summary": "The stream bluet is a species of American bluet damselflies in the family Coenagrionidae. Its length is 29–37 mm. Many bluet species prefer ponds and lakes; the stream bluet as its name implies is most at home along moving waters. It can be found along small to medium-sized rivers."
+      }
     },
     "sphagnum_sprite": {
       "name": "Sphagnum Sprite",
@@ -480,7 +691,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Aug",
       "records": 7,
-      "months": [0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 106651,
+      "status": {"iucn": "LC", "louisiana": "S1"},
+      "wiki": {
+        "title": "Nehalennia gracilis",
+        "url": "https://en.wikipedia.org/wiki/Nehalennia_gracilis",
+        "summary": "Nehalennia gracilis, the sphagnum sprite, is a species of narrow-winged damselfly in the family Coenagrionidae. It is found in North America."
+      }
     },
     "double_striped_bluet": {
       "name": "Double-striped Bluet",
@@ -494,7 +712,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 5,
-      "months": [0, 0, 0, 1, 1, 0, 1, 2, 0, 0, 0, 0]
+      "months": [0, 0, 0, 1, 1, 0, 1, 2, 0, 0, 0, 0],
+      "taxonId": 99892,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Double-striped bluet",
+        "url": "https://en.wikipedia.org/wiki/Double-striped_bluet",
+        "summary": "The double-striped bluet is a species of damselfly in the family Coenagrionidae. This species grows to lengths 21–28 mm. Its common name from the peculiar black shoulder stripe, which is divided in two by a thin blue stripe."
+      }
     }
   },
   "key": {

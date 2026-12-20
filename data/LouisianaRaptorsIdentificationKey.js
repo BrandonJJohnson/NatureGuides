@@ -23,6 +23,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
+  "resources": ["ebird", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Raptors (Birds of Prey)",
     "description": "Hawks, eagles, falcons, kites, vultures, and owls — identify all 22 regularly occurring birds of prey found across Louisiana.",
@@ -52,7 +53,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Year-round resident",
       "records": 1033,
-      "months": [155, 116, 125, 151, 71, 46, 46, 33, 49, 80, 106, 136]
+      "months": [155, 116, 125, 151, 71, 46, 46, 33, 49, 80, 106, 136],
+      "taxonId": 4756,
+      "ebird": "turvul",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Turkey vulture",
+        "url": "https://en.wikipedia.org/wiki/Turkey_vulture",
+        "summary": "The turkey vulture is the most widespread of the New World vultures. One of three species in the genus Cathartes of the family Cathartidae, the turkey vulture ranges from southern Canada to the southernmost tip of South America."
+      }
     },
     "black_vulture": {
       "name": "Black Vulture",
@@ -73,7 +82,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Year-round resident",
       "records": 796,
-      "months": [71, 54, 70, 157, 102, 63, 57, 47, 34, 77, 67, 65]
+      "months": [71, 54, 70, 157, 102, 63, 57, 47, 34, 77, 67, 65],
+      "taxonId": 4765,
+      "ebird": "blkvul",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Black vulture",
+        "url": "https://en.wikipedia.org/wiki/Black_vulture",
+        "summary": "The black vulture, also known as the American black vulture, Mexican vulture, zopilote, urubu, or gallinazo, is a bird in the New World vulture family whose range extends from the northeastern United States to Peru, Central Chile and Uruguay in South America, and common throughout Brazil where it can be seen in large scavenging groups."
+      }
     },
     "bald_eagle": {
       "name": "Bald Eagle",
@@ -95,7 +112,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Year-round resident",
       "records": 1183,
-      "months": [176, 143, 164, 164, 48, 7, 9, 16, 55, 143, 201, 146]
+      "months": [176, 143, 164, 164, 48, 7, 9, 16, 55, 143, 201, 146],
+      "taxonId": 5305,
+      "ebird": "baleag",
+      "status": {"louisiana": "S4", "iucn": "LC"},
+      "wiki": {
+        "title": "Bald eagle",
+        "url": "https://en.wikipedia.org/wiki/Bald_eagle",
+        "summary": "The bald eagle is a bird of prey found in North America. A sea eagle, it has two known subspecies and forms a species pair with the white-tailed eagle, which occupies the same niche as the bald eagle in the Palearctic."
+      }
     },
     "osprey": {
       "name": "Osprey",
@@ -116,7 +141,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Summer resident, some winter",
       "records": 943,
-      "months": [83, 63, 135, 173, 56, 28, 71, 63, 71, 134, 94, 106]
+      "months": [83, 63, 135, 173, 56, 28, 71, 63, 71, 134, 94, 106],
+      "taxonId": 116999,
+      "ebird": "osprey",
+      "status": {"louisiana": "S3", "iucn": "LC"},
+      "wiki": {
+        "title": "Osprey",
+        "url": "https://en.wikipedia.org/wiki/Osprey",
+        "summary": "The osprey —historically known as the water hawk, sea hawk, river hawk, and fish hawk—is a diurnal, fish-eating bird of prey with a cosmopolitan range. It is a large raptor, reaching more than 60 cm (24 in) in length and a wingspan of 180 cm (71 in)."
+      }
     },
     "red_tailed_hawk": {
       "name": "Red-tailed Hawk",
@@ -137,7 +170,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Year-round resident",
       "records": 1318,
-      "months": [232, 175, 115, 102, 58, 43, 54, 45, 43, 121, 204, 234]
+      "months": [232, 175, 115, 102, 58, 43, 54, 45, 43, 121, 204, 234],
+      "taxonId": 5212,
+      "ebird": "rethaw",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Red-tailed hawk",
+        "url": "https://en.wikipedia.org/wiki/Red-tailed_hawk",
+        "summary": "The red-tailed hawk is a bird of prey and one of the most common hawks in North America. In the United States, it is one of three species colloquially known as the \"chickenhawk\"."
+      }
     },
     "red_shouldered_hawk": {
       "name": "Red-shouldered Hawk",
@@ -158,7 +199,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Year-round resident",
       "records": 1120,
-      "months": [161, 158, 83, 128, 96, 51, 46, 52, 68, 123, 140, 152]
+      "months": [161, 158, 83, 128, 96, 51, 46, 52, 68, 123, 140, 152],
+      "taxonId": 5206,
+      "ebird": "reshaw",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Red-shouldered hawk",
+        "url": "https://en.wikipedia.org/wiki/Red-shouldered_hawk",
+        "summary": "The red-shouldered hawk is a medium-sized buteo. Its breeding range spans eastern North America, along the coast of California and northern to northeastern-central Mexico. It is a permanent resident throughout most of its range, though northern birds do migrate, mostly to central Mexico."
+      }
     },
     "coopers_hawk": {
       "name": "Cooper's Hawk",
@@ -180,7 +229,14 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Year-round resident (more in winter)",
       "records": 633,
-      "months": [69, 71, 57, 52, 46, 38, 62, 58, 59, 71, 68, 74]
+      "months": [69, 71, 57, 52, 46, 38, 62, 58, 59, 71, 68, 74],
+      "taxonId": 1579017,
+      "ebird": "coohaw",
+      "wiki": {
+        "title": "Cooper's hawk",
+        "url": "https://en.wikipedia.org/wiki/Cooper's_hawk",
+        "summary": "Cooper's hawk is a medium-sized hawk native to the North American continent and found from southern Canada to Mexico. This species was formerly placed in the genus Accipiter."
+      }
     },
     "sharp_shinned_hawk": {
       "name": "Sharp-shinned Hawk",
@@ -202,7 +258,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Winter resident",
       "records": 77,
-      "months": [21, 11, 6, 1, 0, 0, 0, 1, 2, 11, 19, 10]
+      "months": [21, 11, 6, 1, 0, 0, 0, 1, 2, 11, 19, 10],
+      "taxonId": 5097,
+      "ebird": "shshaw",
+      "status": {"iucn": "LC", "louisiana": "S1S2B,S4N"},
+      "wiki": {
+        "title": "Sharp-shinned hawk",
+        "url": "https://en.wikipedia.org/wiki/Sharp-shinned_hawk",
+        "summary": "The sharp-shinned hawk or northern sharp-shinned hawk, colloquially often nicknamed sharpie, is a small hawk, with males being the smallest hawks in the United States and Canada, but with the species averaging larger than some Neotropical species, such as the tiny hawk."
+      }
     },
     "mississippi_kite": {
       "name": "Mississippi Kite",
@@ -223,7 +287,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Summer resident",
       "records": 1280,
-      "months": [0, 0, 4, 296, 348, 273, 308, 279, 18, 2, 2, 0]
+      "months": [0, 0, 4, 296, 348, 273, 308, 279, 18, 2, 2, 0],
+      "taxonId": 5416,
+      "ebird": "miskit",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Mississippi kite",
+        "url": "https://en.wikipedia.org/wiki/Mississippi_kite",
+        "summary": "The Mississippi kite is a small bird of prey in the family Accipitridae. Mississippi kites have narrow, pointed wings and are graceful in flight, often appearing to float in the air. It is common to see several circling in the same area."
+      }
     },
     "swallow_tailed_kite": {
       "name": "Swallow-tailed Kite",
@@ -245,7 +317,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor", "rare"],
       "season": "Summer resident",
       "records": 259,
-      "months": [0, 1, 47, 75, 54, 29, 45, 21, 0, 0, 0, 0]
+      "months": [0, 1, 47, 75, 54, 29, 45, 21, 0, 0, 0, 0],
+      "taxonId": 5301,
+      "ebird": "swtkit",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Swallow-tailed kite",
+        "url": "https://en.wikipedia.org/wiki/Swallow-tailed_kite",
+        "summary": "The swallow-tailed kite is a pernine raptor which breeds from the southeastern United States to eastern Peru and northern Argentina. It is the only species in the genus Elanoides. Most North and Central American breeders winter in South America where the species is resident year round."
+      }
     },
     "northern_harrier": {
       "name": "Northern Harrier",
@@ -266,7 +346,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Winter resident",
       "records": 321,
-      "months": [59, 32, 32, 7, 0, 0, 0, 0, 3, 54, 75, 79]
+      "months": [59, 32, 32, 7, 0, 0, 0, 0, 3, 54, 75, 79],
+      "taxonId": 558446,
+      "ebird": "norhar2",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern harrier",
+        "url": "https://en.wikipedia.org/wiki/Northern_harrier",
+        "summary": "The northern harrier, also known as the marsh hawk or ring-tailed hawk, is a bird of prey. It breeds throughout the northern parts of the Northern Hemisphere in Canada and the northernmost United States."
+      }
     },
     "american_kestrel": {
       "name": "American Kestrel",
@@ -287,7 +375,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Winter resident",
       "records": 517,
-      "months": [109, 48, 37, 6, 2, 1, 2, 5, 3, 119, 135, 123]
+      "months": [109, 48, 37, 6, 2, 1, 2, 5, 3, 119, 135, 123],
+      "taxonId": 4665,
+      "ebird": "amekes",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American kestrel",
+        "url": "https://en.wikipedia.org/wiki/American_kestrel",
+        "summary": "The American kestrel is the smallest and most common falcon in the Americas."
+      }
     },
     "great_horned_owl": {
       "name": "Great Horned Owl",
@@ -309,7 +405,15 @@ window.GUIDE_DATA = {
       "groups": ["owl"],
       "season": "Year-round resident",
       "records": 386,
-      "months": [43, 33, 46, 41, 44, 26, 19, 34, 28, 36, 25, 35]
+      "months": [43, 33, 46, 41, 44, 26, 19, 34, 28, 36, 25, 35],
+      "taxonId": 20044,
+      "ebird": "grhowl",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Great horned owl",
+        "url": "https://en.wikipedia.org/wiki/Great_horned_owl",
+        "summary": "The great horned owl, also known as the tiger owl or the hoot owl, is a large owl native to North America. It is an extremely adaptable bird with a vast range and is the most widely distributed true owl in North America."
+      }
     },
     "barred_owl": {
       "name": "Barred Owl",
@@ -330,7 +434,15 @@ window.GUIDE_DATA = {
       "groups": ["owl"],
       "season": "Year-round resident",
       "records": 1051,
-      "months": [62, 69, 143, 214, 154, 71, 57, 67, 69, 66, 67, 76]
+      "months": [62, 69, 143, 214, 154, 71, 57, 67, 69, 66, 67, 76],
+      "taxonId": 19893,
+      "ebird": "brdowl",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Barred owl",
+        "url": "https://en.wikipedia.org/wiki/Barred_owl",
+        "summary": "The barred owl, also known as the northern barred owl, striped owl, or more informally, hoot owl or eight hooter, is a North American large species of owl. A member of the true owl family, Strigidae, they belong to the genus Strix, which is also the origin of the family's name under Linnaean taxonomy."
+      }
     },
     "eastern_screech_owl": {
       "name": "Eastern Screech-Owl",
@@ -351,7 +463,15 @@ window.GUIDE_DATA = {
       "groups": ["owl"],
       "season": "Year-round resident",
       "records": 176,
-      "months": [7, 12, 29, 39, 24, 21, 6, 12, 9, 6, 7, 12]
+      "months": [7, 12, 29, 39, 24, 21, 6, 12, 9, 6, 7, 12],
+      "taxonId": 19765,
+      "ebird": "easowl1",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern screech owl",
+        "url": "https://en.wikipedia.org/wiki/Eastern_screech_owl",
+        "summary": "The eastern screech owl or eastern screech-owl is a stocky, short-tailed owl that is relatively common in Eastern North America, from Mexico to Canada."
+      }
     },
     "barn_owl": {
       "name": "Barn Owl",
@@ -372,7 +492,14 @@ window.GUIDE_DATA = {
       "groups": ["owl"],
       "season": "Year-round resident",
       "records": 60,
-      "months": [8, 6, 4, 6, 0, 1, 2, 1, 2, 7, 11, 12]
+      "months": [8, 6, 4, 6, 0, 1, 2, 1, 2, 7, 11, 12],
+      "taxonId": 1578502,
+      "ebird": "brnowl",
+      "wiki": {
+        "title": "American barn owl",
+        "url": "https://en.wikipedia.org/wiki/American_barn_owl",
+        "summary": "The American barn owl is usually considered a subspecies group and together with the western barn owl group, the eastern barn owl group, and sometimes the Andaman masked owl, make up the barn owl, cosmopolitan in range. The barn owl is recognized by most taxonomic authorities."
+      }
     },
     "white_tailed_kite": {
       "name": "White-tailed Kite",
@@ -391,7 +518,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor", "rare"],
       "season": "Year-round resident, rare/local",
       "records": 52,
-      "months": [8, 9, 1, 1, 0, 0, 2, 1, 3, 5, 16, 11]
+      "months": [8, 9, 1, 1, 0, 0, 2, 1, 3, 5, 16, 11],
+      "taxonId": 5277,
+      "ebird": "whtkit",
+      "status": {"louisiana": "S1B, S1S2N", "iucn": "LC"},
+      "wiki": {
+        "title": "White-tailed kite",
+        "url": "https://en.wikipedia.org/wiki/White-tailed_kite",
+        "summary": "The white-tailed kite is a small raptor found in South America and parts of western North America. It replaces the related Old World black-winged kite in its native range."
+      }
     },
     "crested_caracara": {
       "name": "Crested Caracara",
@@ -415,7 +550,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor", "rare"],
       "season": "Year-round resident, rare/local",
       "records": 290,
-      "months": [23, 16, 13, 38, 29, 12, 11, 12, 12, 48, 49, 52]
+      "months": [23, 16, 13, 38, 29, 12, 11, 12, 12, 48, 49, 52],
+      "taxonId": 4715,
+      "ebird": "y00678",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Crested caracara",
+        "url": "https://en.wikipedia.org/wiki/Crested_caracara",
+        "summary": "The crested caracara is a bird of prey (raptor) in the falcon family, Falconidae. It was formerly placed in the genus Polyborus before being given in its own genus, Caracara."
+      }
     },
     "merlin": {
       "name": "Merlin",
@@ -434,7 +577,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Winter resident",
       "records": 167,
-      "months": [15, 12, 19, 22, 4, 0, 0, 1, 4, 34, 39, 32]
+      "months": [15, 12, 19, 22, 4, 0, 0, 1, 4, 34, 39, 32],
+      "taxonId": 4672,
+      "ebird": "merlin",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Merlin (bird)",
+        "url": "https://en.wikipedia.org/wiki/Merlin_(bird)",
+        "summary": "The merlin is a small species of falcon from the Northern Hemisphere, with numerous subspecies throughout North America and Eurasia. A bird of prey, the merlin breeds in the northern Holarctic; some migrate to subtropical and northern tropical regions in winter."
+      }
     },
     "peregrine_falcon": {
       "name": "Peregrine Falcon",
@@ -457,7 +608,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Migrant (spring & fall), some winter",
       "records": 97,
-      "months": [13, 8, 5, 11, 9, 0, 1, 1, 6, 20, 15, 14]
+      "months": [13, 8, 5, 11, 9, 0, 1, 1, 6, 20, 15, 14],
+      "taxonId": 4647,
+      "ebird": "perfal",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Peregrine falcon",
+        "url": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+        "summary": "The peregrine falcon, sometimes referred to simply as the peregrine, is a bird of prey (raptor) in the family Falconidae known for its speed. A large, crow-sized falcon, it has a blue-grey back, barred white underparts and a black head."
+      }
     },
     "broad_winged_hawk": {
       "name": "Broad-winged Hawk",
@@ -480,7 +639,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor"],
       "season": "Migrant (spring & fall)",
       "records": 309,
-      "months": [9, 8, 21, 126, 32, 17, 21, 29, 32, 19, 15, 3]
+      "months": [9, 8, 21, 126, 32, 17, 21, 29, 32, 19, 15, 3],
+      "taxonId": 5227,
+      "ebird": "brwhaw",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Broad-winged hawk",
+        "url": "https://en.wikipedia.org/wiki/Broad-winged_hawk",
+        "summary": "The broad-winged hawk is a medium-sized hawk of the genus Buteo. During the summer, some subspecies are distributed over eastern North America, as far west as British Columbia and Texas; they then migrate south to winter in the Neotropics from Mexico south to southern Brazil."
+      }
     },
     "short_eared_owl": {
       "name": "Short-eared Owl",
@@ -499,7 +666,15 @@ window.GUIDE_DATA = {
       "groups": ["raptor", "rare"],
       "season": "Winter resident, rare/local",
       "records": 14,
-      "months": [4, 5, 0, 0, 0, 0, 0, 0, 0, 0, 3, 4]
+      "months": [4, 5, 0, 0, 0, 0, 0, 0, 0, 0, 3, 4],
+      "taxonId": 20315,
+      "ebird": "sheowl",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Short-eared owl",
+        "url": "https://en.wikipedia.org/wiki/Short-eared_owl",
+        "summary": "The short-eared owl is a widespread grassland species in the family Strigidae. Owls belonging to genus Asio are known as the eared owls, as they have tufts of feathers resembling mammalian ears. These \"ear\" tufts may or may not be visible."
+      }
     }
   },
   "key": {

@@ -23,6 +23,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
+  "resources": ["ebird", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Game Birds",
     "description": "Quail, turkey, and doves — identify all 7 Louisiana game bird species, including the introduced Eurasian Collared-Dove.",
@@ -53,7 +54,15 @@ window.GUIDE_DATA = {
       "groups": ["upland", "rare"],
       "season": "Year-round resident",
       "records": 56,
-      "months": [0, 2, 0, 7, 15, 15, 9, 6, 2, 2, 1, 1]
+      "months": [0, 2, 0, 7, 15, 15, 9, 6, 2, 2, 1, 1],
+      "taxonId": 1280,
+      "ebird": "norbob",
+      "status": {"iucn": "NT"},
+      "wiki": {
+        "title": "Northern bobwhite",
+        "url": "https://en.wikipedia.org/wiki/Northern_bobwhite",
+        "summary": "The northern bobwhite, also known as the Virginia quail or bobwhite quail, is a ground-dwelling bird native to Canada, the United States, Mexico, and Cuba, with introduced populations elsewhere in the Caribbean, Europe, and Asia. It is a member of the group of species known as New World quail (Odontophoridae)."
+      }
     },
     "wild_turkey": {
       "name": "Wild Turkey",
@@ -75,7 +84,15 @@ window.GUIDE_DATA = {
       "groups": ["upland"],
       "season": "Year-round resident",
       "records": 246,
-      "months": [9, 11, 31, 45, 32, 16, 19, 20, 21, 29, 22, 9]
+      "months": [9, 11, 31, 45, 32, 16, 19, 20, 21, 29, 22, 9],
+      "taxonId": 906,
+      "ebird": "wiltur",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Wild turkey",
+        "url": "https://en.wikipedia.org/wiki/Wild_turkey",
+        "summary": "The wild turkey is an upland game bird native to North America, one of two extant species of turkey and the heaviest member of the order Galliformes. It is the ancestor to the domestic turkey, which was originally derived from a southern Mexican subspecies of wild turkey."
+      }
     },
     "mourning_dove": {
       "name": "Mourning Dove",
@@ -98,7 +115,15 @@ window.GUIDE_DATA = {
       "groups": ["dove"],
       "season": "Year-round resident",
       "records": 1756,
-      "months": [127, 135, 207, 484, 245, 112, 107, 104, 108, 68, 71, 83]
+      "months": [127, 135, 207, 484, 245, 112, 107, 104, 108, 68, 71, 83],
+      "taxonId": 3454,
+      "ebird": "moudov",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Mourning dove",
+        "url": "https://en.wikipedia.org/wiki/Mourning_dove",
+        "summary": "The mourning dove is a member of the dove family, Columbidae. The bird is also known as the American mourning dove, the rain dove, and colloquially as the turtle dove, and it was once known as the Carolina pigeon and Carolina turtledove."
+      }
     },
     "eurasian_collared_dove": {
       "name": "Eurasian Collared-Dove",
@@ -122,7 +147,15 @@ window.GUIDE_DATA = {
       "introduced": true,
       "season": "Year-round resident",
       "records": 286,
-      "months": [24, 29, 31, 56, 25, 23, 20, 23, 18, 16, 12, 26]
+      "months": [24, 29, 31, 56, 25, 23, 20, 23, 18, 16, 12, 26],
+      "taxonId": 2969,
+      "ebird": "eucdov",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eurasian collared dove",
+        "url": "https://en.wikipedia.org/wiki/Eurasian_collared_dove",
+        "summary": "The Eurasian collared dove, often called the collared dove, is a dove species from the genus Streptopelia. It is grey-buff to pinkish-grey, and has a black half-collar edged with white on its nape, alluding to the name. It is native to Europe, Asia, and North Africa."
+      }
     },
     "common_ground_dove": {
       "name": "Common Ground Dove",
@@ -140,7 +173,15 @@ window.GUIDE_DATA = {
       "groups": ["dove"],
       "season": "Year-round resident",
       "records": 18,
-      "months": [2, 0, 0, 0, 1, 2, 3, 1, 0, 5, 2, 2]
+      "months": [2, 0, 0, 0, 1, 2, 3, 1, 0, 5, 2, 2],
+      "taxonId": 3545,
+      "ebird": "cogdov",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Common ground dove",
+        "url": "https://en.wikipedia.org/wiki/Common_ground_dove",
+        "summary": "The common ground dove is a small bird that inhabits the southern United States, parts of Central America, the Caribbean and northern South America. It is considered to be the smallest dove that inhabits the United States. As its name suggests, the bird spends the majority of its time on the ground, but can still fly."
+      }
     },
     "inca_dove": {
       "name": "Inca Dove",
@@ -158,7 +199,15 @@ window.GUIDE_DATA = {
       "groups": ["dove"],
       "season": "Year-round resident",
       "records": 317,
-      "months": [24, 15, 24, 58, 37, 15, 21, 32, 38, 34, 21, 31]
+      "months": [24, 15, 24, 58, 37, 15, 21, 32, 38, 34, 21, 31],
+      "taxonId": 3544,
+      "ebird": "incdov",
+      "status": {"louisiana": "S3", "iucn": "LC"},
+      "wiki": {
+        "title": "Inca dove",
+        "url": "https://en.wikipedia.org/wiki/Inca_dove",
+        "summary": "The Inca dove or Mexican dove is a small New World dove. The species was first described by French surgeon and naturalist René Lesson in 1847. It reaches a length of 16.5–23 cm (6.5–9.1 in) and weighs 30–58 g (1.1–2.0 oz). The Inca dove has an average wingspan of 28.5 cm and a max wingspan of 32 cm."
+      }
     },
     "white_winged_dove": {
       "name": "White-winged Dove",
@@ -176,7 +225,15 @@ window.GUIDE_DATA = {
       "groups": ["dove"],
       "season": "Year-round resident",
       "records": 426,
-      "months": [41, 33, 32, 122, 51, 23, 25, 21, 10, 27, 31, 30]
+      "months": [41, 33, 32, 122, 51, 23, 25, 21, 10, 27, 31, 30],
+      "taxonId": 3460,
+      "ebird": "whwdov",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "White-winged dove",
+        "url": "https://en.wikipedia.org/wiki/White-winged_dove",
+        "summary": "The white-winged dove is a dove whose native range extends from the Southwestern United States through Mexico, Central America, and the Caribbean. They are large for doves, and can be distinguished from similar doves by the distinctive white edge on their wings. They have a blue eyering and red eyes."
+      }
     }
   },
   "key": {

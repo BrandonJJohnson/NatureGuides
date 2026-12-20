@@ -27,6 +27,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 39532, "placeId": 27},
+  "resources": ["reptiledb"],
   "card": {
     "title": "Turtles",
     "description": "From the Alligator Snapping Turtle to tiny musk turtles, identify all 18 regularly occurring turtle species of Louisiana.",
@@ -48,7 +49,14 @@ window.GUIDE_DATA = {
       "habitats": ["Ponds, lakes, and bayous", "Slow rivers and canals", "Marshes and ditches", "Muddy bottoms"],
       "note": "Never provoke a snapping turtle on land — it cannot retreat into its shell and may strike defensively. In water it is normally shy and simply swims away.",
       "groups": ["snapping"],
-      "records": 574
+      "records": 574,
+      "taxonId": 39682,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Common snapping turtle",
+        "url": "https://en.wikipedia.org/wiki/Common_snapping_turtle",
+        "summary": "The common snapping turtle is a species of large, freshwater turtles in the family Chelydridae. Its natural range extends from southeastern Canada, southwest to the edge of the Rocky Mountains, as far east as Nova Scotia, and Florida."
+      }
     },
     "alligator_snapper": {
       "name": "Alligator Snapping Turtle",
@@ -70,7 +78,14 @@ window.GUIDE_DATA = {
       ],
       "note": "A state species of special concern in Louisiana due to historic overharvesting for turtle soup. Protected from harvest — do not collect or disturb.",
       "groups": ["snapping", "rare"],
-      "records": 113
+      "records": 113,
+      "taxonId": 521318,
+      "status": {"iucn": "EN", "louisiana": "S3"},
+      "wiki": {
+        "title": "Alligator snapping turtle",
+        "url": "https://en.wikipedia.org/wiki/Alligator_snapping_turtle",
+        "summary": "The alligator snapping turtle is a large species of turtle in the family Chelydridae. They are the largest freshwater turtle in North America. The species is endemic to freshwater habitats in the United States. M. temminckii is one of the heaviest living freshwater turtles in the world."
+      }
     },
     "box_turtle": {
       "name": "Three-toed Box Turtle",
@@ -92,7 +107,13 @@ window.GUIDE_DATA = {
       ],
       "note": "Louisiana's only fully terrestrial turtle besides the rare Gopher Tortoise. If moving one off a road, always move it in the same direction it was heading.",
       "groups": ["terrestrial"],
-      "records": 730
+      "records": 730,
+      "taxonId": 1544605,
+      "wiki": {
+        "title": "Three-toed box turtle",
+        "url": "https://en.wikipedia.org/wiki/Three-toed_box_turtle",
+        "summary": "The three-toed box turtle is a species within the genus of hinge-shelled turtles commonly referred to as box turtles. This species is native to the south-central part of the United States and is the official reptile of the state of Missouri."
+      }
     },
     "river_cooter": {
       "name": "River Cooter",
@@ -113,7 +134,14 @@ window.GUIDE_DATA = {
         "Loafs in groups with sliders"
       ],
       "groups": ["basking"],
-      "records": 1155
+      "records": 1155,
+      "taxonId": 39830,
+      "status": {"iucn": "LC", "louisiana": "S4"},
+      "wiki": {
+        "title": "River cooter",
+        "url": "https://en.wikipedia.org/wiki/River_cooter",
+        "summary": "The river cooter is a species of freshwater turtle in the family Emydidae. The species is native to the central and eastern United States, but has been introduced into parts of California, Washington, and British Columbia."
+      }
     },
     "slider": {
       "name": "Pond Slider",
@@ -134,7 +162,14 @@ window.GUIDE_DATA = {
         "Any still or slow water with basking sites"
       ],
       "groups": ["basking"],
-      "records": 1934
+      "records": 1934,
+      "taxonId": 51271,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Red-eared slider",
+        "url": "https://en.wikipedia.org/wiki/Red-eared_slider",
+        "summary": "The red-eared slider or red-eared terrapin is a subspecies of the pond slider, a terrapin belonging to the family Emydidae. Native to the southern United States and extreme northern Mexico, it is popular as a pet across the world, and is the most invasive chelonian."
+      }
     },
     "miss_map_turtle": {
       "name": "Mississippi Map Turtle",
@@ -156,7 +191,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Map turtle species are best separated using a combination of head pattern and river drainage — field identification between the four Louisiana species can be difficult.",
       "groups": ["map"],
-      "records": 186
+      "records": 186,
+      "taxonId": 39849,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Mississippi map turtle",
+        "url": "https://en.wikipedia.org/wiki/Mississippi_map_turtle",
+        "summary": "The Mississippi map turtle, also known commonly as Kohn's map turtle, is a subspecies of land and water turtle belonging to the family Emydidae. G. p. kohnii is native to the central United States."
+      }
     },
     "ouachita_map_turtle": {
       "name": "Ouachita Map Turtle",
@@ -176,7 +218,14 @@ window.GUIDE_DATA = {
         "Sandbars and log jams for basking"
       ],
       "groups": ["map"],
-      "records": 60
+      "records": 60,
+      "taxonId": 371940,
+      "status": {"iucn": "LC", "louisiana": "S3"},
+      "wiki": {
+        "title": "Ouachita map turtle",
+        "url": "https://en.wikipedia.org/wiki/Ouachita_map_turtle",
+        "summary": "The Ouachita map turtle is a species of turtle belonging to the family Emydidae."
+      }
     },
     "sabine_map_turtle": {
       "name": "Sabine Map Turtle",
@@ -193,7 +242,14 @@ window.GUIDE_DATA = {
       "habitats": ["Sabine River system", "Calcasieu River system", "Oxbow lakes of far western Louisiana"],
       "note": "A range-restricted western Louisiana endemic (shared only with adjacent east Texas). Not found east of the Calcasieu drainage.",
       "groups": ["map", "rare"],
-      "records": 38
+      "records": 38,
+      "taxonId": 371941,
+      "status": {"louisiana": "S3"},
+      "wiki": {
+        "title": "Ouachita map turtle",
+        "url": "https://en.wikipedia.org/wiki/Ouachita_map_turtle",
+        "summary": "The Ouachita map turtle is a species of turtle belonging to the family Emydidae."
+      }
     },
     "ringed_map_turtle": {
       "name": "Ringed Map Turtle",
@@ -210,7 +266,14 @@ window.GUIDE_DATA = {
       "habitats": ["Pearl River and major tributaries", "Sandbars and fallen timber in the Pearl River drainage only"],
       "note": "Found nowhere in the world outside the Pearl River drainage. A federally threatened species — never collect or disturb.",
       "groups": ["map", "rare"],
-      "records": 125
+      "records": 125,
+      "taxonId": 39853,
+      "status": {"iucn": "VU", "louisiana": "S2", "us": "T"},
+      "wiki": {
+        "title": "Ringed map turtle",
+        "url": "https://en.wikipedia.org/wiki/Ringed_map_turtle",
+        "summary": "The ringed map turtle or ringed sawback is a species of turtle in the family Emydidae endemic to the southern United States."
+      }
     },
     "diamondback_terrapin": {
       "name": "Diamondback Terrapin",
@@ -227,7 +290,14 @@ window.GUIDE_DATA = {
       "habitats": ["Salt marsh and brackish estuaries", "Coastal bays and tidal creeks", "Barrier island marshes"],
       "note": "Louisiana's only brackish-water turtle. Historically depleted by the turtle soup trade and now vulnerable to crab trap drowning; use of turtle excluder devices in traps is encouraged.",
       "groups": ["rare"],
-      "records": 117
+      "records": 117,
+      "taxonId": 39836,
+      "status": {"iucn": "VU", "louisiana": "S2"},
+      "wiki": {
+        "title": "Diamondback terrapin",
+        "url": "https://en.wikipedia.org/wiki/Diamondback_terrapin",
+        "summary": "The diamondback terrapin or simply terrapin is a species of terrapin native to the brackish coastal tidal marshes of the East Coast of the United States and the Gulf of Mexico coast, as well as in Bermuda. It belongs to the monotypic genus Malaclemys."
+      }
     },
     "chicken_turtle": {
       "name": "Eastern Chicken Turtle",
@@ -248,7 +318,14 @@ window.GUIDE_DATA = {
         "Overland during migration between wetlands"
       ],
       "groups": ["basking"],
-      "records": 7
+      "records": 7,
+      "taxonId": 39762,
+      "status": {"louisiana": "S2"},
+      "wiki": {
+        "title": "Chicken turtle",
+        "url": "https://en.wikipedia.org/wiki/Chicken_turtle",
+        "summary": "The chicken turtle is a turtle native to the southeastern United States. It is the only extant member of the genus Deirochelys and is a member of the freshwater marsh turtle family Emydidae. The chicken turtle's scientific name refers to its extremely long neck and distinctive net-like pattern on its upper shell."
+      }
     },
     "painted_turtle": {
       "name": "Southern Painted Turtle",
@@ -264,7 +341,14 @@ window.GUIDE_DATA = {
       ],
       "habitats": ["Ponds, ditches, and sloughs", "Slow backwaters and swamps", "Shallow, vegetated water"],
       "groups": ["basking"],
-      "records": 63
+      "records": 63,
+      "taxonId": 194100,
+      "status": {"louisiana": "S5"},
+      "wiki": {
+        "title": "Southern painted turtle",
+        "url": "https://en.wikipedia.org/wiki/Southern_painted_turtle",
+        "summary": "The southern painted turtle is a species of turtle in the family Emydidae. It is endemic to the south-central United States."
+      }
     },
     "mud_turtle": {
       "name": "Eastern Mud Turtle",
@@ -285,7 +369,14 @@ window.GUIDE_DATA = {
         "Frequently seen crossing roads or trails"
       ],
       "groups": ["mudmusk"],
-      "records": 559
+      "records": 559,
+      "taxonId": 39713,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Eastern mud turtle",
+        "url": "https://en.wikipedia.org/wiki/Eastern_mud_turtle",
+        "summary": "The eastern mud turtle or common mud turtle is a common species of turtle in the family Kinosternidae. The species is endemic to the United States. There are two recognized subspecies."
+      }
     },
     "razorback_musk": {
       "name": "Razor-backed Musk Turtle",
@@ -305,7 +396,14 @@ window.GUIDE_DATA = {
         "Areas with submerged logs and debris"
       ],
       "groups": ["mudmusk"],
-      "records": 117
+      "records": 117,
+      "taxonId": 39708,
+      "status": {"louisiana": "S3S4", "iucn": "LC"},
+      "wiki": {
+        "title": "Razor-backed musk turtle",
+        "url": "https://en.wikipedia.org/wiki/Razor-backed_musk_turtle",
+        "summary": "The razor-backed musk turtle is a species of turtle in the family Kinosternidae. The species is native to the southern United States. There are no subspecies that are recognized as being valid."
+      }
     },
     "stinkpot": {
       "name": "Eastern Musk Turtle (Stinkpot)",
@@ -325,7 +423,14 @@ window.GUIDE_DATA = {
         "Bottoms with abundant debris and logs"
       ],
       "groups": ["mudmusk"],
-      "records": 497
+      "records": 497,
+      "taxonId": 39703,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Sternotherus odoratus",
+        "url": "https://en.wikipedia.org/wiki/Sternotherus_odoratus",
+        "summary": "Sternotherus odoratus is a species of small turtle in the family Kinosternidae. The species is native to southeastern Canada and much of the Eastern United States."
+      }
     },
     "spiny_softshell": {
       "name": "Gulf Coast Spiny Softshell",
@@ -345,7 +450,14 @@ window.GUIDE_DATA = {
         "Buries in mud or sand with only the head exposed"
       ],
       "groups": ["softshell"],
-      "records": 20
+      "records": 20,
+      "taxonId": 39562,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Gulf Coast spiny softshell turtle",
+        "url": "https://en.wikipedia.org/wiki/Gulf_Coast_spiny_softshell_turtle",
+        "summary": "The Gulf Coast spiny softshell turtle, a subspecies in the Trionychidae family of softshell turtles, is endemic to the south-eastern United States."
+      }
     },
     "smooth_softshell": {
       "name": "Midland Smooth Softshell",
@@ -366,7 +478,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Best separated from the more common Spiny Softshell by the smooth (not spiny) front carapace edge and the lack of dark eye-like spots.",
       "groups": ["softshell", "rare"],
-      "records": 17
+      "records": 17,
+      "taxonId": 39563,
+      "status": {"louisiana": "S3", "iucn": "LC"},
+      "wiki": {
+        "title": "Smooth softshell turtle",
+        "url": "https://en.wikipedia.org/wiki/Smooth_softshell_turtle",
+        "summary": "The smooth softshell turtle is a species of North American softshell turtle in the family Trionychidae. This freshwater species is endemic to the United States, where it inhabits the Mississippi River system, along with other adjoining waterways that empty into the Gulf of Mexico."
+      }
     },
     "gopher_tortoise": {
       "name": "Gopher Tortoise",
@@ -387,7 +506,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Louisiana's rarest and most range-restricted turtle, found only in a few sandy upland sites in the Florida parishes. State and federally protected — burrows and tortoises must not be disturbed.",
       "groups": ["terrestrial", "rare"],
-      "records": 16
+      "records": 16,
+      "taxonId": 40085,
+      "status": {"louisiana": "S1", "iucn": "CR"},
+      "wiki": {
+        "title": "Gopher tortoise",
+        "url": "https://en.wikipedia.org/wiki/Gopher_tortoise",
+        "summary": "The gopher tortoise is a species of tortoise in the family Testudinidae. The species is native to the Southeastern United States. The gopher tortoise is seen as a keystone species because it digs burrows that provide shelter for at least 360 other animal species."
+      }
     }
   },
   "key": {

@@ -24,6 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "snake",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 26172, "placeId": 27},
+  "resources": ["reptiledb"],
   "card": {
     "title": "Snakes",
     "description": "Distinguish venomous species and look-alikes among the 38 snake species recorded in Louisiana, with habitat notes.",
@@ -47,7 +48,14 @@ window.GUIDE_DATA = {
       "groups": ["v", "water"],
       "venomous": true,
       "aka": "Water Moccasin",
-      "records": 2021
+      "records": 2021,
+      "taxonId": 904170,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Agkistrodon piscivorus",
+        "url": "https://en.wikipedia.org/wiki/Agkistrodon_piscivorus",
+        "summary": "Agkistrodon piscivorus is a species of venomous snake, a pit viper in the subfamily Crotalinae of the family Viperidae. It is one of the world's few semiaquatic vipers, and is native to the Southeastern United States. As an adult, it is large and capable of delivering a painful and potentially fatal bite."
+      }
     },
     "copperhead": {
       "name": "Southern Copperhead",
@@ -65,7 +73,14 @@ window.GUIDE_DATA = {
       "note": "Most bites occur when the snake is accidentally stepped on. Often confused with Corn Snake — check for slit pupils and hourglass (not separate blotch) pattern.",
       "groups": ["v"],
       "venomous": true,
-      "records": 523
+      "records": 523,
+      "taxonId": 912622,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Eastern copperhead",
+        "url": "https://en.wikipedia.org/wiki/Eastern_copperhead",
+        "summary": "The eastern copperhead, also known simply as the copperhead, is a widespread species of venomous snake, a pit viper, endemic to eastern United States of America; it is a member of the subfamily Crotalinae in the family Viperidae."
+      }
     },
     "timber_rattle": {
       "name": "Timber Rattlesnake",
@@ -82,7 +97,14 @@ window.GUIDE_DATA = {
       "habitats": ["Hardwood forest", "River swamps", "Pine ridges"],
       "groups": ["v"],
       "venomous": true,
-      "records": 225
+      "records": 225,
+      "taxonId": 30746,
+      "status": {"iucn": "LC", "louisiana": "S3S4"},
+      "wiki": {
+        "title": "Timber rattlesnake",
+        "url": "https://en.wikipedia.org/wiki/Timber_rattlesnake",
+        "summary": "The timber rattlesnake, commonly known as the Banded rattlesnake, or the canebrake rattlesnake in the Southern United States, is a species of pit vipers in the family Viperidae. The species is native to the Eastern United States. Like all pit vipers, it is venomous."
+      }
     },
     "pygmy_rattle": {
       "name": "Pygmy Rattlesnake",
@@ -100,7 +122,14 @@ window.GUIDE_DATA = {
       "note": "Small size and near-silent rattle make this species easy to step on accidentally. Any small gray blotched snake should be treated with caution.",
       "groups": ["v"],
       "venomous": true,
-      "records": 19
+      "records": 19,
+      "taxonId": 30983,
+      "status": {"louisiana": "S2", "iucn": "LC"},
+      "wiki": {
+        "title": "Sistrurus miliarius",
+        "url": "https://en.wikipedia.org/wiki/Sistrurus_miliarius",
+        "summary": "Sistrurus miliarius, commonly called the pygmy rattlesnake, is a species of venomous snake in the subfamily Crotalinae of the family Viperidae. The species is endemic to the Southeastern United States. Three subspecies are currently recognized."
+      }
     },
     "coral": {
       "name": "Texas Coral Snake",
@@ -118,7 +147,14 @@ window.GUIDE_DATA = {
       "note": "Only Louisiana snake with red touching yellow bands. Harmless Scarlet Kingsnake mimics this: red touches black, not yellow. Rhyme: 'Red touches yellow, kill a fellow.'",
       "groups": ["v"],
       "venomous": true,
-      "records": 64
+      "records": 64,
+      "taxonId": 30494,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Texas coral snake",
+        "url": "https://en.wikipedia.org/wiki/Texas_coral_snake",
+        "summary": "Micrurus tener, commonly known as the Texas coral snake and el coralillo tejano in Mexican Spanish, is a species of venomous snake in the family Elapidae. The species is native to the southern and southwestern United States and adjacent northeastern and central Mexico."
+      }
     },
     "diamond_water": {
       "name": "Diamondback Water Snake",
@@ -135,7 +171,14 @@ window.GUIDE_DATA = {
       "habitats": ["Rivers and lakes", "Swamps", "Lowland streams"],
       "groups": ["nv", "water"],
       "venomous": false,
-      "records": 1057
+      "records": 1057,
+      "taxonId": 29310,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Nerodia rhombifer",
+        "url": "https://en.wikipedia.org/wiki/Nerodia_rhombifer",
+        "summary": "Nerodia rhombifer, commonly known as the diamondback water snake, is a species of nonvenomous natricine colubrid endemic to the central United States and northern Mexico. There are three recognized subspecies of N. rhombifer, including the nominotypical subspecies."
+      }
     },
     "banded_water": {
       "name": "Banded Water Snake",
@@ -152,7 +195,14 @@ window.GUIDE_DATA = {
       "habitats": ["Ponds and marshes", "Drainage ditches", "Slow streams"],
       "groups": ["nv", "water"],
       "venomous": false,
-      "records": 2793
+      "records": 2793,
+      "taxonId": 29317,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Banded water snake",
+        "url": "https://en.wikipedia.org/wiki/Banded_water_snake",
+        "summary": "The banded water snake or southern water snake is a species of mostly aquatic, nonvenomous, colubrid snakes most commonly found in the Midwest, Southeastern United States."
+      }
     },
     "plainbelly_water": {
       "name": "Plain-bellied Water Snake",
@@ -169,7 +219,14 @@ window.GUIDE_DATA = {
       "habitats": ["Rivers", "Cypress swamps", "Floodplain forest"],
       "groups": ["nv", "water"],
       "venomous": false,
-      "records": 900
+      "records": 900,
+      "taxonId": 29328,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Nerodia erythrogaster",
+        "url": "https://en.wikipedia.org/wiki/Nerodia_erythrogaster",
+        "summary": "Nerodia erythrogaster, also known as the plain-bellied water snake or plainbelly water snake, is a common species of semi-aquatic, non-venomous colubrid snake endemic to the United States."
+      }
     },
     "saltmarsh_water": {
       "name": "Gulf Salt Marsh Snake",
@@ -185,7 +242,14 @@ window.GUIDE_DATA = {
       "habitats": ["Coastal saltmarsh", "Tidal zones", "Brackish water"],
       "groups": ["nv", "water"],
       "venomous": false,
-      "records": 82
+      "records": 82,
+      "taxonId": 29323,
+      "status": {"louisiana": "SNR", "iucn": "LC"},
+      "wiki": {
+        "title": "Nerodia clarkii",
+        "url": "https://en.wikipedia.org/wiki/Nerodia_clarkii",
+        "summary": "Nerodia clarkii, commonly known as the salt marsh snake or the saltmarsh watersnake, is a species of semi-aquatic, nonvenomous, colubrid snake found in the southeastern United States."
+      }
     },
     "mud_snake": {
       "name": "Mud Snake",
@@ -202,7 +266,14 @@ window.GUIDE_DATA = {
       "habitats": ["Cypress swamps", "Sluggish streams", "Marshy ponds"],
       "groups": ["nv", "water"],
       "venomous": false,
-      "records": 273
+      "records": 273,
+      "taxonId": 30106,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Mud snake",
+        "url": "https://en.wikipedia.org/wiki/Mud_snake",
+        "summary": "The mud snake is a species of nonvenomous, semiaquatic, colubrid snake endemic to the southeastern United States."
+      }
     },
     "green_snake": {
       "name": "Rough Green Snake",
@@ -219,7 +290,14 @@ window.GUIDE_DATA = {
       "habitats": ["Shrubs and vines", "Forest edge", "Near water"],
       "groups": ["nv"],
       "venomous": false,
-      "records": 562
+      "records": 562,
+      "taxonId": 29200,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Opheodrys aestivus",
+        "url": "https://en.wikipedia.org/wiki/Opheodrys_aestivus",
+        "summary": "Opheodrys aestivus, commonly known as the rough green snake, is a species of nonvenomous North American snake in the subfamily Colubrinae of the family Colubridae. The species is sometimes called grass snake or green grass snake, but these names are more commonly applied to the smooth green snake."
+      }
     },
     "hognose": {
       "name": "Eastern Hog-nosed Snake",
@@ -237,7 +315,14 @@ window.GUIDE_DATA = {
       "note": "Often mistaken for cottonmouth when it flattens its neck. The upturned snout and eventual dramatic death-feigning behavior are diagnostic — no venomous snake does this.",
       "groups": ["nv"],
       "venomous": false,
-      "records": 50
+      "records": 50,
+      "taxonId": 29925,
+      "status": {"iucn": "LC", "louisiana": "S3"},
+      "wiki": {
+        "title": "Eastern hognose snake",
+        "url": "https://en.wikipedia.org/wiki/Eastern_hognose_snake",
+        "summary": "The eastern hog-nosed snake is a species of mildly venomous rear-fanged snake in the family Colubridae. The venom is specifically adapted to amphibian prey and is harmless to humans. However, some people may have an allergic reaction and as a result experience local swelling and other symptoms."
+      }
     },
     "racer": {
       "name": "Eastern Racer",
@@ -254,7 +339,14 @@ window.GUIDE_DATA = {
       "habitats": ["Open forest", "Fields and meadows", "Forest edge"],
       "groups": ["nv"],
       "venomous": false,
-      "records": 1396
+      "records": 1396,
+      "taxonId": 27137,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Eastern racer",
+        "url": "https://en.wikipedia.org/wiki/Eastern_racer",
+        "summary": "The eastern racer, or North American racer, is a species of nonvenomous snake in the subfamily Colubrinae of the family Colubridae. The species is native to North America and Central America."
+      }
     },
     "coachwhip": {
       "name": "Eastern Coachwhip",
@@ -271,7 +363,14 @@ window.GUIDE_DATA = {
       "habitats": ["Open pine forest", "Fields", "Sandy uplands"],
       "groups": ["nv"],
       "venomous": false,
-      "records": 67
+      "records": 67,
+      "taxonId": 547193,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Masticophis flagellum",
+        "url": "https://en.wikipedia.org/wiki/Masticophis_flagellum",
+        "summary": "Masticophis flagellum is a species of nonvenomous colubrid snake, commonly referred to as the coachwhip, whip snake or the red racer. It is endemic to the United States and Mexico. Three subspecies are recognized. It is listed as a species of Least Concern by the IUCN."
+      }
     },
     "ratsnake": {
       "name": "Western Rat Snake",
@@ -289,7 +388,14 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "aka": "Texas Rat Snake",
-      "records": 948
+      "records": 948,
+      "taxonId": 73888,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Pantherophis obsoletus",
+        "url": "https://en.wikipedia.org/wiki/Pantherophis_obsoletus",
+        "summary": "Pantherophis obsoletus, also known commonly as the western rat snake, black rat snake, pilot black snake, or simply black snake, is a nonvenomous species of snake in the family Colubridae. The species is native to central North America west of the Mississippi River. No subspecies are recognized as being valid."
+      }
     },
     "corn_snake": {
       "name": "Corn Snake",
@@ -307,7 +413,14 @@ window.GUIDE_DATA = {
       "note": "Sometimes confused with Copperhead — check for round pupils (not slit), separate blotches (not hourglasses), and checkered belly.",
       "groups": ["nv"],
       "venomous": false,
-      "records": 61
+      "records": 61,
+      "taxonId": 73887,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Corn snake",
+        "url": "https://en.wikipedia.org/wiki/Corn_snake",
+        "summary": "The corn snake, sometimes called the red rat snake, is a species of North American rat snake in the family Colubridae. The species subdues its small prey by constriction. It is found throughout the southeastern and south-central United States."
+      }
     },
     "speckled_king": {
       "name": "Speckled Kingsnake",
@@ -325,7 +438,14 @@ window.GUIDE_DATA = {
       "note": "Ecologically valuable — a natural check on venomous snake populations.",
       "groups": ["nv"],
       "venomous": false,
-      "records": 838
+      "records": 838,
+      "taxonId": 29818,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Speckled kingsnake",
+        "url": "https://en.wikipedia.org/wiki/Speckled_kingsnake",
+        "summary": "The speckled kingsnake is a species of nonvenomous kingsnake in the family Colubridae. The species is endemic to the United States."
+      }
     },
     "eastern_king": {
       "name": "Eastern Kingsnake",
@@ -341,7 +461,13 @@ window.GUIDE_DATA = {
       "habitats": ["Swamp edges", "Mixed forest", "Agricultural areas"],
       "groups": ["nv"],
       "venomous": false,
-      "records": 1050
+      "records": 1050,
+      "taxonId": 1676766,
+      "wiki": {
+        "title": "Lampropeltis getula",
+        "url": "https://en.wikipedia.org/wiki/Lampropeltis_getula",
+        "summary": "Lampropeltis getula, commonly known as the eastern kingsnake, the common kingsnake, and the chain kingsnake, is a species of harmless snake in the subfamily Colubrinae of the family Colubridae. The species is native to the southeastern United States. It has long been a favorite among collectors."
+      }
     },
     "prairie_king": {
       "name": "Prairie Kingsnake",
@@ -358,7 +484,14 @@ window.GUIDE_DATA = {
       "habitats": ["Dry upland forest", "Grassland edges", "Agricultural fields"],
       "groups": ["nv"],
       "venomous": false,
-      "records": 72
+      "records": 72,
+      "taxonId": 29823,
+      "status": {"iucn": "LC", "louisiana": "S4"},
+      "wiki": {
+        "title": "Lampropeltis calligaster",
+        "url": "https://en.wikipedia.org/wiki/Lampropeltis_calligaster",
+        "summary": "Lampropeltis calligaster is a species of kingsnake known commonly as the prairie kingsnake or yellow-bellied kingsnake."
+      }
     },
     "scarlet_king": {
       "name": "Scarlet Kingsnake",
@@ -376,7 +509,14 @@ window.GUIDE_DATA = {
       "note": "Harmless mimic of Texas Coral Snake. Key: red snout; red touches black NOT yellow. Coral Snake has red touching yellow.",
       "groups": ["nv"],
       "venomous": false,
-      "records": 2
+      "records": 2,
+      "taxonId": 29793,
+      "status": {"iucn": "LC", "louisiana": "SNR"},
+      "wiki": {
+        "title": "Scarlet kingsnake",
+        "url": "https://en.wikipedia.org/wiki/Scarlet_kingsnake",
+        "summary": "The scarlet kingsnake is a species of kingsnake found in the southeastern and eastern portions of the United States. Like all kingsnakes, they are nonvenomous."
+      }
     },
     "scarlet_snake": {
       "name": "Scarlet Snake",
@@ -394,7 +534,14 @@ window.GUIDE_DATA = {
       "note": "Confused with Coral Snake and Scarlet Kingsnake. Definitive: plain white belly — the pattern does not wrap underneath.",
       "groups": ["nv"],
       "venomous": false,
-      "records": 6
+      "records": 6,
+      "taxonId": 27376,
+      "status": {"louisiana": "S3S4", "iucn": "LC"},
+      "wiki": {
+        "title": "Cemophora coccinea",
+        "url": "https://en.wikipedia.org/wiki/Cemophora_coccinea",
+        "summary": "Cemophora coccinea, commonly known as the scarlet snake, is a species of nonvenomous snake in the subfamily Colubrinae of the family Colubridae. The species is native to the southeastern United States. There are two subspecies of C. coccinea that are recognized as being valid."
+      }
     },
     "ringneck": {
       "name": "Ring-necked Snake",
@@ -411,7 +558,14 @@ window.GUIDE_DATA = {
       "habitats": ["Forest", "Under logs and bark", "Moist rocky areas"],
       "groups": ["nv", "small"],
       "venomous": false,
-      "records": 293
+      "records": 293,
+      "taxonId": 26575,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Ring-necked snake",
+        "url": "https://en.wikipedia.org/wiki/Ring-necked_snake",
+        "summary": "Diadophis punctatus, commonly known as the ring-necked snake or ringneck snake, is a small, harmless species of colubrid snake found throughout much of the United States, as well as south in Central Mexico and as far north as Nova Scotia, Canada."
+      }
     },
     "dekay_brown": {
       "name": "DeKay's Brown Snake",
@@ -428,7 +582,14 @@ window.GUIDE_DATA = {
       "habitats": ["Urban and suburban areas", "Gardens", "Under debris"],
       "groups": ["nv", "small"],
       "venomous": false,
-      "records": 1000
+      "records": 1000,
+      "taxonId": 28562,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "DeKay's brown snake",
+        "url": "https://en.wikipedia.org/wiki/DeKay's_brown_snake",
+        "summary": "Storeria dekayi, commonly known as De Kay's brown snake, De Kay's snake, and simply the brown snake, is a small non-venomous species of snake in the family Colubridae. The species is native to North America and Central America."
+      }
     },
     "redbelly": {
       "name": "Red-bellied Snake",
@@ -445,7 +606,14 @@ window.GUIDE_DATA = {
       "habitats": ["Forest", "Under logs and stones", "Garden debris"],
       "groups": ["nv", "small"],
       "venomous": false,
-      "records": 98
+      "records": 98,
+      "taxonId": 28557,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Storeria occipitomaculata",
+        "url": "https://en.wikipedia.org/wiki/Storeria_occipitomaculata",
+        "summary": "Storeria occipitomaculata, commonly known as the redbelly snake or the red-bellied snake, is a species of harmless snake in the subfamily Natricinae of the family Colubridae. The species is native to North America."
+      }
     },
     "ribbon_snake": {
       "name": "Western Ribbon Snake",
@@ -462,7 +630,14 @@ window.GUIDE_DATA = {
       "habitats": ["Wetland and bayou edges", "Near water"],
       "groups": ["nv", "water"],
       "venomous": false,
-      "records": 2500
+      "records": 2500,
+      "taxonId": 60342,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Thamnophis proximus",
+        "url": "https://en.wikipedia.org/wiki/Thamnophis_proximus",
+        "summary": "Thamnophis proximus, commonly known as the western ribbon snake or western ribbonsnake, is a species of garter snake in the subfamily Natricinae of the family Colubridae. The species is found in the central and southern United States, Mexico, and Central America south to central Costa Rica."
+      }
     },
     "garter": {
       "name": "Common Gartersnake",
@@ -479,7 +654,14 @@ window.GUIDE_DATA = {
       "habitats": ["Near water", "Fields", "Open forest", "Gardens"],
       "groups": ["nv"],
       "venomous": false,
-      "records": 632
+      "records": 632,
+      "taxonId": 28362,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Common garter snake",
+        "url": "https://en.wikipedia.org/wiki/Common_garter_snake",
+        "summary": "The common garter snake is a species of snake in the subfamily Natricinae of the family Colubridae. The species is indigenous to North America and found widely across the continent. There are several recognized subspecies."
+      }
     },
     "glossy_crayfish": {
       "name": "Glossy Crayfish Snake",
@@ -496,7 +678,14 @@ window.GUIDE_DATA = {
       "habitats": ["Cypress swamps", "Marshes", "Crayfish habitat"],
       "groups": ["nv", "water", "small"],
       "venomous": false,
-      "records": 125
+      "records": 125,
+      "taxonId": 539894,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Crayfish snake",
+        "url": "https://en.wikipedia.org/wiki/Crayfish_snake",
+        "summary": "The crayfish snake, also known commonly as the glossy crayfish snake, the glossy swampsnake, the glossy water snake, and the striped water snake, is a species of semiaquatic snake in the subfamily Natricinae of the family Colubridae."
+      }
     },
     "worm_snake": {
       "name": "Eastern Worm Snake",
@@ -513,7 +702,14 @@ window.GUIDE_DATA = {
       "habitats": ["Forest", "Under rocks and logs", "Moist soil"],
       "groups": ["nv", "small"],
       "venomous": false,
-      "records": 27
+      "records": 27,
+      "taxonId": 27388,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Carphophis amoenus",
+        "url": "https://en.wikipedia.org/wiki/Carphophis_amoenus",
+        "summary": "Carphophis amoenus, commonly known as the worm snake, is a species of nonvenomous colubrid snake endemic to the eastern United States. C. amoenus can be found east of the Mississippi, from southwest Massachusetts south to southern Alabama west to Louisiana and then north to Illinois."
+      }
     },
     "pinewood_snake": {
       "name": "Pine Woods Snake",
@@ -530,7 +726,14 @@ window.GUIDE_DATA = {
       "habitats": ["Sandy pine flatwoods", "Under bark and logs"],
       "groups": ["nv", "small"],
       "venomous": false,
-      "records": 1
+      "records": 1,
+      "taxonId": 28816,
+      "status": {"iucn": "LC", "louisiana": "S1"},
+      "wiki": {
+        "title": "Pine woods snake",
+        "url": "https://en.wikipedia.org/wiki/Pine_woods_snake",
+        "summary": "The pine woods snake, also commonly known as the yellow-lipped snake and the brown-headed snake, is a secretive species of snake in the subfamily Dipsadinae of the family Colubridae. The species is native to scattered locations across the southeastern United States."
+      }
     },
     "crowned_snake": {
       "name": "Southeastern Crowned Snake",
@@ -547,7 +750,14 @@ window.GUIDE_DATA = {
       "habitats": ["Sandy forest soil", "Under bark and logs"],
       "groups": ["nv", "small"],
       "venomous": false,
-      "records": 0
+      "records": 0,
+      "taxonId": 28516,
+      "status": {"iucn": "LC", "louisiana": "S1"},
+      "wiki": {
+        "title": "Southeastern crown snake",
+        "url": "https://en.wikipedia.org/wiki/Southeastern_crown_snake",
+        "summary": "The southeastern crown snake is a common species of small colubrid snake endemic to the southeastern United States."
+      }
     },
     "rough_earth": {
       "name": "Rough Earth Snake",
@@ -564,7 +774,14 @@ window.GUIDE_DATA = {
       "habitats": ["Most terrestrial habitats", "Under debris", "Gardens"],
       "groups": ["nv", "small"],
       "venomous": false,
-      "records": 233
+      "records": 233,
+      "taxonId": 28102,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Virginia striatula",
+        "url": "https://en.wikipedia.org/wiki/Virginia_striatula",
+        "summary": "Virginia striatula, commonly called the rough earth snake, is a species of nonvenomous natricine colubrid snake native to the southeasten United States."
+      }
     },
     "smooth_earth": {
       "name": "Smooth Earth Snake",
@@ -581,7 +798,14 @@ window.GUIDE_DATA = {
       "habitats": ["Forest", "Under rocks and logs", "Moist areas"],
       "groups": ["nv", "small"],
       "venomous": false,
-      "records": 56
+      "records": 56,
+      "taxonId": 146718,
+      "status": {"iucn": "LC", "louisiana": "S4"},
+      "wiki": {
+        "title": "Smooth earth snake",
+        "url": "https://en.wikipedia.org/wiki/Smooth_earth_snake",
+        "summary": "The smooth earth snake is a species of nonvenomous natricine colubrid snake native to the eastern half of the United States. There are three recognized subspecies."
+      }
     },
     "pine_snake": {
       "name": "Louisiana Pine Snake",
@@ -598,7 +822,14 @@ window.GUIDE_DATA = {
       "habitats": ["Longleaf pine flatwoods", "Sandy uplands of western Louisiana", "Kisatchie National Forest area"],
       "groups": ["nv"],
       "venomous": false,
-      "records": 8
+      "records": 8,
+      "taxonId": 29041,
+      "status": {"louisiana": "S2", "iucn": "EN"},
+      "wiki": {
+        "title": "Louisiana pine snake",
+        "url": "https://en.wikipedia.org/wiki/Louisiana_pine_snake",
+        "summary": "The Louisiana pine snake is a species of large, non-venomous, constrictor in the family Colubridae. This powerful snake is notable because of its large eggs and small clutch sizes."
+      }
     },
     "green_water": {
       "name": "Mississippi Green Water Snake",
@@ -615,7 +846,14 @@ window.GUIDE_DATA = {
       "habitats": ["Cypress swamps", "Sluggish streams and bayous", "Oxbows and marshes"],
       "groups": ["nv", "water"],
       "venomous": false,
-      "records": 515
+      "records": 515,
+      "taxonId": 29327,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Green water snake",
+        "url": "https://en.wikipedia.org/wiki/Green_water_snake",
+        "summary": "The green water snake is a common species of nonvenomous natricine snake endemic to the southeastern United States."
+      }
     },
     "gray_rat": {
       "name": "Gray Rat Snake",
@@ -632,7 +870,13 @@ window.GUIDE_DATA = {
       "habitats": ["Bottomland hardwood forest", "Cypress swamps", "Mixed forest", "Farms and structures"],
       "groups": ["nv"],
       "venomous": false,
-      "records": 423
+      "records": 423,
+      "taxonId": 1661279,
+      "wiki": {
+        "title": "Central ratsnake",
+        "url": "https://en.wikipedia.org/wiki/Central_ratsnake",
+        "summary": "The central ratsnake, also commonly known as the black ratsnake, chicken snake, gray ratsnake, midland ratsnake, and pilot black snake, is a species of nonvenomous snake in the subfamily Colubrinae of the family Colubridae. The gray ratsnake is one of eight species within the American ratsnake genus Pantherophis."
+      }
     },
     "east_ribbon": {
       "name": "Common Ribbon Snake",
@@ -650,7 +894,14 @@ window.GUIDE_DATA = {
       "note": "Very similar to Western Ribbon Snake (T. proximus). Most reliably separated by range: Common Ribbon Snake is found primarily east of the Mississippi in the Florida Parishes; Western Ribbon Snake occurs throughout Louisiana.",
       "groups": ["nv", "water"],
       "venomous": false,
-      "records": 95
+      "records": 95,
+      "taxonId": 558951,
+      "status": {"iucn": "LC", "louisiana": "S4"},
+      "wiki": {
+        "title": "Thamnophis saurita",
+        "url": "https://en.wikipedia.org/wiki/Thamnophis_saurita",
+        "summary": "Thamnophis saurita, also known as the eastern ribbon snake, common ribbon snake, or simply ribbon snake, is a common species of garter snake native to Eastern North America. It is a non-venomous species of snake in the subfamily Natricinae of the family Colubridae."
+      }
     },
     "graham_crayfish": {
       "name": "Graham's Crayfish Snake",
@@ -667,7 +918,14 @@ window.GUIDE_DATA = {
       "habitats": ["Crayfish habitats", "Swamps and marshes", "Flooded rice fields and ditches"],
       "groups": ["nv", "water", "small"],
       "venomous": false,
-      "records": 57
+      "records": 57,
+      "taxonId": 111578,
+      "status": {"iucn": "LC", "louisiana": "S4"},
+      "wiki": {
+        "title": "Regina grahamii",
+        "url": "https://en.wikipedia.org/wiki/Regina_grahamii",
+        "summary": "Regina grahamii, commonly known as Graham's Crayfish Snake, is a species of nonvenomous semiaquatic snake in the subfamily Natricinae of the family Colubridae. The species is endemic to the central United States."
+      }
     },
     "blindsnake": {
       "name": "Brahminy Blind Snake",
@@ -685,7 +943,14 @@ window.GUIDE_DATA = {
       "note": "Introduced species, frequently transported in potted plants. Cannot bite humans. Found almost exclusively in human-modified areas. Often mistaken for an earthworm.",
       "groups": ["nv", "small"],
       "venomous": false,
-      "records": 44
+      "records": 44,
+      "taxonId": 539844,
+      "status": {"louisiana": "SNA", "iucn": "LC"},
+      "wiki": {
+        "title": "Indotyphlops braminus",
+        "url": "https://en.wikipedia.org/wiki/Indotyphlops_braminus",
+        "summary": "Indotyphlops braminus, commonly known as the brahminy blind snake, is a non-venomous blind snake species, found mostly in Africa and Asia, and has been introduced in many other parts of the world."
+      }
     },
     "milksnake": {
       "name": "Western Milk Snake",
@@ -703,7 +968,14 @@ window.GUIDE_DATA = {
       "note": "Harmless Coral Snake mimic. Key: red bands touch black, not yellow. Distinguished from Scarlet Kingsnake by larger size and white/pale cream (not vivid yellow) pale bands.",
       "groups": ["nv"],
       "venomous": false,
-      "records": 35
+      "records": 35,
+      "taxonId": 515414,
+      "status": {"iucn": "LC", "louisiana": "SNR"},
+      "wiki": {
+        "title": "Lampropeltis gentilis",
+        "url": "https://en.wikipedia.org/wiki/Lampropeltis_gentilis",
+        "summary": "Lampropeltis gentilis, commonly known as the western milksnake, Central Plains milksnake, pale milksnake, Utah milksnake, or New Mexico milksnake, is a species of nonvenomous snake in the family Colubridae. It is found in the United States."
+      }
     },
     "gp_rat": {
       "name": "Great Plains Rat Snake",
@@ -721,7 +993,14 @@ window.GUIDE_DATA = {
       "note": "Sometimes called 'Slowinski's Corn Snake' (P. e. slowinskii) in Louisiana. Similar to Corn Snake but grayer, less vivid, with the diagnostic eye-to-jaw dark stripe.",
       "groups": ["nv"],
       "venomous": false,
-      "records": 31
+      "records": 31,
+      "taxonId": 73884,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Pantherophis emoryi",
+        "url": "https://en.wikipedia.org/wiki/Pantherophis_emoryi",
+        "summary": "Pantherophis emoryi, commonly known as the Great Plains rat snake, is a species of non-venomous rat snake in the family Colubridae. The species is native to the central part of the United States, from Missouri to Nebraska, to Colorado, south to Texas, and into northern Mexico."
+      }
     },
     "north_water": {
       "name": "Common Water Snake",
@@ -739,7 +1018,14 @@ window.GUIDE_DATA = {
       "note": "Range in Louisiana is primarily the northern tier of parishes. Closely resembles Banded Water Snake but crossbanding becomes irregular blotches on the rear body half.",
       "groups": ["nv", "water"],
       "venomous": false,
-      "records": 25
+      "records": 25,
+      "taxonId": 29305,
+      "status": {"iucn": "LC", "louisiana": "S4"},
+      "wiki": {
+        "title": "Common watersnake",
+        "url": "https://en.wikipedia.org/wiki/Common_watersnake",
+        "summary": "The common watersnake is a species of large, nonvenomous, common snake in the family Colubridae. The species is native to North America. It is frequently mistaken for the venomous cottonmouth."
+      }
     }
   },
   "key": {

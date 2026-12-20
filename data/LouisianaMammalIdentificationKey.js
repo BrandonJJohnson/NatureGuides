@@ -32,6 +32,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 40151, "placeId": 27},
+  "resources": ["adw"],
   "card": {
     "title": "Mammals",
     "description": "From bats and bobcats to the Louisiana black bear and backyard rodents, identify 50 of Louisiana's regularly occurring mammals.",
@@ -56,7 +57,14 @@ window.GUIDE_DATA = {
         "One of the last bats active in fall and first out in spring"
       ],
       "groups": ["bat"],
-      "records": 18
+      "records": 18,
+      "taxonId": 40509,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Big brown bat",
+        "url": "https://en.wikipedia.org/wiki/Big_brown_bat",
+        "summary": "The big brown bat is a species of vesper bat distributed widely throughout North America, the Caribbean, and the northern portion of South America. It was first described as a species in 1796."
+      }
     },
     "eastern_red_bat": {
       "name": "Eastern Red Bat",
@@ -77,7 +85,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Told from seminole bat by brighter red-orange (vs. mahogany/chestnut) color; both share the fully furred tail membrane that distinguishes them from the yellow bats.",
       "groups": ["bat"],
-      "records": 29
+      "records": 29,
+      "taxonId": 40522,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern red bat",
+        "url": "https://en.wikipedia.org/wiki/Eastern_red_bat",
+        "summary": "The eastern red bat is a species of microbat in the family Vespertilionidae. Eastern red bats are widespread across eastern North America, with additional records in Bermuda."
+      }
     },
     "seminole_bat": {
       "name": "Seminole Bat",
@@ -98,7 +113,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Very similar to eastern red bat; separated by darker mahogany/chestnut tone (vs. brick-red) and closer tie to Spanish moss roosts.",
       "groups": ["bat"],
-      "records": 11
+      "records": 11,
+      "taxonId": 40521,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Seminole bat",
+        "url": "https://en.wikipedia.org/wiki/Seminole_bat",
+        "summary": "The Seminole bat is a species of bat in the family Vespertilionidae."
+      }
     },
     "hoary_bat": {
       "name": "Hoary Bat",
@@ -118,7 +140,14 @@ window.GUIDE_DATA = {
         "Strong, fast, direct flier that often forages high above the canopy"
       ],
       "groups": ["bat"],
-      "records": 0
+      "records": 0,
+      "taxonId": 40523,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Hoary bat",
+        "url": "https://en.wikipedia.org/wiki/Hoary_bat",
+        "summary": "The hoary bat is a species of bat in the vesper bat family, Vespertilionidae. It lives throughout most of North America."
+      }
     },
     "northern_yellow_bat": {
       "name": "Northern Yellow Bat",
@@ -138,7 +167,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Distinguished from the similarly foliage-roosting red and seminole bats by its largely bare tail membrane rather than a fully furred one.",
       "groups": ["bat"],
-      "records": 4
+      "records": 4,
+      "taxonId": 40527,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern yellow bat",
+        "url": "https://en.wikipedia.org/wiki/Northern_yellow_bat",
+        "summary": "The northern yellow bat is a non-migratory bat in the family Vespertilionidae, typically active year-round except during abnormally frigid winter weather, during which they will induce torpor."
+      }
     },
     "evening_bat": {
       "name": "Evening Bat",
@@ -157,7 +193,14 @@ window.GUIDE_DATA = {
         "Emerges early in the evening to forage over fields and woodland edges"
       ],
       "groups": ["bat"],
-      "records": 41
+      "records": 41,
+      "taxonId": 40569,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Evening bat",
+        "url": "https://en.wikipedia.org/wiki/Evening_bat",
+        "summary": "The evening bat is a species of bat in the vesper bat family that is native to North America. Hunting at night, they eat beetles, moths, and other flying insects."
+      }
     },
     "tricolored_bat": {
       "name": "Tricolored Bat",
@@ -176,7 +219,14 @@ window.GUIDE_DATA = {
         "Formerly called the eastern pipistrelle; populations have declined regionally due to white-nose syndrome"
       ],
       "groups": ["bat"],
-      "records": 17
+      "records": 17,
+      "taxonId": 183166,
+      "status": {"iucn": "VU"},
+      "wiki": {
+        "title": "Tricolored bat",
+        "url": "https://en.wikipedia.org/wiki/Tricolored_bat",
+        "summary": "The tricolored bat or American perimyotis is a species of microbat native to eastern North America. Formerly known as the eastern pipistrelle, based on the incorrect belief that it was closely related to European Pipistrellus species, the closest known relative of the tricolored bat is now recognized as the canyon bat."
+      }
     },
     "southeastern_myotis": {
       "name": "Southeastern Myotis",
@@ -195,7 +245,14 @@ window.GUIDE_DATA = {
         "Found mainly in southern and central Louisiana"
       ],
       "groups": ["bat"],
-      "records": 7
+      "records": 7,
+      "taxonId": 40323,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Southeastern myotis",
+        "url": "https://en.wikipedia.org/wiki/Southeastern_myotis",
+        "summary": "The southeastern myotis is a small bat found throughout the Gulf Coastal Plain and the Lower Mississippi Alluvial Plain of the southeastern United States."
+      }
     },
     "silver_haired_bat": {
       "name": "Silver-haired Bat",
@@ -215,7 +272,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Uncommon in Louisiana compared to most vespertilionids here, encountered mostly during fall migration and winter.",
       "groups": ["bat", "rare"],
-      "records": 0
+      "records": 0,
+      "taxonId": 40629,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Silver-haired bat",
+        "url": "https://en.wikipedia.org/wiki/Silver-haired_bat",
+        "summary": "The silver-haired bat is a solitary migratory species of vesper bat in the family Vespertilionidae and the only member of the genus Lasionycteris."
+      }
     },
     "rafinesques_bigeared_bat": {
       "name": "Rafinesque's Big-eared Bat",
@@ -234,7 +298,14 @@ window.GUIDE_DATA = {
         "Rare and considered a species of conservation concern in Louisiana due to limited roost availability"
       ],
       "groups": ["bat", "rare"],
-      "records": 38
+      "records": 38,
+      "taxonId": 74204,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Rafinesque's big-eared bat",
+        "url": "https://en.wikipedia.org/wiki/Rafinesque's_big-eared_bat",
+        "summary": "Rafinesque's big-eared bat, sometimes known as the southeastern big-eared bat, is a species of vesper bat native to the southeastern United States."
+      }
     },
     "brazilian_freetailed_bat": {
       "name": "Brazilian Free-tailed Bat",
@@ -253,7 +324,14 @@ window.GUIDE_DATA = {
         "Forages high and fast over open areas, often emerging in visible streams at dusk"
       ],
       "groups": ["bat"],
-      "records": 41
+      "records": 41,
+      "taxonId": 41301,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Mexican free-tailed bat",
+        "url": "https://en.wikipedia.org/wiki/Mexican_free-tailed_bat",
+        "summary": "The Mexican free-tailed bat or Brazilian free-tailed bat is a medium-sized bat native to North, Central, and South America and the Caribbean, so named because its tail can be almost half its total length and is not attached to its uropatagium."
+      }
     },
     "american_beaver": {
       "name": "American Beaver",
@@ -273,7 +351,14 @@ window.GUIDE_DATA = {
         "Ponds and impoundments created by its own dam-building"
       ],
       "groups": ["aquatic"],
-      "records": 160
+      "records": 160,
+      "taxonId": 43794,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "North American beaver",
+        "url": "https://en.wikipedia.org/wiki/North_American_beaver",
+        "summary": "The North American beaver is one of two extant beaver species, along with the Eurasian beaver. It is native to North America and has been introduced in South America (Patagonia) and Europe. The North American beaver is one of the national symbols of Canada and the official state mammal of Oregon and New York."
+      }
     },
     "muskrat": {
       "name": "Muskrat",
@@ -294,7 +379,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Often confused with young beavers or nutria — the key is the tail: a muskrat's tail is thin and flattened SIDE-TO-SIDE like a blade on edge, unlike the beaver's broad flat paddle or the nutria's round tail.",
       "groups": ["aquatic"],
-      "records": 14
+      "records": 14,
+      "taxonId": 45763,
+      "status": {"iucn": "LC", "louisiana": "S4"},
+      "wiki": {
+        "title": "Muskrat",
+        "url": "https://en.wikipedia.org/wiki/Muskrat",
+        "summary": "The muskrat or common muskrat is a medium-sized semiaquatic rodent."
+      }
     },
     "nutria": {
       "name": "Nutria",
@@ -316,7 +408,14 @@ window.GUIDE_DATA = {
       "note": "Native to South America; released in Louisiana in the 1930s for the fur trade and now a major invasive species. Its voracious feeding on marsh roots causes severe 'eat-outs' and is a leading cause of coastal wetland loss in Louisiana. Distinguished from muskrat and beaver by its round (not flattened) tail and white whiskers.",
       "groups": ["aquatic", "introduced"],
       "introduced": true,
-      "records": 749
+      "records": 749,
+      "taxonId": 43997,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Nutria",
+        "url": "https://en.wikipedia.org/wiki/Nutria",
+        "summary": "The nutria or coypu is a herbivorous, semiaquatic rodent native to South America."
+      }
     },
     "north_american_river_otter": {
       "name": "North American River Otter",
@@ -336,7 +435,14 @@ window.GUIDE_DATA = {
         "Found throughout Louisiana wherever water quality is reasonably good"
       ],
       "groups": ["aquatic"],
-      "records": 234
+      "records": 234,
+      "taxonId": 41777,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "North American river otter",
+        "url": "https://en.wikipedia.org/wiki/North_American_river_otter",
+        "summary": "The North American river otter, also known as the northern river otter and river otter, is a semiaquatic mammal that is endemic to the North American continent throughout most of Canada and along the coasts of the United States and its inland waterways."
+      }
     },
     "american_mink": {
       "name": "American Mink",
@@ -356,7 +462,14 @@ window.GUIDE_DATA = {
         "Found statewide in suitable wetland and riparian habitat"
       ],
       "groups": ["aquatic"],
-      "records": 195
+      "records": 195,
+      "taxonId": 1264432,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American mink",
+        "url": "https://en.wikipedia.org/wiki/American_mink",
+        "summary": "The American mink is a semiaquatic species of mustelid native to North America, though human introduction has expanded its range to many parts of Europe, Asia, and South America. Because of range expansion, the American mink is classed as a least-concern species by the IUCN."
+      }
     },
     "bottlenose_dolphin": {
       "name": "Bottlenose Dolphin",
@@ -376,7 +489,14 @@ window.GUIDE_DATA = {
         "Lower reaches of major river mouths and passes"
       ],
       "groups": ["marine"],
-      "records": 245
+      "records": 245,
+      "taxonId": 41482,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Bottlenose dolphin",
+        "url": "https://en.wikipedia.org/wiki/Bottlenose_dolphin",
+        "summary": "The bottlenose dolphin is a toothed whale in the genus Tursiops. They are common, cosmopolitan members of the family Delphinidae, the family of oceanic dolphins."
+      }
     },
     "west_indian_manatee": {
       "name": "West Indian Manatee",
@@ -397,7 +517,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Occurs in Louisiana only as an uncommon warm-season visitor, wandering in from Florida or Texas populations; it does not breed or overwinter here and sightings are most likely in summer and early fall.",
       "groups": ["marine", "rare"],
-      "records": 8
+      "records": 8,
+      "taxonId": 46316,
+      "status": {"us": "T", "iucn": "VU"},
+      "wiki": {
+        "title": "West Indian manatee",
+        "url": "https://en.wikipedia.org/wiki/West_Indian_manatee",
+        "summary": "The West Indian manatee, also known as the North American manatee, is a large, aquatic mammal native to warm coastal areas of the Caribbean, from the Eastern United States to northern Brazil. Living alone or in herds, it feeds on underwater plants and uses its whiskers to navigate."
+      }
     },
     "coyote": {
       "name": "Coyote",
@@ -417,7 +544,14 @@ window.GUIDE_DATA = {
         "Increasingly common in suburban and urban areas"
       ],
       "groups": ["carnivore"],
-      "records": 360
+      "records": 360,
+      "taxonId": 42051,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Coyote",
+        "url": "https://en.wikipedia.org/wiki/Coyote",
+        "summary": "The coyote is a species of canine that is also known as the prairie wolf, the brush wolf, and the American jackal. It is native to North America, and it is smaller than its close relative, the gray wolf, and slightly smaller than the closely related eastern wolf and red wolf."
+      }
     },
     "red_fox": {
       "name": "Red Fox",
@@ -434,7 +568,14 @@ window.GUIDE_DATA = {
       "habitats": ["Mixed farmland and forest edges", "Open fields and pastures", "Suburban areas with cover"],
       "note": "The white tail tip is the single most reliable field mark and separates red fox from gray fox even when coat color is unusually dark or silver.",
       "groups": ["carnivore"],
-      "records": 187
+      "records": 187,
+      "taxonId": 42069,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Red fox",
+        "url": "https://en.wikipedia.org/wiki/Red_fox",
+        "summary": "The red fox is the largest of the true foxes, and the most widely distributed member of the order Carnivora. It is present across the entire Northern Hemisphere, including most of Europe, Asia, and North America, as well as parts of North Africa."
+      }
     },
     "gray_fox": {
       "name": "Gray Fox",
@@ -455,7 +596,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Tree-climbing behavior combined with a black (not white) tail tip reliably separates this species from the red fox.",
       "groups": ["carnivore"],
-      "records": 92
+      "records": 92,
+      "taxonId": 42076,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Gray fox",
+        "url": "https://en.wikipedia.org/wiki/Gray_fox",
+        "summary": "The gray fox, or grey fox, is an omnivorous mammal of the family Canidae, widespread throughout North America and Central America."
+      }
     },
     "louisiana_black_bear": {
       "name": "Louisiana Black Bear",
@@ -472,7 +620,14 @@ window.GUIDE_DATA = {
       "habitats": ["Bottomland hardwood forest and swamp", "Atchafalaya Basin", "Tensas River area"],
       "note": "A federally-recognized subspecies that was historically endangered and is now recovering in the Atchafalaya Basin and Tensas River regions; still uncommon and a notable sighting.",
       "groups": ["carnivore", "rare"],
-      "records": 37
+      "records": 37,
+      "taxonId": 132830,
+      "status": {"iucn": "LC", "louisiana": "S3"},
+      "wiki": {
+        "title": "Louisiana black bear",
+        "url": "https://en.wikipedia.org/wiki/Louisiana_black_bear",
+        "summary": "The Louisiana black bear, one of 16 subspecies of the American black bear, is found in parts of Louisiana, mainly along the Mississippi River Valley and the Atchafalaya River Basin. It was classified as 'threatened' under the U.S. Endangered Species Act from 1992–2016."
+      }
     },
     "raccoon": {
       "name": "Raccoon",
@@ -488,7 +643,14 @@ window.GUIDE_DATA = {
       ],
       "habitats": ["Near water: swamps, marshes, and bayous", "Bottomland forest", "Common in suburban and urban areas"],
       "groups": ["carnivore"],
-      "records": 1806
+      "records": 1806,
+      "taxonId": 41663,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Raccoon",
+        "url": "https://en.wikipedia.org/wiki/Raccoon",
+        "summary": "The raccoon, sometimes called the North American, northern or common raccoon to distinguish it from other species of raccoon, is a mammal native to North America. It is the largest of the procyonid family, having a body length of 40 to 70 cm, and a body weight of 5 to 26 kg."
+      }
     },
     "long_tailed_weasel": {
       "name": "Long-tailed Weasel",
@@ -505,7 +667,14 @@ window.GUIDE_DATA = {
       "habitats": ["Field edges and fencerows", "Brushy woodland edges", "Areas near rodent prey populations"],
       "note": "Easily confused with a mink, but the weasel is smaller, less aquatic, has a proportionally shorter tail relative to a mink's, and lacks a mink's white chin patch.",
       "groups": ["carnivore"],
-      "records": 5
+      "records": 5,
+      "taxonId": 1264431,
+      "status": {"iucn": "LC", "louisiana": "S3"},
+      "wiki": {
+        "title": "Long-tailed weasel",
+        "url": "https://en.wikipedia.org/wiki/Long-tailed_weasel",
+        "summary": "The long-tailed weasel, also known as the bridled weasel, masked ermine, or big stoat, is a species of weasel found in North, Central, and South America."
+      }
     },
     "striped_skunk": {
       "name": "Striped Skunk",
@@ -522,7 +691,14 @@ window.GUIDE_DATA = {
       "habitats": ["Open woodland edges and fields", "Suburban yards and farmland", "Brushy cover near open ground"],
       "note": "Pattern is solid and unbroken, unlike the eastern spotted skunk's broken, spotted markings.",
       "groups": ["carnivore"],
-      "records": 127
+      "records": 127,
+      "taxonId": 41880,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Striped skunk",
+        "url": "https://en.wikipedia.org/wiki/Striped_skunk",
+        "summary": "The striped skunk is a skunk of the genus Mephitis that occurs across much of North America, including southern Canada, the United States, and northern Mexico. It is currently listed as least concern by the IUCN on account of its wide range and ability to adapt to human-modified environments."
+      }
     },
     "eastern_spotted_skunk": {
       "name": "Eastern Spotted Skunk",
@@ -543,7 +719,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Increasingly rare and declining across its range; the handstand warning display and broken/spotted pattern (versus striped skunk's solid stripes) are diagnostic.",
       "groups": ["carnivore", "rare"],
-      "records": 0
+      "records": 0,
+      "taxonId": 41882,
+      "status": {"iucn": "VU", "louisiana": "Critically Imperiled (S1)"},
+      "wiki": {
+        "title": "Eastern spotted skunk",
+        "url": "https://en.wikipedia.org/wiki/Eastern_spotted_skunk",
+        "summary": "The eastern spotted skunk is a small, relatively slender skunk found in North America, specifically in the United States, small areas of Canada, and Mexico (northeast). The eastern spotted skunk is one of seven species of spotted skunk."
+      }
     },
     "bobcat": {
       "name": "Bobcat",
@@ -563,7 +746,14 @@ window.GUIDE_DATA = {
         "Adaptable to varied habitat including areas near development"
       ],
       "groups": ["carnivore"],
-      "records": 180
+      "records": 180,
+      "taxonId": 41976,
+      "status": {"iucn": "LC", "louisiana": "S4"},
+      "wiki": {
+        "title": "Bobcat",
+        "url": "https://en.wikipedia.org/wiki/Bobcat",
+        "summary": "The bobcat, also known as the wildcat, bay lynx, or red lynx, is one of the four extant species within the medium-sized wild cat genus Lynx. Native to North America, it ranges from southern Canada through most of the contiguous United States to Oaxaca in Mexico."
+      }
     },
     "virginia_opossum": {
       "name": "Virginia Opossum",
@@ -584,7 +774,14 @@ window.GUIDE_DATA = {
         "Bottomlands and areas near water"
       ],
       "groups": ["opossum"],
-      "records": 952
+      "records": 952,
+      "taxonId": 42652,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Virginia opossum",
+        "url": "https://en.wikipedia.org/wiki/Virginia_opossum",
+        "summary": "The Virginia opossum, also known as the North American opossum, is a member of the opossum family found from southern Canada to northern Costa Rica, making it the northernmost marsupial in the world."
+      }
     },
     "least_shrew": {
       "name": "Least Shrew",
@@ -606,7 +803,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Easily confused with the southern short-tailed shrew, but the least shrew is noticeably smaller with a tail shorter than its hind foot; the short-tailed shrew is larger, darker, and has a proportionally longer tail.",
       "groups": ["insectivore"],
-      "records": 18
+      "records": 18,
+      "taxonId": 46841,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "North American least shrew",
+        "url": "https://en.wikipedia.org/wiki/North_American_least_shrew",
+        "summary": "The North American least shrew is one of the smallest mammals, growing to be only up to 3 inches long. It has a long pointed snout and a tail never more than twice the length of its hind foot. The dense fur coat is either grayish-brown or reddish-brown with a white belly."
+      }
     },
     "southern_shorttailed_shrew": {
       "name": "Southern Short-tailed Shrew",
@@ -627,7 +831,14 @@ window.GUIDE_DATA = {
       ],
       "note": "The only Louisiana mammal with venomous saliva, which it uses to subdue insects, worms, and even small vertebrates. Distinguished from the least shrew by its larger size, darker color, and longer tail.",
       "groups": ["insectivore"],
-      "records": 63
+      "records": 63,
+      "taxonId": 46886,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Southern short-tailed shrew",
+        "url": "https://en.wikipedia.org/wiki/Southern_short-tailed_shrew",
+        "summary": "The southern short-tailed shrew is a gray, short-tailed shrew that inhabits the eastern United States."
+      }
     },
     "eastern_mole": {
       "name": "Eastern Mole",
@@ -648,7 +859,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Almost never seen alive above ground; most encounters are with its telltale surface tunnel ridges and conical mole hills, or with dead individuals pushed out of burrows.",
       "groups": ["insectivore"],
-      "records": 40
+      "records": 40,
+      "taxonId": 47014,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern mole",
+        "url": "https://en.wikipedia.org/wiki/Eastern_mole",
+        "summary": "The eastern mole or common mole is a medium-sized North American mole. It is the only species in the genus Scalopus. It is found in forested and open areas with moist sandy soils in northern Mexico, the eastern United States and the southwestern corner of Ontario in Canada."
+      }
     },
     "nine_banded_armadillo": {
       "name": "Nine-banded Armadillo",
@@ -668,7 +886,14 @@ window.GUIDE_DATA = {
         "Fields, pastures, and roadsides — frequently seen as roadkill"
       ],
       "groups": ["armadillo"],
-      "records": 17
+      "records": 17,
+      "taxonId": 47075,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Nine-banded armadillo",
+        "url": "https://en.wikipedia.org/wiki/Nine-banded_armadillo",
+        "summary": "The nine-banded armadillo, also called the nine-banded long-nosed armadillo or common armadillo, is a species of armadillo native to South America. The Mexican long-nosed armadillo of North America was formerly treated as a subspecies of the nine-banded armadillo."
+      }
     },
     "eastern_cottontail": {
       "name": "Eastern Cottontail",
@@ -685,7 +910,14 @@ window.GUIDE_DATA = {
       "habitats": ["Fields, meadows, and pastures", "Suburban yards and gardens", "Brushy edges and fencerows"],
       "note": "Can be confused with the swamp rabbit, but the eastern cottontail is smaller, paler, and stays in drier fields/gardens rather than swampy bottomlands, and it avoids swimming.",
       "groups": ["rabbit"],
-      "records": 248
+      "records": 248,
+      "taxonId": 43111,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern cottontail",
+        "url": "https://en.wikipedia.org/wiki/Eastern_cottontail",
+        "summary": "The eastern cottontail is a species of rabbit in the family Leporidae."
+      }
     },
     "swamp_rabbit": {
       "name": "Swamp Rabbit",
@@ -706,7 +938,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Closely tied to wet habitats and readily swims to escape danger, unlike the eastern cottontail which avoids water. Larger and darker overall than the cottontail.",
       "groups": ["rabbit"],
-      "records": 1007
+      "records": 1007,
+      "taxonId": 43116,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Swamp rabbit",
+        "url": "https://en.wikipedia.org/wiki/Swamp_rabbit",
+        "summary": "The swamp rabbit, also known as the cane cutter, swamper, or cane jake, is a species of cottontail rabbit found in the swamps and wetlands of the southern United States. It is herbivorous, territorial, and nocturnal."
+      }
     },
     "white_tailed_deer": {
       "name": "White-tailed Deer",
@@ -726,7 +965,14 @@ window.GUIDE_DATA = {
         "Bottomland hardwoods and thickets"
       ],
       "groups": ["ungulate"],
-      "records": 1014
+      "records": 1014,
+      "taxonId": 42223,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "White-tailed deer",
+        "url": "https://en.wikipedia.org/wiki/White-tailed_deer",
+        "summary": "The white-tailed deer, also known commonly as the whitetail and the Virginia deer, is a medium-sized species of deer native to North and South America."
+      }
     },
     "feral_hog": {
       "name": "Feral Hog",
@@ -748,7 +994,14 @@ window.GUIDE_DATA = {
       "note": "Descended from escaped domestic pigs and introduced Eurasian wild boar; now a widespread, highly destructive invasive species whose rooting behavior causes major agricultural and ecological damage across Louisiana.",
       "groups": ["ungulate", "introduced"],
       "introduced": true,
-      "records": 365
+      "records": 365,
+      "taxonId": 42134,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Wild boar",
+        "url": "https://en.wikipedia.org/wiki/Wild_boar",
+        "summary": "The wild boar, also known as the wild swine, common wild pig, Eurasian wild pig, or simply wild pig, is a suid native to much of Eurasia and North Africa and has been introduced to the Americas and Oceania. The species is now one of the widest-ranging mammals in the world as well as the most widespread suiform."
+      }
     },
     "eastern_gray_squirrel": {
       "name": "Eastern Gray Squirrel",
@@ -768,7 +1021,14 @@ window.GUIDE_DATA = {
         "Bottomland and upland woodlands statewide"
       ],
       "groups": ["rodent"],
-      "records": 3137
+      "records": 3137,
+      "taxonId": 46017,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern gray squirrel",
+        "url": "https://en.wikipedia.org/wiki/Eastern_gray_squirrel",
+        "summary": "The eastern gray squirrel, spelled as grey squirrel outside of the United States, is a species of tree squirrel in the genus Sciurus. It is native to eastern North America, where it is the most prodigious and ecologically essential natural forest regenerator."
+      }
     },
     "eastern_fox_squirrel": {
       "name": "Eastern Fox Squirrel",
@@ -788,7 +1048,14 @@ window.GUIDE_DATA = {
         "Parklike woods with sparse understory"
       ],
       "groups": ["rodent"],
-      "records": 869
+      "records": 869,
+      "taxonId": 46020,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Fox squirrel",
+        "url": "https://en.wikipedia.org/wiki/Fox_squirrel",
+        "summary": "The fox squirrel, also known as the eastern fox squirrel or Bryant's fox squirrel, is the largest species of tree squirrel native to North America. It is sometimes mistaken for the American red squirrel or eastern gray squirrel in areas where the species coexist, though they differ in size and coloration."
+      }
     },
     "southern_flying_squirrel": {
       "name": "Southern Flying Squirrel",
@@ -809,7 +1076,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Almost never observed in daylight; most encounters are of animals found roosting in nest boxes, attics, or tree cavities, or heard calling at night.",
       "groups": ["rodent"],
-      "records": 85
+      "records": 85,
+      "taxonId": 46272,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Southern flying squirrel",
+        "url": "https://en.wikipedia.org/wiki/Southern_flying_squirrel",
+        "summary": "The southern flying squirrel, sometimes called the assapan or polatouche, is a species of squirrel in the family Sciuridae. G. volans is one of three species of flying squirrels found in North America. It is found in deciduous and mixed woods in the eastern half of North America, from southeastern Canada to Florida."
+      }
     },
     "eastern_chipmunk": {
       "name": "Eastern Chipmunk",
@@ -829,7 +1103,14 @@ window.GUIDE_DATA = {
       ],
       "note": "In Louisiana this species is a disjunct, highly localized population restricted to the wooded ravines of the Tunica Hills — encountering one elsewhere in the state would be highly unusual.",
       "groups": ["rodent", "rare"],
-      "records": 90
+      "records": 90,
+      "taxonId": 46217,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern chipmunk",
+        "url": "https://en.wikipedia.org/wiki/Eastern_chipmunk",
+        "summary": "The eastern chipmunk is a chipmunk species found in eastern North America. It is the only living member of the genus Tamias."
+      }
     },
     "hispid_cotton_rat": {
       "name": "Hispid Cotton Rat",
@@ -850,7 +1131,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Probably the most frequently encountered wild rodent in Louisiana, often found in grassy runways in dense vegetation.",
       "groups": ["rodent"],
-      "records": 164
+      "records": 164,
+      "taxonId": 44902,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Hispid cotton rat",
+        "url": "https://en.wikipedia.org/wiki/Hispid_cotton_rat",
+        "summary": "The hispid cotton rat is a rat long thought to occur in parts of South America, Central America, and southern North America. However, recent taxonomic revisions, based on mitochondrial DNA sequence data, have split this widely distributed species into three separate species."
+      }
     },
     "marsh_rice_rat": {
       "name": "Marsh Rice Rat",
@@ -870,7 +1158,14 @@ window.GUIDE_DATA = {
         "Ditches and swales near coastal wetlands"
       ],
       "groups": ["rodent"],
-      "records": 9
+      "records": 9,
+      "taxonId": 44470,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Marsh rice rat",
+        "url": "https://en.wikipedia.org/wiki/Marsh_rice_rat",
+        "summary": "The marsh rice rat is a semiaquatic North American rodent in the family Cricetidae. It usually occurs in wetland habitats, such as swamps and salt marshes."
+      }
     },
     "eastern_woodrat": {
       "name": "Eastern Woodrat",
@@ -891,7 +1186,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Also called the \"pack rat\" for its habit of collecting and hoarding shiny or unusual objects into its stick-pile nest.",
       "groups": ["rodent"],
-      "records": 15
+      "records": 15,
+      "taxonId": 44744,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern woodrat",
+        "url": "https://en.wikipedia.org/wiki/Eastern_woodrat",
+        "summary": "The eastern woodrat, also known as the Florida woodrat or bush rat, is a pack rat native to the central and Eastern United States. It constructs large dens that may serve as nests for many generations and stores food in outlying caches for the winter."
+      }
     },
     "white_footed_mouse": {
       "name": "White-footed Mouse",
@@ -908,7 +1210,14 @@ window.GUIDE_DATA = {
       "habitats": ["Drier upland woods", "Fencerows and brushy field edges", "Woodlots and forest edge habitat"],
       "note": "Nearly identical to the cotton mouse in the field; the two are most reliably separated by habitat (drier upland sites for white-footed mouse vs. wetter bottomlands/swamps for cotton mouse) rather than appearance alone.",
       "groups": ["rodent"],
-      "records": 4
+      "records": 4,
+      "taxonId": 44395,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "White-footed mouse",
+        "url": "https://en.wikipedia.org/wiki/White-footed_mouse",
+        "summary": "The white-footed mouse is a rodent native to North America from southern Canada to the Southwestern United States and Mexico. It is a species of the genus Peromyscus, a closely related group of New World mice often called \"deermice\". In the Maritimes, its only location is a disjunct population in southern Nova Scotia."
+      }
     },
     "cotton_mouse": {
       "name": "Cotton Mouse",
@@ -925,7 +1234,14 @@ window.GUIDE_DATA = {
       "habitats": ["Bottomland hardwood forest", "Swamps and wet lowland woods", "Areas near water with dense cover"],
       "note": "Nearly identical to the white-footed mouse in the field; the two are most reliably separated by habitat (wetter bottomlands/swamps for cotton mouse vs. drier upland sites for white-footed mouse) rather than appearance alone.",
       "groups": ["rodent"],
-      "records": 5
+      "records": 5,
+      "taxonId": 44416,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Cotton mouse",
+        "url": "https://en.wikipedia.org/wiki/Cotton_mouse",
+        "summary": "The cotton mouse is a species of rodent in the family Cricetidae. It is a species of the genus Peromyscus, a closely related group of New World mice often called \"deermice\". It is endemic to the woodlands of the Southern United States."
+      }
     },
     "golden_mouse": {
       "name": "Golden Mouse",
@@ -945,7 +1261,14 @@ window.GUIDE_DATA = {
         "Bottomland and upland forests with heavy vine cover"
       ],
       "groups": ["rodent"],
-      "records": 0
+      "records": 0,
+      "taxonId": 45712,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Golden mouse",
+        "url": "https://en.wikipedia.org/wiki/Golden_mouse",
+        "summary": "The golden mouse is a species of New World mouse. It is usually 5–8 inches (12–25 cm) in body length, and has a soft pelage that ranges from golden-brownish to burnt orange in color."
+      }
     },
     "eastern_harvest_mouse": {
       "name": "Eastern Harvest Mouse",
@@ -965,7 +1288,14 @@ window.GUIDE_DATA = {
         "Dense grassy cover statewide"
       ],
       "groups": ["rodent"],
-      "records": 0
+      "records": 0,
+      "taxonId": 44433,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern harvest mouse",
+        "url": "https://en.wikipedia.org/wiki/Eastern_harvest_mouse",
+        "summary": "The eastern harvest mouse is a species of rodent in the family Cricetidae. It is endemic to the Southeastern United States. Its natural habitats are subtropical or tropical seasonally wet or flooded lowland grassland, swamps, and pastureland."
+      }
     },
     "house_mouse": {
       "name": "House Mouse",
@@ -987,7 +1317,14 @@ window.GUIDE_DATA = {
       "note": "Introduced from Eurasia with European colonization; now found worldwide in close association with people. The gray (not white) belly is a key feature separating it from native white-bellied mice.",
       "groups": ["rodent", "introduced"],
       "introduced": true,
-      "records": 32
+      "records": 32,
+      "taxonId": 44705,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "House mouse",
+        "url": "https://en.wikipedia.org/wiki/House_mouse",
+        "summary": "The house mouse is a small mammal of the rodent family Muridae, characteristically having a pointed snout, large rounded ears, and a long and almost hairless tail. It is one of the most abundant species of the genus Mus."
+      }
     },
     "norway_rat": {
       "name": "Norway Rat",
@@ -1009,7 +1346,14 @@ window.GUIDE_DATA = {
       "note": "Introduced from Asia via European shipping routes; now one of the world's most widespread invasive rodents and Louisiana's common \"sewer rat.\"",
       "groups": ["rodent", "introduced"],
       "introduced": true,
-      "records": 17
+      "records": 17,
+      "taxonId": 44576,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Brown rat",
+        "url": "https://en.wikipedia.org/wiki/Brown_rat",
+        "summary": "The brown rat, also known as the common rat, street rat, sewer rat, wharf rat, Hanover rat, Norway rat and Norwegian rat, is a widespread, common species of rat. One of the largest muroids, it is a brown or grey rodent with a body length of up to 28 cm (11 in) long, and a tail slightly shorter than that."
+      }
     },
     "baird_pocket_gopher": {
       "name": "Baird's Pocket Gopher",
@@ -1031,7 +1375,14 @@ window.GUIDE_DATA = {
       ],
       "note": "Creates distinctive fan-shaped soil mounds at burrow openings, differing from the volcano-shaped mounds made by the eastern mole.",
       "groups": ["rodent"],
-      "records": 31
+      "records": 31,
+      "taxonId": 44054,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Baird's pocket gopher",
+        "url": "https://en.wikipedia.org/wiki/Baird's_pocket_gopher",
+        "summary": "Baird's pocket gopher or the Louisiana pocket gopher is a species of pocket gopher that is native to the southern United States. In total, there are three almost identical species of eastern pocket gopher; Geomys attwateri, G. bursarius, and G. breviceps."
+      }
     }
   },
   "key": {

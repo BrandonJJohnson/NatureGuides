@@ -402,9 +402,70 @@ function buildResult(spId, fromKey) {
   if (sp.note) bottom.insertBefore(one('t-note', { cls: st.note, html: sp.note }), credit);
   var chart = seasonChart(spId);
   if (chart) bottom.insertBefore(chart, credit);
+  card.insertBefore(speciesInfo(spId), card.querySelector('.result-actions'));
   return card;
 }
 function buildResultHTML(spId, fromKey) { return buildResult(spId, fromKey).outerHTML; }
+
+/* ════════════════ REFERENCE INFORMATION AND LINKS ════════════════ */
+// Links on every species card. Every guide gets iNaturalist and Wikipedia (the card already
+// links to the Louisiana observations);
+// a dataset's "resources" adds the ones that suit its group (see GUIDES.md). taxonId, ebird
+// and wiki come from tools/update_species_info.py.
+function sciParts(sp) { var p = String(sp.sci).split(/\s+/); return { genus: p[0], species: p[1] || '' }; }
+var RESOURCES = {
+  inaturalist: { label: 'iNaturalist', title: 'Species page: photos, range map and similar species',
+    url: function (sp) { return sp.taxonId ? 'https://www.inaturalist.org/taxa/' + sp.taxonId : 'https://www.inaturalist.org/taxa/search?q=' + encodeURIComponent(sp.sci); } },
+  wikipedia: { label: 'Wikipedia', title: 'Encyclopedia article',
+    url: function (sp) { return sp.wiki && sp.wiki.url || 'https://en.wikipedia.org/wiki/Special:Search?search=' + encodeURIComponent(sp.sci); } },
+  ebird: { label: 'eBird', title: 'Louisiana range map, sightings and bar chart of when it is seen',
+    url: function (sp) { return sp.ebird ? 'https://ebird.org/species/' + sp.ebird + '/US-LA' : null; } },
+  allaboutbirds: { label: 'All About Birds', title: 'Identification guide from the Cornell Lab of Ornithology',
+    url: function (sp) { return 'https://www.allaboutbirds.org/guide/' + sp.name.replace(/['’]/g, '').replace(/\s+/g, '_') + '/id'; } },
+  macaulay: { label: 'Macaulay Library', title: 'Top-rated photos, sounds and video',
+    url: function (sp) { return sp.ebird ? 'https://search.macaulaylibrary.org/catalog?taxonCode=' + sp.ebird + '&sort=rating_rank_desc' : null; } },
+  bugguide: { label: 'BugGuide', title: 'Identification help and photos of North American insects',
+    url: function (sp) { return 'https://bugguide.net/index.php?q=search&keys=' + encodeURIComponent(sp.sci); } },
+  bamona: { label: 'Butterflies & Moths of N. America', title: 'Species account, range and flight times',
+    url: function (sp) { return 'https://www.butterfliesandmoths.org/species/' + String(sp.sci).replace(/\s+/g, '-'); } },
+  amphibiaweb: { label: 'AmphibiaWeb', title: 'Species account: description, range, life history',
+    url: function (sp) { var p = sciParts(sp); return 'https://amphibiaweb.org/cgi/amphib_query?where-genus=' + p.genus + '&where-species=' + p.species; } },
+  reptiledb: { label: 'Reptile Database', title: 'Taxonomy, description and distribution',
+    url: function (sp) { var p = sciParts(sp); return 'https://reptile-database.reptarium.cz/species?genus=' + p.genus + '&species=' + p.species; } },
+  adw: { label: 'Animal Diversity Web', title: 'Species account from the University of Michigan',
+    url: function (sp) { return 'https://animaldiversity.org/accounts/' + String(sp.sci).replace(/\s+/g, '_') + '/'; } }
+};
+var IUCN_NAMES = { LC: 'Least Concern', NT: 'Near Threatened', VU: 'Vulnerable', EN: 'Endangered', CR: 'Critically Endangered',
+  EW: 'Extinct in the Wild', EX: 'Extinct', DD: 'Data Deficient' };
+var STATE_RANKS = { 1: 'critically imperiled in Louisiana', 2: 'imperiled in Louisiana', 3: 'rare or uncommon in Louisiana',
+  4: 'apparently secure in Louisiana', 5: 'secure in Louisiana' };
+// Chips for each listing; the colour says how worried to be.
+function statusChips(st) {
+  var out = [];
+  if (st.iucn) out.push({ text: 'IUCN: ' + (IUCN_NAMES[st.iucn] || st.iucn), title: 'Global IUCN Red List status',
+    cls: { LC: 'rc-common', NT: 'rc-uncommon', DD: 'rc-unknown' }[st.iucn] || 'rc-vrare' });
+  if (st.louisiana) {
+    var m = /^S(\d)/i.exec(st.louisiana), rank = m ? +m[1] : null;
+    out.push({ text: 'Louisiana: ' + st.louisiana, cls: rank == null ? 'rc-unknown' : rank >= 4 ? 'rc-common' : rank === 3 ? 'rc-uncommon' : 'rc-vrare',
+      title: rank ? 'State rank ' + st.louisiana + ': ' + STATE_RANKS[rank] + ' (NatureServe / Louisiana Natural Heritage Program; B = breeding, N = non-breeding)'
+        : /^SNA/i.test(st.louisiana) ? 'Not a conservation target in Louisiana (e.g. introduced or only passing through)' : 'Louisiana listing' });
+  }
+  if (st.us) out.push({ text: 'US: ' + st.us, cls: 'rc-vrare', title: 'Federal listing (U.S. Fish & Wildlife Service)' });
+  return out;
+}
+function speciesInfo(spId) {
+  var sp = SPECIES[spId], wiki = sp.wiki || {};
+  var box = one('t-sp-info', { wiki: wiki.summary, wikiUrl: wiki.url });
+  var status = slot(box, 'status'), chips = statusChips(sp.status || {});
+  if (chips.length) chips.forEach(function (c) { status.appendChild(one('t-status-chip', c)); });
+  else status.remove();
+  var links = slot(box, 'links');
+  ['inaturalist', 'wikipedia'].concat(GUIDE.resources || []).forEach(function (id) {
+    var r = RESOURCES[id], url = r && r.url(sp);
+    if (url) links.appendChild(one('t-resource-link', { url: url, label: r.label, title: r.title }));
+  });
+  return box;
+}
 
 /* ════════════════ GALLERY ════════════════ */
 function galleryRank(sp) { return sp.venomous === true ? 0 : sp.introduced ? 2 : 1; }

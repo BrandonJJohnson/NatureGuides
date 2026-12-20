@@ -27,6 +27,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 47927, "placeId": 27},
+  "resources": ["bugguide"],
   "card": {
     "title": "Dragonflies",
     "description": "Identify 60 species of Louisiana dragonflies with a step-by-step key, photo gallery, and iNaturalist records.",
@@ -52,7 +53,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Nov",
       "records": 4940,
-      "months": [3, 10, 335, 1125, 930, 691, 680, 460, 422, 229, 50, 5]
+      "months": [3, 10, 335, 1125, 930, 691, 680, 460, 422, 229, 50, 5],
+      "taxonId": 61495,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Erythemis simplicicollis",
+        "url": "https://en.wikipedia.org/wiki/Erythemis_simplicicollis",
+        "summary": "Erythemis simplicicollis, the eastern pondhawk, also known as the common pondhawk, is a dragonfly of the family Libellulidae, native to the eastern two-thirds of the United States and southern Ontario and Quebec, Canada. It is a dragonfly of ponds and still waters."
+      }
     },
     "blue_dasher": {
       "name": "Blue Dasher",
@@ -70,7 +78,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Nov",
       "records": 4285,
-      "months": [3, 9, 319, 1055, 683, 542, 668, 545, 277, 151, 33, 0]
+      "months": [3, 9, 319, 1055, 683, 542, 668, 545, 277, 151, 33, 0],
+      "taxonId": 59774,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Blue dasher",
+        "url": "https://en.wikipedia.org/wiki/Blue_dasher",
+        "summary": "The blue dasher is an insect of the skimmer family. It is the only species in the genus Pachydiplax. It is widely distributed throughout North America and into the Bahamas."
+      }
     },
     "great_blue_skimmer": {
       "name": "Great Blue Skimmer",
@@ -88,7 +103,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 1889,
-      "months": [0, 0, 21, 373, 472, 352, 311, 282, 78, 2, 0, 0]
+      "months": [0, 0, 21, 373, 472, 352, 311, 282, 78, 2, 0, 0],
+      "taxonId": 104586,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Great blue skimmer",
+        "url": "https://en.wikipedia.org/wiki/Great_blue_skimmer",
+        "summary": "The great blue skimmer is a dragonfly of the skimmer family. With a total length of 50 to 63 millimetres, it is one of the largest skimmers. The immature forms of the skimmer are brown in color and mature forms are blue-hued."
+      }
     },
     "common_whitetail": {
       "name": "Common Whitetail",
@@ -105,7 +127,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Feb–Oct",
       "records": 1066,
-      "months": [1, 3, 124, 177, 126, 159, 220, 161, 84, 11, 1, 0]
+      "months": [1, 3, 124, 177, 126, 159, 220, 161, 84, 11, 1, 0],
+      "taxonId": 84549,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Common whitetail",
+        "url": "https://en.wikipedia.org/wiki/Common_whitetail",
+        "summary": "The common whitetail or long-tailed skimmer is a common dragonfly across much of North America, with a striking and unusual appearance. The male's chunky white body, combined with the brownish-black bands on its otherwise translucent wings, give it a checkered look."
+      }
     },
     "common_green_darner": {
       "name": "Common Green Darner",
@@ -123,7 +152,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Year-round; most Feb–Nov",
       "records": 996,
-      "months": [14, 11, 108, 123, 57, 20, 29, 93, 194, 246, 87, 14]
+      "months": [14, 11, 108, 123, 57, 20, 29, 93, 194, 246, 87, 14],
+      "taxonId": 67731,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Green darner",
+        "url": "https://en.wikipedia.org/wiki/Green_darner",
+        "summary": "The green darner or common green darner, after its resemblance to a darning needle, is a species of dragonfly in the family Aeshnidae. One of the most common and abundant species throughout North America, it also ranges south to Panama."
+      }
     },
     "eastern_amberwing": {
       "name": "Eastern Amberwing",
@@ -137,7 +173,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 891,
-      "months": [1, 0, 15, 157, 154, 119, 124, 128, 129, 57, 4, 4]
+      "months": [1, 0, 15, 157, 154, 119, 124, 128, 129, 57, 4, 4],
+      "taxonId": 59776,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eastern amberwing",
+        "url": "https://en.wikipedia.org/wiki/Eastern_amberwing",
+        "summary": "The eastern amberwing is a species of dragonfly in the family Libellulidae. It is very small, reaching a total length of no more than 25 millimetres (0.98 in). The males have orange or amber wings, which likely contain pheomelanin. Both sexes have a red pterostigma."
+      }
     },
     "needham_s_skimmer": {
       "name": "Needham's Skimmer",
@@ -155,7 +198,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Nov",
       "records": 648,
-      "months": [0, 0, 1, 14, 99, 201, 184, 117, 31, 0, 0, 1]
+      "months": [0, 0, 1, 14, 99, 201, 184, 117, 31, 0, 0, 1],
+      "taxonId": 68911,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Libellula needhami",
+        "url": "https://en.wikipedia.org/wiki/Libellula_needhami",
+        "summary": "Libellula needhami, or Needham's skimmer, is a species of skimmer in the family of dragonflies known as Libellulidae. It is found in the Bahamas, Cuba, Mexico, and the United States."
+      }
     },
     "four_spotted_pennant": {
       "name": "Four-spotted Pennant",
@@ -173,7 +223,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Nov",
       "records": 644,
-      "months": [0, 1, 1, 44, 105, 151, 133, 120, 71, 14, 4, 0]
+      "months": [0, 1, 1, 44, 105, 151, 133, 120, 71, 14, 4, 0],
+      "taxonId": 68230,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Brachymesia gravida",
+        "url": "https://en.wikipedia.org/wiki/Brachymesia_gravida",
+        "summary": "Brachymesia gravida, the four-spotted pennant, is a species of skimmer in the dragonfly family Libellulidae. It is found in North America."
+      }
     },
     "roseate_skimmer": {
       "name": "Roseate Skimmer",
@@ -187,7 +244,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Dec",
       "records": 566,
-      "months": [3, 0, 0, 13, 52, 36, 73, 88, 128, 101, 59, 13]
+      "months": [3, 0, 0, 13, 52, 36, 73, 88, 128, 101, 59, 13],
+      "taxonId": 68233,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Roseate skimmer",
+        "url": "https://en.wikipedia.org/wiki/Roseate_skimmer",
+        "summary": "The roseate skimmer is a species of dragonfly in the family Libellulidae. It is native to the Americas, where its distribution extends from the United States to Brazil. It is common and widespread. It is an introduced species in Hawaii."
+      }
     },
     "slaty_skimmer": {
       "name": "Slaty Skimmer",
@@ -205,7 +269,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 560,
-      "months": [0, 0, 0, 7, 56, 162, 207, 106, 21, 1, 0, 0]
+      "months": [0, 0, 0, 7, 56, 162, 207, 106, 21, 1, 0, 0],
+      "taxonId": 104580,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Libellula incesta",
+        "url": "https://en.wikipedia.org/wiki/Libellula_incesta",
+        "summary": "Libellula incesta, the slaty skimmer, is a dragonfly of the skimmer family, native to eastern United States and southern Ontario, Quebec, and New Brunswick. Adults are 5.28 cm (2.08 in) long. Mature males are dark blue with black heads. Females and juveniles have brown abdomens with a darker stripe down their backs."
+      }
     },
     "halloween_pennant": {
       "name": "Halloween Pennant",
@@ -219,7 +290,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 420,
-      "months": [0, 0, 2, 13, 57, 146, 132, 54, 11, 4, 1, 0]
+      "months": [0, 0, 2, 13, 57, 146, 132, 54, 11, 4, 1, 0],
+      "taxonId": 50147,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Halloween pennant",
+        "url": "https://en.wikipedia.org/wiki/Halloween_pennant",
+        "summary": "The Halloween pennant is a species of dragonfly in the family Libellulidae. It is native to eastern North America, as well as the West Indies."
+      }
     },
     "blue_corporal": {
       "name": "Blue Corporal",
@@ -236,7 +314,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Feb–May",
       "records": 270,
-      "months": [1, 12, 146, 109, 2, 0, 0, 0, 0, 0, 0, 0]
+      "months": [1, 12, 146, 109, 2, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 103927,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Blue corporal",
+        "url": "https://en.wikipedia.org/wiki/Blue_corporal",
+        "summary": "The blue corporal, also known as little corporal, is a dragonfly in the Libellulidae, or skimmer family. First described as Libellula deplanata by Jules Pierre Rambur in 1842, it is common across much of the eastern United States."
+      }
     },
     "wandering_glider": {
       "name": "Wandering Glider",
@@ -250,7 +335,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Nov",
       "records": 264,
-      "months": [0, 0, 0, 0, 4, 7, 56, 76, 56, 44, 20, 1]
+      "months": [0, 0, 0, 0, 4, 7, 56, 76, 56, 44, 20, 1],
+      "taxonId": 108344,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Pantala flavescens",
+        "url": "https://en.wikipedia.org/wiki/Pantala_flavescens",
+        "summary": "Pantala flavescens, the globe skimmer, globe wanderer or wandering glider, is a wide-ranging dragonfly of the family Libellulidae. This species and Pantala hymenaea, the \"spot-winged glider\", are the only members of the genus Pantala. It was first described by Johan Christian Fabricius in 1798."
+      }
     },
     "golden_winged_skimmer": {
       "name": "Golden-winged Skimmer",
@@ -264,7 +356,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 234,
-      "months": [0, 0, 0, 7, 60, 62, 68, 32, 6, 0, 0, 0]
+      "months": [0, 0, 0, 7, 60, 62, 68, 32, 6, 0, 0, 0],
+      "taxonId": 104571,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Libellula auripennis",
+        "url": "https://en.wikipedia.org/wiki/Libellula_auripennis",
+        "summary": "Libellula auripennis, the golden-winged skimmer, is a species of skimmer in the family Libellulidae. It is found in North America."
+      }
     },
     "swamp_darner": {
       "name": "Swamp Darner",
@@ -282,7 +381,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Jul",
       "records": 233,
-      "months": [0, 2, 44, 51, 52, 45, 24, 10, 5, 0, 0, 0]
+      "months": [0, 2, 44, 51, 52, 45, 24, 10, 5, 0, 0, 0],
+      "taxonId": 100034,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Epiaeschna heros",
+        "url": "https://en.wikipedia.org/wiki/Epiaeschna_heros",
+        "summary": "Epiaeschna heros, the swamp darner, is a species of darner in the dragonfly family Aeshnidae. It is found in eastern North America. It is the only extant member of the genus Epiaeschna, a genus that is well-represented in fossil specimens found in Eurasia, suggesting a wider distribution during the mid-Cenozoic."
+      }
     },
     "black_saddlebags": {
       "name": "Black Saddlebags",
@@ -296,7 +402,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Nov",
       "records": 221,
-      "months": [0, 0, 4, 22, 14, 17, 19, 24, 57, 47, 17, 0]
+      "months": [0, 0, 4, 22, 14, 17, 19, 24, 57, 47, 17, 0],
+      "taxonId": 52865,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Black saddlebags",
+        "url": "https://en.wikipedia.org/wiki/Black_saddlebags",
+        "summary": "The black saddlebags is a species of skimmer dragonfly found throughout North America. It has distinctive wings with characteristic black blotches at their proximal ends, which make the dragonfly look as though it is wearing saddlebags."
+      }
     },
     "variegated_meadowhawk": {
       "name": "Variegated Meadowhawk",
@@ -313,7 +426,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Sep–May",
       "records": 206,
-      "months": [2, 1, 25, 15, 5, 0, 0, 0, 0, 54, 83, 23]
+      "months": [2, 1, 25, 15, 5, 0, 0, 0, 0, 54, 83, 23],
+      "taxonId": 68138,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Variegated meadowhawk",
+        "url": "https://en.wikipedia.org/wiki/Variegated_meadowhawk",
+        "summary": "The variegated meadowhawk is a dragonfly of the family Libellulidae, native to North America."
+      }
     },
     "seaside_dragonlet": {
       "name": "Seaside Dragonlet",
@@ -327,7 +447,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Nov",
       "records": 176,
-      "months": [0, 0, 3, 45, 25, 36, 26, 16, 21, 4, 0, 0]
+      "months": [0, 0, 3, 45, 25, 36, 26, 16, 21, 4, 0, 0],
+      "taxonId": 100391,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Erythrodiplax berenice",
+        "url": "https://en.wikipedia.org/wiki/Erythrodiplax_berenice",
+        "summary": "Erythrodiplax berenice, commonly known as the seaside dragonlet, is a species of dragonfly in the family Libellulidae. It is found mainly at coastal marshes, mangrove swamps, and alkaline lakes of eastern North America. It is unique among dragonflies of the western hemisphere in that it can breed in seawater."
+      }
     },
     "banded_pennant": {
       "name": "Banded Pennant",
@@ -341,7 +468,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 174,
-      "months": [0, 0, 0, 17, 58, 37, 34, 19, 7, 3, 0, 0]
+      "months": [0, 0, 0, 17, 58, 37, 34, 19, 7, 3, 0, 0],
+      "taxonId": 96907,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Celithemis fasciata",
+        "url": "https://en.wikipedia.org/wiki/Celithemis_fasciata",
+        "summary": "Celithemis fasciata, commonly known as the banded pennant, is a species of dragonfly in the skimmer family. It is native to the United States, where it is found in the south-central, southeastern, and eastern regions."
+      }
     },
     "little_blue_dragonlet": {
       "name": "Little Blue Dragonlet",
@@ -355,7 +489,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Nov",
       "records": 170,
-      "months": [0, 0, 7, 20, 32, 33, 18, 26, 16, 9, 3, 6]
+      "months": [0, 0, 7, 20, 32, 33, 18, 26, 16, 9, 3, 6],
+      "taxonId": 100403,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Erythrodiplax minuscula",
+        "url": "https://en.wikipedia.org/wiki/Erythrodiplax_minuscula",
+        "summary": "Erythrodiplax minuscula, the little blue dragonlet, is a species of skimmer in the dragonfly family Libellulidae. It is found in North America."
+      }
     },
     "two_striped_forceptail": {
       "name": "Two-striped Forceptail",
@@ -373,7 +514,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Sep",
       "records": 145,
-      "months": [0, 0, 0, 1, 10, 38, 42, 45, 7, 2, 0, 0]
+      "months": [0, 0, 0, 1, 10, 38, 42, 45, 7, 2, 0, 0],
+      "taxonId": 94282,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Aphylla williamsoni",
+        "url": "https://en.wikipedia.org/wiki/Aphylla_williamsoni",
+        "summary": "Aphylla williamsoni, the two-striped forceptail, is a species of clubtails in the family Gomphidae. It is found in North America."
+      }
     },
     "red_saddlebags": {
       "name": "Red Saddlebags",
@@ -387,7 +535,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 121,
-      "months": [1, 2, 3, 5, 2, 13, 15, 27, 15, 29, 9, 0]
+      "months": [1, 2, 3, 5, 2, 13, 15, 27, 15, 29, 9, 0],
+      "taxonId": 114314,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Red-mantled saddlebags",
+        "url": "https://en.wikipedia.org/wiki/Red-mantled_saddlebags",
+        "summary": "The red-mantled saddlebags or red saddlebags is a species of skimmer dragonfly found in North America, Central America, and the Caribbean."
+      }
     },
     "calico_pennant": {
       "name": "Calico Pennant",
@@ -401,7 +556,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 116,
-      "months": [0, 0, 3, 40, 30, 9, 12, 17, 3, 2, 0, 0]
+      "months": [0, 0, 3, 40, 30, 9, 12, 17, 3, 2, 0, 0],
+      "taxonId": 63160,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Celithemis elisa",
+        "url": "https://en.wikipedia.org/wiki/Celithemis_elisa",
+        "summary": "The calico pennant is a species of dragonfly in the family Libellulidae. It is native to eastern Canada and eastern United States."
+      }
     },
     "yellow_sided_skimmer": {
       "name": "Yellow-sided Skimmer",
@@ -419,7 +581,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 105,
-      "months": [0, 0, 0, 5, 21, 35, 30, 10, 3, 1, 0, 0]
+      "months": [0, 0, 0, 5, 21, 35, 30, 10, 3, 1, 0, 0],
+      "taxonId": 104576,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Libellula flavida",
+        "url": "https://en.wikipedia.org/wiki/Libellula_flavida",
+        "summary": "Libellula flavida, the yellow-sided skimmer, is a species of skimmer in the family of dragonflies known as Libellulidae. It is found in North America."
+      }
     },
     "ashy_clubtail": {
       "name": "Ashy Clubtail",
@@ -437,7 +606,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–May",
       "records": 100,
-      "months": [0, 0, 60, 37, 1, 0, 0, 0, 0, 0, 1, 1]
+      "months": [0, 0, 60, 37, 1, 0, 0, 0, 0, 0, 1, 1],
+      "taxonId": 520951,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Phanogomphus lividus",
+        "url": "https://en.wikipedia.org/wiki/Phanogomphus_lividus",
+        "summary": "Phanogomphus lividus, the ashy clubtail, is a species of clubtail in the dragonfly family Gomphidae."
+      }
     },
     "carolina_saddlebags": {
       "name": "Carolina Saddlebags",
@@ -451,7 +627,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 99,
-      "months": [1, 0, 1, 8, 24, 14, 14, 10, 13, 11, 3, 0]
+      "months": [1, 0, 1, 8, 24, 14, 14, 10, 13, 11, 3, 0],
+      "taxonId": 68229,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Tramea carolina",
+        "url": "https://en.wikipedia.org/wiki/Tramea_carolina",
+        "summary": "Tramea carolina, the Carolina saddlebags, is a species of dragonfly native to eastern North America."
+      }
     },
     "common_sanddragon": {
       "name": "Common Sanddragon",
@@ -465,7 +648,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 95,
-      "months": [1, 0, 6, 8, 23, 25, 18, 6, 3, 2, 1, 2]
+      "months": [1, 0, 6, 8, 23, 25, 18, 6, 3, 2, 1, 2],
+      "taxonId": 110625,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Progomphus obscurus",
+        "url": "https://en.wikipedia.org/wiki/Progomphus_obscurus",
+        "summary": "Progomphus obscurus, the common sanddragon, is a species of dragonfly in the family Gomphidae, found in eastern United States and southern Ontario."
+      }
     },
     "lancet_clubtail": {
       "name": "Lancet Clubtail",
@@ -479,7 +669,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–Jun",
       "records": 92,
-      "months": [0, 2, 56, 32, 2, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 2, 56, 32, 2, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 520958,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Phanogomphus exilis",
+        "url": "https://en.wikipedia.org/wiki/Phanogomphus_exilis",
+        "summary": "Phanogomphus exilis, the lancet clubtail, is a species of dragonfly in the family Gomphidae widespread and common throughout southern Manitoba, Ontario, and the northeastern United States."
+      }
     },
     "regal_darner": {
       "name": "Regal Darner",
@@ -497,7 +694,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 88,
-      "months": [0, 0, 2, 25, 22, 12, 8, 6, 11, 2, 0, 0]
+      "months": [0, 0, 2, 25, 22, 12, 8, 6, 11, 2, 0, 0],
+      "taxonId": 98538,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Coryphaeschna ingens",
+        "url": "https://en.wikipedia.org/wiki/Coryphaeschna_ingens",
+        "summary": "Coryphaeschna ingens, the regal darner, is a species of darner in the dragonfly family Aeshnidae. It is found in the Caribbean Sea and North America."
+      }
     },
     "prince_baskettail": {
       "name": "Prince Baskettail",
@@ -515,7 +719,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 85,
-      "months": [0, 0, 1, 9, 22, 36, 13, 4, 0, 0, 0, 0]
+      "months": [0, 0, 1, 9, 22, 36, 13, 4, 0, 0, 0, 0],
+      "taxonId": 100215,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Epitheca princeps",
+        "url": "https://en.wikipedia.org/wiki/Epitheca_princeps",
+        "summary": "Epitheca princeps, the prince baskettail, is a species of emerald dragonfly in the family Corduliidae. It is found in North America."
+      }
     },
     "widow_skimmer": {
       "name": "Widow Skimmer",
@@ -533,7 +744,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Sep",
       "records": 83,
-      "months": [0, 0, 0, 0, 17, 34, 17, 13, 2, 0, 0, 0]
+      "months": [0, 0, 0, 0, 17, 34, 17, 13, 2, 0, 0, 0],
+      "taxonId": 47934,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Widow skimmer",
+        "url": "https://en.wikipedia.org/wiki/Widow_skimmer",
+        "summary": "The widow skimmer is one of the group of dragonflies known as king skimmers. The nymphs live in the water, molting and growing until they are ready to emerge from the water and then molting a final time to reveal their wings."
+      }
     },
     "gray_petaltail": {
       "name": "Gray Petaltail",
@@ -547,7 +765,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Jul",
       "records": 83,
-      "months": [0, 0, 12, 23, 31, 12, 4, 0, 0, 1, 0, 0]
+      "months": [0, 0, 12, 23, 31, 12, 4, 0, 0, 1, 0, 0],
+      "taxonId": 113722,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Tachopteryx",
+        "url": "https://en.wikipedia.org/wiki/Tachopteryx",
+        "summary": "Tachopteryx thoreyi, commonly known as the gray petaltail and Thorey's grayback, is a species of dragonfly. It is native to the East Coast of the United States from New York to Florida, and west to Texas. This species is the only member of the monotypic genus Tachopteryx."
+      }
     },
     "painted_skimmer": {
       "name": "Painted Skimmer",
@@ -561,7 +786,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Aug",
       "records": 79,
-      "months": [0, 1, 14, 40, 13, 8, 3, 0, 0, 0, 0, 0]
+      "months": [0, 1, 14, 40, 13, 8, 3, 0, 0, 0, 0, 0],
+      "taxonId": 104585,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Libellula semifasciata",
+        "url": "https://en.wikipedia.org/wiki/Libellula_semifasciata",
+        "summary": "Libellula semifasciata, the painted skimmer, is an uncommon eastern North American skimmer dragonfly, found from New Brunswick, Canada as far south as Texas and Florida."
+      }
     },
     "sarracenia_spiketail": {
       "name": "Sarracenia Spiketail",
@@ -579,7 +811,9 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–May",
       "records": 77,
-      "months": [1, 0, 38, 38, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [1, 0, 38, 38, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 1578652,
+      "status": {"iucn": "EN"}
     },
     "spot_winged_glider": {
       "name": "Spot-winged Glider",
@@ -593,7 +827,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Nov",
       "records": 75,
-      "months": [0, 0, 0, 3, 12, 15, 20, 21, 4, 0, 0, 0]
+      "months": [0, 0, 0, 3, 12, 15, 20, 21, 4, 0, 0, 0],
+      "taxonId": 52584,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Pantala hymenaea",
+        "url": "https://en.wikipedia.org/wiki/Pantala_hymenaea",
+        "summary": "Pantala hymenaea is a dragonfly of the family Libellulidae. It is a migratory species and is native to North, Central and South America, travelling widely and breeding in temporary water bodies. It looks very similar to the wandering glider, with the addition of a dark basal spot on the hindwing."
+      }
     },
     "cyrano_darner": {
       "name": "Cyrano Darner",
@@ -611,7 +852,9 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Aug",
       "records": 67,
-      "months": [0, 1, 15, 17, 8, 14, 5, 5, 1, 0, 0, 1]
+      "months": [0, 1, 15, 17, 8, 14, 5, 5, 1, 0, 0, 1],
+      "taxonId": 106623,
+      "status": {"iucn": "LC"}
     },
     "marl_pennant": {
       "name": "Marl Pennant",
@@ -625,7 +868,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Oct",
       "records": 63,
-      "months": [0, 0, 0, 1, 9, 7, 15, 5, 15, 11, 0, 0]
+      "months": [0, 0, 0, 1, 9, 7, 15, 5, 15, 11, 0, 0],
+      "taxonId": 104993,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Macrodiplax balteata",
+        "url": "https://en.wikipedia.org/wiki/Macrodiplax_balteata",
+        "summary": "Macrodiplax balteata, the marl pennant, is a species of dragonfly in the genus Macrodiplax. It occurs in the southern United States, the Caribbean and South America."
+      }
     },
     "hyacinth_glider": {
       "name": "Hyacinth Glider",
@@ -639,7 +889,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Nov",
       "records": 58,
-      "months": [0, 0, 1, 2, 3, 6, 5, 8, 10, 20, 3, 0]
+      "months": [0, 0, 1, 2, 3, 6, 5, 8, 10, 20, 3, 0],
+      "taxonId": 105699,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Miathyria marcella",
+        "url": "https://en.wikipedia.org/wiki/Miathyria_marcella",
+        "summary": "Miathyria marcella, the hyacinth glider, is a species of skimmer in the dragonfly family Libellulidae. It is found in the Caribbean Sea, Central America, North America, and South America."
+      }
     },
     "broad_striped_forceptail": {
       "name": "Broad-striped Forceptail",
@@ -657,7 +914,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Sep",
       "records": 55,
-      "months": [0, 0, 0, 0, 9, 17, 22, 6, 1, 0, 0, 0]
+      "months": [0, 0, 0, 0, 9, 17, 22, 6, 1, 0, 0, 0],
+      "taxonId": 94273,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Aphylla angustifolia",
+        "url": "https://en.wikipedia.org/wiki/Aphylla_angustifolia",
+        "summary": "Aphylla angustifolia, the broad-striped forceptail, is a species of clubtail in the family of dragonflies known as Gomphidae. It is found in Central America and North America."
+      }
     },
     "oklahoma_clubtail": {
       "name": "Oklahoma Clubtail",
@@ -671,7 +935,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Mar–May",
       "records": 55,
-      "months": [0, 0, 21, 31, 3, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 21, 31, 3, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 520993,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Phanogomphus oklahomensis",
+        "url": "https://en.wikipedia.org/wiki/Phanogomphus_oklahomensis",
+        "summary": "Phanogomphus oklahomensis, the Oklahoma clubtail, is a species of clubtail in the dragonfly family Gomphidae. It is found in the south central United States."
+      }
     },
     "arrowhead_spiketail": {
       "name": "Arrowhead Spiketail",
@@ -688,7 +959,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Jul",
       "records": 53,
-      "months": [0, 0, 3, 4, 22, 18, 5, 0, 0, 0, 0, 1]
+      "months": [0, 0, 3, 4, 22, 18, 5, 0, 0, 0, 0, 1],
+      "taxonId": 1578650,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Zoraena obliqua",
+        "url": "https://en.wikipedia.org/wiki/Zoraena_obliqua",
+        "summary": "Zoraena obliqua, the arrowhead spiketail, is a species of spiketail in the dragonfly family Cordulegastridae. It is found in North America, often in clearings near small rivers and streams."
+      }
     },
     "red_tailed_pennant": {
       "name": "Red-tailed Pennant",
@@ -702,7 +980,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Oct",
       "records": 52,
-      "months": [0, 0, 0, 0, 5, 12, 5, 15, 8, 7, 0, 0]
+      "months": [0, 0, 0, 0, 5, 12, 5, 15, 8, 7, 0, 0],
+      "taxonId": 95982,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Brachymesia furcata",
+        "url": "https://en.wikipedia.org/wiki/Brachymesia_furcata",
+        "summary": "Brachymesia furcata, commonly known as the red-tailed pennant, is part of the dragonfly order Odonata. It is a species of skimmer belonging to Libellulidae, one of the largest dragonfly families in the world."
+      }
     },
     "black_shouldered_spinyleg": {
       "name": "Black-shouldered Spinyleg",
@@ -720,7 +1005,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Sep",
       "records": 52,
-      "months": [0, 0, 0, 0, 11, 22, 16, 2, 0, 0, 0, 2]
+      "months": [0, 0, 0, 0, 11, 22, 16, 2, 0, 0, 0, 2],
+      "taxonId": 99609,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Dromogomphus spinosus",
+        "url": "https://en.wikipedia.org/wiki/Dromogomphus_spinosus",
+        "summary": "Dromogomphus spinosus, the black-shouldered spinyleg, is a species of dragonflies in the family Gomphidae."
+      }
     },
     "blue_faced_meadowhawk": {
       "name": "Blue-faced Meadowhawk",
@@ -734,7 +1026,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Jun–Nov",
       "records": 48,
-      "months": [0, 0, 0, 0, 3, 2, 3, 4, 5, 15, 15, 1]
+      "months": [0, 0, 0, 0, 3, 2, 3, 4, 5, 15, 15, 1],
+      "taxonId": 113498,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Sympetrum ambiguum",
+        "url": "https://en.wikipedia.org/wiki/Sympetrum_ambiguum",
+        "summary": "Sympetrum ambiguum, the blue-faced meadowhawk, is a dragonfly of the family Libellulidae."
+      }
     },
     "spangled_skimmer": {
       "name": "Spangled Skimmer",
@@ -752,7 +1051,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Aug",
       "records": 47,
-      "months": [0, 0, 0, 7, 25, 15, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 7, 25, 15, 0, 0, 0, 0, 0, 0],
+      "taxonId": 104575,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Libellula cyanea",
+        "url": "https://en.wikipedia.org/wiki/Libellula_cyanea",
+        "summary": "Libellula cyanea, the spangled skimmer, is a species of dragonfly in the genus Libellula, native to the United States of America. Males have a blue thorax and abdomen."
+      }
     },
     "swift_river_cruiser": {
       "name": "Swift River Cruiser",
@@ -770,7 +1076,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Aug",
       "records": 46,
-      "months": [4, 1, 1, 1, 14, 6, 2, 11, 3, 1, 1, 1]
+      "months": [4, 1, 1, 1, 14, 6, 2, 11, 3, 1, 1, 1],
+      "taxonId": 105034,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Macromia illinoiensis",
+        "url": "https://en.wikipedia.org/wiki/Macromia_illinoiensis",
+        "summary": "Macromia illinoiensis, also known as the swift river cruiser or the Illinois river cruiser, is a species of dragonfly in the family Macromiidae. It was described by Walsh in 1862."
+      }
     },
     "stream_cruiser": {
       "name": "Stream Cruiser",
@@ -784,7 +1097,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Jun",
       "records": 46,
-      "months": [0, 4, 27, 12, 1, 0, 0, 0, 0, 0, 1, 1]
+      "months": [0, 4, 27, 12, 1, 0, 0, 0, 0, 0, 1, 1],
+      "taxonId": 1618798,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Macromia transversa",
+        "url": "https://en.wikipedia.org/wiki/Macromia_transversa",
+        "summary": "Macromia transversa, commonly known as the stream cruiser, is a species of dragonfly in the family Macromiidae. It is found in North America."
+      }
     },
     "dragonhunter": {
       "name": "Dragonhunter",
@@ -802,7 +1122,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Sep",
       "records": 44,
-      "months": [1, 0, 2, 2, 10, 6, 5, 9, 0, 2, 1, 6]
+      "months": [1, 0, 2, 2, 10, 6, 5, 9, 0, 2, 1, 6],
+      "taxonId": 102006,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Dragonhunter",
+        "url": "https://en.wikipedia.org/wiki/Dragonhunter",
+        "summary": "The dragonhunter is a clubtail dragonfly of the eastern United States and southeastern Canada."
+      }
     },
     "russet_tipped_clubtail": {
       "name": "Russet-tipped Clubtail",
@@ -816,7 +1143,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Jul–Oct",
       "records": 44,
-      "months": [0, 0, 1, 0, 2, 11, 16, 9, 5, 0, 0, 0]
+      "months": [0, 0, 1, 0, 2, 11, 16, 9, 5, 0, 0, 0],
+      "taxonId": 113407,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Stylurus plagiatus",
+        "url": "https://en.wikipedia.org/wiki/Stylurus_plagiatus",
+        "summary": "Stylurus plagiatus, the russet-tipped clubtail, is a species of clubtail in the dragonfly family Gomphidae. It is found in Central America and North America."
+      }
     },
     "jade_clubtail": {
       "name": "Jade Clubtail",
@@ -830,7 +1164,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Jul",
       "records": 43,
-      "months": [0, 0, 1, 2, 17, 10, 6, 7, 0, 0, 0, 0]
+      "months": [0, 0, 1, 2, 17, 10, 6, 7, 0, 0, 0, 0],
+      "taxonId": 94624,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Jade clubtail",
+        "url": "https://en.wikipedia.org/wiki/Jade_clubtail",
+        "summary": "The jade clubtail is a dragonfly in the family Gomphidae. Its total length is 51 to 55 mm. The jade clubtail species typically are around for the spring and summer season, from April to July."
+      }
     },
     "cocoa_clubtail": {
       "name": "Cocoa Clubtail",
@@ -844,7 +1185,9 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Jun",
       "records": 43,
-      "months": [0, 0, 28, 13, 2, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 28, 13, 2, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 520975,
+      "status": {"iucn": "LC"}
     },
     "fawn_darner": {
       "name": "Fawn Darner",
@@ -862,7 +1205,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Oct",
       "records": 42,
-      "months": [1, 0, 2, 0, 15, 6, 5, 7, 0, 1, 1, 4]
+      "months": [1, 0, 2, 0, 15, 6, 5, 7, 0, 1, 1, 4],
+      "taxonId": 95958,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Boyeria vinosa",
+        "url": "https://en.wikipedia.org/wiki/Boyeria_vinosa",
+        "summary": "Boyeria vinosa, the fawn darner, is a species of dragonfly in the family Aeshnidae. It is found in south-eastern Canada and eastern USA. Its natural habitat is rivers. They are most active at dusk, and may be common but overlooked in an area due to only being active in low light conditions."
+      }
     },
     "bar_winged_skimmer": {
       "name": "Bar-winged Skimmer",
@@ -876,7 +1226,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Sep",
       "records": 38,
-      "months": [0, 0, 0, 3, 8, 9, 9, 8, 1, 0, 0, 0]
+      "months": [0, 0, 0, 3, 8, 9, 9, 8, 1, 0, 0, 0],
+      "taxonId": 81943,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Libellula axilena",
+        "url": "https://en.wikipedia.org/wiki/Libellula_axilena",
+        "summary": "Libellula axilena, the bar-winged skimmer, is a species of skimmer in the dragonfly family Libellulidae. It is found in North America."
+      }
     },
     "royal_river_cruiser": {
       "name": "Royal River Cruiser",
@@ -894,7 +1251,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Aug",
       "records": 38,
-      "months": [0, 0, 0, 0, 7, 9, 9, 9, 2, 0, 0, 2]
+      "months": [0, 0, 0, 0, 7, 9, 9, 9, 2, 0, 0, 2],
+      "taxonId": 105049,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Macromia taeniolata",
+        "url": "https://en.wikipedia.org/wiki/Macromia_taeniolata",
+        "summary": "Macromia taeniolata, the royal river cruiser is a species of dragonfly in the family Macromiidae. It is a long, slender insect with bright green eyes and a dark brown body with yellow stripes. The sexes are alike. It is found along large streams and rivers."
+      }
     },
     "bayou_clubtail": {
       "name": "Bayou Clubtail",
@@ -908,7 +1272,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Jun",
       "records": 36,
-      "months": [0, 0, 0, 8, 18, 8, 2, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 8, 18, 8, 2, 0, 0, 0, 0, 0],
+      "taxonId": 94622,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Arigomphus maxwelli",
+        "url": "https://en.wikipedia.org/wiki/Arigomphus_maxwelli",
+        "summary": "Arigomphus maxwelli is a dragonfly in the genus Arigomphus, in the family Gomphidae (\"clubtails\"). A common name for Arigomphus maxwelli is \"bayou clubtail\". Arigomphus maxwelli is found in North America."
+      }
     },
     "southern_snaketail": {
       "name": "Southern Snaketail",
@@ -922,7 +1293,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Jun",
       "records": 34,
-      "months": [0, 0, 26, 7, 1, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 26, 7, 1, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 107652,
+      "status": {"iucn": "NT", "louisiana": "S1"},
+      "wiki": {
+        "title": "Ophiogomphus australis",
+        "url": "https://en.wikipedia.org/wiki/Ophiogomphus_australis",
+        "summary": "Ophiogomphus australis, the southern snaketail, is a dragonfly in the genus Ophiogomphus (\"snaketails\"), in the family Gomphidae (\"clubtails\"). Ophiogomphus australis is found in North America."
+      }
     },
     "amanda_s_pennant": {
       "name": "Amanda's Pennant",
@@ -936,7 +1314,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "May–Aug",
       "records": 30,
-      "months": [0, 0, 0, 0, 2, 3, 15, 7, 3, 0, 0, 0]
+      "months": [0, 0, 0, 0, 2, 3, 15, 7, 3, 0, 0, 0],
+      "taxonId": 96905,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Amanda's pennant",
+        "url": "https://en.wikipedia.org/wiki/Amanda's_pennant",
+        "summary": "Amanda's pennant is a species of dragonfly in the family Libellulidae. It is native to the southeastern United States."
+      }
     },
     "banner_clubtail": {
       "name": "Banner Clubtail",
@@ -950,7 +1335,9 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Apr–Jun",
       "records": 30,
-      "months": [0, 0, 8, 21, 1, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 8, 21, 1, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 520985,
+      "status": {"iucn": "LC"}
     },
     "common_baskettail": {
       "name": "Common Baskettail",
@@ -968,7 +1355,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Feb–May",
       "records": 27,
-      "months": [0, 2, 16, 9, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 2, 16, 9, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 100212,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Common baskettail",
+        "url": "https://en.wikipedia.org/wiki/Common_baskettail",
+        "summary": "The common baskettail is a species of dragonfly in the family Corduliidae."
+      }
     },
     "laura_s_clubtail": {
       "name": "Laura's Clubtail",
@@ -982,7 +1376,14 @@ window.GUIDE_DATA = {
       "introduced": false,
       "season": "Jun–Sep",
       "records": 26,
-      "months": [0, 0, 1, 0, 8, 7, 3, 2, 0, 0, 4, 1]
+      "months": [0, 0, 1, 0, 8, 7, 3, 2, 0, 0, 4, 1],
+      "taxonId": 113402,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Stylurus laurae",
+        "url": "https://en.wikipedia.org/wiki/Stylurus_laurae",
+        "summary": "Stylurus laurae, or Laura's clubtail, is a species of clubtail in the family of dragonflies known as Gomphidae. It is found in North America."
+      }
     }
   },
   "key": {

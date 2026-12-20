@@ -105,7 +105,7 @@
 .fc-sub{cursor:pointer}
 #fc-hint{font-style:normal}
 /* Tree */
-.fct{max-width:980px;font-family:var(--f-ui)}
+.fct{max-width:1500px;font-family:var(--f-ui)}
 .fct-node{margin:.35rem 0}
 .fct-q{display:flex;gap:.6rem;align-items:flex-start;background:var(--card);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:3px;padding:.6rem .75rem}
 .fct-num{flex-shrink:0;min-width:1.8rem;height:1.8rem;border-radius:50%;background:var(--swamp);color:var(--text-pale);font-size:.75rem;font-weight:bold;display:flex;align-items:center;justify-content:center}
@@ -138,7 +138,7 @@
 .fct-br.nd-on-path>summary,.fct-br.nd-on-path>.fct-sum{background:rgba(58,104,48,.16);font-weight:bold}
 .fct-leaf.nd-on-path{box-shadow:0 0 0 3px var(--safe);background:#fff}
 /* Chart */
-.fcv-wrap{overflow:auto;max-height:78vh;border:1px solid var(--border);background:#fbf7ec;border-radius:3px;cursor:grab;-webkit-overflow-scrolling:touch}
+.fcv-wrap{overflow:auto;height:calc(100vh - 7rem);min-height:420px;border:1px solid var(--border);background:#fbf7ec;border-radius:3px;cursor:grab;-webkit-overflow-scrolling:touch}
 .fcv-wrap.dragging{cursor:grabbing;user-select:none}
 .fcv{display:block}
 .fcv text{font-size:11.5px;fill:#1A2A16}
@@ -198,3 +198,51 @@
   .fct-br>summary::before{display:none}
   .fct-q,.fct-leaf{break-inside:avoid}
 }
+/* reference information on the species card (guide-app.js speciesInfo) */
+.sp-info{padding:.9rem 1.5rem;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:.65rem}
+.sp-info-row{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.sp-info-label{font-family:var(--f-ui);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-right:.35rem}
+.sp-status{cursor:help}
+.sp-info-wiki{margin:0;font-family:var(--f-body);font-size:.88rem;line-height:1.55;color:var(--ink)}
+.sp-info-wiki a{font-family:var(--f-ui);font-size:.72rem;white-space:nowrap}
+/* flow chart layout: views beside a species panel on wide screens (guide.js fcHeader) */
+.fc-aside{display:none}
+.nd-fc-full{margin-left:auto}
+.nd-fc-tip{font-family:var(--f-ui);font-size:.68rem;color:var(--muted);margin-left:.3rem}
+@media (min-width:1300px){
+  .fc-layout{display:grid;grid-template-columns:minmax(0,1fr) 460px;gap:1.25rem;align-items:start}
+  .fc-aside{display:block;position:sticky;top:3.6rem;max-height:calc(100vh - 4.6rem);overflow-y:auto;background:var(--card);border:1px solid var(--border);border-radius:3px}
+  .fc-aside .result-card{border:none;box-shadow:none;margin:0}
+  #fc-numbered{column-count:2;column-gap:1.25rem}
+  #fc-numbered .fc-note{column-span:all}
+}
+@media (min-width:1800px){ .fc-layout{grid-template-columns:minmax(0,1fr) 540px} }
+.fc-aside-empty{padding:1.5rem;font-family:var(--f-body);font-size:.9rem;line-height:1.55;color:var(--muted)}
+.fc-aside-title{font-family:var(--f-disp);font-size:1.1rem;color:var(--ink);margin:0 0 .5rem}
+.fc-aside-head{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.55rem .9rem;border-bottom:1px solid var(--border);font-family:var(--f-ui);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);position:sticky;top:0;background:var(--card);z-index:1}
+.fcv-stage{position:relative}
+.fcv-mini{position:absolute;right:22px;top:10px;background:rgba(251,247,236,.94);border:1px solid var(--border);border-radius:3px;box-shadow:0 2px 10px rgba(0,0,0,.18);cursor:crosshair;overflow:hidden;touch-action:none}
+.fcv-mini svg{display:block;width:100%;height:100%;pointer-events:none}
+.fcv-mini .fcv-edge{stroke-width:6;stroke:#9c8656}
+.fcv-mini .fcv-q rect{fill:#c8b383;stroke:none}
+.fcv-mini .fcv-leaf rect{fill:#7aa86e;stroke:none}
+.fcv-mini .fcv-label rect{fill:#e2d6b8;stroke:none}
+.fcv-mini .fcv-label circle{display:none}
+.fcv-mini .nd-on-path rect{fill:#2f6a25!important}
+.fcv-mini .fcv-edge.nd-on-path{stroke-width:28}
+.fcv-mini text{display:none}
+.fcv-mini-view{position:absolute;border:2px solid var(--safe);background:rgba(58,104,48,.12);pointer-events:none}
+.fcv-mini-off{display:none}
+#flowchart:fullscreen{overflow:auto;background:var(--parchment)}
+#flowchart:fullscreen .fcv-wrap{height:calc(100vh - 10rem)}
+#flowchart:fullscreen .fc-aside{top:.5rem;max-height:calc(100vh - 1rem)}
+@media (max-width:900px){ .fcv-mini,.nd-fc-tip{display:none} .fcv-wrap{height:70vh} }
+@media print{
+  .fc-aside,.fcv-mini,.sp-info{display:none!important}
+  .fc-layout{display:block!important}
+  .fcv-wrap{height:auto!important;min-height:0}
+  #fc-numbered{column-count:1!important}
+}
+.sp-info-wiki a{color:var(--safe)}
+.result-card>.nd-similar,.result-card>.nd-keypath,.result-card>.nd-sp-links{margin-left:1.5rem;margin-right:1.5rem}
+@media (max-width:640px){.result-card>.nd-similar,.result-card>.nd-keypath,.result-card>.nd-sp-links{margin-left:1rem;margin-right:1rem}.sp-info{padding:.8rem 1rem}}

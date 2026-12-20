@@ -26,6 +26,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 26172, "placeId": 27},
+  "resources": ["reptiledb"],
   "card": {
     "title": "Lizards & Skinks",
     "description": "Work through habitats and features to identify any of the 14 lizard and skink species native to Louisiana.",
@@ -46,7 +47,14 @@ window.GUIDE_DATA = {
       ],
       "habitats": ["Trees and shrubs", "Garden vegetation", "Forest edges", "Structural surfaces"],
       "groups": ["native"],
-      "records": 8200
+      "records": 8200,
+      "taxonId": 36514,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Anolis carolinensis",
+        "url": "https://en.wikipedia.org/wiki/Anolis_carolinensis",
+        "summary": "Anolis carolinensis or green anole is a tree-dwelling species of anole lizard native to the southeastern United States and introduced to islands in the Pacific and Caribbean. A small to medium-sized lizard, the green anole is a trunk-crown ecomorph and can change its color to several shades from brown to green."
+      }
     },
     "brown_anole": {
       "name": "Brown Anole",
@@ -64,7 +72,14 @@ window.GUIDE_DATA = {
       "note": "Invasive species expanding northward in Louisiana. Competes with the native Green Anole, pushing it higher into the canopy.",
       "groups": ["introduced"],
       "introduced": true,
-      "records": 2100
+      "records": 2100,
+      "taxonId": 116461,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Brown anole",
+        "url": "https://en.wikipedia.org/wiki/Brown_anole",
+        "summary": "The brown anole, also known commonly as the Bahaman anole, Cuban brown anole, and de la Sagra's anole, is a species of lizard in the family Anolidae."
+      }
     },
     "fence_lizard": {
       "name": "Eastern Fence Lizard",
@@ -86,7 +101,13 @@ window.GUIDE_DATA = {
       ],
       "note": "Found in central and eastern Louisiana parishes. Nearly identical to Prairie Lizard (S. consobrinus) — range is the most reliable separator in the field.",
       "groups": ["native"],
-      "records": 620
+      "records": 620,
+      "taxonId": 1690776,
+      "wiki": {
+        "title": "Eastern fence lizard",
+        "url": "https://en.wikipedia.org/wiki/Eastern_fence_lizard",
+        "summary": "The eastern fence lizard is a medium-sized species of lizard in the family Phrynosomatidae. The species is found along forest edges, rock piles, and rotting logs or stumps in the eastern United States. It is sometimes referred to as the fence swift, gray lizard, gravid lizard, northern fence lizard or pine lizard."
+      }
     },
     "prairie_lizard": {
       "name": "Prairie Lizard",
@@ -108,7 +129,14 @@ window.GUIDE_DATA = {
       ],
       "note": "The western counterpart to the Eastern Fence Lizard, replacing it west of the Atchafalaya Basin. Previously lumped with S. undulatus; now a recognized separate species. Nearly impossible to separate from Eastern Fence Lizard without knowing the location.",
       "groups": ["native"],
-      "records": 652
+      "records": 652,
+      "taxonId": 146413,
+      "status": {"louisiana": "S5"},
+      "wiki": {
+        "title": "Sceloporus consobrinus",
+        "url": "https://en.wikipedia.org/wiki/Sceloporus_consobrinus",
+        "summary": "Sceloporus consobrinus, the prairie lizard, is a species of lizard in the family Phrynosomatidae."
+      }
     },
     "racerunner": {
       "name": "Six-lined Racerunner",
@@ -129,7 +157,14 @@ window.GUIDE_DATA = {
         "River sandbars"
       ],
       "groups": ["native"],
-      "records": 680
+      "records": 680,
+      "taxonId": 717858,
+      "status": {"louisiana": "S5", "iucn": "LC"},
+      "wiki": {
+        "title": "Six-lined racerunner",
+        "url": "https://en.wikipedia.org/wiki/Six-lined_racerunner",
+        "summary": "The six-lined racerunner is a species of lizard native to the United States and Mexico."
+      }
     },
     "broadhead_skink": {
       "name": "Broadhead Skink",
@@ -145,7 +180,14 @@ window.GUIDE_DATA = {
       ],
       "habitats": ["Mature hardwood forest", "Tree trunks and canopy", "Forest edges", "Near water"],
       "groups": ["native", "skink"],
-      "records": 480
+      "records": 480,
+      "taxonId": 73792,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Plestiodon laticeps",
+        "url": "https://en.wikipedia.org/wiki/Plestiodon_laticeps",
+        "summary": "The broad-headed skink or broadhead skink is species of lizard, endemic to the southeastern United States. The broadhead skink occurs in sympatry with the five-lined skink and Southeastern five-lined skink  in forest of the Southeastern United States."
+      }
     },
     "fivelined_skink": {
       "name": "Five-lined Skink",
@@ -161,7 +203,14 @@ window.GUIDE_DATA = {
       ],
       "habitats": ["Forest floor", "Under logs and rocks", "Rocky outcrops", "Moist mixed woodland"],
       "groups": ["native", "skink"],
-      "records": 390
+      "records": 390,
+      "taxonId": 73788,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Plestiodon fasciatus",
+        "url": "https://en.wikipedia.org/wiki/Plestiodon_fasciatus",
+        "summary": "The (American) five-lined skink is a species of lizard in the family Scincidae. The species is endemic to North America. It is one of the most common lizards in the Eastern United States and one of the five native species of lizards in Canada."
+      }
     },
     "se_fivelined_skink": {
       "name": "SE Five-lined Skink",
@@ -178,7 +227,14 @@ window.GUIDE_DATA = {
       "habitats": ["Dry upland pine forest", "Sandy areas and clearings", "Under bark and logs"],
       "note": "Best distinguished from Five-lined Skink by the fading mid-dorsal stripe on the neck. Range overlaps extensively across Louisiana and field separation is challenging.",
       "groups": ["native", "skink"],
-      "records": 95
+      "records": 95,
+      "taxonId": 73790,
+      "status": {"iucn": "LC", "louisiana": "S4"},
+      "wiki": {
+        "title": "Plestiodon inexpectatus",
+        "url": "https://en.wikipedia.org/wiki/Plestiodon_inexpectatus",
+        "summary": "Plestiodon inexpectatus, the southeastern five-lined skink is a common skink in the southeastern United States."
+      }
     },
     "ground_skink": {
       "name": "Little Brown Skink",
@@ -199,7 +255,14 @@ window.GUIDE_DATA = {
         "Very widespread and common"
       ],
       "groups": ["native", "skink", "small"],
-      "records": 720
+      "records": 720,
+      "taxonId": 60349,
+      "status": {"iucn": "LC", "louisiana": "S5"},
+      "wiki": {
+        "title": "Scincella lateralis",
+        "url": "https://en.wikipedia.org/wiki/Scincella_lateralis",
+        "summary": "Scincella lateralis, formerly Lygosoma laterale is a small species of skink found throughout much of the eastern half of the United States, and into northern Mexico. The ground skink differs from the majority of North American lizard species in that it is generally considered a forest dweller."
+      }
     },
     "coal_skink": {
       "name": "Coal Skink",
@@ -216,7 +279,14 @@ window.GUIDE_DATA = {
       "habitats": ["Moist upland forest", "North-central Louisiana parishes", "Under logs near streams", "Hillside seeps"],
       "note": "Rare and rarely observed in Louisiana. Most records are from north-central parishes. Report any sightings via iNaturalist.",
       "groups": ["native", "skink", "rare"],
-      "records": 12
+      "records": 12,
+      "taxonId": 73781,
+      "status": {"louisiana": "S3", "iucn": "LC"},
+      "wiki": {
+        "title": "Plestiodon anthracinus",
+        "url": "https://en.wikipedia.org/wiki/Plestiodon_anthracinus",
+        "summary": "Plestiodon anthracinus, the coal skink, is a species of lizard which is endemic to the United States."
+      }
     },
     "eastern_glass": {
       "name": "Eastern Glass Lizard",
@@ -233,7 +303,14 @@ window.GUIDE_DATA = {
       "habitats": ["Open pine savanna", "Wet prairies and marshland edges", "Forest clearings", "Sandy fields"],
       "note": "Most commonly confused with snakes. Definitive field marks: moveable eyelids (snakes cannot blink), visible ear opening, and the lateral groove along each side.",
       "groups": ["native", "glass"],
-      "records": 240
+      "records": 240,
+      "taxonId": 31981,
+      "status": {"louisiana": "S3", "iucn": "LC"},
+      "wiki": {
+        "title": "Eastern glass lizard",
+        "url": "https://en.wikipedia.org/wiki/Eastern_glass_lizard",
+        "summary": "The eastern glass lizard is a species of legless lizard in the family Anguidae and the longest and heaviest species of glass lizards in the genus Ophisaurus, endemic to the Southeastern United States. The streamlined, legless species is often confused with snakes."
+      }
     },
     "slender_glass": {
       "name": "Slender Glass Lizard",
@@ -254,7 +331,14 @@ window.GUIDE_DATA = {
         "Drier habitats than Eastern Glass Lizard"
       ],
       "groups": ["native", "glass"],
-      "records": 90
+      "records": 90,
+      "taxonId": 31991,
+      "status": {"louisiana": "S3", "iucn": "LC"},
+      "wiki": {
+        "title": "Slender glass lizard",
+        "url": "https://en.wikipedia.org/wiki/Slender_glass_lizard",
+        "summary": "The slender glass lizard is a legless lizard in the glass lizard subfamily (Anguinae). The species is endemic to the United States. Two subspecies are recognized. The lizard was originally believed to be a subspecies of the eastern glass lizard."
+      }
     },
     "med_gecko": {
       "name": "Mediterranean House Gecko",
@@ -277,7 +361,14 @@ window.GUIDE_DATA = {
       "note": "Introduced from the Mediterranean; now established statewide. Most active on warm nights around building lights where insects gather.",
       "groups": ["introduced"],
       "introduced": true,
-      "records": 1900
+      "records": 1900,
+      "taxonId": 34435,
+      "status": {"iucn": "LC", "louisiana": "SNA"},
+      "wiki": {
+        "title": "Mediterranean house gecko",
+        "url": "https://en.wikipedia.org/wiki/Mediterranean_house_gecko",
+        "summary": "The Mediterranean house gecko is a species of house gecko native to the Mediterranean region, from which it has spread to many parts of the world including parts of East Africa, South America, the Caribbean, and the Southern and Southeastern United States."
+      }
     },
     "srilanka_gecko": {
       "name": "Sri Lankan House Gecko",
@@ -300,7 +391,14 @@ window.GUIDE_DATA = {
       "note": "A recently recognized introduced species now documented with over 1,200 iNaturalist records in Louisiana. Often found alongside Mediterranean House Gecko. The less translucent, more uniformly brown body and less prominent banding on the tail help separate the two in the field.",
       "groups": ["introduced"],
       "introduced": true,
-      "records": 1214
+      "records": 1214,
+      "taxonId": 34517,
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Hemidactylus parvimaculatus",
+        "url": "https://en.wikipedia.org/wiki/Hemidactylus_parvimaculatus",
+        "summary": "Hemidactylus parvimaculatus, also known as the spotted house gecko or the Sri Lankan house gecko, is a species of gecko from South Asia and Indian Ocean."
+      }
     }
   },
   "key": {

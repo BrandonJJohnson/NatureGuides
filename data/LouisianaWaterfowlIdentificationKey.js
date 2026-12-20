@@ -22,6 +22,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
+  "resources": ["ebird", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Waterfowl",
     "description": "Ducks, geese, and whistling-ducks — identify 23 Louisiana waterfowl species, mostly winter residents on marshes, ponds, and flooded fields.",
@@ -51,7 +52,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Year-round resident",
       "records": 1163,
-      "months": [70, 113, 152, 242, 149, 69, 55, 71, 87, 88, 69, 64]
+      "months": [70, 113, 152, 242, 149, 69, 55, 71, 87, 88, 69, 64],
+      "taxonId": 7107,
+      "ebird": "wooduc",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Wood duck",
+        "url": "https://en.wikipedia.org/wiki/Wood_duck",
+        "summary": "The wood duck or Carolina duck is a partially migratory species of perching duck found in North America. The male is one of the most colorful North American waterfowls."
+      }
     },
     "mallard": {
       "name": "Mallard",
@@ -73,7 +82,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident, some year-round",
       "records": 2749,
-      "months": [178, 225, 390, 740, 300, 116, 95, 101, 129, 223, 187, 207]
+      "months": [178, 225, 390, 740, 300, 116, 95, 101, 129, 223, 187, 207],
+      "taxonId": 6930,
+      "ebird": "mallar3",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Mallard",
+        "url": "https://en.wikipedia.org/wiki/Mallard",
+        "summary": "The mallard or wild duck is a dabbling duck that breeds throughout temperate and subtropical North America, Eurasia, and North Africa. It has been introduced to New Zealand, Australia, Peru, Brazil, Uruguay, Argentina, Chile, Colombia, the Falkland Islands, and South Africa."
+      }
     },
     "mottled_duck": {
       "name": "Mottled Duck",
@@ -95,7 +112,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Year-round resident",
       "records": 201,
-      "months": [21, 20, 15, 54, 20, 12, 7, 6, 8, 13, 19, 20]
+      "months": [21, 20, 15, 54, 20, 12, 7, 6, 8, 13, 19, 20],
+      "taxonId": 6948,
+      "ebird": "motduc",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Mottled duck",
+        "url": "https://en.wikipedia.org/wiki/Mottled_duck",
+        "summary": "The mottled duck or mottled mallard is a medium-sized species of dabbling duck. It is intermediate in appearance between the female mallard and the American black duck. It is closely related to those species, and is sometimes erroneously considered a subspecies of the former."
+      }
     },
     "blue_winged_teal": {
       "name": "Blue-winged Teal",
@@ -116,7 +141,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Migrant (spring & fall), some winter",
       "records": 529,
-      "months": [42, 42, 117, 173, 21, 1, 2, 9, 35, 52, 26, 44]
+      "months": [42, 42, 117, 173, 21, 1, 2, 9, 35, 52, 26, 44],
+      "taxonId": 558433,
+      "ebird": "buwtea",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Blue-winged teal",
+        "url": "https://en.wikipedia.org/wiki/Blue-winged_teal",
+        "summary": "The blue-winged teal is a species of bird in the duck, goose, and swan family Anatidae. One of the smaller members of the dabbling duck group, it occurs in North America, where it breeds from southern Alaska to Nova Scotia, and south to northern Texas."
+      }
     },
     "green_winged_teal": {
       "name": "Green-winged Teal",
@@ -137,7 +170,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 172,
-      "months": [34, 35, 22, 8, 1, 0, 0, 1, 1, 22, 26, 41]
+      "months": [34, 35, 22, 8, 1, 0, 0, 1, 1, 22, 26, 41],
+      "taxonId": 6937,
+      "ebird": "gnwtea",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Eurasian teal",
+        "url": "https://en.wikipedia.org/wiki/Eurasian_teal",
+        "summary": "The Eurasian teal, common teal, or Eurasian green-winged teal is a common and widespread duck that breeds in temperate Eurosiberia and migrates south in winter. The Eurasian teal is often called simply the teal due to being the only one of these small dabbling ducks in much of its range."
+      }
     },
     "northern_shoveler": {
       "name": "Northern Shoveler",
@@ -158,7 +199,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 376,
-      "months": [66, 79, 54, 19, 2, 0, 0, 0, 4, 34, 69, 86]
+      "months": [66, 79, 54, 19, 2, 0, 0, 0, 4, 34, 69, 86],
+      "taxonId": 558438,
+      "ebird": "norsho",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern shoveler",
+        "url": "https://en.wikipedia.org/wiki/Northern_shoveler",
+        "summary": "The northern shoveler, often known simply as the shoveler where other related species do not occur, is a common and widespread duck."
+      }
     },
     "gadwall": {
       "name": "Gadwall",
@@ -179,7 +228,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 219,
-      "months": [58, 35, 11, 4, 0, 1, 2, 1, 1, 21, 45, 68]
+      "months": [58, 35, 11, 4, 0, 1, 2, 1, 1, 21, 45, 68],
+      "taxonId": 558439,
+      "ebird": "gadwal",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Gadwall",
+        "url": "https://en.wikipedia.org/wiki/Gadwall",
+        "summary": "The gadwall is a common and widespread dabbling duck in the family Anatidae."
+      }
     },
     "american_wigeon": {
       "name": "American Wigeon",
@@ -197,7 +254,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 103,
-      "months": [20, 15, 8, 3, 0, 0, 0, 0, 0, 20, 29, 22]
+      "months": [20, 15, 8, 3, 0, 0, 0, 0, 0, 20, 29, 22],
+      "taxonId": 485176,
+      "ebird": "amewig",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "American wigeon",
+        "url": "https://en.wikipedia.org/wiki/American_wigeon",
+        "summary": "The American wigeon, also known as the baldpate, is a species of dabbling duck found in North America. Formerly assigned to Anas, this species is classified with the other wigeons in the dabbling duck genus Mareca. It is the New World counterpart of the Eurasian wigeon."
+      }
     },
     "ring_necked_duck": {
       "name": "Ring-necked Duck",
@@ -219,7 +284,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 345,
-      "months": [101, 54, 27, 11, 1, 4, 1, 2, 1, 8, 62, 88]
+      "months": [101, 54, 27, 11, 1, 4, 1, 2, 1, 8, 62, 88],
+      "taxonId": 7044,
+      "ebird": "rinduc",
+      "status": {"iucn": "LC", "louisiana": "S5N"},
+      "wiki": {
+        "title": "Ring-necked duck",
+        "url": "https://en.wikipedia.org/wiki/Ring-necked_duck",
+        "summary": "The ring-necked duck is a diving duck from North America commonly found in freshwater ponds and lakes. The scientific name is derived from Greek aithuia, an unidentified seabird mentioned by authors including Hesychius and Aristotle, and Latin collaris, \"of the neck\" from collum, \"neck\"."
+      }
     },
     "hooded_merganser": {
       "name": "Hooded Merganser",
@@ -240,7 +313,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident, some year-round",
       "records": 206,
-      "months": [42, 14, 7, 11, 12, 6, 2, 1, 1, 3, 59, 57]
+      "months": [42, 14, 7, 11, 12, 6, 2, 1, 1, 3, 59, 57],
+      "taxonId": 7109,
+      "ebird": "hoomer",
+      "status": {"louisiana": "S2S3B,S4N", "iucn": "LC"},
+      "wiki": {
+        "title": "Hooded merganser",
+        "url": "https://en.wikipedia.org/wiki/Hooded_merganser",
+        "summary": "The hooded merganser is a species of fish-eating duck in the subfamily Anatinae. It is the only extant species in the genus Lophodytes. The genus name derives from Greek: lophos meaning 'crest', and dutēs meaning 'diver'."
+      }
     },
     "canada_goose": {
       "name": "Canada Goose",
@@ -261,7 +342,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 1566,
-      "months": [89, 135, 255, 472, 205, 35, 56, 49, 59, 88, 109, 67]
+      "months": [89, 135, 255, 472, 205, 35, 56, 49, 59, 88, 109, 67],
+      "taxonId": 7089,
+      "ebird": "cangoo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Canada goose",
+        "url": "https://en.wikipedia.org/wiki/Canada_goose",
+        "summary": "The Canada goose is a large species of goose with a black head and neck, white cheeks, white under its chin, and a brown body. It is native to the Arctic and temperate regions of North America, and it is occasionally found during migration across the Atlantic in northern Europe."
+      }
     },
     "snow_goose": {
       "name": "Snow Goose",
@@ -282,7 +371,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 298,
-      "months": [85, 40, 23, 10, 0, 1, 0, 0, 0, 10, 49, 88]
+      "months": [85, 40, 23, 10, 0, 1, 0, 0, 0, 10, 49, 88],
+      "taxonId": 558426,
+      "ebird": "snogoo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Snow goose",
+        "url": "https://en.wikipedia.org/wiki/Snow_goose",
+        "summary": "The snow goose is a species of goose native to North America. Both white and dark morphs exist, the latter often known as blue goose. Its name derives from the typically white plumage. The species was previously placed in the genus Chen, but is now typically included in the \"gray goose\" genus Anser."
+      }
     },
     "black_bellied_whistling_duck": {
       "name": "Black-bellied Whistling-Duck",
@@ -305,7 +402,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Year-round resident",
       "records": 2945,
-      "months": [171, 172, 287, 508, 399, 258, 257, 244, 185, 326, 204, 205]
+      "months": [171, 172, 287, 508, 399, 258, 257, 244, 185, 326, 204, 205],
+      "taxonId": 6893,
+      "ebird": "bbwduc",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Black-bellied whistling duck",
+        "url": "https://en.wikipedia.org/wiki/Black-bellied_whistling_duck",
+        "summary": "The black-bellied whistling duck or black-bellied tree duck, is a whistling duck that before 2000 bred mainly from the southernmost United States to south-central South America. It can be found year-round in much of the United States. It has been recorded in every eastern state and adjacent Canadian province."
+      }
     },
     "fulvous_whistling_duck": {
       "name": "Fulvous Whistling-Duck",
@@ -324,7 +429,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Year-round resident",
       "records": 201,
-      "months": [19, 22, 20, 45, 13, 12, 15, 9, 2, 18, 11, 22]
+      "months": [19, 22, 20, 45, 13, 12, 15, 9, 2, 18, 11, 22],
+      "taxonId": 6899,
+      "ebird": "fuwduc",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Fulvous whistling duck",
+        "url": "https://en.wikipedia.org/wiki/Fulvous_whistling_duck",
+        "summary": "The fulvous whistling duck or fulvous tree duck is a species of whistling duck that breeds across the world's tropical regions in much of Mexico and South America, the West Indies, the southern United States, sub-Saharan Africa and the Indian subcontinent."
+      }
     },
     "greater_white_fronted_goose": {
       "name": "Greater White-fronted Goose",
@@ -342,7 +455,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 182,
-      "months": [42, 29, 5, 4, 1, 0, 0, 0, 0, 35, 41, 34]
+      "months": [42, 29, 5, 4, 1, 0, 0, 0, 0, 35, 41, 34],
+      "taxonId": 7019,
+      "ebird": "gwfgoo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Greater white-fronted goose",
+        "url": "https://en.wikipedia.org/wiki/Greater_white-fronted_goose",
+        "summary": "The greater white-fronted goose is a species of goose, closely related to the smaller lesser white-fronted goose. The greater white-fronted goose is migratory, breeding in northern Canada, Alaska, Greenland, and Russia, and winters farther south in North America, Europe, and Asia."
+      }
     },
     "ross_goose": {
       "name": "Ross's Goose",
@@ -361,7 +482,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl", "rare"],
       "season": "Winter resident",
       "records": 57,
-      "months": [18, 11, 2, 0, 0, 0, 1, 3, 2, 1, 8, 17]
+      "months": [18, 11, 2, 0, 0, 0, 1, 3, 2, 1, 8, 17],
+      "taxonId": 558427,
+      "ebird": "rosgoo",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Ross's goose",
+        "url": "https://en.wikipedia.org/wiki/Ross's_goose",
+        "summary": "Ross's goose is a white goose with black wingtips and a relatively short neck. It is the smallest of the three white geese that breed in North America. It is similar in appearance to a white-phase snow goose, but about 40% smaller."
+      }
     },
     "redhead": {
       "name": "Redhead",
@@ -380,7 +509,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 69,
-      "months": [9, 9, 7, 1, 0, 0, 0, 0, 1, 5, 26, 23]
+      "months": [9, 9, 7, 1, 0, 0, 0, 0, 1, 5, 26, 23],
+      "taxonId": 7056,
+      "ebird": "redhea",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Redhead (bird)",
+        "url": "https://en.wikipedia.org/wiki/Redhead_(bird)",
+        "summary": "The redhead is a medium-sized diving duck. Its scientific name is derived from Greek aithuia, an unidentified seabird mentioned by authors including Hesychius and Aristotle, and Latin americana, of America."
+      }
     },
     "canvasback": {
       "name": "Canvasback",
@@ -399,7 +536,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 97,
-      "months": [29, 19, 7, 1, 0, 0, 0, 1, 0, 1, 16, 28]
+      "months": [29, 19, 7, 1, 0, 0, 0, 1, 0, 1, 16, 28],
+      "taxonId": 7057,
+      "ebird": "canvas",
+      "status": {"louisiana": "S4N", "iucn": "LC"},
+      "wiki": {
+        "title": "Canvasback",
+        "url": "https://en.wikipedia.org/wiki/Canvasback",
+        "summary": "The canvasback is a species of diving duck, the largest found in North America."
+      }
     },
     "lesser_scaup": {
       "name": "Lesser Scaup",
@@ -418,7 +563,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 451,
-      "months": [134, 87, 49, 33, 4, 4, 1, 2, 0, 5, 47, 101]
+      "months": [134, 87, 49, 33, 4, 4, 1, 2, 0, 5, 47, 101],
+      "taxonId": 7054,
+      "ebird": "lessca",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Lesser scaup",
+        "url": "https://en.wikipedia.org/wiki/Lesser_scaup",
+        "summary": "The lesser scaup is a small North American diving duck that migrates south as far as Central America in winter. It is colloquially known as the little bluebill or broadbill because of its distinctive blue bill."
+      }
     },
     "bufflehead": {
       "name": "Bufflehead",
@@ -436,7 +589,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 205,
-      "months": [60, 27, 11, 1, 0, 0, 0, 0, 0, 0, 34, 88]
+      "months": [60, 27, 11, 1, 0, 0, 0, 0, 0, 0, 34, 88],
+      "taxonId": 6993,
+      "ebird": "buffle",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Bufflehead",
+        "url": "https://en.wikipedia.org/wiki/Bufflehead",
+        "summary": "The bufflehead is a small sea duck of the genus Bucephala, the goldeneyes. It breeds in Alaska and Canada and migrates in winter to southern North America. This species was first described by Carl Linnaeus in his landmark 1758 10th edition of Systema Naturae as Anas albeola."
+      }
     },
     "ruddy_duck": {
       "name": "Ruddy Duck",
@@ -455,7 +616,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 158,
-      "months": [30, 23, 14, 1, 0, 1, 0, 0, 0, 9, 55, 68]
+      "months": [30, 23, 14, 1, 0, 1, 0, 0, 0, 9, 55, 68],
+      "taxonId": 850859,
+      "ebird": "rudduc",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Ruddy duck",
+        "url": "https://en.wikipedia.org/wiki/Ruddy_duck",
+        "summary": "The ruddy duck is a species of duck, one of six extant species of stiff-tailed duck. In the 1940s, the ruddy duck was introduced to the United Kingdom, where it established a population."
+      }
     },
     "red_breasted_merganser": {
       "name": "Red-breasted Merganser",
@@ -474,7 +643,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 98,
-      "months": [18, 9, 18, 13, 4, 0, 0, 1, 0, 0, 22, 22]
+      "months": [18, 9, 18, 13, 4, 0, 0, 1, 0, 0, 22, 22],
+      "taxonId": 6996,
+      "ebird": "rebmer",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Red-breasted merganser",
+        "url": "https://en.wikipedia.org/wiki/Red-breasted_merganser",
+        "summary": "The red-breasted merganser is a duck species that is native to much of the temperate to subarctic Northern Hemisphere. The red breast that gives the species its common name is only displayed by males in breeding plumage."
+      }
     },
     "northern_pintail": {
       "name": "Northern Pintail",
@@ -496,7 +673,15 @@ window.GUIDE_DATA = {
       "groups": ["waterfowl"],
       "season": "Winter resident",
       "records": 119,
-      "months": [37, 19, 4, 0, 0, 0, 0, 0, 4, 19, 24, 25]
+      "months": [37, 19, 4, 0, 0, 0, 0, 0, 4, 19, 24, 25],
+      "taxonId": 6933,
+      "ebird": "norpin",
+      "status": {"iucn": "LC"},
+      "wiki": {
+        "title": "Northern pintail",
+        "url": "https://en.wikipedia.org/wiki/Northern_pintail",
+        "summary": "The pintail or northern pintail is a duck species with wide geographic distribution that breeds in the northern areas of Europe and across the Palearctic and North America. It is migratory and winters south of its breeding range as far as the equator."
+      }
     }
   },
   "key": {

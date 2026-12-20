@@ -24,6 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 83842, "placeId": 27},
+  "resources": ["bamona", "bugguide"],
   "card": {
     "title": "Underwing Moths",
     "description": "Flush a resting Catocala moth for a flash of hindwing color and work through forewing pattern and host tree to identify 54 of Louisiana's underwing moth species.",
@@ -52,7 +53,13 @@ window.GUIDE_DATA = {
       "note": "Frequently confused with the Darling Underwing, its fellow willow-feeder. Sweetheart is distinguished by its darker, higher-contrast, boldly mottled forewing with a bold basal dash, versus Darling's plainer, more uniform gray forewing.",
       "groups": ["red_pink_hindwing"],
       "records": 3,
-      "months": [0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0],
+      "taxonId": 143030,
+      "wiki": {
+        "title": "Catocala amatrix",
+        "url": "https://en.wikipedia.org/wiki/Catocala_amatrix",
+        "summary": "Catocala amatrix, the sweetheart underwing, is a moth of the family Erebidae. The species can be found from Nova Scotia, south through Connecticut to Florida and west through Texas and Oklahoma to Arizona and north to Montana, Minnesota, and Ontario."
+      }
     },
     "catocala_cara": {
       "name": "Darling Underwing",
@@ -73,7 +80,13 @@ window.GUIDE_DATA = {
       "note": "Paired with the Sweetheart Underwing as look-alikes — both are large, pink-hindwinged, and feed on willows/poplars. Darling shows a plainer, softer gray forewing and a straighter hindwing band, while Sweetheart's forewing is notably darker and higher-contrast with a bold basal dash.",
       "groups": ["red_pink_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 1, 7, 58, 51, 21, 24, 9, 1, 0]
+      "months": [0, 0, 0, 1, 7, 58, 51, 21, 24, 9, 1, 0],
+      "taxonId": 83841,
+      "wiki": {
+        "title": "Catocala cara",
+        "url": "https://en.wikipedia.org/wiki/Catocala_cara",
+        "summary": "Catocala cara, the darling underwing, is a moth of the family Erebidae. The species was first described by Achille Guenée in 1852. It can be found in the United States east of the Rocky Mountains; it occurs west at least to Oklahoma and north at least to Illinois."
+      }
     },
     "catocala_carissima": {
       "name": "Precious Underwing",
@@ -94,7 +107,13 @@ window.GUIDE_DATA = {
       "note": "One of the most frequently photographed underwings in the state on iNaturalist. Its sharp dark apical patch and cream hindwing fringe help separate it from the Sweetheart and Darling Underwings.",
       "groups": ["red_pink_hindwing"],
       "records": 166,
-      "months": [0, 0, 0, 1, 7, 58, 51, 21, 24, 9, 1, 0]
+      "months": [0, 0, 0, 1, 7, 58, 51, 21, 24, 9, 1, 0],
+      "taxonId": 216262,
+      "wiki": {
+        "title": "Catocala carissima",
+        "url": "https://en.wikipedia.org/wiki/Catocala_carissima",
+        "summary": "Catocala carissima, the carissima underwing, is a moth of the family Erebidae. The species can be found from Florida through Georgia to Texas."
+      }
     },
     "catocala_pinicola": {
       "name": "Pine Underwing",
@@ -115,7 +134,8 @@ window.GUIDE_DATA = {
       "note": "Its pine-feeding habit is the best clue separating it from the willow/cottonwood-feeding Sweetheart and Darling Underwings, which share a similar hindwing tone.",
       "groups": ["red_pink_hindwing"],
       "records": 3,
-      "months": [0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0],
+      "taxonId": 1680533
     },
     "catocala_alabamae": {
       "name": "Alabama Underwing",
@@ -136,7 +156,13 @@ window.GUIDE_DATA = {
       "note": "One of the smallest underwings in this guide. Its greenish-gray, often nearly plain forewing separates it from the more boldly marked small yellow-orange underwings nearby in this key.",
       "groups": ["yellow_hindwing"],
       "records": 6,
-      "months": [0, 0, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216248,
+      "wiki": {
+        "title": "Catocala alabamae",
+        "url": "https://en.wikipedia.org/wiki/Catocala_alabamae",
+        "summary": "Catocala alabamae, the Alabama underwing or titan underwing, is a moth of the family Erebidae. It is found from Pennsylvania south to Florida, west to Texas and north to Missouri, Wisconsin, and Illinois."
+      }
     },
     "catocala_jair": {
       "name": "Jair Underwing",
@@ -157,7 +183,13 @@ window.GUIDE_DATA = {
       "note": "Best told from the very similar Girlfriend Underwing by forewing shape (broader, blunter) and a straighter, less-toothed postmedial line — the hindwings themselves offer little help.",
       "groups": ["yellow_hindwing"],
       "records": 1,
-      "months": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216284,
+      "wiki": {
+        "title": "Catocala jair",
+        "url": "https://en.wikipedia.org/wiki/Catocala_jair",
+        "summary": "Catocala jair, the Jair underwing or Barrens underwing, is a moth of the family Erebidae. The species was first described by Strecker in 1897. It is found from the Pine Barrens of New Jersey, in the coastal plain in Bladen County, North Carolina and in the northern half of Florida."
+      }
     },
     "catocala_amica": {
       "name": "Girlfriend Underwing",
@@ -178,7 +210,13 @@ window.GUIDE_DATA = {
       "note": "A pale, thin-lined form once treated as part of this species has since been elevated to its own species, the Little Lined Underwing.",
       "groups": ["yellow_hindwing"],
       "records": 18,
-      "months": [0, 0, 0, 0, 14, 33, 12, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 14, 33, 12, 0, 0, 0, 0, 0],
+      "taxonId": 1490837,
+      "wiki": {
+        "title": "Catocala amica",
+        "url": "https://en.wikipedia.org/wiki/Catocala_amica",
+        "summary": "Catocala amica, the girlfriend underwing, is a moth of the family Erebidae. The species was first described by Jacob Hübner in 1818. It is found from southern Canada through the United States east of the Rocky Mountains, ranging westward to Oklahoma and Arizona, northward to Minnesota and southwestward to Texas."
+      }
     },
     "catocala_lineella": {
       "name": "Little Lined Underwing",
@@ -199,7 +237,13 @@ window.GUIDE_DATA = {
       "note": "Formerly treated as a form of the Girlfriend Underwing before being elevated to full species status; separated mainly by the missing hindwing marginal band and distinct forewing spot pattern.",
       "groups": ["yellow_hindwing"],
       "records": 40,
-      "months": [0, 0, 0, 0, 10, 22, 9, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 10, 22, 9, 0, 0, 0, 0, 0],
+      "taxonId": 216291,
+      "wiki": {
+        "title": "Catocala lineella",
+        "url": "https://en.wikipedia.org/wiki/Catocala_lineella",
+        "summary": "Catocala lineella, the lineella underwing, little lined underwing or steely underwing, is a moth of the family Erebidae. The species was first described by Augustus Radcliffe Grote in 1872. It is found in North America from Ontario and Quebec south to Florida west to Texas and north to Ohio."
+      }
     },
     "catocala_minuta": {
       "name": "Little Underwing",
@@ -220,7 +264,13 @@ window.GUIDE_DATA = {
       "note": "Closely resembles the Similar Underwing; Little Underwing's hindwing inner band forms a complete loop, while Similar Underwing lacks this feature.",
       "groups": ["yellow_hindwing"],
       "records": 12,
-      "months": [0, 0, 0, 0, 9, 2, 1, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 9, 2, 1, 0, 0, 0, 0, 0],
+      "taxonId": 216299,
+      "wiki": {
+        "title": "Catocala minuta",
+        "url": "https://en.wikipedia.org/wiki/Catocala_minuta",
+        "summary": "Catocala minuta, the little underwing, is a moth of the family Erebidae. The species was first described by William Henry Edwards in 1864. It is found in the US from New York to Florida and west to Texas and north to South Dakota, Indiana and Michigan."
+      }
     },
     "catocala_similis": {
       "name": "Similar Underwing",
@@ -241,7 +291,13 @@ window.GUIDE_DATA = {
       "note": "Named for its close resemblance to the Little Underwing; distinguished mainly by an incomplete (not looped) hindwing inner band and the distinctive pale apical patch.",
       "groups": ["yellow_hindwing"],
       "records": 2,
-      "months": [0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216315,
+      "wiki": {
+        "title": "Catocala similis",
+        "url": "https://en.wikipedia.org/wiki/Catocala_similis",
+        "summary": "Catocala similis, the similar underwing, is a moth of the family Erebidae. The species was first described by William Henry Edwards in 1864. It is found in North America from Ontario and Quebec south through Maine and Connecticut to Florida, west to Texas and Oklahoma, and north to Minnesota."
+      }
     },
     "catocala_charlottae": {
       "name": "Charlotte's Underwing",
@@ -262,7 +318,13 @@ window.GUIDE_DATA = {
       "note": "Described in honor of Charlotte Brou, a longtime student of Louisiana Lepidoptera; closely related to the Praeclara Underwing found elsewhere in this key.",
       "groups": ["yellow_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 234955,
+      "wiki": {
+        "title": "Catocala charlottae",
+        "url": "https://en.wikipedia.org/wiki/Catocala_charlottae",
+        "summary": "Catocala charlottae or Catocala praeclara charlottae is a moth of the family Erebidae. It is found in Louisiana."
+      }
     },
     "catocala_micronympha": {
       "name": "Little Nymph Underwing",
@@ -283,7 +345,13 @@ window.GUIDE_DATA = {
       "note": "Extremely variable — some individuals show forewings washed almost entirely black, others nearly white in the median area — but its small size is the quickest tell against its larger relatives.",
       "groups": ["yellow_hindwing"],
       "records": 24,
-      "months": [0, 0, 1, 3, 11, 8, 0, 1, 0, 0, 0, 0]
+      "months": [0, 0, 1, 3, 11, 8, 0, 1, 0, 0, 0, 0],
+      "taxonId": 216298,
+      "wiki": {
+        "title": "Catocala micronympha",
+        "url": "https://en.wikipedia.org/wiki/Catocala_micronympha",
+        "summary": "Catocala micronympha, the little nymph underwing or little bride underwing, is a moth of the family Erebidae. The species was first described by Achille Guenée in 1852."
+      }
     },
     "catocala_connubialis": {
       "name": "Connubial Underwing",
@@ -304,7 +372,13 @@ window.GUIDE_DATA = {
       "note": "Highly variable species — do not rely on forewing pattern alone, since typical, faint-marked, and melanic forms can all occur in the same population.",
       "groups": ["yellow_hindwing"],
       "records": 49,
-      "months": [0, 0, 1, 3, 33, 12, 1, 0, 0, 0, 0, 0]
+      "months": [0, 0, 1, 3, 33, 12, 1, 0, 0, 0, 0, 0],
+      "taxonId": 216267,
+      "wiki": {
+        "title": "Catocala connubialis",
+        "url": "https://en.wikipedia.org/wiki/Catocala_connubialis",
+        "summary": "Catocala connubialis, the connubial underwing, is a moth of the family Erebidae. The species was first described by Achille Guenée in 1852. It is found in North America from Ontario to Prince Edward Island, south to Florida and west to Texas, Oklahoma, and Missouri."
+      }
     },
     "catocala_bastropi": {
       "name": "Bastrop Underwing",
@@ -325,7 +399,8 @@ window.GUIDE_DATA = {
       "note": "A taxonomically recent split — records once attributed to Louisa's Underwing in Louisiana are now assigned to this species.",
       "groups": ["yellow_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 1073621
     },
     "catocala_gracilis": {
       "name": "Graceful Underwing",
@@ -346,7 +421,13 @@ window.GUIDE_DATA = {
       "note": "The presence of a basal dash and an incomplete hindwing band loop are the most reliable marks separating it from its very similar relatives in this group.",
       "groups": ["yellow_hindwing"],
       "records": 2,
-      "months": [0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0],
+      "taxonId": 205869,
+      "wiki": {
+        "title": "Catocala gracilis",
+        "url": "https://en.wikipedia.org/wiki/Catocala_gracilis",
+        "summary": "Catocala gracilis, the graceful underwing, is a moth of the family Erebidae. The species was first described by William Henry Edwards in 1864. It is found in North America from Manitoba to Nova Scotia and Maine, south through Connecticut, New Jersey to Florida and west to Mississippi and Missouri."
+      }
     },
     "catocala_messalina": {
       "name": "Messalina Underwing",
@@ -367,7 +448,13 @@ window.GUIDE_DATA = {
       "note": "The hindwing's missing inner black band, unusual among Louisiana's underwings, is the quickest way to recognize this species.",
       "groups": ["yellow_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216297,
+      "wiki": {
+        "title": "Catocala messalina",
+        "url": "https://en.wikipedia.org/wiki/Catocala_messalina",
+        "summary": "Catocala messalina, the Messalina underwing, is a moth of the family Erebidae. The species was first described by Achille Guenée in 1852. It is found in the United States from Virginia south to Florida and west to Texas and north to Kansas."
+      }
     },
     "catocala_pretiosa": {
       "name": "Precious Underwing (Texas-Arkansas form)",
@@ -388,7 +475,13 @@ window.GUIDE_DATA = {
       "note": "Its tie to false indigo along river bottoms is the best habitat clue; the wide pale median band and heavily checkered fringe help confirm identification.",
       "groups": ["yellow_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 205871,
+      "wiki": {
+        "title": "Catocala pretiosa",
+        "url": "https://en.wikipedia.org/wiki/Catocala_pretiosa",
+        "summary": "Catocala pretiosa, the precious underwing, is a moth of the family Erebidae. The species was first described by Joseph Albert Lintner in 1876. It was included in Catocala crataegi by many authors, but recently it has been revalidated as a distinct species."
+      }
     },
     "catocala_mira": {
       "name": "Wonderful Underwing",
@@ -409,7 +502,13 @@ window.GUIDE_DATA = {
       "note": "Its pale forewing base separates it immediately from the similar Charming and Hawthorn Underwings, both of which have darker forewing bases.",
       "groups": ["orange_hindwing"],
       "records": 1,
-      "months": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 205215,
+      "wiki": {
+        "title": "Catocala mira",
+        "url": "https://en.wikipedia.org/wiki/Catocala_mira",
+        "summary": "Catocala mira, the wonderful underwing, is a species of moth in the family Erebidae. The species was first described by Augustus Radcliffe Grote in 1876."
+      }
     },
     "catocala_blandula": {
       "name": "Charming Underwing",
@@ -430,7 +529,13 @@ window.GUIDE_DATA = {
       "note": "Very similar to the Wonderful Underwing; Charming Underwing shows dark contrasting forewing lines that the Wonderful Underwing lacks.",
       "groups": ["orange_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216257,
+      "wiki": {
+        "title": "Catocala blandula",
+        "url": "https://en.wikipedia.org/wiki/Catocala_blandula",
+        "summary": "Catocala blandula, the charming underwing, is a moth of the family Erebidae. The species was first described by George Duryea Hulst in 1884. It is found in North America from Nova Scotia west to central Alberta, south to Pennsylvania and Wisconsin."
+      }
     },
     "catocala_crataegi": {
       "name": "Hawthorn Underwing",
@@ -451,7 +556,13 @@ window.GUIDE_DATA = {
       "note": "The dark forewing base and broken outer hindwing band separate it from the pale-based Wonderful and Charming Underwings.",
       "groups": ["orange_hindwing"],
       "records": 1,
-      "months": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 205214,
+      "wiki": {
+        "title": "Catocala crataegi",
+        "url": "https://en.wikipedia.org/wiki/Catocala_crataegi",
+        "summary": "Catocala crataegi, the hawthorn underwing or chokeberry underwing, is a moth of the family Erebidae. It is found from Ontario and Quebec to Prince Edward Island south from Maine through Connecticut to Georgia and west to Arkansas and north to Minnesota."
+      }
     },
     "catocala_grynea": {
       "name": "Woody Underwing",
@@ -472,7 +583,13 @@ window.GUIDE_DATA = {
       "note": "Closely resembles the Praeclara Underwing; Woody Underwing has a more saturated orange hindwing and lacks the pale break in brown forewing shading that Praeclara shows.",
       "groups": ["orange_hindwing"],
       "records": 1,
-      "months": [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216277,
+      "wiki": {
+        "title": "Catocala grynea",
+        "url": "https://en.wikipedia.org/wiki/Catocala_grynea",
+        "summary": "Catocala grynea, the woody underwing, is a moth of the family Erebidae. The species was first described by Pieter Cramer in 1780. It is found in North America from Ontario and Quebec through Maine and Connecticut, south to Florida, west to Texas and north through Iowa to Wisconsin and Minnesota."
+      }
     },
     "catocala_praeclara": {
       "name": "Praeclara Underwing",
@@ -493,7 +610,13 @@ window.GUIDE_DATA = {
       "note": "Separated from the very similar Woody Underwing by its paler hindwing and a break in the brown forewing shading between the antemedial and postmedial lines.",
       "groups": ["orange_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216309,
+      "wiki": {
+        "title": "Catocala praeclara",
+        "url": "https://en.wikipedia.org/wiki/Catocala_praeclara",
+        "summary": "Catocala praeclara, the praeclara underwing, is a moth of the family Erebidae. The species was first described by Augustus Radcliffe Grote and Coleman Townsend Robinson in 1866. It is found in North America from Nova Scotia west to south-eastern Alberta, south to Florida and Kansas."
+      }
     },
     "catocala_lincolnana": {
       "name": "Lincoln Underwing",
@@ -514,7 +637,13 @@ window.GUIDE_DATA = {
       "note": "Genuinely uncommon in collections — its preference for bait over lights means it is under-recorded relative to its true abundance.",
       "groups": ["yellow_hindwing"],
       "records": 2,
-      "months": [0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216290,
+      "wiki": {
+        "title": "Catocala lincolnana",
+        "url": "https://en.wikipedia.org/wiki/Catocala_lincolnana",
+        "summary": "Catocala lincolnana, the Lincoln underwing, is a moth of the family Erebidae. The species was first described by Auburn Edmund Brower in 1976. It is found in the US from North Carolina south to Florida and west through Arkansas to Texas."
+      }
     },
     "catocala_clintonii": {
       "name": "Clinton's Underwing",
@@ -535,7 +664,13 @@ window.GUIDE_DATA = {
       "note": "The absence of a black basal dash is the key mark separating it from the Magdalen Underwing, which otherwise looks quite similar.",
       "groups": ["orange_hindwing"],
       "records": 5,
-      "months": [0, 0, 2, 5, 14, 8, 0, 1, 0, 0, 0, 0]
+      "months": [0, 0, 2, 5, 14, 8, 0, 1, 0, 0, 0, 0],
+      "taxonId": 216264,
+      "wiki": {
+        "title": "Catocala clintoni",
+        "url": "https://en.wikipedia.org/wiki/Catocala_clintoni",
+        "summary": "Catocala clintoni, Clinton's underwing, is a moth of the family Erebidae. It is found from Ontario and Quebec, southward to Florida, west to Texas and north to Wisconsin."
+      }
     },
     "catocala_ilia": {
       "name": "Ilia Underwing (Wife Underwing)",
@@ -556,7 +691,13 @@ window.GUIDE_DATA = {
       "note": "Closely resembles the Epione Underwing in general size, but Epione has a black (not orange-pink) hindwing — check hindwing color first, then forewing variability, to confirm Ilia.",
       "groups": ["orange_hindwing"],
       "records": 96,
-      "months": [0, 0, 7, 16, 45, 32, 4, 0, 0, 0, 0, 0]
+      "months": [0, 0, 7, 16, 45, 32, 4, 0, 0, 0, 0, 0],
+      "taxonId": 128517,
+      "wiki": {
+        "title": "Catocala ilia",
+        "url": "https://en.wikipedia.org/wiki/Catocala_ilia",
+        "summary": "Catocala ilia, the Ilia underwing, beloved underwing or wife underwing, is a moth of the family Erebidae. The species was first described by Pieter Cramer in 1776. It can be found in the eastern part of the United States as well as southern Canada. Subspecies Catocala ilia zoe can be found in California and Arizona."
+      }
     },
     "catocala_umbrosa": {
       "name": "Umber Underwing",
@@ -577,7 +718,13 @@ window.GUIDE_DATA = {
       "note": "A subtly marked, easily overlooked species best confirmed by its distinctive double antemedial line and multi-toothed postmedial line.",
       "groups": ["orange_hindwing"],
       "records": 8,
-      "months": [0, 0, 0, 1, 3, 4, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 1, 3, 4, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216320,
+      "wiki": {
+        "title": "Catocala umbrosa",
+        "url": "https://en.wikipedia.org/wiki/Catocala_umbrosa",
+        "summary": "Catocala umbrosa is a moth of the family Erebidae first described by Vernon Antoine Brou Jr. in 2002. It is found from Arizona east to New Jersey and from Florida north to Canada."
+      }
     },
     "catocala_piatrix": {
       "name": "Penitent Underwing",
@@ -598,7 +745,13 @@ window.GUIDE_DATA = {
       "note": "The pale band linking the subreniform spot to the costa, combined with heavy black veining outside the reniform spot, is diagnostic.",
       "groups": ["orange_hindwing"],
       "records": 12,
-      "months": [0, 0, 0, 0, 1, 0, 9, 2, 3, 0, 0, 0]
+      "months": [0, 0, 0, 0, 1, 0, 9, 2, 3, 0, 0, 0],
+      "taxonId": 143751,
+      "wiki": {
+        "title": "Catocala piatrix",
+        "url": "https://en.wikipedia.org/wiki/Catocala_piatrix",
+        "summary": "Catocala piatrix, the penitent underwing, is a moth from North America. The species was first described by Augustus Radcliffe Grote in 1864. It is placed in subfamily Catocalinae, either of the family Noctuidae, or – if the Noctuidae are circumscribed more strictly – of family Erebidae."
+      }
     },
     "catocala_neogama": {
       "name": "Bride Underwing",
@@ -619,7 +772,13 @@ window.GUIDE_DATA = {
       "note": "Often confused with the Betrothed Underwing — both show bright yellow hindwings. Bride has a broader, straighter black band and feeds on hickory, while Betrothed shows a narrower, slightly curved band and feeds almost exclusively on honey locust.",
       "groups": ["yellow_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216303,
+      "wiki": {
+        "title": "Catocala neogama",
+        "url": "https://en.wikipedia.org/wiki/Catocala_neogama",
+        "summary": "Catocala neogama, the bride, is a moth in the family Erebidae first described by James Edward Smith in 1797. It is found in North America east of the Rocky Mountains, from Maine and Quebec south to northern Florida and west to South Dakota, New Mexico, and into Arizona and Texas."
+      }
     },
     "catocala_innubens": {
       "name": "Betrothed Underwing",
@@ -640,7 +799,13 @@ window.GUIDE_DATA = {
       "note": "Paired with the Bride Underwing as a yellow-hindwing look-alike. Betrothed is smaller and paler with a narrower, curved hindwing band, and its caterpillars specialize on honey locust rather than hickory.",
       "groups": ["yellow_hindwing"],
       "records": 7,
-      "months": [0, 0, 0, 0, 0, 5, 2, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 5, 2, 0, 0, 0, 0, 0],
+      "taxonId": 216281,
+      "wiki": {
+        "title": "Catocala innubens",
+        "url": "https://en.wikipedia.org/wiki/Catocala_innubens",
+        "summary": "Catocala innubens, the betrothed underwing, is a moth of the family Erebidae. The species was first described by Achille Guenée in 1852. It is found in North America from southern Ontario and Quebec south through Michigan, Connecticut, Tennessee to Florida and west to Texas and Oklahoma and north to Wisconsin."
+      }
     },
     "catocala_illecta": {
       "name": "Magdalen Underwing",
@@ -661,7 +826,13 @@ window.GUIDE_DATA = {
       "note": "Its pale gray forewing pattern resembles several relatives in this key, but its light yellow (not black or orange) hindwing is a quick, reliable distinguishing feature.",
       "groups": ["yellow_hindwing"],
       "records": 4,
-      "months": [0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216280,
+      "wiki": {
+        "title": "Catocala illecta",
+        "url": "https://en.wikipedia.org/wiki/Catocala_illecta",
+        "summary": "Catocala illecta, the Magdalen underwing, is a moth of the family Erebidae. The species was first described by Francis Walker in 1858."
+      }
     },
     "catocala_muliercula": {
       "name": "Little Wife Underwing",
@@ -682,7 +853,13 @@ window.GUIDE_DATA = {
       "note": "Its heavily dark-scaled hindwing base and distinctive two-lobed antemedial line separate it from other orange-hindwing underwings of similar size.",
       "groups": ["orange_hindwing"],
       "records": 17,
-      "months": [0, 0, 0, 1, 8, 6, 2, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 1, 8, 6, 2, 0, 0, 0, 0, 0],
+      "taxonId": 216301,
+      "wiki": {
+        "title": "Catocala muliercula",
+        "url": "https://en.wikipedia.org/wiki/Catocala_muliercula",
+        "summary": "Catocala muliercula, the little wife underwing, is a moth of the family Erebidae. The species was first described by Achille Guenée in 1852. It is found in the US from Massachusetts and Connecticut south to Florida and west to Texas and New Mexico."
+      }
     },
     "catocala_consors": {
       "name": "Consort Underwing",
@@ -703,7 +880,13 @@ window.GUIDE_DATA = {
       "note": "Its irregular, zigzagged orange-yellow hindwing band is distinctive among the state's larger underwings.",
       "groups": ["orange_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216268,
+      "wiki": {
+        "title": "Catocala consors",
+        "url": "https://en.wikipedia.org/wiki/Catocala_consors",
+        "summary": "Catocala consors, the consort underwing, is a moth of the family Erebidae. It is found from Maine and Connecticut south to Florida and west to Texas and eastern Oklahoma."
+      }
     },
     "catocala_coccinata": {
       "name": "Scarlet Underwing",
@@ -724,7 +907,13 @@ window.GUIDE_DATA = {
       "note": "Its heavily checkered white-and-salmon hindwing fringe over a scarlet ground is a good field mark distinguishing it from the more orange-hindwing relatives nearby in this key.",
       "groups": ["orange_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216265,
+      "wiki": {
+        "title": "Catocala coccinata",
+        "url": "https://en.wikipedia.org/wiki/Catocala_coccinata",
+        "summary": "Catocala coccinata, the scarlet underwing, is a moth of the family Erebidae. The species was first described by Augustus Radcliffe Grote in 1872. It is found in southern Canada and the eastern United States, following river valleys onto the Great Plains and down to Florida."
+      }
     },
     "catocala_nebulosa": {
       "name": "Clouded Underwing",
@@ -745,7 +934,13 @@ window.GUIDE_DATA = {
       "note": "Distinguished from Bride and Epione Underwings mainly by its diffuse, softly blended 'clouded' forewing pattern rather than crisply outlined bark markings.",
       "groups": ["yellow_hindwing"],
       "records": 2,
-      "months": [0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0],
+      "taxonId": 216302,
+      "wiki": {
+        "title": "Catocala nebulosa",
+        "url": "https://en.wikipedia.org/wiki/Catocala_nebulosa",
+        "summary": "Catocala nebulosa, the clouded underwing, is a moth of the family Erebidae. The species was first described by William Henry Edwards in 1864. It is found in North America from southern Ontario south through Tennessee to Florida, west to Texas and eastern Oklahoma and north to Iowa, Michigan, Wisconsin and Minnesota."
+      }
     },
     "catocala_marmorata": {
       "name": "Marbled Underwing",
@@ -766,7 +961,13 @@ window.GUIDE_DATA = {
       "note": "Its large size and the white patch bordering the subreniform spot help separate it from the similarly large Ilia and Sad Underwings.",
       "groups": ["orange_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 143753,
+      "wiki": {
+        "title": "Catocala marmorata",
+        "url": "https://en.wikipedia.org/wiki/Catocala_marmorata",
+        "summary": "Catocala marmorata, the marbled underwing, is a moth of the family Erebidae. The species was first described by William Henry Edwards in 1864. It is found in the United States from Vermont to South Carolina and west to Indiana and Illinois."
+      }
     },
     "catocala_ultronia": {
       "name": "Ultronia Underwing",
@@ -787,7 +988,13 @@ window.GUIDE_DATA = {
       "note": "Distinguished from the larger oak- and hickory-feeding orange-hindwing species mainly by its smaller size, dark subapical arc, and Prunus host plants.",
       "groups": ["orange_hindwing"],
       "records": 59,
-      "months": [0, 0, 0, 3, 32, 24, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 3, 32, 24, 0, 0, 0, 0, 0, 0],
+      "taxonId": 132881,
+      "wiki": {
+        "title": "Catocala ultronia",
+        "url": "https://en.wikipedia.org/wiki/Catocala_ultronia",
+        "summary": "Catocala ultronia, the dark red underwing or ultronia underwing, is a moth of the family Erebidae. The species was first described by Jacob Hübner in 1823. It is found in most of eastern North America, south to Florida and Texas. It ranges west across the southern parts of Canada to extreme southeast British Columbia."
+      }
     },
     "catocala_vidua": {
       "name": "Widow Underwing",
@@ -808,7 +1015,13 @@ window.GUIDE_DATA = {
       "note": "Very similar to the larger Sad Underwing; Widow shows a dark median bar parallel to the inner margin that Sad Underwing lacks.",
       "groups": ["black_hindwing"],
       "records": 8,
-      "months": [0, 0, 0, 0, 0, 0, 3, 4, 1, 2, 1, 0]
+      "months": [0, 0, 0, 0, 0, 0, 3, 4, 1, 2, 1, 0],
+      "taxonId": 147474,
+      "wiki": {
+        "title": "Catocala vidua",
+        "url": "https://en.wikipedia.org/wiki/Catocala_vidua",
+        "summary": "Catocala vidua, the widow underwing, is a moth of the family Erebidae. The species was first described by James Edward Smith in 1797."
+      }
     },
     "catocala_maestosa": {
       "name": "Sad Underwing",
@@ -829,7 +1042,13 @@ window.GUIDE_DATA = {
       "note": "One of the largest underwings in the state, and easily confused with the smaller Widow Underwing — Sad Underwing lacks Widow's dark bar paralleling the inner margin.",
       "groups": ["black_hindwing"],
       "records": 192,
-      "months": [0, 0, 0, 1, 0, 24, 88, 60, 30, 21, 3, 2]
+      "months": [0, 0, 0, 1, 0, 24, 88, 60, 30, 21, 3, 2],
+      "taxonId": 199169,
+      "wiki": {
+        "title": "Catocala maestosa",
+        "url": "https://en.wikipedia.org/wiki/Catocala_maestosa",
+        "summary": "Catocala maestosa, commonly known as the sad underwing, is a species of moth in the family Erebidae. The species was first described by George Duryea Hulst in 1884."
+      }
     },
     "catocala_epione": {
       "name": "Epione Underwing",
@@ -850,7 +1069,13 @@ window.GUIDE_DATA = {
       "note": "Despite superficially resembling the Ilia Underwing in size and forewing tone, Epione has a solid black hindwing rather than Ilia's orange-pink hindwing — hindwing color separates them instantly.",
       "groups": ["black_hindwing"],
       "records": 24,
-      "months": [0, 0, 0, 1, 8, 11, 4, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 1, 8, 11, 4, 0, 0, 0, 0, 0],
+      "taxonId": 144080,
+      "wiki": {
+        "title": "Catocala epione",
+        "url": "https://en.wikipedia.org/wiki/Catocala_epione",
+        "summary": "Catocala epione, the Epione underwing, is a moth of the family Erebidae. The species was first described by Dru Drury in 1773. It is found in North America from Quebec and Ontario south through Connecticut to Florida and west to Texas and Oklahoma."
+      }
     },
     "catocala_judith": {
       "name": "Judith's Underwing",
@@ -871,7 +1096,13 @@ window.GUIDE_DATA = {
       "note": "The absence of a white hindwing fringe — present on almost every other black-hindwing underwing in this guide — is the quickest way to recognize this species.",
       "groups": ["black_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216287,
+      "wiki": {
+        "title": "Catocala judith",
+        "url": "https://en.wikipedia.org/wiki/Catocala_judith",
+        "summary": "Catocala judith, or Judith's underwing, is a moth of the family Erebidae. The species was first described by Strecker in 1874."
+      }
     },
     "catocala_miranda": {
       "name": "Miranda Underwing",
@@ -892,7 +1123,13 @@ window.GUIDE_DATA = {
       "note": "Smaller overall size and a dark median bar near the inner margin separate it from the similar, slightly larger Orba Underwing.",
       "groups": ["black_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216300,
+      "wiki": {
+        "title": "Catocala miranda",
+        "url": "https://en.wikipedia.org/wiki/Catocala_miranda",
+        "summary": "Catocala miranda, the Miranda underwing, is a moth of the family Erebidae. The species was first described by Henry Edwards in 1881. It is found in the US from Illinois, Pennsylvania and Massachusetts to Florida and west to western North Carolina."
+      }
     },
     "catocala_orba": {
       "name": "Orba Underwing",
@@ -913,7 +1150,13 @@ window.GUIDE_DATA = {
       "note": "Larger than its close look-alike, the Miranda Underwing, and lacking Miranda's dark median bar near the inner margin.",
       "groups": ["black_hindwing"],
       "records": 9,
-      "months": [0, 0, 0, 1, 7, 1, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 1, 7, 1, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216307,
+      "wiki": {
+        "title": "Catocala orba",
+        "url": "https://en.wikipedia.org/wiki/Catocala_orba",
+        "summary": "Catocala orba, the Orba underwing, is a moth of the family Erebidae. The species was first described by Nikolai Yakovlevich Kuznetsov in 1903. It is found from Massachusetts south to Georgia and Florida, west to Texas, and as far north as Mississippi."
+      }
     },
     "catocala_andromedae": {
       "name": "Gloomy Underwing",
@@ -934,7 +1177,13 @@ window.GUIDE_DATA = {
       "note": "The dark 'flying saucer' mark linking the subreniform spot to the antemedial line, combined with a dark gray (not white) hindwing fringe, helps separate it from other black-hindwing underwings.",
       "groups": ["black_hindwing"],
       "records": 22,
-      "months": [0, 0, 0, 1, 16, 5, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 1, 16, 5, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216252,
+      "wiki": {
+        "title": "Catocala andromedae",
+        "url": "https://en.wikipedia.org/wiki/Catocala_andromedae",
+        "summary": "Catocala andromedae, the Andromeda underwing or gloomy underwing, is a moth of the family Erebidae. The species was first described by Achille Guenée in 1852. It is found in the United States from Maine south through New Jersey to Florida and Alabama and west to Texas and Oklahoma."
+      }
     },
     "catocala_ulalume": {
       "name": "Ulalume Underwing",
@@ -955,7 +1204,13 @@ window.GUIDE_DATA = {
       "note": "Its subdued, low-contrast forewing pattern lacking bold dashes or bars is the best way to separate it from more sharply marked black-hindwing relatives.",
       "groups": ["black_hindwing"],
       "records": 7,
-      "months": [0, 0, 0, 0, 0, 5, 1, 1, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 5, 1, 1, 0, 0, 0, 0],
+      "taxonId": 216319,
+      "wiki": {
+        "title": "Catocala ulalume",
+        "url": "https://en.wikipedia.org/wiki/Catocala_ulalume",
+        "summary": "Catocala ulalume, the Ulalume underwing, is a moth of the family Erebidae. The species was first described by Herman Strecker in 1878. It is found in the United States from Virginia through Georgia to Florida, west to Texas and Oklahoma and north to Illinois."
+      }
     },
     "catocala_dejecta": {
       "name": "Dejected Underwing",
@@ -976,7 +1231,13 @@ window.GUIDE_DATA = {
       "note": "The pale gray patch connecting the reniform and subreniform spots to the costa is the most reliable identifying mark.",
       "groups": ["black_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 132706,
+      "wiki": {
+        "title": "Catocala dejecta",
+        "url": "https://en.wikipedia.org/wiki/Catocala_dejecta",
+        "summary": "Catocala dejecta, the dejected underwing, is a moth of the family Erebidae. It is found from Massachusetts and Connecticut south through New Jersey to Florida, west to Texas and Oklahoma and north to southern Ontario."
+      }
     },
     "catocala_insolabilis": {
       "name": "Inconsolable Underwing",
@@ -997,7 +1258,13 @@ window.GUIDE_DATA = {
       "note": "The nearly all-black ventral hindwing surface, visible when the moth is handled or photographed from below, is the most distinctive confirming mark.",
       "groups": ["black_hindwing"],
       "records": 9,
-      "months": [0, 0, 0, 0, 3, 7, 1, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 3, 7, 1, 0, 0, 0, 0, 0],
+      "taxonId": 216282,
+      "wiki": {
+        "title": "Catocala insolabilis",
+        "url": "https://en.wikipedia.org/wiki/Catocala_insolabilis",
+        "summary": "Catocala insolabilis, the inconsolable underwing, is a moth of the family Erebidae. The species was first described by Achille Guenée in 1852. It is found in North America from Ontario through Maine and Connecticut south to Florida, west through Arkansas to Texas and Oklahoma and north to South Dakota."
+      }
     },
     "catocala_sappho": {
       "name": "Sappho Underwing",
@@ -1018,7 +1285,13 @@ window.GUIDE_DATA = {
       "note": "Its pale, off-white, finely peppered forewing with a nearly pure white subreniform spot stands out among the generally grayer black-hindwing relatives nearby in this key.",
       "groups": ["black_hindwing"],
       "records": 64,
-      "months": [0, 0, 0, 0, 3, 36, 24, 5, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 3, 36, 24, 5, 0, 0, 0, 0],
+      "taxonId": 216312,
+      "wiki": {
+        "title": "Catocala sappho",
+        "url": "https://en.wikipedia.org/wiki/Catocala_sappho",
+        "summary": "Catocala sappho, the Sappho underwing, is a moth of the family Erebidae. The species was first described by Ferdinand Heinrich Hermann Strecker in 1874. It is found from Virginia and Tennessee south to Florida and west to Louisiana, Mississippi, Texas, Missouri and Illinois."
+      }
     },
     "catocala_lacrymosa": {
       "name": "Tearful Underwing",
@@ -1039,7 +1312,13 @@ window.GUIDE_DATA = {
       "note": "Extremely variable in forewing darkness — rely on the whitish crescents along the inner margin and the checkered (not plain) hindwing fringe rather than overall forewing tone.",
       "groups": ["black_hindwing"],
       "records": 2,
-      "months": [0, 0, 0, 0, 0, 5, 3, 1, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 5, 3, 1, 0, 0, 0, 0],
+      "taxonId": 216289,
+      "wiki": {
+        "title": "Catocala lacrymosa",
+        "url": "https://en.wikipedia.org/wiki/Catocala_lacrymosa",
+        "summary": "Catocala lacrymosa, the tearful underwing, is a moth of the family Erebidae. It is found from Massachusetts and Connecticut south to Florida, west to Texas and eastern Oklahoma and north to Illinois and Michigan and into southern Ontario."
+      }
     },
     "catocala_robinsonii": {
       "name": "Robinson's Underwing",
@@ -1060,7 +1339,13 @@ window.GUIDE_DATA = {
       "note": "Closely resembles a barred form of a similar hickory-feeding relative, but Robinson's Underwing shows a thinner postmedial line and lacks an upper black line inside the reniform spot.",
       "groups": ["black_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216311,
+      "wiki": {
+        "title": "Catocala robinsonii",
+        "url": "https://en.wikipedia.org/wiki/Catocala_robinsonii",
+        "summary": "Catocala robinsonii, or Robinson's underwing, is a moth of the family Erebidae. The species was first described by Augustus Radcliffe Grote in 1872."
+      }
     },
     "catocala_atocala": {
       "name": "Atocala Underwing",
@@ -1081,7 +1366,13 @@ window.GUIDE_DATA = {
       "note": "One of the trickiest pairs in this guide to separate from the Agrippina Underwing — check for the ventral hindwing discal bulge, present here but absent in Agrippina.",
       "groups": ["black_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216254,
+      "wiki": {
+        "title": "Catocala atocala",
+        "url": "https://en.wikipedia.org/wiki/Catocala_atocala",
+        "summary": "Catocala atocala, the Brou's underwing, is a moth of the family Erebidae. It is endemic to the United States. Its main distribution area is the lower Mississippi River drainage in Louisiana and Mississippi, with some records as far north as southern Illinois, as well as from Oklahoma, Texas, and Florida."
+      }
     },
     "catocala_agrippina": {
       "name": "Agrippina Underwing",
@@ -1102,7 +1393,13 @@ window.GUIDE_DATA = {
       "note": "Females typically show a distinct basal dash lacking in the very similar Atocala Underwing, which also lacks Agrippina's ventral hindwing discal bulge.",
       "groups": ["black_hindwing"],
       "records": 39,
-      "months": [0, 0, 0, 0, 5, 17, 14, 6, 1, 0, 0, 0]
+      "months": [0, 0, 0, 0, 5, 17, 14, 6, 1, 0, 0, 0],
+      "taxonId": 204066,
+      "wiki": {
+        "title": "Catocala agrippina",
+        "url": "https://en.wikipedia.org/wiki/Catocala_agrippina",
+        "summary": "Catocala agrippina, the Agrippina underwing, is a moth of the family Erebidae. The species was first described by Herman Strecker in 1874. It is found in the United States from southern New Jersey south to Florida, west to Texas and eastern Oklahoma and north to southern Indiana."
+      }
     },
     "catocala_palaeogama": {
       "name": "Old Wife Underwing",
@@ -1123,7 +1420,13 @@ window.GUIDE_DATA = {
       "note": "Used as a size and pattern reference point against the very similar Bride Underwing in regional keys — smaller overall size is the quickest tell against Bride.",
       "groups": ["black_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 143474,
+      "wiki": {
+        "title": "Catocala palaeogama",
+        "url": "https://en.wikipedia.org/wiki/Catocala_palaeogama",
+        "summary": "Catocala palaeogama, the old wife underwing, is a moth of the family Erebidae. The species was first described by Achille Guenée in 1852."
+      }
     },
     "catocala_retecta": {
       "name": "Yellow-gray Underwing",
@@ -1144,7 +1447,13 @@ window.GUIDE_DATA = {
       "note": "The only species in this gray-hindwing group with a yellowish wash to the hindwing color; without that tint it would be easily confused with the Old Wife or Obscure Underwing.",
       "groups": ["black_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 147353,
+      "wiki": {
+        "title": "Catocala retecta",
+        "url": "https://en.wikipedia.org/wiki/Catocala_retecta",
+        "summary": "Catocala retecta, the yellow-gray underwing, is a moth of the family Erebidae. The species was first described by Augustus Radcliffe Grote in 1872."
+      }
     },
     "catocala_obscura": {
       "name": "Obscure Underwing",
@@ -1165,7 +1474,13 @@ window.GUIDE_DATA = {
       "note": "Its unusually plain, weakly marked forewing separates it from the more distinctly patterned Old Wife and Magdalen Underwings.",
       "groups": ["black_hindwing"],
       "records": 0,
-      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "taxonId": 216305,
+      "wiki": {
+        "title": "Catocala obscura",
+        "url": "https://en.wikipedia.org/wiki/Catocala_obscura",
+        "summary": "Catocala obscura, the obscure underwing, is a moth of the family Erebidae. The species was first described by Ferdinand Heinrich Hermann Strecker in 1873."
+      }
     }
   },
   "key": {

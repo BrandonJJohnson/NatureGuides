@@ -24,7 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
-  "resources": ["ebird", "allaboutbirds", "macaulay"],
+  "resources": ["ebird", "ebirdmap", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Shorebirds & Waders",
     "description": "Herons, egrets, ibis, rails, and shorebirds — identify 52 Louisiana wading and shorebird species across marshes, mudflats, and coastline.",

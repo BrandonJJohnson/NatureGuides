@@ -134,7 +134,8 @@ photo file (`photos/<id>/<key>.jpg`), so don't rename it casually.
 - `status`: conservation listings from iNaturalist: `iucn` (global Red List code, e.g. `NT`),
   `louisiana` (the state rank, e.g. `S2B`), `us` (a federal listing, e.g. `Threatened`);
 - `wiki`: `{"title", "url", "summary"}`, the first sentences of the English Wikipedia article;
-- `ebird`: the eBird species code (birds only).
+- `ebird`: the eBird species code (birds only);
+- `bugguide`: the BugGuide node id, from Wikidata (guides whose `resources` include `bugguide`).
 
 Add `--only <id>` for one guide and `--refresh` to look species up again. Then run
 `tools/sync_shared.py`.
@@ -146,9 +147,11 @@ group, in the order listed:
 | id | Site | Good for |
 |---|---|---|
 | `ebird` | eBird (Louisiana map and bar chart) | birds; needs `ebird` |
+| `ebirdmap` | eBird map of Louisiana sightings | birds; needs `ebird` |
 | `allaboutbirds` | All About Birds | birds (built from the common name) |
 | `macaulay` | Macaulay Library photos and sounds | birds; needs `ebird` |
-| `bugguide` | BugGuide | insects and spiders |
+| `bugguide` | BugGuide (the species page when `bugguide` is known, else a search) | insects and spiders |
+| `bugguidela` | BugGuide photos taken in Louisiana | insects and spiders; needs `bugguide` |
 | `bamona` | Butterflies and Moths of North America | butterflies and moths |
 | `amphibiaweb` | AmphibiaWeb | frogs and salamanders |
 | `reptiledb` | The Reptile Database | snakes, lizards, turtles |

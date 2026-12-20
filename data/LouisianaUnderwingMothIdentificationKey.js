@@ -24,7 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 83842, "placeId": 27},
-  "resources": ["bamona", "bugguide"],
+  "resources": ["bamona", "bugguide", "bugguidela"],
   "card": {
     "title": "Underwing Moths",
     "description": "Flush a resting Catocala moth for a flash of hindwing color and work through forewing pattern and host tree to identify 54 of Louisiana's underwing moth species.",
@@ -55,6 +55,7 @@ window.GUIDE_DATA = {
       "records": 3,
       "months": [0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0],
       "taxonId": 143030,
+      "bugguide": "29697",
       "wiki": {
         "title": "Catocala amatrix",
         "url": "https://en.wikipedia.org/wiki/Catocala_amatrix",
@@ -82,6 +83,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 1, 7, 58, 51, 21, 24, 9, 1, 0],
       "taxonId": 83841,
+      "bugguide": "45120",
       "wiki": {
         "title": "Catocala cara",
         "url": "https://en.wikipedia.org/wiki/Catocala_cara",
@@ -109,6 +111,7 @@ window.GUIDE_DATA = {
       "records": 166,
       "months": [0, 0, 0, 1, 7, 58, 51, 21, 24, 9, 1, 0],
       "taxonId": 216262,
+      "bugguide": "45287",
       "wiki": {
         "title": "Catocala carissima",
         "url": "https://en.wikipedia.org/wiki/Catocala_carissima",
@@ -158,6 +161,7 @@ window.GUIDE_DATA = {
       "records": 6,
       "months": [0, 0, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0],
       "taxonId": 216248,
+      "bugguide": "145984",
       "wiki": {
         "title": "Catocala alabamae",
         "url": "https://en.wikipedia.org/wiki/Catocala_alabamae",
@@ -185,6 +189,7 @@ window.GUIDE_DATA = {
       "records": 1,
       "months": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0],
       "taxonId": 216284,
+      "bugguide": "1044597",
       "wiki": {
         "title": "Catocala jair",
         "url": "https://en.wikipedia.org/wiki/Catocala_jair",
@@ -266,6 +271,7 @@ window.GUIDE_DATA = {
       "records": 12,
       "months": [0, 0, 0, 0, 9, 2, 1, 0, 0, 0, 0, 0],
       "taxonId": 216299,
+      "bugguide": "9770",
       "wiki": {
         "title": "Catocala minuta",
         "url": "https://en.wikipedia.org/wiki/Catocala_minuta",
@@ -293,6 +299,7 @@ window.GUIDE_DATA = {
       "records": 2,
       "months": [0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216315,
+      "bugguide": "105401",
       "wiki": {
         "title": "Catocala similis",
         "url": "https://en.wikipedia.org/wiki/Catocala_similis",
@@ -347,6 +354,7 @@ window.GUIDE_DATA = {
       "records": 24,
       "months": [0, 0, 1, 3, 11, 8, 0, 1, 0, 0, 0, 0],
       "taxonId": 216298,
+      "bugguide": "112873",
       "wiki": {
         "title": "Catocala micronympha",
         "url": "https://en.wikipedia.org/wiki/Catocala_micronympha",
@@ -374,6 +382,7 @@ window.GUIDE_DATA = {
       "records": 49,
       "months": [0, 0, 1, 3, 33, 12, 1, 0, 0, 0, 0, 0],
       "taxonId": 216267,
+      "bugguide": "24234",
       "wiki": {
         "title": "Catocala connubialis",
         "url": "https://en.wikipedia.org/wiki/Catocala_connubialis",
@@ -423,6 +432,7 @@ window.GUIDE_DATA = {
       "records": 2,
       "months": [0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0],
       "taxonId": 205869,
+      "bugguide": "39856",
       "wiki": {
         "title": "Catocala gracilis",
         "url": "https://en.wikipedia.org/wiki/Catocala_gracilis",
@@ -450,6 +460,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216297,
+      "bugguide": "869862",
       "wiki": {
         "title": "Catocala messalina",
         "url": "https://en.wikipedia.org/wiki/Catocala_messalina",
@@ -477,6 +488,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 205871,
+      "bugguide": "536125",
       "wiki": {
         "title": "Catocala pretiosa",
         "url": "https://en.wikipedia.org/wiki/Catocala_pretiosa",
@@ -504,6 +516,7 @@ window.GUIDE_DATA = {
       "records": 1,
       "months": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 205215,
+      "bugguide": "26746",
       "wiki": {
         "title": "Catocala mira",
         "url": "https://en.wikipedia.org/wiki/Catocala_mira",
@@ -531,6 +544,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216257,
+      "bugguide": "40021",
       "wiki": {
         "title": "Catocala blandula",
         "url": "https://en.wikipedia.org/wiki/Catocala_blandula",
@@ -558,6 +572,7 @@ window.GUIDE_DATA = {
       "records": 1,
       "months": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 205214,
+      "bugguide": "25793",
       "wiki": {
         "title": "Catocala crataegi",
         "url": "https://en.wikipedia.org/wiki/Catocala_crataegi",
@@ -585,6 +600,7 @@ window.GUIDE_DATA = {
       "records": 1,
       "months": [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0],
       "taxonId": 216277,
+      "bugguide": "26745",
       "wiki": {
         "title": "Catocala grynea",
         "url": "https://en.wikipedia.org/wiki/Catocala_grynea",
@@ -612,6 +628,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216309,
+      "bugguide": "68094",
       "wiki": {
         "title": "Catocala praeclara",
         "url": "https://en.wikipedia.org/wiki/Catocala_praeclara",
@@ -639,6 +656,7 @@ window.GUIDE_DATA = {
       "records": 2,
       "months": [0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216290,
+      "bugguide": "869869",
       "wiki": {
         "title": "Catocala lincolnana",
         "url": "https://en.wikipedia.org/wiki/Catocala_lincolnana",
@@ -666,6 +684,7 @@ window.GUIDE_DATA = {
       "records": 5,
       "months": [0, 0, 2, 5, 14, 8, 0, 1, 0, 0, 0, 0],
       "taxonId": 216264,
+      "bugguide": "543178",
       "wiki": {
         "title": "Catocala clintoni",
         "url": "https://en.wikipedia.org/wiki/Catocala_clintoni",
@@ -693,6 +712,7 @@ window.GUIDE_DATA = {
       "records": 96,
       "months": [0, 0, 7, 16, 45, 32, 4, 0, 0, 0, 0, 0],
       "taxonId": 128517,
+      "bugguide": "24507",
       "wiki": {
         "title": "Catocala ilia",
         "url": "https://en.wikipedia.org/wiki/Catocala_ilia",
@@ -720,6 +740,7 @@ window.GUIDE_DATA = {
       "records": 8,
       "months": [0, 0, 0, 1, 3, 4, 0, 0, 0, 0, 0, 0],
       "taxonId": 216320,
+      "bugguide": "166871",
       "wiki": {
         "title": "Catocala umbrosa",
         "url": "https://en.wikipedia.org/wiki/Catocala_umbrosa",
@@ -747,6 +768,7 @@ window.GUIDE_DATA = {
       "records": 12,
       "months": [0, 0, 0, 0, 1, 0, 9, 2, 3, 0, 0, 0],
       "taxonId": 143751,
+      "bugguide": "12300",
       "wiki": {
         "title": "Catocala piatrix",
         "url": "https://en.wikipedia.org/wiki/Catocala_piatrix",
@@ -774,6 +796,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216303,
+      "bugguide": "30844",
       "wiki": {
         "title": "Catocala neogama",
         "url": "https://en.wikipedia.org/wiki/Catocala_neogama",
@@ -801,6 +824,7 @@ window.GUIDE_DATA = {
       "records": 7,
       "months": [0, 0, 0, 0, 0, 5, 2, 0, 0, 0, 0, 0],
       "taxonId": 216281,
+      "bugguide": "45175",
       "wiki": {
         "title": "Catocala innubens",
         "url": "https://en.wikipedia.org/wiki/Catocala_innubens",
@@ -828,6 +852,7 @@ window.GUIDE_DATA = {
       "records": 4,
       "months": [0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0],
       "taxonId": 216280,
+      "bugguide": "326398",
       "wiki": {
         "title": "Catocala illecta",
         "url": "https://en.wikipedia.org/wiki/Catocala_illecta",
@@ -855,6 +880,7 @@ window.GUIDE_DATA = {
       "records": 17,
       "months": [0, 0, 0, 1, 8, 6, 2, 0, 0, 0, 0, 0],
       "taxonId": 216301,
+      "bugguide": "23074",
       "wiki": {
         "title": "Catocala muliercula",
         "url": "https://en.wikipedia.org/wiki/Catocala_muliercula",
@@ -882,6 +908,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216268,
+      "bugguide": "378287",
       "wiki": {
         "title": "Catocala consors",
         "url": "https://en.wikipedia.org/wiki/Catocala_consors",
@@ -909,6 +936,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216265,
+      "bugguide": "73522",
       "wiki": {
         "title": "Catocala coccinata",
         "url": "https://en.wikipedia.org/wiki/Catocala_coccinata",
@@ -936,6 +964,7 @@ window.GUIDE_DATA = {
       "records": 2,
       "months": [0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0],
       "taxonId": 216302,
+      "bugguide": "26440",
       "wiki": {
         "title": "Catocala nebulosa",
         "url": "https://en.wikipedia.org/wiki/Catocala_nebulosa",
@@ -963,6 +992,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 143753,
+      "bugguide": "416019",
       "wiki": {
         "title": "Catocala marmorata",
         "url": "https://en.wikipedia.org/wiki/Catocala_marmorata",
@@ -990,6 +1020,7 @@ window.GUIDE_DATA = {
       "records": 59,
       "months": [0, 0, 0, 3, 32, 24, 0, 0, 0, 0, 0, 0],
       "taxonId": 132881,
+      "bugguide": "11871",
       "wiki": {
         "title": "Catocala ultronia",
         "url": "https://en.wikipedia.org/wiki/Catocala_ultronia",
@@ -1017,6 +1048,7 @@ window.GUIDE_DATA = {
       "records": 8,
       "months": [0, 0, 0, 0, 0, 0, 3, 4, 1, 2, 1, 0],
       "taxonId": 147474,
+      "bugguide": "9240",
       "wiki": {
         "title": "Catocala vidua",
         "url": "https://en.wikipedia.org/wiki/Catocala_vidua",
@@ -1044,6 +1076,7 @@ window.GUIDE_DATA = {
       "records": 192,
       "months": [0, 0, 0, 1, 0, 24, 88, 60, 30, 21, 3, 2],
       "taxonId": 199169,
+      "bugguide": "34547",
       "wiki": {
         "title": "Catocala maestosa",
         "url": "https://en.wikipedia.org/wiki/Catocala_maestosa",
@@ -1071,6 +1104,7 @@ window.GUIDE_DATA = {
       "records": 24,
       "months": [0, 0, 0, 1, 8, 11, 4, 0, 0, 0, 0, 0],
       "taxonId": 144080,
+      "bugguide": "470",
       "wiki": {
         "title": "Catocala epione",
         "url": "https://en.wikipedia.org/wiki/Catocala_epione",
@@ -1098,6 +1132,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216287,
+      "bugguide": "718573",
       "wiki": {
         "title": "Catocala judith",
         "url": "https://en.wikipedia.org/wiki/Catocala_judith",
@@ -1125,6 +1160,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216300,
+      "bugguide": "869867",
       "wiki": {
         "title": "Catocala miranda",
         "url": "https://en.wikipedia.org/wiki/Catocala_miranda",
@@ -1152,6 +1188,7 @@ window.GUIDE_DATA = {
       "records": 9,
       "months": [0, 0, 0, 1, 7, 1, 0, 0, 0, 0, 0, 0],
       "taxonId": 216307,
+      "bugguide": "777837",
       "wiki": {
         "title": "Catocala orba",
         "url": "https://en.wikipedia.org/wiki/Catocala_orba",
@@ -1179,6 +1216,7 @@ window.GUIDE_DATA = {
       "records": 22,
       "months": [0, 0, 0, 1, 16, 5, 0, 0, 0, 0, 0, 0],
       "taxonId": 216252,
+      "bugguide": "33192",
       "wiki": {
         "title": "Catocala andromedae",
         "url": "https://en.wikipedia.org/wiki/Catocala_andromedae",
@@ -1206,6 +1244,7 @@ window.GUIDE_DATA = {
       "records": 7,
       "months": [0, 0, 0, 0, 0, 5, 1, 1, 0, 0, 0, 0],
       "taxonId": 216319,
+      "bugguide": "1206440",
       "wiki": {
         "title": "Catocala ulalume",
         "url": "https://en.wikipedia.org/wiki/Catocala_ulalume",
@@ -1233,6 +1272,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 132706,
+      "bugguide": "20760",
       "wiki": {
         "title": "Catocala dejecta",
         "url": "https://en.wikipedia.org/wiki/Catocala_dejecta",
@@ -1260,6 +1300,7 @@ window.GUIDE_DATA = {
       "records": 9,
       "months": [0, 0, 0, 0, 3, 7, 1, 0, 0, 0, 0, 0],
       "taxonId": 216282,
+      "bugguide": "343165",
       "wiki": {
         "title": "Catocala insolabilis",
         "url": "https://en.wikipedia.org/wiki/Catocala_insolabilis",
@@ -1287,6 +1328,7 @@ window.GUIDE_DATA = {
       "records": 64,
       "months": [0, 0, 0, 0, 3, 36, 24, 5, 0, 0, 0, 0],
       "taxonId": 216312,
+      "bugguide": "546",
       "wiki": {
         "title": "Catocala sappho",
         "url": "https://en.wikipedia.org/wiki/Catocala_sappho",
@@ -1314,6 +1356,7 @@ window.GUIDE_DATA = {
       "records": 2,
       "months": [0, 0, 0, 0, 0, 5, 3, 1, 0, 0, 0, 0],
       "taxonId": 216289,
+      "bugguide": "513",
       "wiki": {
         "title": "Catocala lacrymosa",
         "url": "https://en.wikipedia.org/wiki/Catocala_lacrymosa",
@@ -1341,6 +1384,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216311,
+      "bugguide": "8480",
       "wiki": {
         "title": "Catocala robinsonii",
         "url": "https://en.wikipedia.org/wiki/Catocala_robinsonii",
@@ -1368,6 +1412,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216254,
+      "bugguide": "869856",
       "wiki": {
         "title": "Catocala atocala",
         "url": "https://en.wikipedia.org/wiki/Catocala_atocala",
@@ -1395,6 +1440,7 @@ window.GUIDE_DATA = {
       "records": 39,
       "months": [0, 0, 0, 0, 5, 17, 14, 6, 1, 0, 0, 0],
       "taxonId": 204066,
+      "bugguide": "135462",
       "wiki": {
         "title": "Catocala agrippina",
         "url": "https://en.wikipedia.org/wiki/Catocala_agrippina",
@@ -1422,6 +1468,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 143474,
+      "bugguide": "45164",
       "wiki": {
         "title": "Catocala palaeogama",
         "url": "https://en.wikipedia.org/wiki/Catocala_palaeogama",
@@ -1476,6 +1523,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 216305,
+      "bugguide": "477642",
       "wiki": {
         "title": "Catocala obscura",
         "url": "https://en.wikipedia.org/wiki/Catocala_obscura",

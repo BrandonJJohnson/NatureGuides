@@ -126,6 +126,46 @@ def find_wiki(sp, t):
     return None
 
 
+# ───────────── BugGuide: node ids, from Wikidata (BugGuide itself refuses scripts) ─────────────
+def bugguide_ids(taxon_ids):
+    """iNaturalist taxon id -> BugGuide node id, via Wikidata's API (P3151 iNat, P2464 BugGuide)."""
+    out = {}
+    ids = sorted({str(i) for i in taxon_ids})
+    api = 'https://www.wikidata.org/w/api.php?format=json&action='
+    for i in range(0, len(ids), 10):
+        search = 'haswbstatement:' + '|'.join('P3151=' + x for x in ids[i:i + 10])
+        d = fetch_json(api + 'query&list=search&srlimit=50&srsearch=' + urllib.parse.quote(search)) or {}
+        items = [r['title'] for r in (d.get('query') or {}).get('search', [])]
+        if not items:
+            continue
+        e = fetch_json(api + 'wbgetentities&props=claims&ids=' + '|'.join(items)) or {}
+        for ent in (e.get('entities') or {}).values():
+            claims = ent.get('claims') or {}
+            def values(p):
+                return [c['mainsnak'].get('datavalue', {}).get('value') for c in claims.get(p, [])]
+            bg = [v for v in values('P2464') if v]
+            for inat in values('P3151'):
+                if bg and inat and inat.isdigit():
+                    out[int(inat)] = bg[0]
+        time.sleep(0.5)
+    return out
+
+
+def fill_bugguide(gid):
+    """Guides that link to BugGuide: store each species' BugGuide node id."""
+    data = guide_data.load(gid)
+    if 'bugguide' not in (data.get('resources') or []):
+        return
+    species = data.get('species') or {}
+    found = bugguide_ids(sp['taxonId'] for sp in species.values() if sp.get('taxonId'))
+    for sp in species.values():
+        if found.get(sp.get('taxonId')):
+            sp['bugguide'] = found[sp['taxonId']]
+    have = sum(1 for sp in species.values() if sp.get('bugguide'))
+    if guide_data.save(data):
+        print(f'{gid}: BugGuide ids for {have} of {len(species)} species', flush=True)
+
+
 # ───────────── eBird: species codes ─────────────
 _ebird = None
 def ebird_code(sci, name):
@@ -150,8 +190,13 @@ def process(gid, refresh, manifest):
         w = find_wiki(sp, None)
         if w:
             sp['wiki'] = w
-        else:
-            sp.pop('wiki', None)
+        elif old:
+            # Nothing better found (or the lookup failed): drop the old one only if Wikipedia
+            # confirms it is about something else.
+            again = wikipedia(old['title'])
+            if again and not about(again, sp):
+                sp.pop('wiki')
+            w = sp.get('wiki')
         if (old or {}).get('title') != (w or {}).get('title'):
             print(f'    {k}: Wikipedia ' + (f'"{old["title"]}"' if old else 'none') + ' -> ' + (f'"{w["title"]}"' if w else 'none'), flush=True)
     if recheck and not todo and guide_data.save(data):
@@ -201,6 +246,7 @@ def main():
     for gid in guide_data.all_ids():
         if not a.only or a.only.lower() in gid.lower():
             process(gid, a.refresh, manifest)
+            fill_bugguide(gid)
     print('Next: python tools/sync_shared.py')
 
 

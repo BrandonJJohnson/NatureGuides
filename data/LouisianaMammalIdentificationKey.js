@@ -38,6 +38,9 @@ window.GUIDE_DATA = {
     "description": "From bats and bobcats to the Louisiana black bear and backyard rodents, identify 50 of Louisiana's regularly occurring mammals.",
     "cover": "louisiana_black_bear"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-19",
+  "monthBaseline": [28995, 35923, 80745, 156117, 96650, 69783, 73261, 64224, 62565, 67935, 46700, 34712],
   "species": {
     "big_brown_bat": {
       "name": "Big Brown Bat",
@@ -58,6 +61,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["bat"],
       "records": 18,
+      "months": [2, 1, 4, 3, 1, 0, 1, 2, 1, 1, 2, 0],
       "taxonId": 40509,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -86,6 +90,7 @@ window.GUIDE_DATA = {
       "note": "Told from seminole bat by brighter red-orange (vs. mahogany/chestnut) color; both share the fully furred tail membrane that distinguishes them from the yellow bats.",
       "groups": ["bat"],
       "records": 29,
+      "months": [5, 4, 2, 6, 1, 4, 1, 1, 4, 2, 0, 1],
       "taxonId": 40522,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -114,6 +119,7 @@ window.GUIDE_DATA = {
       "note": "Very similar to eastern red bat; separated by darker mahogany/chestnut tone (vs. brick-red) and closer tie to Spanish moss roosts.",
       "groups": ["bat"],
       "records": 11,
+      "months": [1, 1, 1, 0, 0, 6, 2, 1, 1, 0, 0, 0],
       "taxonId": 40521,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -141,6 +147,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["bat"],
       "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 40523,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -168,6 +175,7 @@ window.GUIDE_DATA = {
       "note": "Distinguished from the similarly foliage-roosting red and seminole bats by its largely bare tail membrane rather than a fully furred one.",
       "groups": ["bat"],
       "records": 4,
+      "months": [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 2, 0],
       "taxonId": 40527,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -194,6 +202,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["bat"],
       "records": 41,
+      "months": [1, 1, 2, 6, 6, 14, 1, 2, 2, 3, 3, 0],
       "taxonId": 40569,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -220,6 +229,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["bat"],
       "records": 17,
+      "months": [4, 1, 1, 1, 0, 2, 0, 2, 1, 1, 3, 2],
       "taxonId": 183166,
       "status": {"iucn": "VU"},
       "wiki": {
@@ -246,6 +256,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["bat"],
       "records": 7,
+      "months": [0, 0, 0, 0, 0, 2, 2, 0, 2, 0, 0, 1],
       "taxonId": 40323,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -273,6 +284,7 @@ window.GUIDE_DATA = {
       "note": "Uncommon in Louisiana compared to most vespertilionids here, encountered mostly during fall migration and winter.",
       "groups": ["bat", "rare"],
       "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 40629,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -299,6 +311,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["bat", "rare"],
       "records": 38,
+      "months": [1, 2, 2, 6, 6, 13, 1, 2, 1, 2, 1, 1],
       "taxonId": 74204,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -325,6 +338,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["bat"],
       "records": 41,
+      "months": [5, 3, 10, 6, 4, 6, 0, 3, 2, 3, 2, 0],
       "taxonId": 41301,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -352,6 +366,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["aquatic"],
       "records": 160,
+      "months": [29, 29, 32, 25, 6, 9, 7, 3, 4, 12, 8, 10],
       "taxonId": 43794,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -380,6 +395,7 @@ window.GUIDE_DATA = {
       "note": "Often confused with young beavers or nutria — the key is the tail: a muskrat's tail is thin and flattened SIDE-TO-SIDE like a blade on edge, unlike the beaver's broad flat paddle or the nutria's round tail.",
       "groups": ["aquatic"],
       "records": 14,
+      "months": [2, 1, 2, 3, 1, 0, 0, 1, 2, 1, 0, 2],
       "taxonId": 45763,
       "status": {"iucn": "LC", "louisiana": "S4"},
       "wiki": {
@@ -409,6 +425,7 @@ window.GUIDE_DATA = {
       "groups": ["aquatic", "introduced"],
       "introduced": true,
       "records": 749,
+      "months": [92, 84, 93, 116, 75, 39, 23, 29, 31, 57, 51, 90],
       "taxonId": 43997,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -436,6 +453,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["aquatic"],
       "records": 234,
+      "months": [21, 44, 16, 27, 11, 13, 15, 16, 17, 17, 33, 24],
       "taxonId": 41777,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -463,6 +481,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["aquatic"],
       "records": 195,
+      "months": [17, 38, 5, 11, 19, 18, 24, 34, 73, 43, 27, 14],
       "taxonId": 1264432,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -490,6 +509,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["marine"],
       "records": 245,
+      "months": [14, 6, 22, 56, 38, 18, 19, 9, 17, 31, 22, 11],
       "taxonId": 41482,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -518,6 +538,7 @@ window.GUIDE_DATA = {
       "note": "Occurs in Louisiana only as an uncommon warm-season visitor, wandering in from Florida or Texas populations; it does not breed or overwinter here and sightings are most likely in summer and early fall.",
       "groups": ["marine", "rare"],
       "records": 8,
+      "months": [0, 1, 0, 0, 0, 0, 2, 1, 2, 1, 1, 0],
       "taxonId": 46316,
       "status": {"us": "T", "iucn": "VU"},
       "wiki": {
@@ -545,6 +566,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["carnivore"],
       "records": 360,
+      "months": [34, 31, 29, 49, 20, 23, 29, 24, 41, 37, 40, 29],
       "taxonId": 42051,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -569,6 +591,7 @@ window.GUIDE_DATA = {
       "note": "The white tail tip is the single most reliable field mark and separates red fox from gray fox even when coat color is unusually dark or silver.",
       "groups": ["carnivore"],
       "records": 187,
+      "months": [19, 7, 26, 64, 20, 14, 6, 4, 7, 11, 6, 10],
       "taxonId": 42069,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -597,6 +620,7 @@ window.GUIDE_DATA = {
       "note": "Tree-climbing behavior combined with a black (not white) tail tip reliably separates this species from the red fox.",
       "groups": ["carnivore"],
       "records": 92,
+      "months": [18, 6, 6, 12, 8, 5, 3, 6, 10, 11, 7, 11],
       "taxonId": 42076,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -621,6 +645,7 @@ window.GUIDE_DATA = {
       "note": "A federally-recognized subspecies that was historically endangered and is now recovering in the Atchafalaya Basin and Tensas River regions; still uncommon and a notable sighting.",
       "groups": ["carnivore", "rare"],
       "records": 37,
+      "months": [2, 0, 2, 1, 4, 2, 7, 0, 7, 4, 3, 5],
       "taxonId": 132830,
       "status": {"iucn": "LC", "louisiana": "S3"},
       "wiki": {
@@ -644,6 +669,7 @@ window.GUIDE_DATA = {
       "habitats": ["Near water: swamps, marshes, and bayous", "Bottomland forest", "Common in suburban and urban areas"],
       "groups": ["carnivore"],
       "records": 1806,
+      "months": [110, 135, 235, 329, 176, 148, 138, 118, 129, 163, 139, 119],
       "taxonId": 41663,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -668,6 +694,7 @@ window.GUIDE_DATA = {
       "note": "Easily confused with a mink, but the weasel is smaller, less aquatic, has a proportionally shorter tail relative to a mink's, and lacks a mink's white chin patch.",
       "groups": ["carnivore"],
       "records": 5,
+      "months": [0, 0, 0, 2, 2, 0, 0, 1, 0, 0, 0, 0],
       "taxonId": 1264431,
       "status": {"iucn": "LC", "louisiana": "S3"},
       "wiki": {
@@ -692,6 +719,7 @@ window.GUIDE_DATA = {
       "note": "Pattern is solid and unbroken, unlike the eastern spotted skunk's broken, spotted markings.",
       "groups": ["carnivore"],
       "records": 127,
+      "months": [6, 5, 7, 29, 5, 8, 10, 8, 7, 13, 25, 9],
       "taxonId": 41880,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -720,6 +748,7 @@ window.GUIDE_DATA = {
       "note": "Increasingly rare and declining across its range; the handstand warning display and broken/spotted pattern (versus striped skunk's solid stripes) are diagnostic.",
       "groups": ["carnivore", "rare"],
       "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 41882,
       "status": {"iucn": "VU", "louisiana": "Critically Imperiled (S1)"},
       "wiki": {
@@ -747,6 +776,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["carnivore"],
       "records": 180,
+      "months": [18, 18, 14, 30, 15, 8, 15, 9, 13, 19, 14, 13],
       "taxonId": 41976,
       "status": {"iucn": "LC", "louisiana": "S4"},
       "wiki": {
@@ -775,6 +805,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["opossum"],
       "records": 952,
+      "months": [67, 79, 132, 219, 85, 53, 52, 66, 63, 58, 74, 67],
       "taxonId": 42652,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -804,6 +835,7 @@ window.GUIDE_DATA = {
       "note": "Easily confused with the southern short-tailed shrew, but the least shrew is noticeably smaller with a tail shorter than its hind foot; the short-tailed shrew is larger, darker, and has a proportionally longer tail.",
       "groups": ["insectivore"],
       "records": 18,
+      "months": [1, 1, 3, 4, 1, 1, 0, 0, 0, 2, 4, 1],
       "taxonId": 46841,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -832,6 +864,7 @@ window.GUIDE_DATA = {
       "note": "The only Louisiana mammal with venomous saliva, which it uses to subdue insects, worms, and even small vertebrates. Distinguished from the least shrew by its larger size, darker color, and longer tail.",
       "groups": ["insectivore"],
       "records": 63,
+      "months": [4, 2, 5, 14, 9, 5, 0, 4, 3, 7, 14, 5],
       "taxonId": 46886,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -860,6 +893,7 @@ window.GUIDE_DATA = {
       "note": "Almost never seen alive above ground; most encounters are with its telltale surface tunnel ridges and conical mole hills, or with dead individuals pushed out of burrows.",
       "groups": ["insectivore"],
       "records": 40,
+      "months": [2, 2, 5, 7, 3, 5, 1, 2, 4, 4, 6, 1],
       "taxonId": 47014,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -887,6 +921,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["armadillo"],
       "records": 17,
+      "months": [1, 2, 3, 3, 0, 0, 1, 0, 5, 1, 1, 0],
       "taxonId": 47075,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -911,6 +946,7 @@ window.GUIDE_DATA = {
       "note": "Can be confused with the swamp rabbit, but the eastern cottontail is smaller, paler, and stays in drier fields/gardens rather than swampy bottomlands, and it avoids swimming.",
       "groups": ["rabbit"],
       "records": 248,
+      "months": [7, 10, 18, 60, 65, 38, 30, 12, 5, 7, 7, 3],
       "taxonId": 43111,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -939,6 +975,7 @@ window.GUIDE_DATA = {
       "note": "Closely tied to wet habitats and readily swims to escape danger, unlike the eastern cottontail which avoids water. Larger and darker overall than the cottontail.",
       "groups": ["rabbit"],
       "records": 1007,
+      "months": [22, 66, 89, 303, 179, 112, 64, 51, 54, 81, 50, 27],
       "taxonId": 43116,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -966,6 +1003,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["ungulate"],
       "records": 1014,
+      "months": [77, 75, 77, 140, 54, 85, 111, 97, 82, 112, 106, 103],
       "taxonId": 42223,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -995,6 +1033,7 @@ window.GUIDE_DATA = {
       "groups": ["ungulate", "introduced"],
       "introduced": true,
       "records": 365,
+      "months": [34, 25, 54, 44, 25, 21, 22, 24, 25, 45, 42, 45],
       "taxonId": 42134,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1022,6 +1061,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["rodent"],
       "records": 3137,
+      "months": [176, 236, 418, 868, 322, 196, 112, 125, 158, 308, 239, 191],
       "taxonId": 46017,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1049,6 +1089,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["rodent"],
       "records": 869,
+      "months": [72, 64, 153, 197, 95, 44, 38, 27, 51, 60, 57, 59],
       "taxonId": 46020,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1077,6 +1118,7 @@ window.GUIDE_DATA = {
       "note": "Almost never observed in daylight; most encounters are of animals found roosting in nest boxes, attics, or tree cavities, or heard calling at night.",
       "groups": ["rodent"],
       "records": 85,
+      "months": [4, 14, 8, 12, 4, 2, 3, 5, 5, 7, 10, 15],
       "taxonId": 46272,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1104,6 +1146,7 @@ window.GUIDE_DATA = {
       "note": "In Louisiana this species is a disjunct, highly localized population restricted to the wooded ravines of the Tunica Hills — encountering one elsewhere in the state would be highly unusual.",
       "groups": ["rodent", "rare"],
       "records": 90,
+      "months": [5, 1, 8, 22, 12, 16, 4, 0, 4, 11, 11, 4],
       "taxonId": 46217,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1132,6 +1175,7 @@ window.GUIDE_DATA = {
       "note": "Probably the most frequently encountered wild rodent in Louisiana, often found in grassy runways in dense vegetation.",
       "groups": ["rodent"],
       "records": 164,
+      "months": [15, 16, 18, 28, 13, 9, 6, 6, 7, 28, 13, 7],
       "taxonId": 44902,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1159,6 +1203,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["rodent"],
       "records": 9,
+      "months": [0, 1, 4, 0, 0, 2, 0, 0, 0, 2, 0, 0],
       "taxonId": 44470,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1187,6 +1232,7 @@ window.GUIDE_DATA = {
       "note": "Also called the \"pack rat\" for its habit of collecting and hoarding shiny or unusual objects into its stick-pile nest.",
       "groups": ["rodent"],
       "records": 15,
+      "months": [0, 1, 1, 2, 4, 2, 1, 0, 1, 0, 2, 1],
       "taxonId": 44744,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1211,6 +1257,7 @@ window.GUIDE_DATA = {
       "note": "Nearly identical to the cotton mouse in the field; the two are most reliably separated by habitat (drier upland sites for white-footed mouse vs. wetter bottomlands/swamps for cotton mouse) rather than appearance alone.",
       "groups": ["rodent"],
       "records": 4,
+      "months": [0, 1, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 44395,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1235,6 +1282,7 @@ window.GUIDE_DATA = {
       "note": "Nearly identical to the white-footed mouse in the field; the two are most reliably separated by habitat (wetter bottomlands/swamps for cotton mouse vs. drier upland sites for white-footed mouse) rather than appearance alone.",
       "groups": ["rodent"],
       "records": 5,
+      "months": [0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1],
       "taxonId": 44416,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1262,6 +1310,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["rodent"],
       "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 45712,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1289,6 +1338,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["rodent"],
       "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 44433,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1318,6 +1368,7 @@ window.GUIDE_DATA = {
       "groups": ["rodent", "introduced"],
       "introduced": true,
       "records": 32,
+      "months": [2, 3, 3, 4, 3, 7, 0, 0, 4, 2, 4, 2],
       "taxonId": 44705,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1347,6 +1398,7 @@ window.GUIDE_DATA = {
       "groups": ["rodent", "introduced"],
       "introduced": true,
       "records": 17,
+      "months": [2, 2, 2, 0, 4, 2, 3, 1, 1, 3, 1, 1],
       "taxonId": 44576,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1376,6 +1428,7 @@ window.GUIDE_DATA = {
       "note": "Creates distinctive fan-shaped soil mounds at burrow openings, differing from the volcano-shaped mounds made by the eastern mole.",
       "groups": ["rodent"],
       "records": 31,
+      "months": [3, 4, 2, 4, 2, 3, 1, 3, 4, 4, 4, 1],
       "taxonId": 44054,
       "status": {"iucn": "LC"},
       "wiki": {

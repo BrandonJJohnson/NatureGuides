@@ -22,7 +22,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
-  "resources": ["ebird", "allaboutbirds", "macaulay"],
+  "resources": ["ebird", "ebirdmap", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Waterfowl",
     "description": "Ducks, geese, and whistling-ducks — identify 23 Louisiana waterfowl species, mostly winter residents on marshes, ponds, and flooded fields.",

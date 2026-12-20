@@ -27,7 +27,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 47927, "placeId": 27},
-  "resources": ["bugguide"],
+  "resources": ["bugguide", "bugguidela"],
   "card": {
     "title": "Dragonflies",
     "description": "Identify 60 species of Louisiana dragonflies with a step-by-step key, photo gallery, and iNaturalist records.",
@@ -55,6 +55,7 @@ window.GUIDE_DATA = {
       "records": 4940,
       "months": [3, 10, 335, 1125, 930, 691, 680, 460, 422, 229, 50, 5],
       "taxonId": 61495,
+      "bugguide": "577",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Erythemis simplicicollis",
@@ -80,6 +81,7 @@ window.GUIDE_DATA = {
       "records": 4285,
       "months": [3, 9, 319, 1055, 683, 542, 668, 545, 277, 151, 33, 0],
       "taxonId": 59774,
+      "bugguide": "598",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Blue dasher",
@@ -105,6 +107,7 @@ window.GUIDE_DATA = {
       "records": 1889,
       "months": [0, 0, 21, 373, 472, 352, 311, 282, 78, 2, 0, 0],
       "taxonId": 104586,
+      "bugguide": "576",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Great blue skimmer",
@@ -129,6 +132,7 @@ window.GUIDE_DATA = {
       "records": 1066,
       "months": [1, 3, 124, 177, 126, 159, 220, 161, 84, 11, 1, 0],
       "taxonId": 84549,
+      "bugguide": "603",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Common whitetail",
@@ -154,6 +158,7 @@ window.GUIDE_DATA = {
       "records": 996,
       "months": [14, 11, 108, 123, 57, 20, 29, 93, 194, 246, 87, 14],
       "taxonId": 67731,
+      "bugguide": "585",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Green darner",
@@ -175,6 +180,7 @@ window.GUIDE_DATA = {
       "records": 891,
       "months": [1, 0, 15, 157, 154, 119, 124, 128, 129, 57, 4, 4],
       "taxonId": 59776,
+      "bugguide": "8058",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Eastern amberwing",
@@ -200,6 +206,7 @@ window.GUIDE_DATA = {
       "records": 648,
       "months": [0, 0, 1, 14, 99, 201, 184, 117, 31, 0, 0, 1],
       "taxonId": 68911,
+      "bugguide": "15576",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Libellula needhami",
@@ -225,6 +232,7 @@ window.GUIDE_DATA = {
       "records": 644,
       "months": [0, 1, 1, 44, 105, 151, 133, 120, 71, 14, 4, 0],
       "taxonId": 68230,
+      "bugguide": "18776",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Brachymesia gravida",
@@ -246,6 +254,7 @@ window.GUIDE_DATA = {
       "records": 566,
       "months": [3, 0, 0, 13, 52, 36, 73, 88, 128, 101, 59, 13],
       "taxonId": 68233,
+      "bugguide": "2708",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Roseate skimmer",
@@ -271,6 +280,7 @@ window.GUIDE_DATA = {
       "records": 560,
       "months": [0, 0, 0, 7, 56, 162, 207, 106, 21, 1, 0, 0],
       "taxonId": 104580,
+      "bugguide": "2650",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Libellula incesta",
@@ -292,6 +302,7 @@ window.GUIDE_DATA = {
       "records": 420,
       "months": [0, 0, 2, 13, 57, 146, 132, 54, 11, 4, 1, 0],
       "taxonId": 50147,
+      "bugguide": "2591",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Halloween pennant",
@@ -316,6 +327,7 @@ window.GUIDE_DATA = {
       "records": 270,
       "months": [1, 12, 146, 109, 2, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 103927,
+      "bugguide": "27364",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Blue corporal",
@@ -337,6 +349,7 @@ window.GUIDE_DATA = {
       "records": 264,
       "months": [0, 0, 0, 0, 4, 7, 56, 76, 56, 44, 20, 1],
       "taxonId": 108344,
+      "bugguide": "8933",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Pantala flavescens",
@@ -358,6 +371,7 @@ window.GUIDE_DATA = {
       "records": 234,
       "months": [0, 0, 0, 7, 60, 62, 68, 32, 6, 0, 0, 0],
       "taxonId": 104571,
+      "bugguide": "3825",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Libellula auripennis",
@@ -383,6 +397,7 @@ window.GUIDE_DATA = {
       "records": 233,
       "months": [0, 2, 44, 51, 52, 45, 24, 10, 5, 0, 0, 0],
       "taxonId": 100034,
+      "bugguide": "2584",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Epiaeschna heros",
@@ -404,6 +419,7 @@ window.GUIDE_DATA = {
       "records": 221,
       "months": [0, 0, 4, 22, 14, 17, 19, 24, 57, 47, 17, 0],
       "taxonId": 52865,
+      "bugguide": "3821",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Black saddlebags",
@@ -428,6 +444,7 @@ window.GUIDE_DATA = {
       "records": 206,
       "months": [2, 1, 25, 15, 5, 0, 0, 0, 0, 54, 83, 23],
       "taxonId": 68138,
+      "bugguide": "6538",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Variegated meadowhawk",
@@ -449,6 +466,7 @@ window.GUIDE_DATA = {
       "records": 176,
       "months": [0, 0, 3, 45, 25, 36, 26, 16, 21, 4, 0, 0],
       "taxonId": 100391,
+      "bugguide": "3826",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Erythrodiplax berenice",
@@ -470,6 +488,7 @@ window.GUIDE_DATA = {
       "records": 174,
       "months": [0, 0, 0, 17, 58, 37, 34, 19, 7, 3, 0, 0],
       "taxonId": 96907,
+      "bugguide": "594",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Celithemis fasciata",
@@ -491,6 +510,7 @@ window.GUIDE_DATA = {
       "records": 170,
       "months": [0, 0, 7, 20, 32, 33, 18, 26, 16, 9, 3, 6],
       "taxonId": 100403,
+      "bugguide": "590",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Erythrodiplax minuscula",
@@ -516,6 +536,7 @@ window.GUIDE_DATA = {
       "records": 145,
       "months": [0, 0, 0, 1, 10, 38, 42, 45, 7, 2, 0, 0],
       "taxonId": 94282,
+      "bugguide": "28713",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Aphylla williamsoni",
@@ -537,6 +558,7 @@ window.GUIDE_DATA = {
       "records": 121,
       "months": [1, 2, 3, 5, 2, 13, 15, 27, 15, 29, 9, 0],
       "taxonId": 114314,
+      "bugguide": "6415",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Red-mantled saddlebags",
@@ -558,6 +580,7 @@ window.GUIDE_DATA = {
       "records": 116,
       "months": [0, 0, 3, 40, 30, 9, 12, 17, 3, 2, 0, 0],
       "taxonId": 63160,
+      "bugguide": "595",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Celithemis elisa",
@@ -583,6 +606,7 @@ window.GUIDE_DATA = {
       "records": 105,
       "months": [0, 0, 0, 5, 21, 35, 30, 10, 3, 1, 0, 0],
       "taxonId": 104576,
+      "bugguide": "4087",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Libellula flavida",
@@ -629,6 +653,7 @@ window.GUIDE_DATA = {
       "records": 99,
       "months": [1, 0, 1, 8, 24, 14, 14, 10, 13, 11, 3, 0],
       "taxonId": 68229,
+      "bugguide": "3828",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Tramea carolina",
@@ -650,6 +675,7 @@ window.GUIDE_DATA = {
       "records": 95,
       "months": [1, 0, 6, 8, 23, 25, 18, 6, 3, 2, 1, 2],
       "taxonId": 110625,
+      "bugguide": "573",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Progomphus obscurus",
@@ -696,6 +722,7 @@ window.GUIDE_DATA = {
       "records": 88,
       "months": [0, 0, 2, 25, 22, 12, 8, 6, 11, 2, 0, 0],
       "taxonId": 98538,
+      "bugguide": "3991",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Coryphaeschna ingens",
@@ -721,6 +748,7 @@ window.GUIDE_DATA = {
       "records": 85,
       "months": [0, 0, 1, 9, 22, 36, 13, 4, 0, 0, 0, 0],
       "taxonId": 100215,
+      "bugguide": "4057",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Epitheca princeps",
@@ -746,6 +774,7 @@ window.GUIDE_DATA = {
       "records": 83,
       "months": [0, 0, 0, 0, 17, 34, 17, 13, 2, 0, 0, 0],
       "taxonId": 47934,
+      "bugguide": "586",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Widow skimmer",
@@ -767,6 +796,7 @@ window.GUIDE_DATA = {
       "records": 83,
       "months": [0, 0, 12, 23, 31, 12, 4, 0, 0, 1, 0, 0],
       "taxonId": 113722,
+      "bugguide": "4019",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Tachopteryx",
@@ -788,6 +818,7 @@ window.GUIDE_DATA = {
       "records": 79,
       "months": [0, 1, 14, 40, 13, 8, 3, 0, 0, 0, 0, 0],
       "taxonId": 104585,
+      "bugguide": "4085",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Libellula semifasciata",
@@ -829,6 +860,7 @@ window.GUIDE_DATA = {
       "records": 75,
       "months": [0, 0, 0, 3, 12, 15, 20, 21, 4, 0, 0, 0],
       "taxonId": 52584,
+      "bugguide": "25585",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Pantala hymenaea",
@@ -854,6 +886,7 @@ window.GUIDE_DATA = {
       "records": 67,
       "months": [0, 1, 15, 17, 8, 14, 5, 5, 1, 0, 0, 1],
       "taxonId": 106623,
+      "bugguide": "18152",
       "status": {"iucn": "LC"}
     },
     "marl_pennant": {
@@ -870,6 +903,7 @@ window.GUIDE_DATA = {
       "records": 63,
       "months": [0, 0, 0, 1, 9, 7, 15, 5, 15, 11, 0, 0],
       "taxonId": 104993,
+      "bugguide": "18786",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Macrodiplax balteata",
@@ -891,6 +925,7 @@ window.GUIDE_DATA = {
       "records": 58,
       "months": [0, 0, 1, 2, 3, 6, 5, 8, 10, 20, 3, 0],
       "taxonId": 105699,
+      "bugguide": "72020",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Miathyria marcella",
@@ -916,6 +951,7 @@ window.GUIDE_DATA = {
       "records": 55,
       "months": [0, 0, 0, 0, 9, 17, 22, 6, 1, 0, 0, 0],
       "taxonId": 94273,
+      "bugguide": "61133",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Aphylla angustifolia",
@@ -982,6 +1018,7 @@ window.GUIDE_DATA = {
       "records": 52,
       "months": [0, 0, 0, 0, 5, 12, 5, 15, 8, 7, 0, 0],
       "taxonId": 95982,
+      "bugguide": "27006",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Brachymesia furcata",
@@ -1007,6 +1044,7 @@ window.GUIDE_DATA = {
       "records": 52,
       "months": [0, 0, 0, 0, 11, 22, 16, 2, 0, 0, 0, 2],
       "taxonId": 99609,
+      "bugguide": "6388",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Dromogomphus spinosus",
@@ -1028,6 +1066,7 @@ window.GUIDE_DATA = {
       "records": 48,
       "months": [0, 0, 0, 0, 3, 2, 3, 4, 5, 15, 15, 1],
       "taxonId": 113498,
+      "bugguide": "593",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Sympetrum ambiguum",
@@ -1053,6 +1092,7 @@ window.GUIDE_DATA = {
       "records": 47,
       "months": [0, 0, 0, 7, 25, 15, 0, 0, 0, 0, 0, 0],
       "taxonId": 104575,
+      "bugguide": "600",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Libellula cyanea",
@@ -1078,6 +1118,7 @@ window.GUIDE_DATA = {
       "records": 46,
       "months": [4, 1, 1, 1, 14, 6, 2, 11, 3, 1, 1, 1],
       "taxonId": 105034,
+      "bugguide": "18213",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Macromia illinoiensis",
@@ -1124,6 +1165,7 @@ window.GUIDE_DATA = {
       "records": 44,
       "months": [1, 0, 2, 2, 10, 6, 5, 9, 0, 2, 1, 6],
       "taxonId": 102006,
+      "bugguide": "17837",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Dragonhunter",
@@ -1145,6 +1187,7 @@ window.GUIDE_DATA = {
       "records": 44,
       "months": [0, 0, 1, 0, 2, 11, 16, 9, 5, 0, 0, 0],
       "taxonId": 113407,
+      "bugguide": "5568",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Stylurus plagiatus",
@@ -1166,6 +1209,7 @@ window.GUIDE_DATA = {
       "records": 43,
       "months": [0, 0, 1, 2, 17, 10, 6, 7, 0, 0, 0, 0],
       "taxonId": 94624,
+      "bugguide": "10864",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Jade clubtail",
@@ -1207,6 +1251,7 @@ window.GUIDE_DATA = {
       "records": 42,
       "months": [1, 0, 2, 0, 15, 6, 5, 7, 0, 1, 1, 4],
       "taxonId": 95958,
+      "bugguide": "4302",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Boyeria vinosa",
@@ -1228,6 +1273,7 @@ window.GUIDE_DATA = {
       "records": 38,
       "months": [0, 0, 0, 3, 8, 9, 9, 8, 1, 0, 0, 0],
       "taxonId": 81943,
+      "bugguide": "4090",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Libellula axilena",
@@ -1253,6 +1299,7 @@ window.GUIDE_DATA = {
       "records": 38,
       "months": [0, 0, 0, 0, 7, 9, 9, 9, 2, 0, 0, 2],
       "taxonId": 105049,
+      "bugguide": "39700",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Macromia taeniolata",
@@ -1274,6 +1321,7 @@ window.GUIDE_DATA = {
       "records": 36,
       "months": [0, 0, 0, 8, 18, 8, 2, 0, 0, 0, 0, 0],
       "taxonId": 94622,
+      "bugguide": "115486",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Arigomphus maxwelli",
@@ -1295,6 +1343,7 @@ window.GUIDE_DATA = {
       "records": 34,
       "months": [0, 0, 26, 7, 1, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 107652,
+      "bugguide": "43534",
       "status": {"iucn": "NT", "louisiana": "S1"},
       "wiki": {
         "title": "Ophiogomphus australis",
@@ -1316,6 +1365,7 @@ window.GUIDE_DATA = {
       "records": 30,
       "months": [0, 0, 0, 0, 2, 3, 15, 7, 3, 0, 0, 0],
       "taxonId": 96905,
+      "bugguide": "11204",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Amanda's pennant",
@@ -1357,6 +1407,7 @@ window.GUIDE_DATA = {
       "records": 27,
       "months": [0, 2, 16, 9, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 100212,
+      "bugguide": "10646",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Common baskettail",
@@ -1378,6 +1429,7 @@ window.GUIDE_DATA = {
       "records": 26,
       "months": [0, 0, 1, 0, 8, 7, 3, 2, 0, 0, 4, 1],
       "taxonId": 113402,
+      "bugguide": "28387",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Stylurus laurae",

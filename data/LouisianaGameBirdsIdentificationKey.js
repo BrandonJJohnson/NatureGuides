@@ -23,7 +23,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
-  "resources": ["ebird", "allaboutbirds", "macaulay"],
+  "resources": ["ebird", "ebirdmap", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Game Birds",
     "description": "Quail, turkey, and doves — identify all 7 Louisiana game bird species, including the introduced Eurasian Collared-Dove.",

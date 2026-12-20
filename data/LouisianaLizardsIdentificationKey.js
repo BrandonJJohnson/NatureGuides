@@ -32,6 +32,9 @@ window.GUIDE_DATA = {
     "description": "Work through habitats and features to identify any of the 14 lizard and skink species native to Louisiana.",
     "cover": "green_anole"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-19",
+  "monthBaseline": [28995, 35923, 80745, 156117, 96650, 69783, 73261, 64224, 62565, 67935, 46700, 34712],
   "species": {
     "green_anole": {
       "name": "Green Anole",
@@ -48,6 +51,7 @@ window.GUIDE_DATA = {
       "habitats": ["Trees and shrubs", "Garden vegetation", "Forest edges", "Structural surfaces"],
       "groups": ["native"],
       "records": 8200,
+      "months": [145, 366, 1224, 1872, 910, 617, 532, 506, 478, 534, 330, 217],
       "taxonId": 36514,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -73,6 +77,7 @@ window.GUIDE_DATA = {
       "groups": ["introduced"],
       "introduced": true,
       "records": 2100,
+      "months": [68, 77, 269, 476, 443, 291, 369, 313, 315, 379, 197, 147],
       "taxonId": 116461,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -102,6 +107,7 @@ window.GUIDE_DATA = {
       "note": "Found in central and eastern Louisiana parishes. Nearly identical to Prairie Lizard (S. consobrinus) — range is the most reliable separator in the field.",
       "groups": ["native"],
       "records": 620,
+      "months": [3, 34, 89, 150, 82, 74, 48, 60, 70, 82, 43, 5],
       "taxonId": 1690776,
       "wiki": {
         "title": "Eastern fence lizard",
@@ -130,6 +136,7 @@ window.GUIDE_DATA = {
       "note": "The western counterpart to the Eastern Fence Lizard, replacing it west of the Atchafalaya Basin. Previously lumped with S. undulatus; now a recognized separate species. Nearly impossible to separate from Eastern Fence Lizard without knowing the location.",
       "groups": ["native"],
       "records": 652,
+      "months": [3, 30, 80, 132, 76, 67, 46, 58, 69, 79, 42, 4],
       "taxonId": 146413,
       "status": {"louisiana": "S5"},
       "wiki": {
@@ -158,6 +165,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["native"],
       "records": 680,
+      "months": [0, 0, 3, 19, 36, 30, 14, 13, 6, 6, 0, 0],
       "taxonId": 717858,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -181,6 +189,7 @@ window.GUIDE_DATA = {
       "habitats": ["Mature hardwood forest", "Tree trunks and canopy", "Forest edges", "Near water"],
       "groups": ["native", "skink"],
       "records": 480,
+      "months": [2, 9, 70, 275, 104, 27, 19, 16, 11, 6, 3, 2],
       "taxonId": 73792,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -204,6 +213,7 @@ window.GUIDE_DATA = {
       "habitats": ["Forest floor", "Under logs and rocks", "Rocky outcrops", "Moist mixed woodland"],
       "groups": ["native", "skink"],
       "records": 390,
+      "months": [14, 39, 150, 202, 96, 47, 71, 54, 47, 35, 13, 6],
       "taxonId": 73788,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -228,6 +238,7 @@ window.GUIDE_DATA = {
       "note": "Best distinguished from Five-lined Skink by the fading mid-dorsal stripe on the neck. Range overlaps extensively across Louisiana and field separation is challenging.",
       "groups": ["native", "skink"],
       "records": 95,
+      "months": [0, 1, 3, 7, 0, 1, 2, 3, 1, 0, 0, 1],
       "taxonId": 73790,
       "status": {"iucn": "LC", "louisiana": "S4"},
       "wiki": {
@@ -256,6 +267,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["native", "skink", "small"],
       "records": 720,
+      "months": [53, 91, 236, 333, 123, 97, 98, 118, 105, 94, 83, 48],
       "taxonId": 60349,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -280,6 +292,7 @@ window.GUIDE_DATA = {
       "note": "Rare and rarely observed in Louisiana. Most records are from north-central parishes. Report any sightings via iNaturalist.",
       "groups": ["native", "skink", "rare"],
       "records": 12,
+      "months": [1, 0, 6, 0, 0, 0, 0, 1, 0, 0, 0, 0],
       "taxonId": 73781,
       "status": {"louisiana": "S3", "iucn": "LC"},
       "wiki": {
@@ -304,6 +317,7 @@ window.GUIDE_DATA = {
       "note": "Most commonly confused with snakes. Definitive field marks: moveable eyelids (snakes cannot blink), visible ear opening, and the lateral groove along each side.",
       "groups": ["native", "glass"],
       "records": 240,
+      "months": [1, 2, 4, 21, 12, 5, 2, 3, 3, 2, 6, 2],
       "taxonId": 31981,
       "status": {"louisiana": "S3", "iucn": "LC"},
       "wiki": {
@@ -332,6 +346,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["native", "glass"],
       "records": 90,
+      "months": [0, 1, 2, 8, 1, 0, 1, 1, 0, 2, 3, 0],
       "taxonId": 31991,
       "status": {"louisiana": "S3", "iucn": "LC"},
       "wiki": {
@@ -362,6 +377,7 @@ window.GUIDE_DATA = {
       "groups": ["introduced"],
       "introduced": true,
       "records": 1900,
+      "months": [24, 46, 84, 197, 143, 123, 137, 183, 188, 137, 65, 19],
       "taxonId": 34435,
       "status": {"iucn": "LC", "louisiana": "SNA"},
       "wiki": {
@@ -392,6 +408,7 @@ window.GUIDE_DATA = {
       "groups": ["introduced"],
       "introduced": true,
       "records": 1214,
+      "months": [55, 35, 230, 118, 64, 104, 99, 131, 99, 115, 317, 62],
       "taxonId": 34517,
       "status": {"iucn": "LC"},
       "wiki": {

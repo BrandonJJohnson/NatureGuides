@@ -27,7 +27,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 47928, "placeId": 27},
-  "resources": ["bugguide"],
+  "resources": ["bugguide", "bugguidela"],
   "card": {
     "title": "Damselflies",
     "description": "Identify 32 species of Louisiana damselflies with a step-by-step key, photo gallery, and iNaturalist records.",
@@ -55,6 +55,7 @@ window.GUIDE_DATA = {
       "records": 1054,
       "months": [17, 89, 228, 183, 161, 127, 79, 57, 44, 39, 20, 10],
       "taxonId": 103498,
+      "bugguide": "604",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Ischnura posita",
@@ -80,6 +81,7 @@ window.GUIDE_DATA = {
       "records": 981,
       "months": [3, 12, 69, 136, 188, 187, 108, 76, 67, 89, 40, 6],
       "taxonId": 70191,
+      "bugguide": "607",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Rambur's forktail",
@@ -101,6 +103,7 @@ window.GUIDE_DATA = {
       "records": 481,
       "months": [1, 0, 34, 155, 116, 64, 56, 30, 20, 5, 0, 0],
       "taxonId": 84481,
+      "bugguide": "601",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Ebony jewelwing",
@@ -122,6 +125,7 @@ window.GUIDE_DATA = {
       "records": 382,
       "months": [3, 13, 43, 81, 61, 58, 44, 23, 20, 25, 6, 5],
       "taxonId": 103494,
+      "bugguide": "597",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Citrine forktail",
@@ -143,6 +147,7 @@ window.GUIDE_DATA = {
       "records": 328,
       "months": [0, 0, 10, 75, 89, 56, 48, 27, 19, 4, 0, 0],
       "taxonId": 94575,
+      "bugguide": "14911",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Argia tibialis",
@@ -164,6 +169,7 @@ window.GUIDE_DATA = {
       "records": 184,
       "months": [0, 0, 0, 24, 34, 43, 34, 21, 20, 6, 2, 0],
       "taxonId": 47975,
+      "bugguide": "2642",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Blue-fronted dancer",
@@ -185,6 +191,7 @@ window.GUIDE_DATA = {
       "records": 140,
       "months": [0, 3, 33, 40, 18, 10, 7, 6, 9, 11, 3, 0],
       "taxonId": 99924,
+      "bugguide": "583",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Orange bluet",
@@ -210,6 +217,7 @@ window.GUIDE_DATA = {
       "records": 111,
       "months": [0, 0, 0, 0, 4, 8, 74, 8, 3, 10, 3, 1],
       "taxonId": 102672,
+      "bugguide": "11324",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Hetaerina titia",
@@ -231,6 +239,7 @@ window.GUIDE_DATA = {
       "records": 95,
       "months": [0, 0, 0, 5, 8, 18, 26, 21, 15, 1, 1, 0],
       "taxonId": 94557,
+      "bugguide": "2640",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Powdered dancer",
@@ -252,6 +261,7 @@ window.GUIDE_DATA = {
       "records": 70,
       "months": [0, 1, 4, 3, 9, 8, 15, 10, 3, 10, 4, 3],
       "taxonId": 99897,
+      "bugguide": "596",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Familiar bluet",
@@ -273,6 +283,7 @@ window.GUIDE_DATA = {
       "records": 69,
       "months": [0, 1, 13, 13, 8, 1, 8, 4, 7, 7, 6, 1],
       "taxonId": 104419,
+      "bugguide": "43386",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Lestes australis",
@@ -294,6 +305,7 @@ window.GUIDE_DATA = {
       "records": 54,
       "months": [0, 0, 2, 24, 5, 10, 4, 3, 3, 3, 0, 0],
       "taxonId": 94538,
+      "bugguide": "4092",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Argia bipunctulata",
@@ -315,6 +327,7 @@ window.GUIDE_DATA = {
       "records": 51,
       "months": [0, 0, 8, 26, 6, 3, 2, 5, 1, 0, 0, 0],
       "taxonId": 96485,
+      "bugguide": "10731",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Calopteryx dimidiata",
@@ -336,6 +349,7 @@ window.GUIDE_DATA = {
       "records": 48,
       "months": [0, 0, 6, 13, 12, 8, 2, 1, 1, 5, 0, 0],
       "taxonId": 99908,
+      "bugguide": "18244",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Enallagma durum",
@@ -357,6 +371,7 @@ window.GUIDE_DATA = {
       "records": 47,
       "months": [1, 0, 1, 4, 20, 10, 2, 4, 5, 0, 0, 0],
       "taxonId": 113832,
+      "bugguide": "19138",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Duckweed firetail",
@@ -378,6 +393,7 @@ window.GUIDE_DATA = {
       "records": 32,
       "months": [0, 1, 0, 8, 6, 7, 3, 5, 1, 1, 0, 0],
       "taxonId": 94571,
+      "bugguide": "2641",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Argia sedula",
@@ -399,6 +415,7 @@ window.GUIDE_DATA = {
       "records": 31,
       "months": [0, 1, 0, 3, 2, 4, 5, 5, 4, 3, 4, 0],
       "taxonId": 104432,
+      "bugguide": "39124",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Lestes forficula",
@@ -420,6 +437,7 @@ window.GUIDE_DATA = {
       "records": 29,
       "months": [0, 0, 4, 6, 7, 4, 3, 4, 1, 0, 0, 0],
       "taxonId": 94545,
+      "bugguide": "584",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Variable dancer",
@@ -441,6 +459,7 @@ window.GUIDE_DATA = {
       "records": 28,
       "months": [0, 0, 1, 5, 0, 6, 5, 3, 2, 6, 0, 0],
       "taxonId": 51761,
+      "bugguide": "2593",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "American rubyspot",
@@ -462,6 +481,7 @@ window.GUIDE_DATA = {
       "records": 26,
       "months": [0, 0, 0, 3, 1, 10, 5, 3, 4, 0, 0, 0],
       "taxonId": 103495,
+      "bugguide": "18246",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Ischnura kellicotti",
@@ -483,6 +503,7 @@ window.GUIDE_DATA = {
       "records": 26,
       "months": [0, 0, 0, 4, 13, 4, 1, 3, 1, 0, 0, 0],
       "taxonId": 106652,
+      "bugguide": "43567",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Nehalennia integricollis",
@@ -504,6 +525,7 @@ window.GUIDE_DATA = {
       "records": 23,
       "months": [0, 0, 3, 16, 4, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 99905,
+      "bugguide": "3536",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Enallagma divagans",
@@ -525,6 +547,7 @@ window.GUIDE_DATA = {
       "records": 21,
       "months": [0, 0, 0, 1, 6, 2, 3, 2, 2, 5, 0, 0],
       "taxonId": 104464,
+      "bugguide": "2944",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Lestes vigilax",
@@ -546,6 +569,7 @@ window.GUIDE_DATA = {
       "records": 17,
       "months": [0, 1, 6, 5, 1, 1, 3, 0, 0, 0, 0, 0],
       "taxonId": 103499,
+      "bugguide": "9226",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Ischnura prognata",
@@ -567,6 +591,7 @@ window.GUIDE_DATA = {
       "records": 14,
       "months": [0, 0, 4, 4, 2, 1, 2, 0, 1, 0, 0, 0],
       "taxonId": 50176,
+      "bugguide": "6505",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Enallagma vesperum",
@@ -588,6 +613,7 @@ window.GUIDE_DATA = {
       "records": 14,
       "months": [0, 0, 0, 2, 7, 0, 3, 1, 0, 1, 0, 0],
       "taxonId": 99906,
+      "bugguide": "6525",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Enallagma doubledayi",
@@ -609,6 +635,7 @@ window.GUIDE_DATA = {
       "records": 14,
       "months": [0, 0, 1, 9, 3, 0, 1, 0, 0, 0, 0, 0],
       "taxonId": 99912,
+      "bugguide": "7572",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Enallagma geminatum",
@@ -630,6 +657,7 @@ window.GUIDE_DATA = {
       "records": 12,
       "months": [0, 0, 0, 5, 1, 2, 2, 2, 0, 0, 0, 0],
       "taxonId": 99907,
+      "bugguide": "43627",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Enallagma dubium",
@@ -651,6 +679,7 @@ window.GUIDE_DATA = {
       "records": 9,
       "months": [0, 0, 0, 4, 5, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 99902,
+      "bugguide": "43625",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Enallagma daeckii",
@@ -672,6 +701,7 @@ window.GUIDE_DATA = {
       "records": 9,
       "months": [0, 0, 0, 0, 1, 0, 0, 7, 1, 0, 0, 0],
       "taxonId": 99911,
+      "bugguide": "10949",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Stream bluet",
@@ -693,6 +723,7 @@ window.GUIDE_DATA = {
       "records": 7,
       "months": [0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 106651,
+      "bugguide": "18228",
       "status": {"iucn": "LC", "louisiana": "S1"},
       "wiki": {
         "title": "Nehalennia gracilis",
@@ -714,6 +745,7 @@ window.GUIDE_DATA = {
       "records": 5,
       "months": [0, 0, 0, 1, 1, 0, 1, 2, 0, 0, 0, 0],
       "taxonId": 99892,
+      "bugguide": "6468",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Double-striped bluet",

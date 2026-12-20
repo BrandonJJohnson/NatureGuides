@@ -31,7 +31,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 47224, "placeId": 27},
-  "resources": ["bamona", "bugguide"],
+  "resources": ["bamona", "bugguide", "bugguidela"],
   "card": {
     "title": "Butterflies",
     "description": "From swallowtails and fritillaries to hairstreaks and the many small skippers, identify 101 of Louisiana's regularly occurring butterflies.",
@@ -62,6 +62,7 @@ window.GUIDE_DATA = {
       "records": 900,
       "months": [2, 3, 70, 175, 155, 63, 116, 142, 173, 82, 8, 0],
       "taxonId": 49972,
+      "bugguide": "412",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Battus philenor",
@@ -90,6 +91,7 @@ window.GUIDE_DATA = {
       "records": 1602,
       "months": [19, 43, 105, 268, 449, 399, 198, 118, 37, 12, 4, 6],
       "taxonId": 58523,
+      "bugguide": "2636",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Papilio polyxenes",
@@ -145,6 +147,7 @@ window.GUIDE_DATA = {
       "records": 1080,
       "months": [1, 14, 129, 101, 120, 127, 170, 256, 224, 52, 14, 6],
       "taxonId": 58525,
+      "bugguide": "2648",
       "wiki": {
         "title": "Papilio troilus",
         "url": "https://en.wikipedia.org/wiki/Papilio_troilus",
@@ -172,6 +175,7 @@ window.GUIDE_DATA = {
       "records": 413,
       "months": [0, 1, 55, 105, 27, 66, 54, 57, 54, 31, 2, 1],
       "taxonId": 68232,
+      "bugguide": "3489",
       "wiki": {
         "title": "Papilio palamedes",
         "url": "https://en.wikipedia.org/wiki/Papilio_palamedes",
@@ -225,6 +229,7 @@ window.GUIDE_DATA = {
       "records": 228,
       "months": [0, 4, 55, 46, 56, 27, 22, 24, 7, 0, 1, 0],
       "taxonId": 83086,
+      "bugguide": "3101",
       "wiki": {
         "title": "Eurytides marcellus",
         "url": "https://en.wikipedia.org/wiki/Eurytides_marcellus",
@@ -279,6 +284,7 @@ window.GUIDE_DATA = {
       "records": 66,
       "months": [1, 0, 0, 1, 0, 0, 3, 4, 13, 27, 10, 7],
       "taxonId": 49766,
+      "bugguide": "533",
       "wiki": {
         "title": "Heliconius charithonia",
         "url": "https://en.wikipedia.org/wiki/Heliconius_charithonia",
@@ -306,6 +312,7 @@ window.GUIDE_DATA = {
       "records": 342,
       "months": [3, 4, 12, 34, 43, 55, 29, 25, 55, 73, 35, 3],
       "taxonId": 68244,
+      "bugguide": "400",
       "wiki": {
         "title": "Euptoieta claudia",
         "url": "https://en.wikipedia.org/wiki/Euptoieta_claudia",
@@ -333,6 +340,7 @@ window.GUIDE_DATA = {
       "records": 2,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0],
       "taxonId": 50073,
+      "bugguide": "6358",
       "wiki": {
         "title": "Dryas iulia",
         "url": "https://en.wikipedia.org/wiki/Dryas_iulia",
@@ -361,6 +369,7 @@ window.GUIDE_DATA = {
       "records": 12,
       "months": [1, 0, 0, 1, 3, 3, 0, 0, 0, 1, 2, 1],
       "taxonId": 55626,
+      "bugguide": "3259",
       "wiki": {
         "title": "Pieris rapae",
         "url": "https://en.wikipedia.org/wiki/Pieris_rapae",
@@ -388,6 +397,7 @@ window.GUIDE_DATA = {
       "records": 73,
       "months": [1, 1, 2, 16, 13, 23, 8, 3, 1, 4, 3, 0],
       "taxonId": 59119,
+      "bugguide": "3557",
       "status": {"louisiana": "S4"},
       "wiki": {
         "title": "Pontia protodice",
@@ -415,6 +425,7 @@ window.GUIDE_DATA = {
       "records": 67,
       "months": [6, 0, 4, 34, 13, 9, 3, 2, 2, 4, 0, 0],
       "taxonId": 51536,
+      "bugguide": "3555",
       "wiki": {
         "title": "Ascia",
         "url": "https://en.wikipedia.org/wiki/Ascia",
@@ -441,6 +452,7 @@ window.GUIDE_DATA = {
       "records": 128,
       "months": [0, 33, 93, 3, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 69844,
+      "bugguide": "3545",
       "wiki": {
         "title": "Anthocharis midea",
         "url": "https://en.wikipedia.org/wiki/Anthocharis_midea",
@@ -468,6 +480,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 58531,
+      "bugguide": "12864",
       "wiki": {
         "title": "Colias philodice",
         "url": "https://en.wikipedia.org/wiki/Colias_philodice",
@@ -495,6 +508,7 @@ window.GUIDE_DATA = {
       "records": 155,
       "months": [1, 9, 19, 52, 31, 13, 6, 2, 4, 14, 9, 0],
       "taxonId": 58532,
+      "bugguide": "3248",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Colias eurytheme",
@@ -523,6 +537,7 @@ window.GUIDE_DATA = {
       "records": 989,
       "months": [42, 42, 59, 36, 21, 31, 97, 183, 194, 211, 104, 67],
       "taxonId": 48550,
+      "bugguide": "501",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Phoebis sennae",
@@ -551,6 +566,7 @@ window.GUIDE_DATA = {
       "records": 3,
       "months": [0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0],
       "taxonId": 133416,
+      "bugguide": "3478",
       "wiki": {
         "title": "Phoebis philea",
         "url": "https://en.wikipedia.org/wiki/Phoebis_philea",
@@ -604,6 +620,7 @@ window.GUIDE_DATA = {
       "records": 681,
       "months": [8, 4, 0, 7, 29, 53, 117, 115, 168, 176, 84, 32],
       "taxonId": 58530,
+      "bugguide": "3816",
       "wiki": {
         "title": "Eurema lisa",
         "url": "https://en.wikipedia.org/wiki/Eurema_lisa",
@@ -630,6 +647,7 @@ window.GUIDE_DATA = {
       "records": 100,
       "months": [1, 0, 0, 7, 6, 6, 14, 8, 15, 39, 24, 1],
       "taxonId": 51773,
+      "bugguide": "10773",
       "wiki": {
         "title": "Nathalis iole",
         "url": "https://en.wikipedia.org/wiki/Nathalis_iole",
@@ -656,6 +674,7 @@ window.GUIDE_DATA = {
       "records": 51,
       "months": [0, 2, 3, 1, 4, 4, 8, 11, 16, 10, 4, 0],
       "taxonId": 129362,
+      "bugguide": "28273",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Zerene cesonia",
@@ -684,6 +703,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 55655,
+      "bugguide": "3817",
       "wiki": {
         "title": "Lycaena phlaeas",
         "url": "https://en.wikipedia.org/wiki/Lycaena_phlaeas",
@@ -710,6 +730,7 @@ window.GUIDE_DATA = {
       "records": 102,
       "months": [1, 0, 3, 10, 7, 7, 7, 8, 26, 30, 6, 1],
       "taxonId": 59128,
+      "bugguide": "2844",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Great purple hairstreak",
@@ -737,6 +758,7 @@ window.GUIDE_DATA = {
       "records": 1030,
       "months": [3, 48, 192, 67, 133, 113, 174, 78, 103, 134, 34, 6],
       "taxonId": 122281,
+      "bugguide": "575",
       "wiki": {
         "title": "Red-banded hairstreak",
         "url": "https://en.wikipedia.org/wiki/Red-banded_hairstreak",
@@ -764,6 +786,7 @@ window.GUIDE_DATA = {
       "records": 902,
       "months": [7, 11, 39, 68, 98, 105, 143, 144, 162, 184, 8, 4],
       "taxonId": 50931,
+      "bugguide": "579",
       "wiki": {
         "title": "Gray hairstreak",
         "url": "https://en.wikipedia.org/wiki/Gray_hairstreak",
@@ -790,6 +813,7 @@ window.GUIDE_DATA = {
       "records": 14,
       "months": [0, 1, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 127303,
+      "bugguide": "3570",
       "wiki": {
         "title": "Callophrys henrici",
         "url": "https://en.wikipedia.org/wiki/Callophrys_henrici",
@@ -816,6 +840,7 @@ window.GUIDE_DATA = {
       "records": 38,
       "months": [0, 0, 17, 3, 2, 3, 8, 4, 2, 0, 0, 0],
       "taxonId": 84239,
+      "bugguide": "3030",
       "wiki": {
         "title": "Callophrys gryneus",
         "url": "https://en.wikipedia.org/wiki/Callophrys_gryneus",
@@ -842,6 +867,7 @@ window.GUIDE_DATA = {
       "records": 59,
       "months": [1, 2, 3, 11, 10, 6, 9, 5, 8, 9, 0, 0],
       "taxonId": 127490,
+      "bugguide": "13876",
       "wiki": {
         "title": "Parrhasius m-album",
         "url": "https://en.wikipedia.org/wiki/Parrhasius_m-album",
@@ -869,6 +895,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 198804,
+      "bugguide": "4115",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Satyrium titus",
@@ -896,6 +923,7 @@ window.GUIDE_DATA = {
       "records": 37,
       "months": [0, 0, 1, 19, 17, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 58539,
+      "bugguide": "587",
       "wiki": {
         "title": "Satyrium calanus",
         "url": "https://en.wikipedia.org/wiki/Satyrium_calanus",
@@ -922,6 +950,7 @@ window.GUIDE_DATA = {
       "records": 17,
       "months": [0, 0, 3, 4, 1, 2, 0, 6, 1, 1, 0, 0],
       "taxonId": 81729,
+      "bugguide": "467",
       "wiki": {
         "title": "Feniseca",
         "url": "https://en.wikipedia.org/wiki/Feniseca",
@@ -948,6 +977,7 @@ window.GUIDE_DATA = {
       "records": 58,
       "months": [0, 2, 7, 3, 10, 4, 6, 5, 9, 13, 3, 0],
       "taxonId": 215703,
+      "bugguide": "6529",
       "wiki": {
         "title": "Calephelis virginiensis",
         "url": "https://en.wikipedia.org/wiki/Calephelis_virginiensis",
@@ -1003,6 +1033,7 @@ window.GUIDE_DATA = {
       "records": 6,
       "months": [0, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 58556,
+      "bugguide": "16420",
       "wiki": {
         "title": "Celastrina ladon",
         "url": "https://en.wikipedia.org/wiki/Celastrina_ladon",
@@ -1031,6 +1062,7 @@ window.GUIDE_DATA = {
       "records": 57,
       "months": [0, 0, 2, 3, 25, 10, 6, 9, 7, 0, 0, 0],
       "taxonId": 82792,
+      "bugguide": "6797",
       "wiki": {
         "title": "Celastrina neglecta",
         "url": "https://en.wikipedia.org/wiki/Celastrina_neglecta",
@@ -1058,6 +1090,7 @@ window.GUIDE_DATA = {
       "records": 31,
       "months": [0, 0, 0, 0, 0, 0, 6, 3, 15, 35, 14, 3],
       "taxonId": 69940,
+      "bugguide": "2703",
       "wiki": {
         "title": "Hemiargus ceraunus",
         "url": "https://en.wikipedia.org/wiki/Hemiargus_ceraunus",
@@ -1085,6 +1118,7 @@ window.GUIDE_DATA = {
       "records": 4,
       "months": [0, 0, 0, 0, 2, 1, 0, 0, 0, 1, 0, 0],
       "taxonId": 118914,
+      "bugguide": "12870",
       "wiki": {
         "title": "Echinargus",
         "url": "https://en.wikipedia.org/wiki/Echinargus",
@@ -1113,6 +1147,7 @@ window.GUIDE_DATA = {
       "records": 864,
       "months": [1, 0, 41, 98, 114, 126, 153, 210, 140, 53, 9, 0],
       "taxonId": 58585,
+      "bugguide": "38193",
       "wiki": {
         "title": "Limenitis arthemis",
         "url": "https://en.wikipedia.org/wiki/Limenitis_arthemis",
@@ -1141,6 +1176,7 @@ window.GUIDE_DATA = {
       "records": 1187,
       "months": [0, 0, 27, 84, 108, 132, 186, 229, 286, 226, 68, 7],
       "taxonId": 58586,
+      "bugguide": "548",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Viceroy (butterfly)",
@@ -1170,6 +1206,7 @@ window.GUIDE_DATA = {
       "records": 587,
       "months": [0, 0, 2, 37, 103, 128, 104, 129, 95, 49, 2, 0],
       "taxonId": 68264,
+      "bugguide": "3533",
       "wiki": {
         "title": "Asterocampa celtis",
         "url": "https://en.wikipedia.org/wiki/Asterocampa_celtis",
@@ -1198,6 +1235,7 @@ window.GUIDE_DATA = {
       "records": 451,
       "months": [0, 0, 0, 17, 43, 29, 121, 117, 112, 47, 1, 0],
       "taxonId": 58587,
+      "bugguide": "2646",
       "wiki": {
         "title": "Asterocampa clyton",
         "url": "https://en.wikipedia.org/wiki/Asterocampa_clyton",
@@ -1225,6 +1263,7 @@ window.GUIDE_DATA = {
       "records": 206,
       "months": [0, 7, 58, 36, 17, 8, 11, 19, 30, 34, 6, 1],
       "taxonId": 81561,
+      "bugguide": "13806",
       "wiki": {
         "title": "Anaea andria",
         "url": "https://en.wikipedia.org/wiki/Anaea_andria",
@@ -1252,6 +1291,7 @@ window.GUIDE_DATA = {
       "records": 452,
       "months": [18, 18, 50, 142, 95, 40, 25, 18, 11, 22, 13, 12],
       "taxonId": 58561,
+      "bugguide": "440",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "American snout",
@@ -1281,6 +1321,7 @@ window.GUIDE_DATA = {
       "records": 2764,
       "months": [73, 40, 291, 406, 183, 165, 188, 229, 338, 555, 367, 162],
       "taxonId": 48662,
+      "bugguide": "540",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Monarch butterfly",
@@ -1310,6 +1351,7 @@ window.GUIDE_DATA = {
       "records": 138,
       "months": [4, 2, 1, 13, 5, 16, 14, 26, 21, 27, 19, 5],
       "taxonId": 51743,
+      "bugguide": "3942",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Queen (butterfly)",
@@ -1338,6 +1380,7 @@ window.GUIDE_DATA = {
       "records": 509,
       "months": [3, 7, 82, 174, 119, 67, 21, 6, 3, 8, 15, 6],
       "taxonId": 48549,
+      "bugguide": "488",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "American lady",
@@ -1366,6 +1409,7 @@ window.GUIDE_DATA = {
       "records": 260,
       "months": [4, 3, 4, 17, 7, 8, 18, 56, 75, 76, 44, 0],
       "taxonId": 48548,
+      "bugguide": "2649",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Vanessa cardui",
@@ -1393,6 +1437,7 @@ window.GUIDE_DATA = {
       "records": 1030,
       "months": [27, 79, 223, 178, 107, 51, 60, 61, 42, 57, 128, 61],
       "taxonId": 49133,
+      "bugguide": "448",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Vanessa atalanta",
@@ -1420,6 +1465,7 @@ window.GUIDE_DATA = {
       "records": 1897,
       "months": [23, 66, 107, 299, 172, 101, 95, 125, 335, 478, 241, 47],
       "taxonId": 48505,
+      "bugguide": "516",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Junonia coenia",
@@ -1448,6 +1494,7 @@ window.GUIDE_DATA = {
       "records": 1067,
       "months": [12, 66, 155, 323, 166, 82, 75, 65, 81, 59, 32, 10],
       "taxonId": 58579,
+      "bugguide": "487",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Polygonia interrogationis",
@@ -1476,6 +1523,7 @@ window.GUIDE_DATA = {
       "records": 16,
       "months": [0, 1, 3, 2, 2, 3, 2, 4, 1, 1, 0, 0],
       "taxonId": 54064,
+      "bugguide": "5509",
       "wiki": {
         "title": "Polygonia comma",
         "url": "https://en.wikipedia.org/wiki/Polygonia_comma",
@@ -1502,6 +1550,7 @@ window.GUIDE_DATA = {
       "records": 36,
       "months": [0, 3, 7, 6, 17, 0, 0, 0, 1, 1, 1, 0],
       "taxonId": 56832,
+      "bugguide": "3188",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Nymphalis antiopa",
@@ -1529,6 +1578,7 @@ window.GUIDE_DATA = {
       "records": 1878,
       "months": [5, 39, 267, 338, 377, 207, 160, 142, 164, 192, 91, 5],
       "taxonId": 52925,
+      "bugguide": "411",
       "wiki": {
         "title": "Pearl crescent",
         "url": "https://en.wikipedia.org/wiki/Pearl_crescent",
@@ -1555,6 +1605,7 @@ window.GUIDE_DATA = {
       "records": 731,
       "months": [1, 10, 69, 74, 55, 36, 57, 90, 133, 188, 101, 9],
       "taxonId": 68274,
+      "bugguide": "410",
       "wiki": {
         "title": "Phyciodes phaon",
         "url": "https://en.wikipedia.org/wiki/Phyciodes_phaon",
@@ -1581,6 +1632,7 @@ window.GUIDE_DATA = {
       "records": 278,
       "months": [0, 0, 26, 41, 33, 45, 56, 50, 35, 4, 0, 0],
       "taxonId": 62978,
+      "bugguide": "429",
       "wiki": {
         "title": "Chlosyne nycteis",
         "url": "https://en.wikipedia.org/wiki/Chlosyne_nycteis",
@@ -1607,6 +1659,7 @@ window.GUIDE_DATA = {
       "records": 266,
       "months": [0, 6, 10, 19, 38, 61, 63, 20, 7, 28, 17, 0],
       "taxonId": 132339,
+      "bugguide": "6423",
       "wiki": {
         "title": "Anthanassa texana",
         "url": "https://en.wikipedia.org/wiki/Anthanassa_texana",
@@ -1633,6 +1686,7 @@ window.GUIDE_DATA = {
       "records": 80,
       "months": [2, 0, 0, 9, 4, 1, 2, 5, 13, 37, 21, 6],
       "taxonId": 49761,
+      "bugguide": "566",
       "wiki": {
         "title": "Anartia jatrophae",
         "url": "https://en.wikipedia.org/wiki/Anartia_jatrophae",
@@ -1659,6 +1713,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 50336,
+      "bugguide": "2767",
       "wiki": {
         "title": "Siproeta stelenes",
         "url": "https://en.wikipedia.org/wiki/Siproeta_stelenes",
@@ -1686,6 +1741,7 @@ window.GUIDE_DATA = {
       "records": 733,
       "months": [1, 22, 194, 108, 58, 51, 93, 94, 72, 82, 42, 1],
       "taxonId": 60752,
+      "bugguide": "492",
       "status": {"louisiana": "S5"},
       "wiki": {
         "title": "Hermeuptychia sosybius",
@@ -1714,6 +1770,7 @@ window.GUIDE_DATA = {
       "records": 188,
       "months": [1, 8, 60, 22, 8, 10, 20, 9, 22, 19, 19, 5],
       "taxonId": 143140,
+      "bugguide": "502",
       "wiki": {
         "title": "Cyllopsis gemma",
         "url": "https://en.wikipedia.org/wiki/Cyllopsis_gemma",
@@ -1740,6 +1797,7 @@ window.GUIDE_DATA = {
       "records": 58,
       "months": [0, 0, 0, 0, 6, 18, 8, 6, 17, 6, 1, 0],
       "taxonId": 58606,
+      "bugguide": "459",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Common wood-nymph",
@@ -1767,6 +1825,7 @@ window.GUIDE_DATA = {
       "records": 364,
       "months": [0, 0, 117, 145, 77, 24, 1, 0, 0, 0, 0, 0],
       "taxonId": 58603,
+      "bugguide": "474",
       "wiki": {
         "title": "Megisto cymela",
         "url": "https://en.wikipedia.org/wiki/Megisto_cymela",
@@ -1793,6 +1852,7 @@ window.GUIDE_DATA = {
       "records": 265,
       "months": [0, 2, 48, 37, 18, 28, 23, 37, 23, 43, 21, 3],
       "taxonId": 223532,
+      "bugguide": "4154",
       "wiki": {
         "title": "Lethe portlandia",
         "url": "https://en.wikipedia.org/wiki/Lethe_portlandia",
@@ -1819,6 +1879,7 @@ window.GUIDE_DATA = {
       "records": 604,
       "months": [0, 10, 93, 77, 42, 88, 106, 128, 85, 17, 2, 0],
       "taxonId": 81559,
+      "bugguide": "403",
       "wiki": {
         "title": "Epargyreus clarus",
         "url": "https://en.wikipedia.org/wiki/Epargyreus_clarus",
@@ -1845,6 +1906,7 @@ window.GUIDE_DATA = {
       "records": 1564,
       "months": [21, 8, 20, 19, 24, 46, 99, 246, 341, 581, 278, 80],
       "taxonId": 67435,
+      "bugguide": "439",
       "wiki": {
         "title": "Long-tailed skipper",
         "url": "https://en.wikipedia.org/wiki/Long-tailed_skipper",
@@ -1872,6 +1934,7 @@ window.GUIDE_DATA = {
       "records": 485,
       "months": [0, 5, 20, 52, 98, 72, 140, 73, 71, 24, 2, 0],
       "taxonId": 50071,
+      "bugguide": "17268",
       "wiki": {
         "title": "Erynnis horatius",
         "url": "https://en.wikipedia.org/wiki/Erynnis_horatius",
@@ -1899,6 +1962,7 @@ window.GUIDE_DATA = {
       "records": 87,
       "months": [0, 13, 62, 12, 1, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 58475,
+      "bugguide": "565",
       "wiki": {
         "title": "Gesta juvenalis",
         "url": "https://en.wikipedia.org/wiki/Gesta_juvenalis",
@@ -1926,6 +1990,7 @@ window.GUIDE_DATA = {
       "records": 5,
       "months": [0, 0, 0, 0, 0, 1, 1, 0, 3, 0, 0, 0],
       "taxonId": 219499,
+      "bugguide": "35352",
       "wiki": {
         "title": "Erynnis zarucco",
         "url": "https://en.wikipedia.org/wiki/Erynnis_zarucco",
@@ -1953,6 +2018,7 @@ window.GUIDE_DATA = {
       "records": 56,
       "months": [1, 1, 5, 1, 6, 11, 7, 7, 11, 7, 3, 1],
       "taxonId": 59188,
+      "bugguide": "31863",
       "wiki": {
         "title": "Erynnis funeralis",
         "url": "https://en.wikipedia.org/wiki/Erynnis_funeralis",
@@ -2033,6 +2099,7 @@ window.GUIDE_DATA = {
       "records": 71,
       "months": [0, 0, 11, 2, 9, 5, 18, 26, 6, 0, 0, 0],
       "taxonId": 127304,
+      "bugguide": "11643",
       "wiki": {
         "title": "Staphylus hayhurstii",
         "url": "https://en.wikipedia.org/wiki/Staphylus_hayhurstii",
@@ -2060,6 +2127,7 @@ window.GUIDE_DATA = {
       "records": 2,
       "months": [0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0],
       "taxonId": 58479,
+      "bugguide": "9569",
       "wiki": {
         "title": "Pholisora catullus",
         "url": "https://en.wikipedia.org/wiki/Pholisora_catullus",
@@ -2086,6 +2154,7 @@ window.GUIDE_DATA = {
       "records": 105,
       "months": [0, 1, 0, 13, 8, 10, 22, 30, 12, 8, 3, 3],
       "taxonId": 53866,
+      "bugguide": "14060",
       "wiki": {
         "title": "Calpodes ethlius",
         "url": "https://en.wikipedia.org/wiki/Calpodes_ethlius",
@@ -2113,6 +2182,7 @@ window.GUIDE_DATA = {
       "records": 1406,
       "months": [11, 21, 71, 76, 119, 198, 229, 183, 200, 317, 96, 24],
       "taxonId": 50340,
+      "bugguide": "406",
       "wiki": {
         "title": "Fiery skipper",
         "url": "https://en.wikipedia.org/wiki/Fiery_skipper",
@@ -2140,6 +2210,7 @@ window.GUIDE_DATA = {
       "records": 47,
       "months": [0, 0, 0, 1, 3, 6, 3, 9, 7, 17, 2, 0],
       "taxonId": 52075,
+      "bugguide": "9521",
       "wiki": {
         "title": "Atalopedes campestris",
         "url": "https://en.wikipedia.org/wiki/Atalopedes_campestris",
@@ -2193,6 +2264,7 @@ window.GUIDE_DATA = {
       "records": 283,
       "months": [0, 0, 8, 17, 13, 34, 96, 71, 27, 23, 24, 2],
       "taxonId": 58481,
+      "bugguide": "5522",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Ancyloxypha numitor",
@@ -2246,6 +2318,7 @@ window.GUIDE_DATA = {
       "records": 68,
       "months": [0, 0, 3, 13, 5, 24, 12, 12, 9, 4, 0, 0],
       "taxonId": 143664,
+      "bugguide": "27931",
       "wiki": {
         "title": "Nastra lherminier",
         "url": "https://en.wikipedia.org/wiki/Nastra_lherminier",
@@ -2272,6 +2345,7 @@ window.GUIDE_DATA = {
       "records": 836,
       "months": [3, 5, 34, 61, 38, 76, 132, 160, 168, 198, 50, 3],
       "taxonId": 142988,
+      "bugguide": "5648",
       "wiki": {
         "title": "Lerema accius",
         "url": "https://en.wikipedia.org/wiki/Lerema_accius",
@@ -2298,6 +2372,7 @@ window.GUIDE_DATA = {
       "records": 309,
       "months": [0, 0, 16, 49, 12, 33, 40, 72, 63, 40, 0, 0],
       "taxonId": 58514,
+      "bugguide": "3255",
       "wiki": {
         "title": "Euphyes vestris",
         "url": "https://en.wikipedia.org/wiki/Euphyes_vestris",
@@ -2378,6 +2453,7 @@ window.GUIDE_DATA = {
       "records": 393,
       "months": [2, 1, 0, 0, 3, 2, 14, 59, 94, 131, 100, 20],
       "taxonId": 147931,
+      "bugguide": "3052",
       "wiki": {
         "title": "Panoquina ocola",
         "url": "https://en.wikipedia.org/wiki/Panoquina_ocola",
@@ -2404,6 +2480,7 @@ window.GUIDE_DATA = {
       "records": 169,
       "months": [1, 2, 8, 37, 13, 16, 20, 23, 18, 31, 13, 0],
       "taxonId": 58511,
+      "bugguide": "23670",
       "wiki": {
         "title": "Poanes viator",
         "url": "https://en.wikipedia.org/wiki/Poanes_viator",
@@ -2430,6 +2507,7 @@ window.GUIDE_DATA = {
       "records": 52,
       "months": [0, 0, 0, 4, 0, 3, 9, 14, 17, 6, 0, 0],
       "taxonId": 58509,
+      "bugguide": "9602",
       "status": {"iucn": "LC"},
       "wiki": {
         "title": "Anatrytone logan",
@@ -2457,6 +2535,7 @@ window.GUIDE_DATA = {
       "records": 4,
       "months": [0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0],
       "taxonId": 204814,
+      "bugguide": "19291",
       "wiki": {
         "title": "Problema byssus",
         "url": "https://en.wikipedia.org/wiki/Problema_byssus",
@@ -2483,6 +2562,7 @@ window.GUIDE_DATA = {
       "records": 44,
       "months": [0, 0, 0, 1, 1, 8, 0, 3, 10, 17, 4, 1],
       "taxonId": 59195,
+      "bugguide": "28451",
       "wiki": {
         "title": "Lerodea eufala",
         "url": "https://en.wikipedia.org/wiki/Lerodea_eufala",
@@ -2537,6 +2617,7 @@ window.GUIDE_DATA = {
       "records": 58,
       "months": [0, 0, 4, 11, 2, 6, 11, 8, 3, 12, 1, 0],
       "taxonId": 58506,
+      "bugguide": "4970",
       "wiki": {
         "title": "Polites themistocles",
         "url": "https://en.wikipedia.org/wiki/Polites_themistocles",
@@ -2563,6 +2644,7 @@ window.GUIDE_DATA = {
       "records": 35,
       "months": [0, 0, 0, 0, 0, 0, 0, 2, 5, 23, 4, 1],
       "taxonId": 226902,
+      "bugguide": "35302",
       "wiki": {
         "title": "Panoquina panoquinoides",
         "url": "https://en.wikipedia.org/wiki/Panoquina_panoquinoides",
@@ -2589,6 +2671,7 @@ window.GUIDE_DATA = {
       "records": 0,
       "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 218000,
+      "bugguide": "6376",
       "wiki": {
         "title": "Cymaenes tripunctus",
         "url": "https://en.wikipedia.org/wiki/Cymaenes_tripunctus",
@@ -2615,6 +2698,7 @@ window.GUIDE_DATA = {
       "records": 33,
       "months": [0, 0, 0, 6, 7, 2, 0, 13, 7, 0, 0, 0],
       "taxonId": 226361,
+      "bugguide": "80644",
       "wiki": {
         "title": "Oligoria maculata",
         "url": "https://en.wikipedia.org/wiki/Oligoria_maculata",
@@ -2641,6 +2725,7 @@ window.GUIDE_DATA = {
       "records": 73,
       "months": [0, 0, 3, 6, 2, 8, 0, 8, 16, 30, 2, 0],
       "taxonId": 126606,
+      "bugguide": "6426",
       "wiki": {
         "title": "Panoquina panoquin",
         "url": "https://en.wikipedia.org/wiki/Panoquina_panoquin",
@@ -2667,6 +2752,7 @@ window.GUIDE_DATA = {
       "records": 12,
       "months": [0, 0, 0, 1, 0, 0, 0, 0, 3, 8, 0, 0],
       "taxonId": 228426,
+      "bugguide": "37608",
       "wiki": {
         "title": "Poanes aaroni",
         "url": "https://en.wikipedia.org/wiki/Poanes_aaroni",
@@ -2693,6 +2779,7 @@ window.GUIDE_DATA = {
       "records": 34,
       "months": [0, 0, 0, 0, 1, 9, 0, 0, 15, 15, 0, 0],
       "taxonId": 202432,
+      "bugguide": "39678",
       "wiki": {
         "title": "Poanes yehl",
         "url": "https://en.wikipedia.org/wiki/Poanes_yehl",
@@ -2720,6 +2807,7 @@ window.GUIDE_DATA = {
       "records": 78,
       "months": [0, 0, 0, 8, 8, 2, 22, 24, 19, 8, 0, 0],
       "taxonId": 205859,
+      "bugguide": "3256",
       "wiki": {
         "title": "Euphyes dukesi",
         "url": "https://en.wikipedia.org/wiki/Euphyes_dukesi",
@@ -2747,6 +2835,7 @@ window.GUIDE_DATA = {
       "records": 23,
       "months": [0, 0, 3, 10, 3, 0, 2, 0, 3, 2, 0, 0],
       "taxonId": 219784,
+      "bugguide": "39525",
       "wiki": {
         "title": "Euphyes pilatka",
         "url": "https://en.wikipedia.org/wiki/Euphyes_pilatka",

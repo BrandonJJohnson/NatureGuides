@@ -24,7 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
-  "resources": ["ebird", "allaboutbirds", "macaulay"],
+  "resources": ["ebird", "ebirdmap", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Passerines (Songbirds)",
     "description": "Warblers, sparrows, blackbirds, flycatchers, and other perching birds — identify 134 Louisiana songbird species with expected season noted for each.",

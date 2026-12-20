@@ -21,7 +21,7 @@ FIELDS = ['id', 'pageTitle', 'description', 'title', 'subtitle', 'tabLabel', 'in
           'introNote', 'galleryNote', 'filters', 'againLabel', 'footer', 'headerPattern', 'soundLabel',
           'inaturalist', 'resources', 'card', 'seasonal', 'seasonUpdated', 'monthBaseline', 'species', 'key']
 SPECIES_FIELDS = ['name', 'sci', 'family', 'length', 'features', 'habitats', 'note', 'groups', 'venomous',
-                  'introduced', 'season', 'aka', 'records', 'months', 'taxonId', 'ebird', 'status', 'wiki']
+                  'introduced', 'season', 'aka', 'records', 'months', 'taxonId', 'ebird', 'bugguide', 'status', 'wiki']
 REQUIRED = ['id', 'title', 'species', 'key']
 SPECIES_REQUIRED = ['name', 'sci']
 KEY_RE = re.compile(r'[A-Za-z0-9_-]+')
@@ -93,7 +93,7 @@ def save(data):
 
 
 # Link ids a dataset may list in "resources"; must match RESOURCES in shared/guide-app.js.
-RESOURCE_IDS = {'ebird', 'allaboutbirds', 'macaulay', 'bugguide', 'bamona', 'amphibiaweb',
+RESOURCE_IDS = {'ebird', 'ebirdmap', 'bugguidela', 'allaboutbirds', 'macaulay', 'bugguide', 'bamona', 'amphibiaweb',
                 'reptiledb', 'adw'}
 
 

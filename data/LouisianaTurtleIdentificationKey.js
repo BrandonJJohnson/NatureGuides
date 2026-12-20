@@ -33,6 +33,9 @@ window.GUIDE_DATA = {
     "description": "From the Alligator Snapping Turtle to tiny musk turtles, identify all 18 regularly occurring turtle species of Louisiana.",
     "cover": "slider"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-19",
+  "monthBaseline": [28995, 35923, 80745, 156117, 96650, 69783, 73261, 64224, 62565, 67935, 46700, 34712],
   "species": {
     "snapping_turtle": {
       "name": "Common Snapping Turtle",
@@ -50,6 +53,7 @@ window.GUIDE_DATA = {
       "note": "Never provoke a snapping turtle on land — it cannot retreat into its shell and may strike defensively. In water it is normally shy and simply swims away.",
       "groups": ["snapping"],
       "records": 574,
+      "months": [13, 42, 112, 142, 110, 47, 25, 29, 24, 14, 19, 11],
       "taxonId": 39682,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -79,6 +83,7 @@ window.GUIDE_DATA = {
       "note": "A state species of special concern in Louisiana due to historic overharvesting for turtle soup. Protected from harvest — do not collect or disturb.",
       "groups": ["snapping", "rare"],
       "records": 113,
+      "months": [2, 8, 14, 31, 21, 9, 9, 8, 6, 10, 2, 2],
       "taxonId": 521318,
       "status": {"iucn": "EN", "louisiana": "S3"},
       "wiki": {
@@ -108,6 +113,7 @@ window.GUIDE_DATA = {
       "note": "Louisiana's only fully terrestrial turtle besides the rare Gopher Tortoise. If moving one off a road, always move it in the same direction it was heading.",
       "groups": ["terrestrial"],
       "records": 730,
+      "months": [7, 12, 110, 193, 137, 82, 58, 68, 86, 47, 25, 11],
       "taxonId": 1544605,
       "wiki": {
         "title": "Three-toed box turtle",
@@ -135,6 +141,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["basking"],
       "records": 1155,
+      "months": [37, 75, 213, 195, 199, 102, 52, 35, 29, 71, 99, 74],
       "taxonId": 39830,
       "status": {"iucn": "LC", "louisiana": "S4"},
       "wiki": {
@@ -163,6 +170,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["basking"],
       "records": 1934,
+      "months": [59, 155, 302, 423, 303, 173, 109, 91, 79, 132, 102, 84],
       "taxonId": 51271,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -192,6 +200,7 @@ window.GUIDE_DATA = {
       "note": "Map turtle species are best separated using a combination of head pattern and river drainage — field identification between the four Louisiana species can be difficult.",
       "groups": ["map"],
       "records": 186,
+      "months": [1, 9, 32, 40, 13, 24, 23, 8, 10, 23, 3, 4],
       "taxonId": 39849,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -219,6 +228,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["map"],
       "records": 60,
+      "months": [0, 1, 3, 7, 7, 10, 5, 2, 6, 17, 6, 0],
       "taxonId": 371940,
       "status": {"iucn": "LC", "louisiana": "S3"},
       "wiki": {
@@ -243,6 +253,7 @@ window.GUIDE_DATA = {
       "note": "A range-restricted western Louisiana endemic (shared only with adjacent east Texas). Not found east of the Calcasieu drainage.",
       "groups": ["map", "rare"],
       "records": 38,
+      "months": [0, 1, 3, 6, 6, 6, 2, 1, 3, 11, 1, 0],
       "taxonId": 371941,
       "status": {"louisiana": "S3"},
       "wiki": {
@@ -267,6 +278,7 @@ window.GUIDE_DATA = {
       "note": "Found nowhere in the world outside the Pearl River drainage. A federally threatened species — never collect or disturb.",
       "groups": ["map", "rare"],
       "records": 125,
+      "months": [0, 1, 5, 23, 22, 18, 15, 11, 2, 16, 11, 2],
       "taxonId": 39853,
       "status": {"iucn": "VU", "louisiana": "S2", "us": "T"},
       "wiki": {
@@ -291,6 +303,7 @@ window.GUIDE_DATA = {
       "note": "Louisiana's only brackish-water turtle. Historically depleted by the turtle soup trade and now vulnerable to crab trap drowning; use of turtle excluder devices in traps is encouraged.",
       "groups": ["rare"],
       "records": 117,
+      "months": [3, 6, 10, 14, 30, 35, 5, 4, 0, 8, 3, 1],
       "taxonId": 39836,
       "status": {"iucn": "VU", "louisiana": "S2"},
       "wiki": {
@@ -319,6 +332,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["basking"],
       "records": 7,
+      "months": [0, 0, 0, 1, 3, 1, 2, 0, 0, 0, 0, 0],
       "taxonId": 39762,
       "status": {"louisiana": "S2"},
       "wiki": {
@@ -342,6 +356,7 @@ window.GUIDE_DATA = {
       "habitats": ["Ponds, ditches, and sloughs", "Slow backwaters and swamps", "Shallow, vegetated water"],
       "groups": ["basking"],
       "records": 63,
+      "months": [4, 9, 11, 8, 7, 3, 5, 5, 5, 2, 1, 3],
       "taxonId": 194100,
       "status": {"louisiana": "S5"},
       "wiki": {
@@ -370,6 +385,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["mudmusk"],
       "records": 559,
+      "months": [9, 45, 112, 149, 110, 46, 34, 26, 18, 16, 9, 8],
       "taxonId": 39713,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -397,6 +413,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["mudmusk"],
       "records": 117,
+      "months": [7, 4, 9, 23, 19, 14, 8, 10, 7, 13, 1, 5],
       "taxonId": 39708,
       "status": {"louisiana": "S3S4", "iucn": "LC"},
       "wiki": {
@@ -424,6 +441,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["mudmusk"],
       "records": 497,
+      "months": [15, 34, 63, 98, 92, 48, 44, 37, 31, 28, 20, 12],
       "taxonId": 39703,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -451,6 +469,7 @@ window.GUIDE_DATA = {
       ],
       "groups": ["softshell"],
       "records": 20,
+      "months": [1, 0, 1, 6, 3, 2, 2, 3, 3, 0, 0, 0],
       "taxonId": 39562,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -479,6 +498,7 @@ window.GUIDE_DATA = {
       "note": "Best separated from the more common Spiny Softshell by the smooth (not spiny) front carapace edge and the lack of dark eye-like spots.",
       "groups": ["softshell", "rare"],
       "records": 17,
+      "months": [0, 0, 2, 4, 2, 5, 1, 5, 3, 1, 0, 0],
       "taxonId": 39563,
       "status": {"louisiana": "S3", "iucn": "LC"},
       "wiki": {
@@ -507,6 +527,7 @@ window.GUIDE_DATA = {
       "note": "Louisiana's rarest and most range-restricted turtle, found only in a few sandy upland sites in the Florida parishes. State and federally protected — burrows and tortoises must not be disturbed.",
       "groups": ["terrestrial", "rare"],
       "records": 16,
+      "months": [0, 1, 2, 3, 4, 4, 1, 2, 0, 0, 0, 0],
       "taxonId": 40085,
       "status": {"louisiana": "S1", "iucn": "CR"},
       "wiki": {

@@ -30,6 +30,9 @@ window.GUIDE_DATA = {
     "description": "Distinguish venomous species and look-alikes among the 38 snake species recorded in Louisiana, with habitat notes.",
     "cover": "corn_snake"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-19",
+  "monthBaseline": [28995, 35923, 80745, 156117, 96650, 69783, 73261, 64224, 62565, 67935, 46700, 34712],
   "species": {
     "cottonmouth": {
       "name": "Eastern Cottonmouth",
@@ -49,6 +52,7 @@ window.GUIDE_DATA = {
       "venomous": true,
       "aka": "Water Moccasin",
       "records": 2021,
+      "months": [46, 86, 233, 442, 325, 189, 163, 160, 167, 187, 101, 55],
       "taxonId": 904170,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -74,6 +78,7 @@ window.GUIDE_DATA = {
       "groups": ["v"],
       "venomous": true,
       "records": 523,
+      "months": [10, 17, 57, 130, 86, 35, 42, 40, 49, 49, 29, 15],
       "taxonId": 912622,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -98,6 +103,7 @@ window.GUIDE_DATA = {
       "groups": ["v"],
       "venomous": true,
       "records": 225,
+      "months": [9, 4, 18, 35, 28, 38, 20, 25, 20, 20, 17, 5],
       "taxonId": 30746,
       "status": {"iucn": "LC", "louisiana": "S3S4"},
       "wiki": {
@@ -123,6 +129,7 @@ window.GUIDE_DATA = {
       "groups": ["v"],
       "venomous": true,
       "records": 19,
+      "months": [0, 0, 2, 1, 2, 3, 0, 6, 4, 2, 0, 0],
       "taxonId": 30983,
       "status": {"louisiana": "S2", "iucn": "LC"},
       "wiki": {
@@ -148,6 +155,7 @@ window.GUIDE_DATA = {
       "groups": ["v"],
       "venomous": true,
       "records": 64,
+      "months": [1, 2, 5, 15, 13, 4, 10, 10, 1, 3, 4, 1],
       "taxonId": 30494,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -172,6 +180,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water"],
       "venomous": false,
       "records": 1057,
+      "months": [37, 102, 201, 289, 155, 70, 49, 49, 48, 40, 30, 30],
       "taxonId": 29310,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -196,6 +205,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water"],
       "venomous": false,
       "records": 2793,
+      "months": [52, 174, 591, 784, 350, 218, 135, 152, 160, 120, 67, 65],
       "taxonId": 29317,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -220,6 +230,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water"],
       "venomous": false,
       "records": 900,
+      "months": [12, 44, 140, 242, 155, 80, 46, 56, 69, 43, 22, 25],
       "taxonId": 29328,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -243,6 +254,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water"],
       "venomous": false,
       "records": 82,
+      "months": [3, 0, 16, 17, 9, 2, 5, 4, 17, 7, 4, 0],
       "taxonId": 29323,
       "status": {"louisiana": "SNR", "iucn": "LC"},
       "wiki": {
@@ -267,6 +279,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water"],
       "venomous": false,
       "records": 273,
+      "months": [1, 11, 43, 49, 77, 63, 10, 7, 7, 7, 2, 6],
       "taxonId": 30106,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -291,6 +304,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 562,
+      "months": [3, 13, 91, 139, 65, 56, 34, 43, 45, 62, 38, 7],
       "taxonId": 29200,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -316,6 +330,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 50,
+      "months": [0, 2, 6, 9, 10, 5, 3, 4, 7, 6, 3, 0],
       "taxonId": 29925,
       "status": {"iucn": "LC", "louisiana": "S3"},
       "wiki": {
@@ -340,6 +355,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 1396,
+      "months": [21, 39, 201, 350, 233, 135, 100, 103, 86, 99, 71, 23],
       "taxonId": 27137,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -364,6 +380,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 67,
+      "months": [0, 2, 4, 17, 15, 8, 4, 7, 5, 8, 2, 0],
       "taxonId": 547193,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -389,6 +406,7 @@ window.GUIDE_DATA = {
       "venomous": false,
       "aka": "Texas Rat Snake",
       "records": 948,
+      "months": [10, 25, 119, 217, 192, 128, 62, 51, 71, 67, 43, 25],
       "taxonId": 73888,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -414,6 +432,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 61,
+      "months": [2, 2, 5, 15, 17, 6, 4, 1, 3, 6, 0, 3],
       "taxonId": 73887,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -439,6 +458,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 838,
+      "months": [14, 26, 94, 214, 198, 110, 55, 31, 35, 35, 28, 22],
       "taxonId": 29818,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -462,6 +482,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 1050,
+      "months": [15, 30, 110, 280, 246, 133, 67, 41, 51, 47, 35, 26],
       "taxonId": 1676766,
       "wiki": {
         "title": "Lampropeltis getula",
@@ -485,6 +506,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 72,
+      "months": [0, 1, 7, 16, 25, 7, 2, 1, 3, 7, 3, 0],
       "taxonId": 29823,
       "status": {"iucn": "LC", "louisiana": "S4"},
       "wiki": {
@@ -510,6 +532,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 2,
+      "months": [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 29793,
       "status": {"iucn": "LC", "louisiana": "SNR"},
       "wiki": {
@@ -535,6 +558,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 6,
+      "months": [0, 0, 0, 1, 1, 3, 0, 0, 0, 0, 0, 1],
       "taxonId": 27376,
       "status": {"louisiana": "S3S4", "iucn": "LC"},
       "wiki": {
@@ -559,6 +583,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "small"],
       "venomous": false,
       "records": 293,
+      "months": [6, 19, 58, 77, 33, 17, 17, 11, 14, 24, 22, 15],
       "taxonId": 26575,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -583,6 +608,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "small"],
       "venomous": false,
       "records": 1000,
+      "months": [28, 85, 160, 133, 105, 65, 89, 79, 94, 82, 78, 53],
       "taxonId": 28562,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -607,6 +633,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "small"],
       "venomous": false,
       "records": 98,
+      "months": [4, 6, 11, 14, 12, 3, 11, 15, 10, 4, 12, 2],
       "taxonId": 28557,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -631,6 +658,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water"],
       "venomous": false,
       "records": 2500,
+      "months": [60, 159, 501, 612, 298, 160, 144, 132, 150, 190, 122, 77],
       "taxonId": 60342,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -655,6 +683,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 632,
+      "months": [20, 35, 146, 121, 73, 43, 33, 37, 41, 42, 35, 24],
       "taxonId": 28362,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -679,6 +708,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water", "small"],
       "venomous": false,
       "records": 125,
+      "months": [4, 9, 16, 29, 16, 8, 7, 6, 20, 3, 7, 4],
       "taxonId": 539894,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -703,6 +733,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "small"],
       "venomous": false,
       "records": 27,
+      "months": [0, 3, 6, 3, 4, 1, 0, 2, 2, 4, 0, 2],
       "taxonId": 27388,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -727,6 +758,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "small"],
       "venomous": false,
       "records": 1,
+      "months": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 28816,
       "status": {"iucn": "LC", "louisiana": "S1"},
       "wiki": {
@@ -751,6 +783,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "small"],
       "venomous": false,
       "records": 0,
+      "months": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 28516,
       "status": {"iucn": "LC", "louisiana": "S1"},
       "wiki": {
@@ -775,6 +808,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "small"],
       "venomous": false,
       "records": 233,
+      "months": [14, 24, 38, 52, 21, 9, 11, 18, 17, 11, 23, 13],
       "taxonId": 28102,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -799,6 +833,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "small"],
       "venomous": false,
       "records": 56,
+      "months": [2, 3, 10, 15, 2, 2, 2, 6, 4, 5, 5, 5],
       "taxonId": 146718,
       "status": {"iucn": "LC", "louisiana": "S4"},
       "wiki": {
@@ -823,6 +858,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 8,
+      "months": [0, 0, 0, 2, 1, 1, 1, 0, 0, 1, 0, 0],
       "taxonId": 29041,
       "status": {"louisiana": "S2", "iucn": "EN"},
       "wiki": {
@@ -847,6 +883,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water"],
       "venomous": false,
       "records": 515,
+      "months": [24, 49, 101, 124, 60, 15, 32, 30, 40, 15, 21, 23],
       "taxonId": 29327,
       "status": {"iucn": "LC", "louisiana": "S5"},
       "wiki": {
@@ -871,6 +908,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 423,
+      "months": [6, 13, 33, 86, 108, 53, 37, 24, 28, 29, 18, 9],
       "taxonId": 1661279,
       "wiki": {
         "title": "Central ratsnake",
@@ -895,6 +933,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water"],
       "venomous": false,
       "records": 95,
+      "months": [47, 145, 403, 549, 275, 146, 138, 118, 141, 177, 116, 70],
       "taxonId": 558951,
       "status": {"iucn": "LC", "louisiana": "S4"},
       "wiki": {
@@ -919,6 +958,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water", "small"],
       "venomous": false,
       "records": 57,
+      "months": [1, 8, 15, 12, 6, 4, 1, 7, 3, 2, 2, 2],
       "taxonId": 111578,
       "status": {"iucn": "LC", "louisiana": "S4"},
       "wiki": {
@@ -944,6 +984,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "small"],
       "venomous": false,
       "records": 44,
+      "months": [4, 1, 9, 8, 4, 1, 3, 6, 2, 3, 2, 2],
       "taxonId": 539844,
       "status": {"louisiana": "SNA", "iucn": "LC"},
       "wiki": {
@@ -969,6 +1010,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 35,
+      "months": [0, 1, 3, 7, 8, 4, 3, 6, 0, 0, 4, 1],
       "taxonId": 515414,
       "status": {"iucn": "LC", "louisiana": "SNR"},
       "wiki": {
@@ -994,6 +1036,7 @@ window.GUIDE_DATA = {
       "groups": ["nv"],
       "venomous": false,
       "records": 31,
+      "months": [0, 1, 5, 13, 6, 2, 4, 1, 0, 1, 1, 1],
       "taxonId": 73884,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -1019,6 +1062,7 @@ window.GUIDE_DATA = {
       "groups": ["nv", "water"],
       "venomous": false,
       "records": 25,
+      "months": [0, 0, 2, 3, 1, 8, 0, 6, 3, 1, 1, 0],
       "taxonId": 29305,
       "status": {"iucn": "LC", "louisiana": "S4"},
       "wiki": {

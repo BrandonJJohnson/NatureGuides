@@ -30,6 +30,9 @@ window.GUIDE_DATA = {
     "description": "Browse and identify the 24 salamander species of Louisiana with habitat, feature, and iNaturalist data.",
     "cover": "spotted_sal"
   },
+  "seasonal": true,
+  "seasonUpdated": "2026-12-19",
+  "monthBaseline": [28995, 35923, 80745, 156117, 96650, 69783, 73261, 64224, 62565, 67935, 46700, 34712],
   "species": {
     "western_siren": {
       "name": "Western Lesser Siren",
@@ -52,6 +55,7 @@ window.GUIDE_DATA = {
       "note": "Louisiana's only siren species. Can survive months of drought by secreting a mucus cocoon and aestivating buried in mud. Often mistaken for an eel by fishermen.",
       "groups": ["aquatic"],
       "records": 99,
+      "months": [8, 15, 16, 14, 6, 7, 3, 10, 3, 6, 4, 11],
       "taxonId": 1462598,
       "wiki": {
         "title": "Lesser siren",
@@ -80,6 +84,7 @@ window.GUIDE_DATA = {
       "note": "Commonly encountered by crawfish trappers and catfish fishermen. The bite is strong and should be respected. A Louisiana ecological icon.",
       "groups": ["aquatic"],
       "records": 251,
+      "months": [8, 23, 48, 61, 50, 15, 12, 14, 4, 14, 8, 12],
       "taxonId": 26799,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -108,6 +113,7 @@ window.GUIDE_DATA = {
       "note": "Louisiana populations are largely confined to the Florida parishes (southeastern Louisiana). Far less frequently observed than the Three-toed Amphiuma.",
       "groups": ["aquatic", "rare"],
       "records": 11,
+      "months": [8, 24, 48, 62, 52, 17, 12, 14, 4, 17, 10, 13],
       "taxonId": 26796,
       "status": {"louisiana": "S3S4", "iucn": "LC"},
       "wiki": {
@@ -136,6 +142,7 @@ window.GUIDE_DATA = {
       "note": "A sensitive species and indicator of water quality. Found in streams with clean, well-oxygenated water. Report sightings — few iNaturalist records exist for Louisiana.",
       "groups": ["aquatic", "rare"],
       "records": 15,
+      "months": [0, 3, 2, 0, 2, 1, 0, 0, 0, 1, 3, 4],
       "taxonId": 27690,
       "status": {"louisiana": "S3", "iucn": "LC"},
       "wiki": {
@@ -164,6 +171,7 @@ window.GUIDE_DATA = {
       "note": "Restricted to the Red River drainage in Louisiana. Sometimes treated as a subspecies of the Common Mudpuppy (N. maculosus). Any sighting should be photographed and reported.",
       "groups": ["aquatic", "rare"],
       "records": 10,
+      "months": [1, 3, 1, 1, 0, 0, 0, 1, 0, 0, 2, 1],
       "taxonId": 476947,
       "status": {"louisiana": "S3", "iucn": "LC"},
       "wiki": {
@@ -192,6 +200,7 @@ window.GUIDE_DATA = {
       "note": "Louisiana's only salamander with rough skin. The bright red eft coloration is aposematic — a warning to predators of toxic skin secretions. Central Newt subspecies (N. v. louisianensis) occurs in Louisiana.",
       "groups": ["aquatic"],
       "records": 381,
+      "months": [25, 39, 41, 66, 32, 44, 30, 18, 6, 47, 42, 24],
       "taxonId": 27805,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -220,6 +229,7 @@ window.GUIDE_DATA = {
       "note": "One of Louisiana's most recognizable salamanders. Breeds in autumn (October–November), earlier than all other Ambystoma. Eggs hatch when winter rains arrive and flood the nest site.",
       "groups": ["mole"],
       "records": 203,
+      "months": [30, 50, 24, 30, 2, 4, 3, 0, 3, 19, 33, 23],
       "taxonId": 26736,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -248,6 +258,7 @@ window.GUIDE_DATA = {
       "note": "Spotted Salamanders often breed in mass aggregations at temporary woodland pools during the first warm rains of late winter. Egg masses may contain symbiotic green algae.",
       "groups": ["mole"],
       "records": 121,
+      "months": [27, 61, 7, 6, 2, 2, 0, 1, 0, 2, 3, 10],
       "taxonId": 26790,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -276,6 +287,7 @@ window.GUIDE_DATA = {
       "note": "Louisiana populations often include neotenic adults — sexually mature individuals that retain larval external gills. Commonly confused with Small-mouthed Salamander; check snout shape.",
       "groups": ["mole"],
       "records": 35,
+      "months": [8, 3, 5, 8, 3, 1, 1, 0, 0, 2, 1, 7],
       "taxonId": 26737,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -304,6 +316,7 @@ window.GUIDE_DATA = {
       "note": "The blunt snout and conspicuously undersized mouth are the definitive field marks. Can hybridize with other Ambystoma. Mainly found in western Louisiana.",
       "groups": ["mole"],
       "records": 16,
+      "months": [3, 5, 3, 1, 0, 0, 0, 0, 0, 1, 2, 1],
       "taxonId": 26745,
       "status": {"iucn": "LC", "louisiana": "S3"},
       "wiki": {
@@ -332,6 +345,7 @@ window.GUIDE_DATA = {
       "note": "Extremely rare in Louisiana — only 1 research-grade iNaturalist record for the state. Could be confused with a large Spotted Salamander. Document with photos if found.",
       "groups": ["mole", "rare"],
       "records": 1,
+      "months": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 26749,
       "status": {"louisiana": "S1", "iucn": "LC"},
       "wiki": {
@@ -360,6 +374,7 @@ window.GUIDE_DATA = {
       "note": "Louisiana's most frequently observed plethodontid. Restricted to east of the Mississippi River. The sticky slime is both defensive and used in chemical communication.",
       "groups": ["pleth"],
       "records": 175,
+      "months": [13, 38, 31, 26, 14, 1, 3, 1, 2, 6, 18, 27],
       "taxonId": 27160,
       "status": {"louisiana": "SNR"},
       "wiki": {
@@ -388,6 +403,7 @@ window.GUIDE_DATA = {
       "note": "A Louisiana endemic first described from Kisatchie National Forest. Nearly identical to P. mississippi but geographically isolated west of the Mississippi River in central Louisiana uplands.",
       "groups": ["pleth"],
       "records": 13,
+      "months": [4, 5, 0, 1, 2, 0, 0, 0, 0, 0, 0, 1],
       "taxonId": 27155,
       "status": {"louisiana": "S1", "iucn": "LC"},
       "wiki": {
@@ -412,6 +428,7 @@ window.GUIDE_DATA = {
       "note": "The red dorsal stripe is diagnostic for the red-backed morph. The 'leadback' morph is uniformly dark gray and resembles small slimy salamanders — count costal grooves (18–20) if uncertain.",
       "groups": ["pleth"],
       "records": 33,
+      "months": [13, 11, 0, 0, 0, 0, 0, 0, 0, 0, 1, 8],
       "taxonId": 27166,
       "status": {"louisiana": "S1", "iucn": "LC"},
       "wiki": {
@@ -440,6 +457,7 @@ window.GUIDE_DATA = {
       "note": "Rare in Louisiana with only 1 iNaturalist research-grade record. Found in the western Florida parishes in moist forested uplands. Any confirmed record is significant — document carefully.",
       "groups": ["pleth", "rare"],
       "records": 1,
+      "months": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 27142,
       "status": {"iucn": "LC", "louisiana": "S1"},
       "wiki": {
@@ -469,6 +487,7 @@ window.GUIDE_DATA = {
       "note": "The 4-toed hind foot is the definitive field mark — count carefully. Despite its small size, one of the most frequently observed salamanders in Louisiana, particularly in swampy southern parishes.",
       "groups": ["pleth"],
       "records": 322,
+      "months": [35, 62, 59, 24, 14, 9, 7, 18, 10, 29, 48, 37],
       "taxonId": 555245,
       "status": {"louisiana": "SNR", "iucn": "LC"},
       "wiki": {
@@ -497,6 +516,7 @@ window.GUIDE_DATA = {
       "note": "Look for it under logs and debris near streams and seeps in forested northern Louisiana. The three pale stripes are the definitive field mark.",
       "groups": ["pleth"],
       "records": 132,
+      "months": [9, 25, 16, 43, 12, 2, 4, 1, 3, 11, 8, 6],
       "taxonId": 27107,
       "status": {"louisiana": "S4", "iucn": "LC"},
       "wiki": {
@@ -525,6 +545,7 @@ window.GUIDE_DATA = {
       "note": "The two vivid yellow lateral stripes are immediately distinctive. Most Louisiana records are from northern and central parishes in stream seepage habitats.",
       "groups": ["pleth"],
       "records": 24,
+      "months": [9, 4, 1, 0, 1, 0, 0, 0, 2, 1, 6, 5],
       "taxonId": 27093,
       "status": {"louisiana": "S4", "iucn": "LC"},
       "wiki": {
@@ -553,6 +574,7 @@ window.GUIDE_DATA = {
       "note": "Described as a new species in 2022 from the Catahoula Lake drainage basin. Previously lumped with D. conanti. A genuine Louisiana endemic — document any sightings with photos.",
       "groups": ["pleth"],
       "records": 83,
+      "months": [9, 11, 9, 12, 14, 6, 0, 2, 1, 7, 4, 9],
       "taxonId": 1530484
     },
     "spotted_dusky": {
@@ -575,6 +597,7 @@ window.GUIDE_DATA = {
       "note": "The most widespread dusky salamander in Louisiana, found in forested stream seeps across northern and eastern parishes. The pale eye-to-jaw stripe is a reliable field mark.",
       "groups": ["pleth"],
       "records": 60,
+      "months": [9, 13, 5, 3, 8, 0, 0, 0, 3, 7, 14, 13],
       "taxonId": 27392,
       "status": {"louisiana": "S5", "iucn": "LC"},
       "wiki": {
@@ -603,6 +626,7 @@ window.GUIDE_DATA = {
       "note": "Described as a new species in 2020 from coastal Louisiana. Extremely similar to D. auriculatus and D. conanti. Very few confirmed records — any find should be photographed and reported.",
       "groups": ["pleth", "rare"],
       "records": 3,
+      "months": [1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 1145918,
       "status": {"iucn": "LC"},
       "wiki": {
@@ -631,6 +655,7 @@ window.GUIDE_DATA = {
       "note": "The vivid red coloration may serve as Batesian mimicry — resembling the toxic Eastern Newt eft. One of Louisiana's most beautiful native salamanders.",
       "groups": ["pleth"],
       "records": 34,
+      "months": [10, 9, 5, 2, 2, 0, 0, 0, 1, 2, 1, 8],
       "taxonId": 27486,
       "status": {"iucn": "LC", "louisiana": "SNR"},
       "wiki": {
@@ -659,6 +684,7 @@ window.GUIDE_DATA = {
       "note": "Gulf Coast endemic. Distinguished from Red Salamander by its yellower coloration, fewer spots, and preference for muddier lowland habitats rather than clear spring runs.",
       "groups": ["pleth"],
       "records": 7,
+      "months": [1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 3, 1],
       "taxonId": 1462589,
       "status": {"louisiana": "S1"}
     },
@@ -682,6 +708,7 @@ window.GUIDE_DATA = {
       "note": "Extremely rare in Louisiana with only 1 research-grade iNaturalist record. Named for its 4-toed hands and feet. The white belly with black spots and tail constriction are unmistakable if seen.",
       "groups": ["pleth", "rare"],
       "records": 1,
+      "months": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
       "taxonId": 27652,
       "status": {"louisiana": "S1", "iucn": "LC"},
       "wiki": {

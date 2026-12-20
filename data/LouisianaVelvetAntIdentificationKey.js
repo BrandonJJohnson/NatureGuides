@@ -24,7 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Sound",
   "inaturalist": {"ancestor": 48511, "placeId": 27},
-  "resources": ["bugguide"],
+  "resources": ["bugguide", "bugguidela"],
   "card": {
     "title": "Velvet Ants",
     "description": "From the large, unmistakable Eastern Velvet Ant (&lsquo;cow killer&rsquo;) to several easily-confused look-alikes, identify 13 of Louisiana&rsquo;s velvet ants (Mutillidae) &mdash; wasps, not true ants.",
@@ -52,6 +52,7 @@ window.GUIDE_DATA = {
       "records": 642,
       "months": [0, 0, 1, 7, 15, 68, 207, 171, 144, 70, 9, 0],
       "taxonId": 117221,
+      "bugguide": "13126",
       "wiki": {
         "title": "Dasymutilla occidentalis",
         "url": "https://en.wikipedia.org/wiki/Dasymutilla_occidentalis",
@@ -75,6 +76,7 @@ window.GUIDE_DATA = {
       "records": 66,
       "months": [0, 0, 0, 3, 10, 15, 15, 14, 5, 4, 4, 0],
       "taxonId": 322978,
+      "bugguide": "35454",
       "wiki": {
         "title": "Dasymutilla quadriguttata",
         "url": "https://en.wikipedia.org/wiki/Dasymutilla_quadriguttata",
@@ -97,7 +99,8 @@ window.GUIDE_DATA = {
       "groups": ["sphaeropthalma"],
       "records": 53,
       "months": [1, 1, 1, 9, 8, 5, 17, 7, 4, 4, 3, 2],
-      "taxonId": 325349
+      "taxonId": 325349,
+      "bugguide": "89871"
     },
     "simillima": {
       "name": "Fiery Velvet Ant",
@@ -115,7 +118,8 @@ window.GUIDE_DATA = {
       "groups": ["pseudomethoca"],
       "records": 33,
       "months": [1, 0, 11, 8, 10, 0, 0, 0, 0, 3, 1, 0],
-      "taxonId": 355527
+      "taxonId": 355527,
+      "bugguide": "114574"
     },
     "oceola": {
       "name": "White-patched Velvet Ant",
@@ -149,7 +153,8 @@ window.GUIDE_DATA = {
       "groups": ["pseudomethoca"],
       "records": 16,
       "months": [0, 0, 2, 4, 4, 4, 1, 1, 0, 0, 0, 0],
-      "taxonId": 474852
+      "taxonId": 474852,
+      "bugguide": "59346"
     },
     "floridensis": {
       "name": "Florida Velvet Ant",
@@ -222,6 +227,7 @@ window.GUIDE_DATA = {
       "records": 10,
       "months": [0, 0, 0, 1, 0, 3, 2, 2, 0, 1, 1, 0],
       "taxonId": 1414712,
+      "bugguide": "41359",
       "wiki": {
         "title": "Dasymutilla ursus",
         "url": "https://en.wikipedia.org/wiki/Dasymutilla_ursus",
@@ -243,6 +249,7 @@ window.GUIDE_DATA = {
       "records": 8,
       "months": [0, 0, 0, 0, 0, 1, 2, 2, 1, 1, 1, 0],
       "taxonId": 122639,
+      "bugguide": "13125",
       "wiki": {
         "title": "Dasymutilla bioculata",
         "url": "https://en.wikipedia.org/wiki/Dasymutilla_bioculata",
@@ -264,7 +271,8 @@ window.GUIDE_DATA = {
       "groups": ["timulla"],
       "records": 8,
       "months": [0, 0, 0, 1, 0, 0, 0, 4, 0, 1, 3, 0],
-      "taxonId": 300965
+      "taxonId": 300965,
+      "bugguide": "921026"
     },
     "vagans": {
       "name": "Wandering Velvet Ant",
@@ -282,6 +290,7 @@ window.GUIDE_DATA = {
       "records": 5,
       "months": [0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 0],
       "taxonId": 143142,
+      "bugguide": "68201",
       "wiki": {
         "title": "Timulla vagans",
         "url": "https://en.wikipedia.org/wiki/Timulla_vagans",

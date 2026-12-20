@@ -24,7 +24,7 @@ window.GUIDE_DATA = {
   "headerPattern": "waves",
   "soundLabel": "Play Call",
   "inaturalist": {"ancestor": 3, "placeId": 27},
-  "resources": ["ebird", "allaboutbirds", "macaulay"],
+  "resources": ["ebird", "ebirdmap", "allaboutbirds", "macaulay"],
   "card": {
     "title": "Seabirds",
     "description": "Gulls, terns, pelicans, cormorants, loons, and grebes — identify 23 Louisiana seabird and open-water species.",
